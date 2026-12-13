@@ -1,6 +1,6 @@
 {
-  "pipeline": "CHTHONOS v2.1 (Operation Deep Field) Final Ironclad Uncharted Candidates",
-  "generated_utc": "2026-12-13T23:06:16Z",
+  "pipeline": "CHTHONOS v2.2 (Operation Deep Field — Audit-Hardened)",
+  "generated_utc": "2026-12-13T23:34:16Z",
   "count": 29,
   "caveat": "All entries are remote-sensing Candidate Uncharted Structures that passed frozen multi-modal statistical gates, multi-registry exclusion (NHLE/NRHP/Wikidata/OSM), and 100% human-grade visual red-team inspection. Field ground-truthing and local HER/SHPO archival verification remain required prior to formal archaeological designation.",
   "candidates": [
@@ -63,7 +63,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "IRONCLAD_SURVIVOR",
-      "redteam_reason": "Visual audit (0.5m AHN4 VAT/SLRM/SVF/Optical): razor-sharp 36m sub-canopy circular ringwork (+60cm continuous earthen rampart enclosing flat -75cm interior, Sym=0.87, SNR=12.6\u03c3) completely concealed under Veluwe pine/birch woodland with zero modern infrastructure or Wikidata/OSM heritage record.",
+      "redteam_reason": "Visual audit (0.5m AHN4 VAT/SLRM/SVF/Optical): razor-sharp 36m sub-canopy circular ringwork (+60cm continuous earthen rampart enclosing flat -75cm interior, Sym=0.87, SNR=12.6σ) completely concealed under Veluwe pine/birch woodland with zero modern infrastructure or Wikidata/OSM heritage record.",
       "plate_path": "docs/plates/CHT-NL-003.jpg",
       "tile_npz_path": "data/processed/patches/CHT-NL-003.npz",
       "mundane_null_audit": {
@@ -115,7 +115,12 @@
       },
       "optical_canopy_frac": 0.156,
       "visual_audit_timestamp": "2026-12-13T17:26:43Z",
-      "visual_inspected": true
+      "visual_inspected": true,
+      "detector_template_m": 36.0,
+      "cleared_frozen_ironclad_gate": true,
+      "cleared_provisional_gate": true,
+      "tier": "TIER_1_IRONCLAD",
+      "tier_label": "Tier 1 · Ironclad"
     },
     {
       "candidate_id": "CHT-WA-202",
@@ -235,7 +240,12 @@
       "optical_canopy_frac": 0.872,
       "dedup_hit": null,
       "visual_audit_timestamp": "2026-12-13T23:06:07Z",
-      "visual_inspected": true
+      "visual_inspected": true,
+      "detector_template_m": 14.0,
+      "cleared_frozen_ironclad_gate": true,
+      "cleared_provisional_gate": true,
+      "tier": "TIER_1_IRONCLAD",
+      "tier_label": "Tier 1 · Ironclad"
     },
     {
       "candidate_id": "CHT-DE-013",
@@ -353,7 +363,12 @@
       "optical_canopy_frac": 0.121,
       "dedup_hit": null,
       "visual_audit_timestamp": "2026-12-13T22:01:01Z",
-      "visual_inspected": true
+      "visual_inspected": true,
+      "detector_template_m": 34.0,
+      "cleared_frozen_ironclad_gate": true,
+      "cleared_provisional_gate": true,
+      "tier": "TIER_1_IRONCLAD",
+      "tier_label": "Tier 1 · Ironclad"
     },
     {
       "candidate_id": "CHT-NL-004",
@@ -365,8 +380,8 @@
       "lat": 52.047154,
       "lon": 6.038272,
       "morphology": "barrow_mound",
-      "diameter_or_length_m": 22.0,
-      "width_m": 22.0,
+      "diameter_or_length_m": 24.0,
+      "width_m": 24.0,
       "relief_amplitude_cm": 222.2,
       "canopy_occluded": true,
       "canopy_fraction": 0.462,
@@ -466,7 +481,12 @@
       },
       "optical_canopy_frac": 0.015,
       "visual_audit_timestamp": "2026-12-13T17:26:43Z",
-      "visual_inspected": true
+      "visual_inspected": true,
+      "detector_template_m": 22.0,
+      "cleared_frozen_ironclad_gate": true,
+      "cleared_provisional_gate": true,
+      "tier": "TIER_1_IRONCLAD",
+      "tier_label": "Tier 1 · Ironclad"
     },
     {
       "candidate_id": "CHT-UK-034",
@@ -530,7 +550,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "IRONCLAD_SURVIVOR",
-      "redteam_reason": "Visual audit (EA 1m VAT/SLRM/SVF/Optical): museum-textbook 34m Bronze Age bell/bowl barrow mound (+90cm smooth circular dome, Sym=0.96, SNR=12.8\u03c3, P=0.845) surrounded by a razor-sharp continuous circular ring-ditch (-18cm) and subtle outer berm on New Forest Hatchet Moor, 378m from nearest NHLE Scheduled Monument with zero modern infrastructure or Wikidata/OSM heritage record.",
+      "redteam_reason": "Visual audit (EA 1m VAT/SLRM/SVF/Optical): museum-textbook 34m Bronze Age bell/bowl barrow mound (+90cm smooth circular dome, Sym=0.96, SNR=12.8σ, P=0.845) surrounded by a razor-sharp continuous circular ring-ditch (-18cm) and subtle outer berm on New Forest Hatchet Moor, 378m from nearest NHLE Scheduled Monument with zero modern infrastructure or Wikidata/OSM heritage record.",
       "plate_path": "docs/plates/CHT-UK-034.jpg",
       "tile_npz_path": "data/processed/patches/CHT-UK-034.npz",
       "mundane_null_audit": {
@@ -582,12 +602,17 @@
       },
       "optical_canopy_frac": 1.0,
       "visual_audit_timestamp": "2026-12-13T17:26:43Z",
-      "visual_inspected": true
+      "visual_inspected": true,
+      "detector_template_m": 34.0,
+      "cleared_frozen_ironclad_gate": true,
+      "cleared_provisional_gate": true,
+      "tier": "TIER_1_IRONCLAD",
+      "tier_label": "Tier 1 · Ironclad"
     },
     {
       "theater": "US_3DEP_LIDAR",
       "country": "United States",
-      "region": "Alabama \u2014 Black Warrior River Wooded Terrace (Hale Co.)",
+      "region": "Alabama — Black Warrior River Wooded Terrace (Hale Co.)",
       "zone_id": "US-AL-30",
       "lat": 33.042228,
       "lon": -87.602188,
@@ -622,7 +647,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "IRONCLAD_SURVIVOR",
-      "redteam_reason": "Visual audit (3DEP VAT/SLRM/SVF/Optical): razor-sharp ~22m sub-canopy conical mound (+78cm symmetrical smooth dome with shallow -25cm ring moat/borrow ditch, Sym=0.91, SNR=13.4\u03c3, P=0.845) on Black Warrior River wooded terrace (~5km N of Moundville), 100% invisible under unbroken forest canopy with zero NRHP/Wikidata/OSM record.",
+      "redteam_reason": "Visual audit (3DEP VAT/SLRM/SVF/Optical): razor-sharp ~22m sub-canopy conical mound (+78cm symmetrical smooth dome with shallow -25cm ring moat/borrow ditch, Sym=0.91, SNR=13.4σ, P=0.845) on Black Warrior River wooded terrace (~5km N of Moundville), 100% invisible under unbroken forest canopy with zero NRHP/Wikidata/OSM record.",
       "candidate_id": "CHT-US-024",
       "plate_path": "docs/plates/CHT-US-024.jpg",
       "tile_npz_path": "data/processed/patches/CHT-US-024.npz",
@@ -675,7 +700,12 @@
       },
       "optical_canopy_frac": 1.0,
       "visual_audit_timestamp": "2026-12-13T17:26:43Z",
-      "visual_inspected": true
+      "visual_inspected": true,
+      "detector_template_m": 22.0,
+      "cleared_frozen_ironclad_gate": true,
+      "cleared_provisional_gate": true,
+      "tier": "TIER_1_IRONCLAD",
+      "tier_label": "Tier 1 · Ironclad"
     },
     {
       "candidate_id": "CHT-NL-015",
@@ -687,7 +717,7 @@
       "lat": 52.050026,
       "lon": 5.74732,
       "morphology": "barrow_mound",
-      "diameter_or_length_m": 34.0,
+      "diameter_or_length_m": 65.0,
       "width_m": 34.0,
       "relief_amplitude_cm": 76.8,
       "canopy_occluded": true,
@@ -736,7 +766,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "IRONCLAD_SURVIVOR",
-      "redteam_reason": "Visual audit (0.5m AHN4 VAT/SLRM/SVF/Optical): extraordinary sub-canopy cluster of three crisp geometric earthworks (central 24m circular ring-bank +55cm, Sym=0.97; twin 24m circular ring-bank 45m N; 65m\u00d720m elongated oval ring-bank/langbed 55m NW) completely invisible under unbroken Veluwe forest canopy (candidate prehistoric barrow/langbed vs historic military earthwork \u2014 pending RCE/Archis check).",
+      "redteam_reason": "Visual audit (0.5m AHN4 VAT/SLRM/SVF/Optical): extraordinary sub-canopy cluster of three crisp geometric earthworks (central 24m circular ring-bank +55cm, Sym=0.97; twin 24m circular ring-bank 45m N; 65m×20m elongated oval ring-bank/langbed 55m NW) completely invisible under unbroken Veluwe forest canopy (candidate prehistoric barrow/langbed vs historic military earthwork — pending RCE/Archis check).",
       "plate_path": "docs/plates/CHT-NL-015.jpg",
       "tile_npz_path": "data/processed/patches/CHT-NL-015.npz",
       "mundane_null_audit": {
@@ -788,20 +818,25 @@
       },
       "optical_canopy_frac": 0.346,
       "visual_audit_timestamp": "2026-12-13T17:26:43Z",
-      "visual_inspected": true
+      "visual_inspected": true,
+      "detector_template_m": 34.0,
+      "cleared_frozen_ironclad_gate": true,
+      "cleared_provisional_gate": true,
+      "tier": "TIER_1_IRONCLAD",
+      "tier_label": "Tier 1 · Ironclad"
     },
     {
       "candidate_id": "CHT-FR-006",
       "theater": "FRANCE_LIDAR_HD",
       "country": "France",
-      "region": "Alsace \u2014 For\u00eat de Haguenau (Oberhoffen)",
+      "region": "Alsace — Forêt de Haguenau (Oberhoffen)",
       "zone_id": "FR06",
       "corridor": "Rhine Plain Bronze/Iron Age Tumulus Forest",
       "lat": 48.828186,
       "lon": 7.852004,
       "morphology": "barrow_mound",
-      "diameter_or_length_m": 34.0,
-      "width_m": 34.0,
+      "diameter_or_length_m": 30.0,
+      "width_m": 30.0,
       "relief_amplitude_cm": 61.0,
       "canopy_occluded": true,
       "canopy_fraction": 0.993,
@@ -853,7 +888,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "IRONCLAD_SURVIVOR",
-      "redteam_reason": "Visual inspection: textbook sub-canopy circular Hallstatt/Bronze Age tumulus (tertre fun\u00e9raire, ~28-34m diameter, +40-61cm smooth convex dome, SYM=0.90, SNR=9.59 sigma, P=0.834) isolated on dead-flat Rhine plain floor in For\u00eat de Haguenau beneath unbroken canopy; uncharted in Wikidata/OSM.",
+      "redteam_reason": "Visual inspection: textbook sub-canopy circular Hallstatt/Bronze Age tumulus (tertre funéraire, ~28-34m diameter, +40-61cm smooth convex dome, SYM=0.90, SNR=9.59 sigma, P=0.834) isolated on dead-flat Rhine plain floor in Forêt de Haguenau beneath unbroken canopy; uncharted in Wikidata/OSM.",
       "plate_path": "docs/plates/CHT-FR-006.jpg",
       "tile_npz_path": "data/processed/patches/CHT-FR-006.npz",
       "mundane_null_audit": {
@@ -906,7 +941,12 @@
       "optical_canopy_frac": 0.94,
       "dedup_hit": null,
       "visual_audit_timestamp": "2026-12-13T23:06:07Z",
-      "visual_inspected": true
+      "visual_inspected": true,
+      "detector_template_m": 34.0,
+      "cleared_frozen_ironclad_gate": true,
+      "cleared_provisional_gate": true,
+      "tier": "TIER_1_IRONCLAD",
+      "tier_label": "Tier 1 · Ironclad"
     },
     {
       "candidate_id": "CHT-DE-204",
@@ -919,8 +959,8 @@
       "lat": 50.8244,
       "lon": 7.172408,
       "morphology": "barrow_mound",
-      "diameter_or_length_m": 34.0,
-      "width_m": 34.0,
+      "diameter_or_length_m": 24.0,
+      "width_m": 24.0,
       "relief_amplitude_cm": 104.5,
       "canopy_occluded": true,
       "canopy_fraction": 0.971,
@@ -1026,7 +1066,12 @@
       "optical_canopy_frac": 0.755,
       "dedup_hit": null,
       "visual_audit_timestamp": "2026-12-13T23:06:07Z",
-      "visual_inspected": true
+      "visual_inspected": true,
+      "detector_template_m": 34.0,
+      "cleared_frozen_ironclad_gate": true,
+      "cleared_provisional_gate": true,
+      "tier": "TIER_1_IRONCLAD",
+      "tier_label": "Tier 1 · Ironclad"
     },
     {
       "candidate_id": "CHT-NL-014",
@@ -1038,8 +1083,8 @@
       "lat": 52.100082,
       "lon": 6.002935,
       "morphology": "barrow_mound",
-      "diameter_or_length_m": 52.0,
-      "width_m": 52.0,
+      "diameter_or_length_m": 38.0,
+      "width_m": 38.0,
       "relief_amplitude_cm": 59.5,
       "canopy_occluded": true,
       "canopy_fraction": 0.543,
@@ -1087,7 +1132,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "IRONCLAD_SURVIVOR",
-      "redteam_reason": "Visual audit (0.5m AHN4 VAT/SLRM/SVF/Optical): unmistakable ~38m sub-canopy circular Veluwe burial barrow (grafheuvel, +45cm symmetrical dome with slight central pit, Sym=0.91, SNR=10.8\u03c3) completely concealed beneath pine/oak canopy with zero Wikidata/OSM record.",
+      "redteam_reason": "Visual audit (0.5m AHN4 VAT/SLRM/SVF/Optical): unmistakable ~38m sub-canopy circular Veluwe burial barrow (grafheuvel, +45cm symmetrical dome with slight central pit, Sym=0.91, SNR=10.8σ) completely concealed beneath pine/oak canopy with zero Wikidata/OSM record.",
       "plate_path": "docs/plates/CHT-NL-014.jpg",
       "tile_npz_path": "data/processed/patches/CHT-NL-014.npz",
       "mundane_null_audit": {
@@ -1139,7 +1184,12 @@
       },
       "optical_canopy_frac": 0.211,
       "visual_audit_timestamp": "2026-12-13T17:26:43Z",
-      "visual_inspected": true
+      "visual_inspected": true,
+      "detector_template_m": 52.0,
+      "cleared_frozen_ironclad_gate": true,
+      "cleared_provisional_gate": true,
+      "tier": "TIER_1_IRONCLAD",
+      "tier_label": "Tier 1 · Ironclad"
     },
     {
       "theater": "MENA_ARID",
@@ -1149,8 +1199,8 @@
       "lat": 31.990104,
       "lon": 37.468167,
       "morphology": "arid_stone_enclosure",
-      "diameter_or_length_m": 18.0,
-      "width_m": 18.0,
+      "diameter_or_length_m": 48.0,
+      "width_m": 42.0,
       "relief_amplitude_cm": 36.0,
       "canopy_occluded": false,
       "data_sources": [
@@ -1233,7 +1283,12 @@
       "optical_canopy_frac": 0.006,
       "dedup_hit": null,
       "visual_audit_timestamp": "2026-12-13T23:06:07Z",
-      "visual_inspected": true
+      "visual_inspected": true,
+      "detector_template_m": 18.0,
+      "cleared_frozen_ironclad_gate": true,
+      "cleared_provisional_gate": true,
+      "tier": "TIER_1_IRONCLAD",
+      "tier_label": "Tier 1 · Ironclad"
     },
     {
       "candidate_id": "CHT-NL-203",
@@ -1353,7 +1408,12 @@
       "optical_canopy_frac": 0.017,
       "dedup_hit": null,
       "visual_audit_timestamp": "2026-12-13T23:06:07Z",
-      "visual_inspected": true
+      "visual_inspected": true,
+      "detector_template_m": 22.0,
+      "cleared_frozen_ironclad_gate": true,
+      "cleared_provisional_gate": true,
+      "tier": "TIER_1_IRONCLAD",
+      "tier_label": "Tier 1 · Ironclad"
     },
     {
       "candidate_id": "CHT-UK-036",
@@ -1365,8 +1425,8 @@
       "lat": 50.669936,
       "lon": -2.079835,
       "morphology": "barrow_mound",
-      "diameter_or_length_m": 34.0,
-      "width_m": 34.0,
+      "diameter_or_length_m": 22.0,
+      "width_m": 22.0,
       "relief_amplitude_cm": 95.2,
       "canopy_occluded": true,
       "canopy_fraction": 0.707,
@@ -1469,7 +1529,12 @@
       },
       "optical_canopy_frac": 0.484,
       "visual_audit_timestamp": "2026-12-13T17:26:43Z",
-      "visual_inspected": true
+      "visual_inspected": true,
+      "detector_template_m": 34.0,
+      "cleared_frozen_ironclad_gate": true,
+      "cleared_provisional_gate": true,
+      "tier": "TIER_1_IRONCLAD",
+      "tier_label": "Tier 1 · Ironclad"
     },
     {
       "candidate_id": "CHT-EE-010",
@@ -1481,8 +1546,8 @@
       "lat": 58.312323,
       "lon": 22.501631,
       "morphology": "annular_ringwork",
-      "diameter_or_length_m": 34.0,
-      "width_m": 34.0,
+      "diameter_or_length_m": 80.0,
+      "width_m": 65.0,
       "relief_amplitude_cm": 65.8,
       "canopy_occluded": true,
       "canopy_fraction": 0.388,
@@ -1587,7 +1652,12 @@
       "optical_canopy_frac": 0.059,
       "dedup_hit": null,
       "visual_audit_timestamp": "2026-12-13T22:01:01Z",
-      "visual_inspected": true
+      "visual_inspected": true,
+      "detector_template_m": 34.0,
+      "cleared_frozen_ironclad_gate": true,
+      "cleared_provisional_gate": true,
+      "tier": "TIER_1_IRONCLAD",
+      "tier_label": "Tier 1 · Ironclad"
     },
     {
       "candidate_id": "CHT-CH-025",
@@ -1599,8 +1669,8 @@
       "lat": 46.924447,
       "lon": 7.3086,
       "morphology": "barrow_mound",
-      "diameter_or_length_m": 14.0,
-      "width_m": 14.0,
+      "diameter_or_length_m": 16.0,
+      "width_m": 16.0,
       "relief_amplitude_cm": 66.4,
       "canopy_occluded": true,
       "canopy_fraction": 0.432,
@@ -1651,7 +1721,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "IRONCLAD_SURVIVOR",
-      "redteam_reason": "Visual audit (0.5m swissALTI3D VAT/SLRM/SVF + 0.1m SWISSIMAGE): razor-sharp 16m sub-canopy circular burial barrow (Grabh\u00fcgel, +45cm smooth symmetrical dome with faint -15cm ring-ditch, Sym=0.93, SNR=9.1\u03c3, P=0.816) on dead-flat Bern Forst moraine plateau, completely invisible beneath dense canopy in 0.1m SWISSIMAGE with zero Wikidata/OSM heritage record.",
+      "redteam_reason": "Visual audit (0.5m swissALTI3D VAT/SLRM/SVF + 0.1m SWISSIMAGE): razor-sharp 16m sub-canopy circular burial barrow (Grabhügel, +45cm smooth symmetrical dome with faint -15cm ring-ditch, Sym=0.93, SNR=9.1σ, P=0.816) on dead-flat Bern Forst moraine plateau, completely invisible beneath dense canopy in 0.1m SWISSIMAGE with zero Wikidata/OSM heritage record.",
       "plate_path": "docs/plates/CHT-CH-025.jpg",
       "tile_npz_path": "data/processed/patches/CHT-CH-025.npz",
       "mundane_null_audit": {
@@ -1703,18 +1773,23 @@
       },
       "optical_canopy_frac": 0.26,
       "visual_audit_timestamp": "2026-12-13T17:26:43Z",
-      "visual_inspected": true
+      "visual_inspected": true,
+      "detector_template_m": 14.0,
+      "cleared_frozen_ironclad_gate": true,
+      "cleared_provisional_gate": true,
+      "tier": "TIER_1_IRONCLAD",
+      "tier_label": "Tier 1 · Ironclad"
     },
     {
       "theater": "US_3DEP_LIDAR",
       "country": "United States",
-      "region": "New Mexico \u2014 Chaco East / Torreon Bench (Sandoval Co.)",
+      "region": "New Mexico — Chaco East / Torreon Bench (Sandoval Co.)",
       "zone_id": "US-NM-10",
       "lat": 35.935006,
       "lon": -107.485351,
       "morphology": "rectilinear_enclosure",
-      "diameter_or_length_m": 32.0,
-      "width_m": 32.0,
+      "diameter_or_length_m": 35.0,
+      "width_m": 35.0,
       "relief_amplitude_cm": 113.4,
       "canopy_occluded": false,
       "data_sources": [
@@ -1743,7 +1818,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "IRONCLAD_SURVIVOR",
-      "redteam_reason": "Visual audit (3DEP VAT/SLRM/SVF/Optical): crisp ~35m\u00d735m horseshoe/rectilinear rubble-mound enclosure (+45cm raised perimeter walls on W/N/SE enclosing a sunken -30cm circular central depression, Sym=0.78, SNR=13.8\u03c3) on flat San Juan Basin sagebrush bench (Chaco East), isolated from washes/roads with zero NRHP/Wikidata/OSM record \u2014 classic Ancestral Puebloan small-house roomblock + kiva morphology.",
+      "redteam_reason": "Visual audit (3DEP VAT/SLRM/SVF/Optical): crisp ~35m×35m horseshoe/rectilinear rubble-mound enclosure (+45cm raised perimeter walls on W/N/SE enclosing a sunken -30cm circular central depression, Sym=0.78, SNR=13.8σ) on flat San Juan Basin sagebrush bench (Chaco East), isolated from washes/roads with zero NRHP/Wikidata/OSM record — classic Ancestral Puebloan small-house roomblock + kiva morphology.",
       "candidate_id": "CHT-US-019",
       "plate_path": "docs/plates/CHT-US-019.jpg",
       "tile_npz_path": "data/processed/patches/CHT-US-019.npz",
@@ -1796,20 +1871,25 @@
       },
       "optical_canopy_frac": 0.346,
       "visual_audit_timestamp": "2026-12-13T17:26:43Z",
-      "visual_inspected": true
+      "visual_inspected": true,
+      "detector_template_m": 32.0,
+      "cleared_frozen_ironclad_gate": true,
+      "cleared_provisional_gate": true,
+      "tier": "TIER_1_IRONCLAD",
+      "tier_label": "Tier 1 · Ironclad"
     },
     {
       "candidate_id": "CHT-FR-016",
       "theater": "FRANCE_LIDAR_HD",
       "country": "France",
-      "region": "Hauts-de-France \u2014 For\u00eat de Compi\u00e8gne (Central)",
+      "region": "Hauts-de-France — Forêt de Compiègne (Central)",
       "zone_id": "FR19",
       "corridor": "Oise Gallo-Roman & Celtic Royal Forest",
       "lat": 49.3841,
       "lon": 2.915039,
       "morphology": "barrow_mound",
-      "diameter_or_length_m": 14.0,
-      "width_m": 14.0,
+      "diameter_or_length_m": 16.0,
+      "width_m": 16.0,
       "relief_amplitude_cm": 41.7,
       "canopy_occluded": true,
       "canopy_fraction": 0.99,
@@ -1861,7 +1941,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "IRONCLAD_SURVIVOR",
-      "redteam_reason": "Visual inspection: crisp sub-canopy ring-ditched circular barrow/tumulus (~16m positive convex dome +25-42cm surrounded by continuous -12cm circular ring-ditch, SYM=0.93, SNR=8.85 sigma, P=0.807) completely concealed under unbroken canopy in For\u00eat de Compi\u00e8gne; uncharted in Wikidata/OSM.",
+      "redteam_reason": "Visual inspection: crisp sub-canopy ring-ditched circular barrow/tumulus (~16m positive convex dome +25-42cm surrounded by continuous -12cm circular ring-ditch, SYM=0.93, SNR=8.85 sigma, P=0.807) completely concealed under unbroken canopy in Forêt de Compiègne; uncharted in Wikidata/OSM.",
       "plate_path": "docs/plates/CHT-FR-016.jpg",
       "tile_npz_path": "data/processed/patches/CHT-FR-016.npz",
       "mundane_null_audit": {
@@ -1914,7 +1994,12 @@
       "optical_canopy_frac": 0.951,
       "dedup_hit": null,
       "visual_audit_timestamp": "2026-12-13T23:06:07Z",
-      "visual_inspected": true
+      "visual_inspected": true,
+      "detector_template_m": 14.0,
+      "cleared_frozen_ironclad_gate": true,
+      "cleared_provisional_gate": true,
+      "tier": "TIER_1_IRONCLAD",
+      "tier_label": "Tier 1 · Ironclad"
     },
     {
       "candidate_id": "CHT-CH-019",
@@ -1926,8 +2011,8 @@
       "lat": 46.912351,
       "lon": 7.306812,
       "morphology": "barrow_mound",
-      "diameter_or_length_m": 14.0,
-      "width_m": 14.0,
+      "diameter_or_length_m": 20.0,
+      "width_m": 20.0,
       "relief_amplitude_cm": 67.8,
       "canopy_occluded": true,
       "canopy_fraction": 0.533,
@@ -1978,7 +2063,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "IRONCLAD_SURVIVOR",
-      "redteam_reason": "Visual audit (0.5m swissALTI3D VAT/SLRM/SVF + 0.1m SWISSIMAGE): stunning pair of twin sub-canopy circular burial barrows (Grabh\u00fcgel) on dead-flat Bern Forst moraine plateau (4.8\u00b0 slope): dead-center 15m smooth circular dome (+55cm, Sym=0.96, P=0.804) paired with twin +75cm circular barrow 20m directly South, 100% concealed beneath unbroken dense forest canopy in 0.1m SWISSIMAGE with zero Wikidata/OSM record.",
+      "redteam_reason": "Visual audit (0.5m swissALTI3D VAT/SLRM/SVF + 0.1m SWISSIMAGE): stunning pair of twin sub-canopy circular burial barrows (Grabhügel) on dead-flat Bern Forst moraine plateau (4.8° slope): dead-center 15m smooth circular dome (+55cm, Sym=0.96, P=0.804) paired with twin +75cm circular barrow 20m directly South, 100% concealed beneath unbroken dense forest canopy in 0.1m SWISSIMAGE with zero Wikidata/OSM record.",
       "plate_path": "docs/plates/CHT-CH-019.jpg",
       "tile_npz_path": "data/processed/patches/CHT-CH-019.npz",
       "mundane_null_audit": {
@@ -2030,18 +2115,23 @@
       },
       "optical_canopy_frac": 0.156,
       "visual_audit_timestamp": "2026-12-13T17:26:43Z",
-      "visual_inspected": true
+      "visual_inspected": true,
+      "detector_template_m": 14.0,
+      "cleared_frozen_ironclad_gate": true,
+      "cleared_provisional_gate": true,
+      "tier": "TIER_1_IRONCLAD",
+      "tier_label": "Tier 1 · Ironclad"
     },
     {
       "theater": "MENA_ARID",
       "country": "Jordan",
-      "region": "Harrat al-Sham \u2014 Burqu Southwest Basalt Margin",
+      "region": "Harrat al-Sham — Burqu Southwest Basalt Margin",
       "zone_id": "MENA-JO-05",
       "lat": 32.56399,
       "lon": 37.891036,
       "morphology": "desert_kite",
-      "diameter_or_length_m": 18.0,
-      "width_m": 18.0,
+      "diameter_or_length_m": 45.0,
+      "width_m": 38.0,
       "relief_amplitude_cm": 33.8,
       "canopy_occluded": false,
       "data_sources": [
@@ -2070,7 +2160,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "IRONCLAD_SURVIVOR",
-      "redteam_reason": "Visual audit (0.50m Optical + S1-RTC SAR): unmistakable prehistoric basalt-walled multi-cellular stone wheel/compound enclosure ('Works of the Old Men', ~35m compound with crisp dark dry-stone walls & bright silt courts, bright S1 VV backscatter -7.5 dB, SNR=13.0\u03c3) in remote Burqu South Harrat al-Sham with zero modern tracks/buildings or Wikidata/OSM record.",
+      "redteam_reason": "Visual audit (0.50m Optical + S1-RTC SAR): unmistakable prehistoric basalt-walled multi-cellular stone wheel/compound enclosure ('Works of the Old Men', ~35m compound with crisp dark dry-stone walls & bright silt courts, bright S1 VV backscatter -7.5 dB, SNR=13.0σ) in remote Burqu South Harrat al-Sham with zero modern tracks/buildings or Wikidata/OSM record.",
       "candidate_id": "CHT-MENA-002",
       "plate_path": "docs/plates/CHT-MENA-002.jpg",
       "tile_npz_path": "data/processed/patches/CHT-MENA-002.npz",
@@ -2123,7 +2213,12 @@
       },
       "optical_canopy_frac": 0.168,
       "visual_audit_timestamp": "2026-12-13T17:26:43Z",
-      "visual_inspected": true
+      "visual_inspected": true,
+      "detector_template_m": 18.0,
+      "cleared_frozen_ironclad_gate": true,
+      "cleared_provisional_gate": true,
+      "tier": "TIER_1_IRONCLAD",
+      "tier_label": "Tier 1 · Ironclad"
     },
     {
       "theater": "MENA_ARID",
@@ -2133,8 +2228,8 @@
       "lat": 32.635406,
       "lon": 37.914862,
       "morphology": "arid_stone_enclosure",
-      "diameter_or_length_m": 28.0,
-      "width_m": 24.0,
+      "diameter_or_length_m": 42.0,
+      "width_m": 22.0,
       "relief_amplitude_cm": 15.7,
       "canopy_occluded": false,
       "data_sources": [
@@ -2217,7 +2312,12 @@
       "optical_canopy_frac": 0.014,
       "dedup_hit": null,
       "visual_audit_timestamp": "2026-12-13T22:01:01Z",
-      "visual_inspected": true
+      "visual_inspected": true,
+      "detector_template_m": 28.0,
+      "cleared_frozen_ironclad_gate": true,
+      "cleared_provisional_gate": true,
+      "tier": "TIER_1_IRONCLAD",
+      "tier_label": "Tier 1 · Ironclad"
     },
     {
       "theater": "MENA_ARID",
@@ -2227,8 +2327,8 @@
       "lat": 31.956416,
       "lon": 37.612738,
       "morphology": "arid_stone_enclosure",
-      "diameter_or_length_m": 18.0,
-      "width_m": 18.0,
+      "diameter_or_length_m": 24.0,
+      "width_m": 22.0,
       "relief_amplitude_cm": 16.8,
       "canopy_occluded": false,
       "data_sources": [
@@ -2311,7 +2411,12 @@
       "optical_canopy_frac": 0.051,
       "dedup_hit": null,
       "visual_audit_timestamp": "2026-12-13T23:06:07Z",
-      "visual_inspected": true
+      "visual_inspected": true,
+      "detector_template_m": 18.0,
+      "cleared_frozen_ironclad_gate": true,
+      "cleared_provisional_gate": true,
+      "tier": "TIER_1_IRONCLAD",
+      "tier_label": "Tier 1 · Ironclad"
     },
     {
       "candidate_id": "CHT-UK-029",
@@ -2323,8 +2428,8 @@
       "lat": 52.453651,
       "lon": 0.676059,
       "morphology": "rectilinear_enclosure",
-      "diameter_or_length_m": 32.0,
-      "width_m": 32.0,
+      "diameter_or_length_m": 60.0,
+      "width_m": 45.0,
       "relief_amplitude_cm": 114.1,
       "canopy_occluded": true,
       "canopy_fraction": 0.991,
@@ -2376,7 +2481,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "IRONCLAD_SURVIVOR",
-      "redteam_reason": "Visual audit (EA 1m VAT/SLRM/SVF/Optical): crisp sub-canopy rectilinear double bank-and-ditch earthwork enclosure corner (+35..+55cm straight banks flanked by -35cm ditches, Sym=0.74, SNR=11.0\u03c3) completely concealed beneath unbroken Thetford Forest canopy (zero tracks/roads in optical Panel 4, 416m from nearest NHLE monument \u2014 candidate ancient/medieval Breckland rectilinear enclosure or warren bank).",
+      "redteam_reason": "Visual audit (EA 1m VAT/SLRM/SVF/Optical): crisp sub-canopy rectilinear double bank-and-ditch earthwork enclosure corner (+35..+55cm straight banks flanked by -35cm ditches, Sym=0.74, SNR=11.0σ) completely concealed beneath unbroken Thetford Forest canopy (zero tracks/roads in optical Panel 4, 416m from nearest NHLE monument — candidate ancient/medieval Breckland rectilinear enclosure or warren bank).",
       "plate_path": "docs/plates/CHT-UK-029.jpg",
       "tile_npz_path": "data/processed/patches/CHT-UK-029.npz",
       "mundane_null_audit": {
@@ -2428,7 +2533,12 @@
       },
       "optical_canopy_frac": 0.98,
       "visual_audit_timestamp": "2026-12-13T17:26:43Z",
-      "visual_inspected": true
+      "visual_inspected": true,
+      "detector_template_m": 32.0,
+      "cleared_frozen_ironclad_gate": true,
+      "cleared_provisional_gate": true,
+      "tier": "TIER_1_IRONCLAD",
+      "tier_label": "Tier 1 · Ironclad"
     },
     {
       "candidate_id": "CHT-WA-011",
@@ -2546,20 +2656,25 @@
       "optical_canopy_frac": 1.0,
       "dedup_hit": null,
       "visual_audit_timestamp": "2026-12-13T22:01:01Z",
-      "visual_inspected": true
+      "visual_inspected": true,
+      "detector_template_m": 22.0,
+      "cleared_frozen_ironclad_gate": true,
+      "cleared_provisional_gate": true,
+      "tier": "TIER_1_IRONCLAD",
+      "tier_label": "Tier 1 · Ironclad"
     },
     {
       "candidate_id": "CHT-FR-020",
       "theater": "FRANCE_LIDAR_HD",
       "country": "France",
-      "region": "Lorraine \u2014 For\u00eat de Haye (Central Plateau)",
+      "region": "Lorraine — Forêt de Haye (Central Plateau)",
       "zone_id": "FR10",
       "corridor": "Lorraine Limestone Plateau Ancient Woods",
       "lat": 48.683675,
       "lon": 6.061603,
       "morphology": "rectilinear_enclosure",
-      "diameter_or_length_m": 14.0,
-      "width_m": 14.0,
+      "diameter_or_length_m": 90.0,
+      "width_m": 55.0,
       "relief_amplitude_cm": 60.7,
       "canopy_occluded": false,
       "canopy_fraction": 1.0,
@@ -2611,7 +2726,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "IRONCLAD_SURVIVOR",
-      "redteam_reason": "Visual inspection: unmistakable sub-canopy Gallo-Roman multi-room rectilinear stone-walled enclosure/villa complex (~90m x 55m partitioned rectangular wall footings +20-40cm relief + adjoining northern enclosure wall, SYM=0.93, SNR=8.13 sigma, P=0.784) completely hidden beneath unbroken dense forest canopy in For\u00eat de Haye; uncharted in Wikidata/OSM.",
+      "redteam_reason": "Visual inspection: unmistakable sub-canopy Gallo-Roman multi-room rectilinear stone-walled enclosure/villa complex (~90m x 55m partitioned rectangular wall footings +20-40cm relief + adjoining northern enclosure wall, SYM=0.93, SNR=8.13 sigma, P=0.784) completely hidden beneath unbroken dense forest canopy in Forêt de Haye; uncharted in Wikidata/OSM.",
       "plate_path": "docs/plates/CHT-FR-020.jpg",
       "tile_npz_path": "data/processed/patches/CHT-FR-020.npz",
       "mundane_null_audit": {
@@ -2664,18 +2779,23 @@
       "optical_canopy_frac": 1.0,
       "dedup_hit": null,
       "visual_audit_timestamp": "2026-12-13T23:06:07Z",
-      "visual_inspected": true
+      "visual_inspected": true,
+      "detector_template_m": 14.0,
+      "cleared_frozen_ironclad_gate": true,
+      "cleared_provisional_gate": true,
+      "tier": "TIER_1_IRONCLAD",
+      "tier_label": "Tier 1 · Ironclad"
     },
     {
       "theater": "MENA_ARID",
       "country": "Saudi Arabia",
-      "region": "Harrat Khaybar \u2014 Central Kite & Mustatil Field",
+      "region": "Harrat Khaybar — Central Kite & Mustatil Field",
       "zone_id": "MENA-SA-28",
       "lat": 25.793472,
       "lon": 40.087518,
       "morphology": "desert_kite",
-      "diameter_or_length_m": 28.0,
-      "width_m": 28.0,
+      "diameter_or_length_m": 30.0,
+      "width_m": 30.0,
       "relief_amplitude_cm": 9.8,
       "canopy_occluded": false,
       "data_sources": [
@@ -2704,7 +2824,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "IRONCLAD_SURVIVOR",
-      "redteam_reason": "Visual audit (1.08m Esri Optical + S1-RTC SAR): unmistakable prehistoric Saudi basalt desert kite / pendant structure (~28\u201330m dark-stone circular/polygonal head enclosure with a crisp >150m straight stone guide wall extending NE and converging SW arm, bright S1 VV backscatter) in remote Harrat Khaybar with zero modern roads/buildings or Wikidata/OSM record.",
+      "redteam_reason": "Visual audit (1.08m Esri Optical + S1-RTC SAR): unmistakable prehistoric Saudi basalt desert kite / pendant structure (~28–30m dark-stone circular/polygonal head enclosure with a crisp >150m straight stone guide wall extending NE and converging SW arm, bright S1 VV backscatter) in remote Harrat Khaybar with zero modern roads/buildings or Wikidata/OSM record.",
       "candidate_id": "CHT-MENA-027",
       "plate_path": "docs/plates/CHT-MENA-027.jpg",
       "tile_npz_path": "data/processed/patches/CHT-MENA-027.npz",
@@ -2757,7 +2877,12 @@
       },
       "optical_canopy_frac": 0.001,
       "visual_audit_timestamp": "2026-12-13T17:26:43Z",
-      "visual_inspected": true
+      "visual_inspected": true,
+      "detector_template_m": 28.0,
+      "cleared_frozen_ironclad_gate": true,
+      "cleared_provisional_gate": true,
+      "tier": "TIER_1_IRONCLAD",
+      "tier_label": "Tier 1 · Ironclad"
     },
     {
       "candidate_id": "CHT-CH-028",
@@ -2769,8 +2894,8 @@
       "lat": 47.436137,
       "lon": 8.602782,
       "morphology": "barrow_mound",
-      "diameter_or_length_m": 34.0,
-      "width_m": 34.0,
+      "diameter_or_length_m": 24.0,
+      "width_m": 24.0,
       "relief_amplitude_cm": 63.3,
       "canopy_occluded": true,
       "canopy_fraction": 0.705,
@@ -2821,7 +2946,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "IRONCLAD_SURVIVOR",
-      "redteam_reason": "Visual audit (0.5m swissALTI3D VAT/SLRM/SVF + 0.1m SWISSIMAGE): crisp ~24m sub-canopy circular burial barrow (Grabh\u00fcgel, +32cm smooth symmetrical dome on dead-flat 3.5\u00b0 Hardwald glacial terrace, Sym=0.89, P=0.772), 345m from nearest Wikidata monument, completely invisible beneath unbroken canopy in 0.1m SWISSIMAGE.",
+      "redteam_reason": "Visual audit (0.5m swissALTI3D VAT/SLRM/SVF + 0.1m SWISSIMAGE): crisp ~24m sub-canopy circular burial barrow (Grabhügel, +32cm smooth symmetrical dome on dead-flat 3.5° Hardwald glacial terrace, Sym=0.89, P=0.772), 345m from nearest Wikidata monument, completely invisible beneath unbroken canopy in 0.1m SWISSIMAGE.",
       "plate_path": "docs/plates/CHT-CH-028.jpg",
       "tile_npz_path": "data/processed/patches/CHT-CH-028.npz",
       "mundane_null_audit": {
@@ -2873,7 +2998,12 @@
       },
       "optical_canopy_frac": 0.205,
       "visual_audit_timestamp": "2026-12-13T17:26:43Z",
-      "visual_inspected": true
+      "visual_inspected": true,
+      "detector_template_m": 34.0,
+      "cleared_frozen_ironclad_gate": true,
+      "cleared_provisional_gate": true,
+      "tier": "TIER_1_IRONCLAD",
+      "tier_label": "Tier 1 · Ironclad"
     },
     {
       "candidate_id": "CHT-BE-008",
@@ -2886,7 +3016,7 @@
       "lon": 4.976413,
       "morphology": "rectilinear_enclosure",
       "diameter_or_length_m": 96.0,
-      "width_m": 96.0,
+      "width_m": 80.0,
       "relief_amplitude_cm": 134.1,
       "canopy_occluded": true,
       "canopy_fraction": 0.999,
@@ -2945,7 +3075,7 @@
         "osm_modern_tags": [],
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
-      "redteam_status": "IRONCLAD_SURVIVOR",
+      "redteam_status": "VISUAL_PRIORITY_TIER2",
       "redteam_reason": "Visual audit (1m Flanders DHMV II VAT/SLRM/SVF + Optical): extraordinary ~96m x 80m sub-canopy rounded-corner ('playing-card') rectilinear/oval bank-and-ditch earthwork enclosure (+25cm rampart, -22cm continuous flanking ditch clearly symmetric in both E-W and N-S cross-sections, SNR=8.77sigma, Sym/Ortho=0.87, P=0.758) beneath unbroken Campine forest in Ravels Wolfsdonk, stratigraphically pre-dating straight modern forestry tracks and plantation ridges that cut across it; zero Wikidata/OSM overlap.",
       "plate_path": "docs/plates/CHT-BE-008.jpg",
       "tile_npz_path": "data/processed/patches/CHT-BE-008.npz",
@@ -2999,18 +3129,23 @@
       "optical_canopy_frac": 0.993,
       "dedup_hit": null,
       "visual_audit_timestamp": "2026-12-13T22:01:01Z",
-      "visual_inspected": true
+      "visual_inspected": true,
+      "detector_template_m": 96.0,
+      "cleared_frozen_ironclad_gate": false,
+      "cleared_provisional_gate": true,
+      "tier": "TIER_2_VISUAL_PRIORITY",
+      "tier_label": "Tier 2 · Visual Priority"
     },
     {
       "theater": "MENA_ARID",
       "country": "Jordan",
-      "region": "Harrat al-Sham \u2014 Wisad Pools East Basalt Plateau",
+      "region": "Harrat al-Sham — Wisad Pools East Basalt Plateau",
       "zone_id": "MENA-JO-01",
       "lat": 31.945266,
       "lon": 37.547831,
       "morphology": "desert_kite",
-      "diameter_or_length_m": 42.0,
-      "width_m": 42.0,
+      "diameter_or_length_m": 50.0,
+      "width_m": 50.0,
       "relief_amplitude_cm": 25.8,
       "canopy_occluded": false,
       "data_sources": [
@@ -3038,8 +3173,8 @@
         "osm_modern_tags": [],
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
-      "redteam_status": "IRONCLAD_SURVIVOR",
-      "redteam_reason": "Visual audit (0.51m Optical + S1-RTC SAR): unmistakable ~45\u201355m prehistoric multi-chambered basalt 'Wheel' stone enclosure ('Works of the Old Men') with radial spoke walls and bright cleared petal-like courts in remote Wisad Pools Harrat al-Sham, zero modern roads/buildings or Wikidata/OSM record.",
+      "redteam_status": "VISUAL_PRIORITY_TIER2",
+      "redteam_reason": "Visual audit (0.51m Optical + S1-RTC SAR): unmistakable ~45–55m prehistoric multi-chambered basalt 'Wheel' stone enclosure ('Works of the Old Men') with radial spoke walls and bright cleared petal-like courts in remote Wisad Pools Harrat al-Sham, zero modern roads/buildings or Wikidata/OSM record.",
       "candidate_id": "CHT-MENA-014",
       "plate_path": "docs/plates/CHT-MENA-014.jpg",
       "tile_npz_path": "data/processed/patches/CHT-MENA-014.npz",
@@ -3092,7 +3227,12 @@
       },
       "optical_canopy_frac": 0.196,
       "visual_audit_timestamp": "2026-12-13T17:26:43Z",
-      "visual_inspected": true
+      "visual_inspected": true,
+      "detector_template_m": 42.0,
+      "cleared_frozen_ironclad_gate": false,
+      "cleared_provisional_gate": true,
+      "tier": "TIER_2_VISUAL_PRIORITY",
+      "tier_label": "Tier 2 · Visual Priority"
     },
     {
       "candidate_id": "CHT-NL-112",
@@ -3103,8 +3243,8 @@
       "lat": 52.009036,
       "lon": 5.801602,
       "morphology": "barrow_mound",
-      "diameter_or_length_m": 34.0,
-      "width_m": 34.0,
+      "diameter_or_length_m": 30.0,
+      "width_m": 30.0,
       "relief_amplitude_cm": 36.1,
       "canopy_occluded": false,
       "data_sources": [
@@ -3132,7 +3272,7 @@
         "osm_modern_tags": [],
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
-      "redteam_status": "IRONCLAD_SURVIVOR",
+      "redteam_status": "VISUAL_PRIORITY_TIER2",
       "redteam_reason": "Visual audit (0.5m AHN4 VAT/SLRM/SVF + Optical + S2): museum-textbook ~30m circular leveled burial barrow (+26cm symmetric dome in both E-W and N-S profiles, Sym=0.95, SNR=5.68sigma) encircled by a continuous -12cm circular ring-ditch (~45m outer diameter) in flat open Veluwe meadow near Wolfheze; zero Wikidata/OSM overlap.",
       "plate_path": "docs/plates/CHT-NL-112.jpg",
       "tile_npz_path": "data/processed/patches/CHT-NL-112.npz",
@@ -3186,7 +3326,22 @@
       "optical_canopy_frac": 0.403,
       "dedup_hit": null,
       "visual_audit_timestamp": "2026-12-13T22:01:01Z",
-      "visual_inspected": true
+      "visual_inspected": true,
+      "detector_template_m": 34.0,
+      "cleared_frozen_ironclad_gate": false,
+      "cleared_provisional_gate": true,
+      "tier": "TIER_2_VISUAL_PRIORITY",
+      "tier_label": "Tier 2 · Visual Priority"
     }
-  ]
+  ],
+  "tier1_ironclad_count": 26,
+  "tier2_visual_priority_count": 3,
+  "frozen_ironclad_gate": {
+    "min_raw_log_bf": 12.0855,
+    "min_posterior_prob": 0.7646
+  },
+  "frozen_provisional_gate": {
+    "min_raw_log_bf": 8.6925,
+    "min_posterior_prob": 0.6583
+  }
 }
