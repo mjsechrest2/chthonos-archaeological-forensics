@@ -1,0 +1,20 @@
+{
+  "campaign": "CHTHONOS v2.0 Germany NRW Wave 2 - Deep Interior Barrow Forests (Hugelgraberfelder)",
+  "wave": 2,
+  "zones": [
+    {"zone_id":"DE-15","theater":"GERMANY_NRW_DGM","country":"Germany","region":"Konigsforst North (Bergisch Gladbach)","lat":50.942,"lon":7.162,"half_size_m":400,"res_m":1.0,"area_km2":0.64,"landcover":"deep_interior_forest","corridor":"Konigsforst Rhine-terrace Bronze/Iron Age barrow forest"},
+    {"zone_id":"DE-16","theater":"GERMANY_NRW_DGM","country":"Germany","region":"Konigsforst South (Rosrath)","lat":50.916,"lon":7.185,"half_size_m":400,"res_m":1.0,"area_km2":0.64,"landcover":"deep_interior_forest","corridor":"Konigsforst southern Hugelgraberfelder"},
+    {"zone_id":"DE-17","theater":"GERMANY_NRW_DGM","country":"Germany","region":"Wahner Heide Altenrath Interior","lat":50.862,"lon":7.172,"half_size_m":400,"res_m":1.0,"area_km2":0.64,"landcover":"deep_heath_forest","corridor":"Wahner Heide prehistoric barrow terrace"},
+    {"zone_id":"DE-18","theater":"GERMANY_NRW_DGM","country":"Germany","region":"Kottenforst North (Bonn Rottgen)","lat":50.688,"lon":7.055,"half_size_m":400,"res_m":1.0,"area_km2":0.64,"landcover":"deep_interior_forest","corridor":"Kottenforst flat plateau Roman/Iron Age forest"},
+    {"zone_id":"DE-19","theater":"GERMANY_NRW_DGM","country":"Germany","region":"Kottenforst South (Meckenheim)","lat":50.668,"lon":7.082,"half_size_m":400,"res_m":1.0,"area_km2":0.64,"landcover":"deep_interior_forest","corridor":"Kottenforst southern woodland plateau"},
+    {"zone_id":"DE-20","theater":"GERMANY_NRW_DGM","country":"Germany","region":"Haard Interior (Haltern am See)","lat":51.704,"lon":7.232,"half_size_m":400,"res_m":1.0,"area_km2":0.64,"landcover":"deep_interior_forest","corridor":"Haard sandy ridge interior forest"},
+    {"zone_id":"DE-21","theater":"GERMANY_NRW_DGM","country":"Germany","region":"Hohe Mark Rekener Wald Interior","lat":51.815,"lon":7.038,"half_size_m":400,"res_m":1.0,"area_km2":0.64,"landcover":"deep_interior_forest","corridor":"Hohe Mark deep pine barrow forest"},
+    {"zone_id":"DE-22","theater":"GERMANY_NRW_DGM","country":"Germany","region":"Senne Augustdorf / Oerlinghausen","lat":51.915,"lon":8.715,"half_size_m":400,"res_m":1.0,"area_km2":0.64,"landcover":"deep_heath_forest","corridor":"Senne / Teutoburg sandy barrow woods"},
+    {"zone_id":"DE-23","theater":"GERMANY_NRW_DGM","country":"Germany","region":"Ville / Bruhl Forest Interior","lat":50.796,"lon":6.842,"half_size_m":400,"res_m":1.0,"area_km2":0.64,"landcover":"deep_interior_forest","corridor":"Ville flat plateau woods"},
+    {"zone_id":"DE-24","theater":"GERMANY_NRW_DGM","country":"Germany","region":"Eifel Nettersheim / Blankenheim Plateau","lat":50.486,"lon":6.645,"half_size_m":400,"res_m":1.0,"area_km2":0.64,"landcover":"deep_interior_forest","corridor":"Eifel Roman-era plateau forest"},
+    {"zone_id":"DE-25","theater":"GERMANY_NRW_DGM","country":"Germany","region":"Wahner Heide Scheuerbach / Lohmar","lat":50.848,"lon":7.195,"half_size_m":400,"res_m":1.0,"area_km2":0.64,"landcover":"deep_heath_forest","corridor":"Wahner Heide eastern Hugelgraberfeld"},
+    {"zone_id":"DE-26","theater":"GERMANY_NRW_DGM","country":"Germany","region":"Konigsforst Forsbach / Rath-Heumar","lat":50.928,"lon":7.132,"half_size_m":400,"res_m":1.0,"area_km2":0.64,"landcover":"deep_interior_forest","corridor":"Konigsforst western barrow cluster"},
+    {"zone_id":"DE-27","theater":"GERMANY_NRW_DGM","country":"Germany","region":"Halterner Stadtwald / Flaesheim","lat":51.725,"lon":7.210,"half_size_m":400,"res_m":1.0,"area_km2":0.64,"landcover":"deep_interior_forest","corridor":"Lippe Limes Haltern hinterland woods"},
+    {"zone_id":"DE-28","theater":"GERMANY_NRW_DGM","country":"Germany","region":"Burgewald / Merzenich Forest","lat":50.875,"lon":6.545,"half_size_m":400,"res_m":1.0,"area_km2":0.64,"landcover":"deep_interior_forest","corridor":"Lower Rhine Roman terrace beech forest"}
+  ]
+}

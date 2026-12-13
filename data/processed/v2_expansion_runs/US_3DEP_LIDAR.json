@@ -1,0 +1,274 @@
+{
+  "stats": {
+    "theater": "US_3DEP_LIDAR",
+    "wave": "v2_expansion_wave4",
+    "tiles_attempted": 12,
+    "tiles_screened": 9,
+    "total_area_km2": 8.909,
+    "raw_detections": 304,
+    "auto_killed_modern": 1,
+    "auto_killed_known": 0,
+    "forwarded_to_redteam": 6,
+    "elapsed_s": 237.5
+  },
+  "candidates": [
+    {
+      "theater": "US_3DEP_LIDAR",
+      "country": "United States",
+      "region": "Indiana - Mounds SP / White River North Terrace",
+      "zone_id": "USW4-05",
+      "lat": 40.146689,
+      "lon": -85.594353,
+      "morphology": "rectilinear_enclosure",
+      "diameter_or_length_m": 66.0,
+      "width_m": 47.0,
+      "relief_amplitude_cm": 99.1,
+      "canopy_occluded": true,
+      "data_sources": [
+        "USGS_3DEP_1m_DTM",
+        "Sentinel2_L2A",
+        "Esri_z17_Optical"
+      ],
+      "scores": {
+        "family_a_lidar_bf": 12.779,
+        "family_b_cropmark_bf": 1.17,
+        "family_c_sar_optical_bf": 1.1,
+        "family_d_context_bf": 1.2,
+        "raw_log_bf": 15.37,
+        "calibrated_log_bf": 1.6836,
+        "posterior_prob": 0.8434,
+        "radial_or_ortho_score": 0.72,
+        "snr_sigma": 20.31
+      },
+      "registry_vetting": {
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "osm_modern_tags": [],
+        "novelty_status": "UNCHARTED_CANDIDATE"
+      },
+      "redteam_status": "PENDING",
+      "redteam_reason": "",
+      "candidate_id": "CHT-US-101",
+      "plate_path": "docs/plates/CHT-US-101.jpg",
+      "tile_npz_path": "data/processed/patches/CHT-US-101.npz"
+    },
+    {
+      "theater": "US_3DEP_LIDAR",
+      "country": "United States",
+      "region": "Alabama - Black Warrior River / Fosters Wooded Terrace",
+      "zone_id": "USW4-02",
+      "lat": 33.077697,
+      "lon": -87.639875,
+      "morphology": "barrow_mound",
+      "diameter_or_length_m": 34.0,
+      "width_m": 34.0,
+      "relief_amplitude_cm": 115.1,
+      "canopy_occluded": true,
+      "data_sources": [
+        "USGS_3DEP_1m_DTM",
+        "Sentinel2_L2A",
+        "Esri_z17_Optical"
+      ],
+      "scores": {
+        "family_a_lidar_bf": 13.034,
+        "family_b_cropmark_bf": 0.27,
+        "family_c_sar_optical_bf": 1.1,
+        "family_d_context_bf": 1.086,
+        "raw_log_bf": 14.94,
+        "calibrated_log_bf": 1.6174,
+        "posterior_prob": 0.8344,
+        "radial_or_ortho_score": 0.845,
+        "snr_sigma": 10.88
+      },
+      "registry_vetting": {
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "osm_modern_tags": [],
+        "novelty_status": "UNCHARTED_CANDIDATE"
+      },
+      "redteam_status": "PENDING",
+      "redteam_reason": "",
+      "candidate_id": "CHT-US-102",
+      "plate_path": "docs/plates/CHT-US-102.jpg",
+      "tile_npz_path": "data/processed/patches/CHT-US-102.npz"
+    },
+    {
+      "theater": "US_3DEP_LIDAR",
+      "country": "United States",
+      "region": "Alabama - Black Warrior River / Fosters Wooded Terrace",
+      "zone_id": "USW4-02",
+      "lat": 33.078429,
+      "lon": -87.641284,
+      "morphology": "rectilinear_enclosure",
+      "diameter_or_length_m": 44.0,
+      "width_m": 31.0,
+      "relief_amplitude_cm": 136.4,
+      "canopy_occluded": true,
+      "data_sources": [
+        "USGS_3DEP_1m_DTM",
+        "Sentinel2_L2A",
+        "Esri_z17_Optical"
+      ],
+      "scores": {
+        "family_a_lidar_bf": 13.025,
+        "family_b_cropmark_bf": 0.0,
+        "family_c_sar_optical_bf": 1.1,
+        "family_d_context_bf": 1.2,
+        "raw_log_bf": 14.85,
+        "calibrated_log_bf": 1.6036,
+        "posterior_prob": 0.8325,
+        "radial_or_ortho_score": 0.75,
+        "snr_sigma": 17.62
+      },
+      "registry_vetting": {
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "osm_modern_tags": [],
+        "novelty_status": "UNCHARTED_CANDIDATE"
+      },
+      "redteam_status": "PENDING",
+      "redteam_reason": "",
+      "candidate_id": "CHT-US-103",
+      "plate_path": "docs/plates/CHT-US-103.jpg",
+      "tile_npz_path": "data/processed/patches/CHT-US-103.npz"
+    },
+    {
+      "theater": "US_3DEP_LIDAR",
+      "country": "United States",
+      "region": "Indiana - Mounds SP / White River North Terrace",
+      "zone_id": "USW4-05",
+      "lat": 40.146503,
+      "lon": -85.59613,
+      "morphology": "barrow_mound",
+      "diameter_or_length_m": 34.0,
+      "width_m": 34.0,
+      "relief_amplitude_cm": 60.7,
+      "canopy_occluded": true,
+      "data_sources": [
+        "USGS_3DEP_1m_DTM",
+        "Sentinel2_L2A",
+        "Esri_z17_Optical"
+      ],
+      "scores": {
+        "family_a_lidar_bf": 12.256,
+        "family_b_cropmark_bf": 1.24,
+        "family_c_sar_optical_bf": 1.1,
+        "family_d_context_bf": 0.398,
+        "raw_log_bf": 14.374,
+        "calibrated_log_bf": 1.5303,
+        "posterior_prob": 0.8221,
+        "radial_or_ortho_score": 0.962,
+        "snr_sigma": 8.62
+      },
+      "registry_vetting": {
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "osm_modern_tags": [],
+        "novelty_status": "UNCHARTED_CANDIDATE"
+      },
+      "redteam_status": "PENDING",
+      "redteam_reason": "",
+      "candidate_id": "CHT-US-104",
+      "plate_path": "docs/plates/CHT-US-104.jpg",
+      "tile_npz_path": "data/processed/patches/CHT-US-104.npz"
+    },
+    {
+      "theater": "US_3DEP_LIDAR",
+      "country": "United States",
+      "region": "Wisconsin - Aztalan / Crawfish River North Terrace",
+      "zone_id": "USW4-15",
+      "lat": 43.118365,
+      "lon": -88.856294,
+      "morphology": "rectilinear_enclosure",
+      "diameter_or_length_m": 66.0,
+      "width_m": 47.0,
+      "relief_amplitude_cm": 91.1,
+      "canopy_occluded": true,
+      "data_sources": [
+        "USGS_3DEP_1m_DTM",
+        "Sentinel2_L2A",
+        "Esri_z17_Optical"
+      ],
+      "scores": {
+        "family_a_lidar_bf": 11.474,
+        "family_b_cropmark_bf": 1.17,
+        "family_c_sar_optical_bf": 1.1,
+        "family_d_context_bf": 0.634,
+        "raw_log_bf": 13.687,
+        "calibrated_log_bf": 1.4244,
+        "posterior_prob": 0.806,
+        "radial_or_ortho_score": 0.713,
+        "snr_sigma": 14.15
+      },
+      "registry_vetting": {
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "osm_modern_tags": [],
+        "novelty_status": "UNCHARTED_CANDIDATE"
+      },
+      "redteam_status": "PENDING",
+      "redteam_reason": "",
+      "candidate_id": "CHT-US-105",
+      "plate_path": "docs/plates/CHT-US-105.jpg",
+      "tile_npz_path": "data/processed/patches/CHT-US-105.npz"
+    },
+    {
+      "theater": "US_3DEP_LIDAR",
+      "country": "United States",
+      "region": "Wisconsin - Aztalan / Crawfish River North Terrace",
+      "zone_id": "USW4-15",
+      "lat": 43.116414,
+      "lon": -88.856063,
+      "morphology": "rectilinear_enclosure",
+      "diameter_or_length_m": 96.0,
+      "width_m": 96.0,
+      "relief_amplitude_cm": 142.4,
+      "canopy_occluded": true,
+      "data_sources": [
+        "USGS_3DEP_1m_DTM",
+        "Sentinel2_L2A",
+        "Esri_z17_Optical"
+      ],
+      "scores": {
+        "family_a_lidar_bf": 11.458,
+        "family_b_cropmark_bf": 0.27,
+        "family_c_sar_optical_bf": 1.1,
+        "family_d_context_bf": 0.798,
+        "raw_log_bf": 13.152,
+        "calibrated_log_bf": 1.3422,
+        "posterior_prob": 0.7928,
+        "radial_or_ortho_score": 0.967,
+        "snr_sigma": 7.81
+      },
+      "registry_vetting": {
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "osm_modern_tags": [],
+        "novelty_status": "UNCHARTED_CANDIDATE"
+      },
+      "redteam_status": "PENDING",
+      "redteam_reason": "",
+      "candidate_id": "CHT-US-106",
+      "plate_path": "docs/plates/CHT-US-106.jpg",
+      "tile_npz_path": "data/processed/patches/CHT-US-106.npz"
+    }
+  ]
+}

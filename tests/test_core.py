@@ -18,6 +18,10 @@ from src.core.connectors import (
     fetch_ch_alti3d_dtm,
     fetch_ch_swissimage,
     fetch_us_3dep_dtm,
+    fetch_de_nrw_dtm,
+    fetch_be_flanders_dtm,
+    fetch_wales_dtm,
+    fetch_ee_maaamet_dtm,
     fetch_esri_imagery,
     fetch_sentinel2_cropmark,
     fetch_sentinel1_sar,
@@ -34,6 +38,7 @@ from src.core.lidar_viz import (
 )
 from src.core.detectors import (
     detect_lidar_structures,
+    detect_rectilinear_earthworks_v2,
     detect_arid_optical_structures,
 )
 from src.core.bayesian_fusion import (
@@ -239,6 +244,85 @@ def test_registries_and_bayesian_fusion(uk_info: dict, s2_info: dict) -> None:
     )
 
 
+def test_v2_new_nations_dtm_connectors() -> None:
+    """Live end-to-end tests for CHTHONOS v2.0 4 national 1m bare-earth LiDAR DTM connectors."""
+    cases = [
+        # Germany NRW 1m DGM (Haltern / Xanten Roman frontier forest, EPSG:25832)
+        ("DE_NRW", fetch_de_nrw_dtm, 51.7445, 7.1670, "EPSG:25832", "DE_NRW_DGM_1m", (15.0, 180.0)),
+        # Belgium Flanders 1m DHMV II (Hallerbos forest, EPSG:31370)
+        ("BE_FLANDERS", fetch_be_flanders_dtm, 50.7030, 4.2870, "EPSG:31370", "BE_FLANDERS_DHMVII_1m", (40.0, 180.0)),
+        # Wales 1m LiDAR DTM COG (Brecon / Powys upland, EPSG:27700)
+        ("WALES", fetch_wales_dtm, 51.9500, -3.4500, "EPSG:27700", "WALES_LIDAR_1m_COG", (50.0, 600.0)),
+        # Estonia 1m Bare-Earth DTM (Harjumaa / Jagala, EPSG:3301)
+        ("EE_MAAAMET", fetch_ee_maaamet_dtm, 59.4500, 25.1780, "EPSG:3301", "EE_MAAAMET_DTM_1m", (5.0, 120.0)),
+    ]
+    req_meta_keys = ("crs", "transform", "pixel_size_m", "bbox_wgs84", "source", "shape")
+    t_all = time.time()
+    summaries = []
+    for label, fn, lat, lon, expected_crs, expected_src, elev_rng in cases:
+        t0 = time.time()
+        dtm, meta = fn(lat, lon, half_size_m=350, res_m=1.0, use_cache=True)
+        dt = time.time() - t0
+        _check(dtm.ndim == 2 and dtm.dtype == np.float32, f"{label} array dtype/ndim")
+        _check(min(dtm.shape) >= 650, f"{label} shape {dtm.shape}")
+        _check(all(k in meta for k in req_meta_keys), f"{label} meta keys")
+        _check(meta["crs"] == expected_crs, f"{label} CRS {meta['crs']} != {expected_crs}")
+        _check(meta["source"] == expected_src, f"{label} source {meta['source']}")
+        _check(abs(meta["pixel_size_m"] - 1.0) < 0.05, f"{label} pixel_size {meta['pixel_size_m']}")
+        _check(float(np.mean(np.isfinite(dtm))) > 0.85, f"{label} valid fraction")
+        med_elev = float(np.nanmedian(dtm))
+        _check(elev_rng[0] < med_elev < elev_rng[1], f"{label} elevation plausible: {med_elev}")
+        r_c, c_c = wgs84_to_pixel(lat, lon, meta)
+        lat2, lon2 = pixel_to_wgs84(r_c, c_c, meta)
+        _check(abs(lat2 - lat) < 1e-4 and abs(lon2 - lon) < 1e-4, f"{label} WGS84 roundtrip")
+        summaries.append(f"{label}={dtm.shape}({med_elev:.1f}m,{dt:.2f}s)")
+    print(f"[PASS] v2.0 4 New National 1m DTM Connectors | {time.time() - t_all:.2f}s | " + " | ".join(summaries))
+
+
+def test_rectilinear_earthworks_v2() -> None:
+    """Live test of detect_rectilinear_earthworks_v2 on real Roman camps (Chew Green UK & Ermelo NL)."""
+    t0 = time.time()
+    # 1) Chew Green Roman Camps & Fortlets, Northumberland, UK (playing-card camps + enclosures)
+    dtm_cg, meta_cg = fetch_uk_ea_dtm(55.3747, -2.3133, half_size_m=400, res_m=1.0, use_cache=True)
+    t_cg = time.time()
+    cands_cg = detect_rectilinear_earthworks_v2(dtm_cg, meta_cg["pixel_size_m"], meta_cg, min_snr=3.2, max_candidates=15)
+    dt_cg = time.time() - t_cg
+    _check(len(cands_cg) >= 1, f"Expected >=1 rectilinear detection at Chew Green Roman Camps, got {len(cands_cg)}")
+    top_cg = cands_cg[0]
+    _check(top_cg["morphology"] in ("rectilinear_enclosure", "stepped_platform"), f"Unexpected morph {top_cg['morphology']}")
+    _check(top_cg["meta_features"]["sides_verified"] >= 3, f"Expected >=3 verified sides: {top_cg}")
+    _check(top_cg["meta_features"]["isolation_score"] >= 0.32, f"Isolation check failed: {top_cg}")
+    _check(28.0 <= top_cg["diameter_or_length_m"] <= 180.0, f"Length out of range: {top_cg['diameter_or_length_m']}")
+
+    # 2) Ermelo Roman Marching Camp, Veluwe, Netherlands (0.5m AHN4)
+    dtm_er, meta_er = fetch_nl_ahn4_dtm(52.2756, 5.6911, half_size_m=350, res_m=0.5, use_cache=True)
+    t_er = time.time()
+    cands_er = detect_rectilinear_earthworks_v2(dtm_er, meta_er["pixel_size_m"], meta_er, min_snr=3.2, max_candidates=15)
+    dt_er = time.time() - t_er
+    _check(len(cands_er) >= 1, f"Expected >=1 rectilinear detection at Ermelo Roman Camp, got {len(cands_er)}")
+
+    # 3) Verify optional include_rectilinear_v2 flag in detect_lidar_structures preserves v1.0 default
+    cands_v1 = detect_lidar_structures(dtm_cg, meta_cg["pixel_size_m"], meta_cg, min_snr=3.2, max_candidates=15)
+    cands_v2 = detect_lidar_structures(
+        dtm_cg, meta_cg["pixel_size_m"], meta_cg, min_snr=3.2, max_candidates=20, include_rectilinear_v2=True
+    )
+    _check(len(cands_v1) >= 1 and len(cands_v2) >= 1, "detect_lidar_structures v1/v2 flag check")
+    _check(
+        any(c.get("meta_features", {}).get("detector_version") == "rectilinear_v2" for c in cands_v2),
+        "Expected rectilinear_v2 candidates when include_rectilinear_v2=True",
+    )
+    _check(
+        not any(c.get("meta_features", {}).get("detector_version") == "rectilinear_v2" for c in cands_v1),
+        "Expected zero rectilinear_v2 candidates when include_rectilinear_v2=False (v1.0 default)",
+    )
+    print(
+        f"[PASS] Rectilinear Earthworks v2 | {time.time() - t0:.2f}s "
+        f"| ChewGreen={len(cands_cg)} ({dt_cg:.2f}s, top={top_cg['diameter_or_length_m']}x{top_cg['width_m']}m "
+        f"SNR={top_cg['snr_sigma']} sides={top_cg['meta_features']['sides_verified']}/4 iso={top_cg['meta_features']['isolation_score']}) "
+        f"| Ermelo={len(cands_er)} ({dt_er:.2f}s)"
+    )
+
+
 def main() -> None:
     t_all = time.time()
     print("=== CHTHONOS CORE ENGINE — 100% LIVE OPEN-DATA TEST SUITE ===")
@@ -246,10 +330,12 @@ def main() -> None:
     test_nl_ahn4_dtm()
     test_ch_swisstopo()
     test_us_3dep_dtm()
+    test_v2_new_nations_dtm_connectors()
+    test_rectilinear_earthworks_v2()
     test_esri_sentinel1_and_arid_detector()
     s2_info = test_sentinel2_cropmark()
     test_registries_and_bayesian_fusion(uk_info, s2_info)
-    print(f"=== ALL 7 LIVE CORE ENGINE TESTS PASSED 100% in {time.time() - t_all:.1f}s ===")
+    print(f"=== ALL 9 LIVE CORE ENGINE TESTS PASSED 100% in {time.time() - t_all:.1f}s ===")
 
 
 if __name__ == "__main__":

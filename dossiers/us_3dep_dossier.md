@@ -1,7 +1,7 @@
 # Theater 4: United States — 1m USGS 3DEP Bare-Earth LiDAR Woodland & Mesa Survey
 
-**Pipeline:** CHTHONOS v1.0 Multi-Modal Archaeological Forensics  
-**Generated (UTC):** 2026-12-13T17:27:42Z  
+**Pipeline:** CHTHONOS v2.0 (Operation Stratigraphy) Multi-Modal Archaeological Forensics  
+**Generated (UTC):** 2026-12-13T22:01:07Z  
 **Sensors:** USGS 3DEP 1m LiDAR DTM (Planetary Computer), Sentinel-2 L2A, Esri 0.3m–0.6m Optical  
 **Exclusion Registries:** NPS National Register of Historic Places (NRHP), Wikidata SPARQL, OSM Overpass  
 
@@ -11,13 +11,13 @@
 
 | Metric | Value |
 |---|---|
-| Candidates Audited (Automated + Visual Red-Team) | **31** |
+| Candidates Audited (Automated + Visual Red-Team) | **37** |
 | **Ironclad Uncharted Survivors** | **2** |
 | Provisional Holds | 0 |
-| Red-Team Falsified Kills | 29 (93.5% kill rate) |
-| Kills Breakdown (Modern / Natural / Known / Low-SNR) | 11 / 18 / 0 / 0 |
-| Survey Tiles Screened | 0 |
-| Area Screened (km²) | 0.00 km² |
+| Red-Team Falsified Kills | 35 (94.6% kill rate) |
+| Kills Breakdown (Modern / Natural / Known / Low-SNR) | 17 / 18 / 0 / 0 |
+| Survey Tiles Screened | 26 |
+| Area Screened (km²) | 25.91 km² |
 
 ### Theater Master Composite Evidence Plate
 
@@ -73,16 +73,22 @@ High kill rates are an intentional hallmark of CHTHONOS scientific rigor: every 
 | CHT-US-023 | `35.91158, -107.45995` | stepped platform | **KILLED_NATURAL** | Visual audit (3DEP VAT/SLRM/Optical): natural linear sandstone escarpment/cliff rim in San Juan Basin. |
 | CHT-US-011 | `36.52093, -107.51950` | barrow mound | **KILLED_NATURAL** | Visual audit (3DEP VAT/SLRM/Optical): natural eroded sandstone canyon rim knoll in Largo Canyon. |
 | CHT-US-025 | `43.09087, -88.83954` | barrow mound | **KILLED_MODERN** | Visual audit (3DEP VAT/SLRM/Optical): modern red-roofed farmhouse/barn and straight gravel road dead-center in Panel 4. |
+| CHT-US-101 | `40.14669, -85.59435` | rectilinear enclosure | **KILLED_MODERN** | Visual audit (USGS 3DEP VAT/SLRM/SVF + Optical): modern excavated rectangular farm pond with standing water and curved SE spoil levee at agricultural field corner. |
 | CHT-US-026 | `35.91405, -107.45684` | stepped platform | **KILLED_MODERN** | Visual audit (3DEP VAT/SLRM/Optical): modern desert dirt-road Y-junction clearly visible in Panel 4. |
 | CHT-US-012 | `36.82354, -107.93989` | annular ringwork | **KILLED_NATURAL** | Visual audit (3DEP VAT/SLRM/Optical): natural eroded badlands mesa spurs and arroyos. |
+| CHT-US-102 | `33.07770, -87.63988` | barrow mound | **KILLED_MODERN** | Visual audit (USGS 3DEP VAT/SLRM/SVF + Optical): irregular logging/clearcut spoil hummocks along straight forestry access road in cutover pine stand; off-center peak. |
 | CHT-US-027 | `35.91233, -107.45320` | stepped platform | **KILLED_NATURAL** | Visual audit (3DEP VAT/SLRM/Optical): natural irregular pinyon-covered sandstone mesa knob/outlier. |
+| CHT-US-103 | `33.07843, -87.64128` | rectilinear enclosure | **KILLED_MODERN** | Visual audit (USGS 3DEP VAT/SLRM/SVF + Optical): linear cluster of modern forestry excavation/slash spoil mounds directly bordering straight E-W logging road. |
 | CHT-US-013 | `33.10636, -91.67996` | barrow mound | **KILLED_MODERN** | Visual audit (3DEP VAT/SLRM/Optical): modern pine-plantation logging road beside natural pimple-mound terrain. |
 | CHT-US-014 | `36.52314, -107.52428` | annular ringwork | **KILLED_MODERN** | Visual audit (3DEP VAT/SLRM/Optical): incised arroyo immediately adjacent to modern oil/gas well pad and gravel access road. |
 | CHT-US-015 | `36.52410, -107.51502` | annular ringwork | **KILLED_NATURAL** | Visual audit (3DEP VAT/SLRM/Optical): natural sandstone mesa cliff rim overlooking modern oil/gas pad. |
+| CHT-US-104 | `40.14650, -85.59613` | barrow mound | **KILLED_MODERN** | Visual audit (USGS 3DEP VAT/SLRM/SVF + Optical): modern rural residence/homestead yard, driveway, and rectangular property fencing clearly visible in optical imagery. |
 | CHT-US-016 | `33.10766, -91.68801` | barrow mound | **KILLED_NATURAL** | Visual audit (3DEP VAT/SLRM/Optical): natural Lower Mississippi Valley Mima / prairie pimple-mound field (35+ identical 14m geological mounds across pine plantation). |
 | CHT-US-017 | `38.66682, -84.08604` | annular ringwork | **KILLED_NATURAL** | Visual audit (3DEP VAT/SLRM/Optical): natural dendritic erosional hillside ravines and gullies. |
 | CHT-US-018 | `36.82728, -107.94875` | annular ringwork | **KILLED_NATURAL** | Visual audit (3DEP VAT/SLRM/Optical): natural dendritic badlands arroyo drainage. |
 | CHT-US-020 | `33.10558, -91.68397` | barrow mound | **KILLED_NATURAL** | Visual audit (3DEP VAT/SLRM/Optical): natural Mima/pimple-mound field beside pine-plantation drainage ditch and logging road. |
+| CHT-US-105 | `43.11836, -88.85629` | rectilinear enclosure | **KILLED_MODERN** | Visual audit (USGS 3DEP VAT/SLRM/SVF + Optical): modern Wisconsin farmstead with white-roofed barn, outbuildings, and gravel access driveway. |
+| CHT-US-106 | `43.11641, -88.85606` | rectilinear enclosure | **KILLED_MODERN** | Visual audit (USGS 3DEP VAT/SLRM/SVF + Optical): modern rural homestead, county road embankment, and rectangular tree-lined pasture fenceline. |
 | CHT-US-028 | `43.09602, -88.84307` | barrow mound | **KILLED_MODERN** | Visual audit (3DEP VAT/SLRM/Optical): modern agricultural retention pond and straight drainage ditch bank in Panel 4. |
 | CHT-US-029 | `40.07164, -85.67526` | rectilinear enclosure | **KILLED_MODERN** | Visual audit (3DEP VAT/SLRM/Optical): modern suburban residential housing subdivision and paved streets visible in Panel 4. |
 | CHT-US-030 | `43.09759, -88.84043` | rectilinear enclosure | **KILLED_NATURAL** | Visual audit (3DEP VAT/SLRM/Optical): linear farm pond/oxbow shoreline beside plowed field. |

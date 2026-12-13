@@ -1,7 +1,7 @@
 # Theater 3: Switzerland (Jura & Alpine Foreland) — 0.5m swissALTI3D LiDAR Survey
 
-**Pipeline:** CHTHONOS v1.0 Multi-Modal Archaeological Forensics  
-**Generated (UTC):** 2026-12-13T17:27:42Z  
+**Pipeline:** CHTHONOS v2.0 (Operation Stratigraphy) Multi-Modal Archaeological Forensics  
+**Generated (UTC):** 2026-12-13T22:01:07Z  
 **Sensors:** swisstopo swissALTI3D 0.5m Bare-Earth LiDAR DTM, SWISSIMAGE 0.1m Orthophoto, Sentinel-2 L2A  
 **Exclusion Registries:** Wikidata SPARQL, OSM Overpass (historic/archaeological_site), Modern Infrastructure Exclusion  
 
@@ -11,13 +11,13 @@
 
 | Metric | Value |
 |---|---|
-| Candidates Audited (Automated + Visual Red-Team) | **33** |
+| Candidates Audited (Automated + Visual Red-Team) | **36** |
 | **Ironclad Uncharted Survivors** | **3** |
 | Provisional Holds | 1 |
-| Red-Team Falsified Kills | 29 (87.9% kill rate) |
-| Kills Breakdown (Modern / Natural / Known / Low-SNR) | 20 / 7 / 0 / 2 |
-| Survey Tiles Screened | 12 |
-| Area Screened (km²) | 0.00 km² |
+| Red-Team Falsified Kills | 32 (88.9% kill rate) |
+| Kills Breakdown (Modern / Natural / Known / Low-SNR) | 23 / 7 / 0 / 2 |
+| Survey Tiles Screened | 50 |
+| Area Screened (km²) | 18.03 km² |
 
 ### Theater Master Composite Evidence Plate
 
@@ -74,7 +74,9 @@ High kill rates are an intentional hallmark of CHTHONOS scientific rigor: every 
 | CHT-CH-012 | `46.91011, 7.32184` | annular ringwork | **KILLED_MODERN** | Visual audit (VAT/SLRM/SWISSIMAGE): deep -200cm modern gravel quarry/borrow pit with white gravel loading bay in Panel 4. |
 | CHT-CH-016 | `47.63656, 9.10926` | barrow mound | **KILLED_MODERN** | Visual audit (0.5m VAT/SLRM/SWISSIMAGE) + H_agri_plow_fft (16.0x): small +75cm D-shaped roadside spoil/log-pile mound cut directly into straight forestry gravel road shoulder. |
 | CHT-CH-018 | `47.01873, 7.11697` | barrow mound | **KILLED_MODERN** | Visual audit (0.5m VAT/SLRM/SWISSIMAGE): curved forestry gravel road T-junction embankment clearly visible in Panel 4. |
+| CHT-CH-102 | `47.56616, 7.87258` | barrow mound | **KILLED_MODERN** | Visual audit (0.5m swissALTI3D VAT/SLRM/SVF + 0.1m SWISSIMAGE): modern paved agricultural road embankment and roadside drainage ditch crossing flat plowed fields. |
 | CHT-CH-020 | `46.96205, 7.40491` | barrow mound | **KILLED_MODERN** | Visual audit (0.5m VAT/SLRM/SWISSIMAGE): straight forestry road crossroads with stacked timber visible in Panel 4. |
+| CHT-CH-101 | `47.53024, 8.50600` | barrow mound | **KILLED_MODERN** | Visual audit (0.5m swissALTI3D VAT/SLRM/SVF + 0.1m SWISSIMAGE): irregular steep-sided spoil mound (+85cm) directly abutting straight NW-SE forestry logging track intersection and small modern square structure. |
 | CHT-CH-017 | `47.63911, 9.12106` | barrow mound | **KILLED_MODERN** | Visual audit (0.5m VAT/SLRM/SWISSIMAGE): triangular earth wedge bounded by two straight white gravel forestry roads visible in Panel 4. |
 | CHT-CH-008 | `46.85192, 7.02799` | barrow mound | **KILLED_NATURAL** | Visual audit (VAT/SLRM): deep -250cm incised woodland stream ravine. |
 | CHT-CH-009 | `47.37115, 8.18039` | rectilinear enclosure | **KILLED_MODERN** | Visual audit (VAT/SLRM) + H_agri_plow_fft (13.9x): winding U-turn forestry logging road cutting. |
@@ -93,6 +95,7 @@ High kill rates are an intentional hallmark of CHTHONOS scientific rigor: every 
 | CHT-CH-027 | `46.91682, 7.32706` | barrow mound | **KILLED_LOW_SNR** | Visual audit (0.5m VAT/SLRM): diffuse low-relief (+15cm) uneven forest floor patch with low SNR (5.3σ). |
 | CHT-CH-023 | `47.54563, 7.82618` | barrow mound | **KILLED_MODERN** | Visual audit (0.5m VAT/SLRM/SWISSIMAGE): modern Autobahn highway overpass embankment (semi-truck visible on highway in Panel 4). |
 | CHT-CH-031 | `47.42878, 8.60415` | barrow mound | **KILLED_MODERN** | Visual audit (0.5m VAT/SLRM/SWISSIMAGE): narrow elongated forestry track/skid ridge. |
+| CHT-CH-103 | `47.56820, 7.87375` | barrow mound | **KILLED_MODERN** | Visual audit (0.5m swissALTI3D VAT/SLRM/SVF + 0.1m SWISSIMAGE): modern agricultural road and roadside ditch intersection across open arable fields. |
 | CHT-CH-014 | `47.51238, 8.13243` | rectilinear enclosure | **KILLED_NATURAL** | Visual audit (VAT/SLRM/SWISSIMAGE): natural wooded agricultural drainage gully cutting across open meadow in Panel 4. |
 | CHT-CH-032 | `46.92060, 7.29791` | barrow mound | **KILLED_NATURAL** | Visual audit (0.5m VAT/SLRM) + H_agri_plow_fft (14.4x): linear east-west stream terrace escarpment bank. |
 | CHT-CH-033 | `47.43858, 8.60012` | barrow mound | **KILLED_MODERN** | Visual audit (0.5m VAT/SLRM/SWISSIMAGE): curved gravel forestry road bend embankment. |

@@ -1,5 +1,5 @@
 """
-CHTHONOS v1.0 — Adversarial Red-Team Falsification Engine & Forensic Catalog Exporter.
+CHTHONOS v2.0 ("Operation Stratigraphy") — Adversarial Red-Team Falsification Engine & Forensic Catalog Exporter.
 
 Implements:
 1. Automated Mundane-Null Competition tests on real `.npz` multi-modal patches:
@@ -8,11 +8,12 @@ Implements:
    - H_agri_plow_fft      : 2D FFT anisotropic periodic plowing / ridge-and-furrow & center-pivot test
    - H_geology_karst_slope: Macro-slope instability, karst sinkhole depth/rim test, & low-SNR floor
    - H_forestry_track     : Edge-to-edge linear forestry track / clearcut-edge test
-2. Structured verdict recording (`IRONCLAD_SURVIVOR`, `PROVISIONAL_HOLD`,
+2. Strict spatial deduplication against already-accepted Ironclad Survivors (default 100m Haversine).
+3. Structured verdict recording (`IRONCLAD_SURVIVOR`, `PROVISIONAL_HOLD`,
    `KILLED_MODERN`, `KILLED_NATURAL`, `KILLED_KNOWN`, `KILLED_LOW_SNR`).
-3. Transparent Red-Team Kill Log (`chthonos_redteam_audit.json` / `.csv`),
+4. Transparent Red-Team Kill Log (`chthonos_redteam_audit.json` / `.csv`),
    Final Ironclad Survivor Catalogs (`chthonos_final_survivors.json` / `.csv` / `.geojson`),
-   Composite Theater Master Plates, and Per-Theater Markdown Forensic Dossiers.
+   Composite Theater Master Plates, Global Showcase Plate, and Per-Theater Markdown Forensic Dossiers.
 """
 
 from __future__ import annotations
@@ -28,6 +29,8 @@ import numpy as np
 from scipy import ndimage
 
 from .plate_generator import (
+    ARID_THEATERS,
+    PIPELINE_VERSION,
     THEATER_SLUGS,
     _extract_patch_pixel_sizes,
     _fallback_slrm,
@@ -92,7 +95,72 @@ THEATER_META: Dict[str, Dict[str, str]] = {
         "sensors": "Esri World Imagery (0.3m–0.6m), Sentinel-1 RTC C-Band SAR (VV/VH), COP-DEM",
         "registries": "Wikidata SPARQL, OSM Overpass",
     },
+    "GERMANY_NRW_DGM": {
+        "slug": "germany_nrw",
+        "dossier_file": "germany_nrw_dossier.md",
+        "title": "Theater 7: Germany (North Rhine-Westphalia) — 1m DGM1 Bare-Earth LiDAR Limes & Heathland Survey",
+        "sensors": "Geobasis NRW 1m DGM1 Bare-Earth LiDAR DTM, Sentinel-2 L2A, Esri 0.3m–0.6m Optical",
+        "registries": "Wikidata SPARQL, OSM Overpass (historic/archaeological_site), Modern Infrastructure Exclusion",
+    },
+    "BELGIUM_FLANDERS_DHMV": {
+        "slug": "belgium_flanders",
+        "dossier_file": "belgium_flanders_dossier.md",
+        "title": "Theater 8: Belgium (Flanders / Kempen & Forests) — 1m DHMV II Bare-Earth LiDAR Survey",
+        "sensors": "Digitaal Vlaanderen DHMV II 1m Bare-Earth LiDAR DTM, Sentinel-2 L2A, Esri 0.3m–0.6m Optical",
+        "registries": "Wikidata SPARQL, OSM Overpass (historic/archaeological_site), Modern Infrastructure Exclusion",
+    },
+    "WALES_LIDAR_1M": {
+        "slug": "wales_lidar",
+        "dossier_file": "wales_lidar_dossier.md",
+        "title": "Theater 9: Wales (Uplands & Valleys) — 1m Bare-Earth LiDAR DTM Survey",
+        "sensors": "DataMapWales / NRW 1m Bare-Earth LiDAR DTM, Sentinel-2 L2A, Esri 0.3m–0.6m Optical",
+        "registries": "Wikidata SPARQL, OSM Overpass (historic/archaeological_site), Modern Infrastructure Exclusion",
+    },
+    "ESTONIA_MAAAMET_1M": {
+        "slug": "estonia_baltic",
+        "dossier_file": "estonia_baltic_dossier.md",
+        "title": "Theater 10: Estonia (Baltic Alvars & Pine Terraces) — 1m Maa-amet Bare-Earth LiDAR Survey",
+        "sensors": "Estonian Land Board (Maa-amet) 1m Bare-Earth LiDAR DTM, Sentinel-2 L2A, Esri 0.3m–0.6m Optical",
+        "registries": "Wikidata SPARQL, OSM Overpass (historic/archaeological_site), Modern Infrastructure Exclusion",
+    },
+    "NORTH_AFRICA_ARID": {
+        "slug": "north_africa_arid",
+        "dossier_file": "north_africa_arid_dossier.md",
+        "title": "Theater 11: North Africa (Arid Sahara / Atlas Margin) — High-Res Optical & C-Band SAR Survey",
+        "sensors": "Esri World Imagery (0.3m–0.6m), Sentinel-1 RTC C-Band SAR (VV/VH), COP-DEM",
+        "registries": "Wikidata SPARQL, Pleiades Gazetteer, OSM Overpass",
+    },
 }
+
+
+def haversine_m(lat1: float, lon1: float, lat2: float, lon2: float) -> float:
+    """Great-circle distance in meters between two WGS84 coordinates."""
+    r = 6371000.0
+    p1, p2 = math.radians(lat1), math.radians(lat2)
+    dp = math.radians(lat2 - lat1)
+    dl = math.radians(lon2 - lon1)
+    a = math.sin(dp / 2.0) ** 2 + math.cos(p1) * math.cos(p2) * math.sin(dl / 2.0) ** 2
+    return 2.0 * r * math.asin(min(1.0, math.sqrt(a)))
+
+
+def find_duplicate_survivor(
+    candidate: Dict[str, Any],
+    accepted_survivors: List[Dict[str, Any]],
+    radius_m: float = 100.0,
+) -> Optional[Tuple[str, float]]:
+    """Return `(existing_candidate_id, distance_m)` if candidate is within `radius_m` of an accepted survivor."""
+    cid = candidate.get("candidate_id")
+    lat = float(candidate.get("lat", 0.0))
+    lon = float(candidate.get("lon", 0.0))
+    best: Optional[Tuple[str, float]] = None
+    for s in accepted_survivors:
+        sid = s.get("candidate_id")
+        if sid == cid:
+            continue
+        d = haversine_m(lat, lon, float(s.get("lat", 0.0)), float(s.get("lon", 0.0)))
+        if d <= radius_m and (best is None or d < best[1]):
+            best = (str(sid), round(d, 1))
+    return best
 
 
 # ---------------------------------------------------------------------------
@@ -105,12 +173,10 @@ def _test_h_known_registry(candidate: Dict[str, Any]) -> Dict[str, Any]:
     # Exclusion radius scales slightly with structure size (min 85m, max 160m)
     excl_m = max(85.0, min(160.0, diam_m * 0.9 + 45.0))
 
-    dists = {
-        "nhle_m": reg.get("nhle_nearest_m"),
-        "nrhp_m": reg.get("nrhp_nearest_m"),
-        "wikidata_m": reg.get("wikidata_nearest_m"),
-        "osm_historic_m": reg.get("osm_historic_nearest_m"),
-    }
+    dists: Dict[str, Any] = {}
+    for k, v in reg.items():
+        if k.endswith("_nearest_m"):
+            dists[k] = v
     valid_dists = {k: float(v) for k, v in dists.items() if v is not None and math.isfinite(float(v))}
     nearest_src = None
     nearest_m = None
@@ -160,7 +226,7 @@ def _test_h_modern(candidate: Dict[str, Any], patch: Dict[str, Any]) -> Dict[str
         # Bright low-saturation surfaces (white/silver metal roofs, concrete slabs)
         # Only meaningful outside hyper-arid desert bright sand!
         theater = str(candidate.get("theater", ""))
-        is_arid = theater in ("MENA_ARID", "SOUTH_AMERICA_ANDEAN")
+        is_arid = theater in ARID_THEATERS
         if not is_arid:
             bright_mask = (lum > 0.80) & (sat < 0.14)
             bright_artificial_frac = float(bright_mask.mean())
@@ -200,7 +266,7 @@ def _test_h_agri_plow_fft(candidate: Dict[str, Any], patch: Dict[str, Any]) -> D
     opt = patch.get("optical_rgb")
     lidar_px, opt_px = _extract_patch_pixel_sizes(patch, candidate)
     theater = str(candidate.get("theater", ""))
-    is_arid = theater in ("MENA_ARID", "SOUTH_AMERICA_ANDEAN")
+    is_arid = theater in ARID_THEATERS
 
     if not _is_valid_2d(slrm) and _is_valid_2d(dtm):
         slrm = _fallback_slrm(dtm, lidar_px)
@@ -577,7 +643,7 @@ def _to_geojson(candidates: List[Dict[str, Any]]) -> Dict[str, Any]:
         )
     return {
         "type": "FeatureCollection",
-        "name": "CHTHONOS_v1_Ironclad_Uncharted_Candidates",
+        "name": "CHTHONOS_v2_Ironclad_Uncharted_Candidates",
         "generated_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "features": features,
     }
@@ -659,7 +725,7 @@ def export_audit_and_catalogs(
         )
 
     audit_payload = {
-        "pipeline": "CHTHONOS v1.0 Adversarial Red-Team Audit",
+        "pipeline": f"{PIPELINE_VERSION} Adversarial Red-Team Audit",
         "generated_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "summary": {
             "total_audited": total,
@@ -687,7 +753,7 @@ def export_audit_and_catalogs(
     _write_csv(proc_dir / "chthonos_redteam_audit.csv", [_flatten_row(c) for c in all_sorted])
 
     survivors_payload = {
-        "pipeline": "CHTHONOS v1.0 Final Ironclad Uncharted Candidates",
+        "pipeline": f"{PIPELINE_VERSION} Final Ironclad Uncharted Candidates",
         "generated_utc": audit_payload["generated_utc"],
         "count": len(survivors),
         "caveat": (
@@ -723,6 +789,14 @@ def _verification_links(lat: float, lon: float, theater: str) -> str:
         extra = f" · [AHN Viewer](https://www.ahn.nl/ahn-viewer)"
     elif theater == "SWITZERLAND_ALTI3D":
         extra = f" · [swisstopo](https://map.geo.admin.ch/?lang=en&topic=ech&bgLayer=ch.swisstopo.swissimage)"
+    elif theater == "GERMANY_NRW_DGM":
+        extra = f" · [TIM-online NRW](https://www.tim-online.nrw.de/tim-online2/)"
+    elif theater == "BELGIUM_FLANDERS_DHMV":
+        extra = f" · [Geopunt Vlaanderen](https://www.geopunt.be/)"
+    elif theater == "WALES_LIDAR_1M":
+        extra = f" · [Coflein](https://coflein.gov.uk/) · [DataMapWales](https://datamap.gov.wales/)"
+    elif theater == "ESTONIA_MAAAMET_1M":
+        extra = f" · [Maa-amet X-GIS](https://xgis.maaamet.ee/xgis2/page/app/maainfo)"
     return f"{gm} · {ge} · {osm}{extra}"
 
 
@@ -741,6 +815,8 @@ def generate_theater_dossiers(
 
     for theater, meta in THEATER_META.items():
         th_recs = [r for r in records if r.get("theater") == theater]
+        if not th_recs and theater == "NORTH_AFRICA_ARID":
+            continue
         th_surv = [r for r in th_recs if r.get("redteam_status") == "IRONCLAD_SURVIVOR"]
         th_holds = [r for r in th_recs if r.get("redteam_status") == "PROVISIONAL_HOLD"]
         th_kills = [r for r in th_recs if str(r.get("redteam_status", "")).startswith("KILLED_")]
@@ -749,7 +825,7 @@ def generate_theater_dossiers(
         lines: List[str] = [
             f"# {meta['title']}",
             "",
-            f"**Pipeline:** CHTHONOS v1.0 Multi-Modal Archaeological Forensics  ",
+            f"**Pipeline:** {PIPELINE_VERSION} Multi-Modal Archaeological Forensics  ",
             f"**Generated (UTC):** {audit_payload.get('generated_utc', '')}  ",
             f"**Sensors:** {meta['sensors']}  ",
             f"**Exclusion Registries:** {meta['registries']}  ",
@@ -803,12 +879,8 @@ def generate_theater_dossiers(
                 r = c.get("registry_vetting", {}) or {}
                 lat, lon = float(c["lat"]), float(c["lon"])
                 known_dists = [
-                    v for v in [
-                        r.get("nhle_nearest_m"),
-                        r.get("nrhp_nearest_m"),
-                        r.get("wikidata_nearest_m"),
-                        r.get("osm_historic_nearest_m"),
-                    ] if v is not None
+                    float(v) for k, v in r.items()
+                    if k.endswith("_nearest_m") and v is not None and math.isfinite(float(v))
                 ]
                 nearest = f"{min(known_dists):.0f} m" if known_dists else "> 1,500 m"
                 morph = str(c.get("morphology", "")).replace("_", " ")

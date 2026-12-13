@@ -1,0 +1,742 @@
+[
+  {
+    "candidate_id": "CHT-WA-001",
+    "theater": "WALES_LIDAR_1M",
+    "country": "United Kingdom (Wales)",
+    "region": "Mynydd Preseli East",
+    "zone_id": "WA-11",
+    "corridor": "Preseli cairns / Iron Age enclosures",
+    "lat": 51.951932,
+    "lon": -4.685015,
+    "morphology": "rectilinear_enclosure",
+    "diameter_or_length_m": 66.0,
+    "width_m": 47.0,
+    "relief_amplitude_cm": 137.3,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.757,
+    "data_sources": [
+      "Wales_1m_DTM",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 12.499,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 14.325,
+      "calibrated_log_bf": 1.5227,
+      "posterior_prob": 0.8209,
+      "radial_or_ortho_score": 0.78,
+      "snr_sigma": 11.89
+    },
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 55.3,
+      "azimuth_coverage": 0.75,
+      "compactness": 0.712,
+      "plow_fft_score": 0.0,
+      "mean_slope_deg": 5.22,
+      "from_rect_v2": true,
+      "s2_features": {
+        "delta_ndvi_z": -0.015,
+        "ndre_z": 0.223,
+        "swir_soil_z": 0.115,
+        "persistence": 0.0,
+        "ndvi_dry_local": 0.551,
+        "ndvi_dry_tile_p90": 0.63
+      },
+      "meta_features": {
+        "detector_version": "rectilinear_v2",
+        "orientation_deg": 135.0,
+        "aspect_ratio": 1.4,
+        "sides_verified": 3,
+        "corner_coherence": 0.75,
+        "isolation_score": 0.75,
+        "interior_flatness": 0.699,
+        "svf_contrast": 0.0407,
+        "interior_elevation_cm": 17.9,
+        "dipole_sign": "negative_moat",
+        "center_slrm_cm": 26.3,
+        "tile_mad_cm": 14.09
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": 227.0,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "plate_path": "docs/plates/CHT-WA-001.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-WA-001.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [
+        "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=10.3x, \u03bb\u224815.6m) \u2014 inspect for plowing/drains"
+      ],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": "wikidata_nearest_m",
+          "nearest_m": 227.0,
+          "exclusion_radius_m": 104.4,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.592,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "WARN",
+          "fft_stripe_ratio": 10.3,
+          "dominant_wavelength_m": 15.6,
+          "center_pivot_flag": false,
+          "reason": "Strong directional FFT stripe periodicity (anisotropy=10.3x, \u03bb\u224815.6m) \u2014 inspect for plowing/drains"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 2.26,
+          "core_max_neg_m": 0.85,
+          "core_max_pos_m": 0.51,
+          "snr_sigma": 11.89,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.592,
+    "dedup_hit": null
+  },
+  {
+    "candidate_id": "CHT-WA-002",
+    "theater": "WALES_LIDAR_1M",
+    "country": "United Kingdom (Wales)",
+    "region": "Llanbedr Hill (Radnor)",
+    "zone_id": "WA-08",
+    "corridor": "Radnorshire barrows",
+    "lat": 52.122378,
+    "lon": -3.220838,
+    "morphology": "rectilinear_enclosure",
+    "diameter_or_length_m": 44.0,
+    "width_m": 31.0,
+    "relief_amplitude_cm": 131.2,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.61,
+    "data_sources": [
+      "Wales_1m_DTM",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 11.856,
+      "family_b_cropmark_bf": 1.17,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 14.448,
+      "calibrated_log_bf": 1.5416,
+      "posterior_prob": 0.8237,
+      "radial_or_ortho_score": 0.672,
+      "snr_sigma": 13.46
+    },
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 36.8,
+      "azimuth_coverage": 0.75,
+      "compactness": 0.705,
+      "plow_fft_score": 0.0,
+      "mean_slope_deg": 7.67,
+      "from_rect_v2": true,
+      "s2_features": {
+        "delta_ndvi_z": -0.059,
+        "ndre_z": -0.575,
+        "swir_soil_z": -0.11,
+        "persistence": 1.0,
+        "ndvi_dry_local": 0.608,
+        "ndvi_dry_tile_p90": 0.661
+      },
+      "meta_features": {
+        "detector_version": "rectilinear_v2",
+        "orientation_deg": 0.0,
+        "aspect_ratio": 1.4,
+        "sides_verified": 3,
+        "corner_coherence": 0.5,
+        "isolation_score": 0.839,
+        "interior_flatness": 0.704,
+        "svf_contrast": 0.0655,
+        "interior_elevation_cm": 1.8,
+        "dipole_sign": "negative_moat",
+        "center_slrm_cm": -3.7,
+        "tile_mad_cm": 11.1
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "plate_path": "docs/plates/CHT-WA-002.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-WA-002.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.349,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 3.35,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 5.69,
+          "core_max_neg_m": 0.77,
+          "core_max_pos_m": 0.46,
+          "snr_sigma": 13.46,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.349,
+    "dedup_hit": null
+  },
+  {
+    "candidate_id": "CHT-WA-003",
+    "theater": "WALES_LIDAR_1M",
+    "country": "United Kingdom (Wales)",
+    "region": "Llanbedr Hill (Radnor)",
+    "zone_id": "WA-08",
+    "corridor": "Radnorshire barrows",
+    "lat": 52.121774,
+    "lon": -3.22275,
+    "morphology": "barrow_mound",
+    "diameter_or_length_m": 22.0,
+    "width_m": 22.0,
+    "relief_amplitude_cm": 69.7,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.842,
+    "data_sources": [
+      "Wales_1m_DTM",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 11.416,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 13.242,
+      "calibrated_log_bf": 1.3561,
+      "posterior_prob": 0.7951,
+      "radial_or_ortho_score": 0.853,
+      "snr_sigma": 9.21
+    },
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 17.2,
+      "azimuth_coverage": 1.0,
+      "compactness": 0.963,
+      "plow_fft_score": 0.0,
+      "mean_slope_deg": 6.85,
+      "from_rect_v2": false,
+      "s2_features": {
+        "delta_ndvi_z": 0.214,
+        "ndre_z": -0.125,
+        "swir_soil_z": -0.195,
+        "persistence": 0.0,
+        "ndvi_dry_local": 0.508,
+        "ndvi_dry_tile_p90": 0.661
+      },
+      "meta_features": {
+        "scale_m": 22.0,
+        "dipole_sign": "positive",
+        "center_slrm_cm": 9.6,
+        "tile_mad_cm": 8.95
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "plate_path": "docs/plates/CHT-WA-003.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-WA-003.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.398,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 1.86,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 5.37,
+          "core_max_neg_m": 0.27,
+          "core_max_pos_m": 0.37,
+          "snr_sigma": 9.21,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.398,
+    "dedup_hit": null
+  },
+  {
+    "candidate_id": "CHT-WA-004",
+    "theater": "WALES_LIDAR_1M",
+    "country": "United Kingdom (Wales)",
+    "region": "Mynydd Hiraethog Moor",
+    "zone_id": "WA-10",
+    "corridor": "Hiraethog cairn cemeteries",
+    "lat": 53.093235,
+    "lon": -3.616388,
+    "morphology": "rectilinear_enclosure",
+    "diameter_or_length_m": 32.0,
+    "width_m": 32.0,
+    "relief_amplitude_cm": 96.8,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.531,
+    "data_sources": [
+      "Wales_1m_DTM",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 11.134,
+      "family_b_cropmark_bf": 1.17,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 13.725,
+      "calibrated_log_bf": 1.4304,
+      "posterior_prob": 0.807,
+      "radial_or_ortho_score": 0.689,
+      "snr_sigma": 11.53
+    },
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 26.3,
+      "azimuth_coverage": 0.75,
+      "compactness": 1.0,
+      "plow_fft_score": 0.045,
+      "mean_slope_deg": 4.37,
+      "from_rect_v2": true,
+      "s2_features": {
+        "delta_ndvi_z": -0.564,
+        "ndre_z": -0.964,
+        "swir_soil_z": -0.321,
+        "persistence": 1.0,
+        "ndvi_dry_local": 0.406,
+        "ndvi_dry_tile_p90": 0.513
+      },
+      "meta_features": {
+        "detector_version": "rectilinear_v2",
+        "orientation_deg": 15.0,
+        "aspect_ratio": 1.0,
+        "sides_verified": 3,
+        "corner_coherence": 1.0,
+        "isolation_score": 0.797,
+        "interior_flatness": 0.774,
+        "svf_contrast": 0.0319,
+        "interior_elevation_cm": -6.1,
+        "dipole_sign": "negative_moat",
+        "center_slrm_cm": -8.0,
+        "tile_mad_cm": 11.99
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": 486.0,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "plate_path": "docs/plates/CHT-WA-004.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-WA-004.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": "wikidata_nearest_m",
+          "nearest_m": 486.0,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.224,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 2.26,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 2.79,
+          "core_max_neg_m": 0.54,
+          "core_max_pos_m": 0.4,
+          "snr_sigma": 11.53,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.224,
+    "dedup_hit": null
+  },
+  {
+    "candidate_id": "CHT-WA-005",
+    "theater": "WALES_LIDAR_1M",
+    "country": "United Kingdom (Wales)",
+    "region": "Mynydd Hiraethog Moor",
+    "zone_id": "WA-10",
+    "corridor": "Hiraethog cairn cemeteries",
+    "lat": 53.0938,
+    "lon": -3.621143,
+    "morphology": "rectilinear_enclosure",
+    "diameter_or_length_m": 44.0,
+    "width_m": 31.0,
+    "relief_amplitude_cm": 84.1,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.47,
+    "data_sources": [
+      "Wales_1m_DTM",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 11.06,
+      "family_b_cropmark_bf": 1.17,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 13.651,
+      "calibrated_log_bf": 1.419,
+      "posterior_prob": 0.8052,
+      "radial_or_ortho_score": 0.729,
+      "snr_sigma": 10.75
+    },
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 24.5,
+      "azimuth_coverage": 0.75,
+      "compactness": 0.705,
+      "plow_fft_score": 0.0,
+      "mean_slope_deg": 3.42,
+      "from_rect_v2": true,
+      "s2_features": {
+        "delta_ndvi_z": 0.049,
+        "ndre_z": -0.452,
+        "swir_soil_z": -0.724,
+        "persistence": 1.0,
+        "ndvi_dry_local": 0.421,
+        "ndvi_dry_tile_p90": 0.513
+      },
+      "meta_features": {
+        "detector_version": "rectilinear_v2",
+        "orientation_deg": 75.0,
+        "aspect_ratio": 1.4,
+        "sides_verified": 3,
+        "corner_coherence": 0.75,
+        "isolation_score": 0.924,
+        "interior_flatness": 0.799,
+        "svf_contrast": 0.0389,
+        "interior_elevation_cm": 11.4,
+        "dipole_sign": "negative_moat",
+        "center_slrm_cm": 5.1,
+        "tile_mad_cm": 11.99
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": 456.0,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "plate_path": "docs/plates/CHT-WA-005.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-WA-005.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": "wikidata_nearest_m",
+          "nearest_m": 456.0,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.179,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 2.28,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 2.32,
+          "core_max_neg_m": 0.64,
+          "core_max_pos_m": 0.32,
+          "snr_sigma": 10.75,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.179,
+    "dedup_hit": null
+  },
+  {
+    "candidate_id": "CHT-WA-006",
+    "theater": "WALES_LIDAR_1M",
+    "country": "United Kingdom (Wales)",
+    "region": "Cefn Bryn (Gower)",
+    "zone_id": "WA-13",
+    "corridor": "Gower Bronze Age cairn ridge",
+    "lat": 51.586507,
+    "lon": -4.146016,
+    "morphology": "rectilinear_enclosure",
+    "diameter_or_length_m": 44.0,
+    "width_m": 31.0,
+    "relief_amplitude_cm": 87.7,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.923,
+    "data_sources": [
+      "Wales_1m_DTM",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 9.918,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 11.744,
+      "calibrated_log_bf": 1.1254,
+      "posterior_prob": 0.755,
+      "radial_or_ortho_score": 0.636,
+      "snr_sigma": 9.34
+    },
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 19.1,
+      "azimuth_coverage": 0.75,
+      "compactness": 0.705,
+      "plow_fft_score": 0.048,
+      "mean_slope_deg": 5.08,
+      "from_rect_v2": true,
+      "s2_features": {
+        "delta_ndvi_z": -0.351,
+        "ndre_z": -0.732,
+        "swir_soil_z": 0.038,
+        "persistence": 0.333,
+        "ndvi_dry_local": 0.586,
+        "ndvi_dry_tile_p90": 0.684
+      },
+      "meta_features": {
+        "detector_version": "rectilinear_v2",
+        "orientation_deg": 75.0,
+        "aspect_ratio": 1.4,
+        "sides_verified": 3,
+        "corner_coherence": 1.0,
+        "isolation_score": 0.999,
+        "interior_flatness": 0.755,
+        "svf_contrast": 0.0007,
+        "interior_elevation_cm": 8.0,
+        "dipole_sign": "positive_bank",
+        "center_slrm_cm": -4.4,
+        "tile_mad_cm": 14.12
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "plate_path": "docs/plates/CHT-WA-006.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-WA-006.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [
+        "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=12.1x, \u03bb\u224813.57m) \u2014 inspect for plowing/drains"
+      ],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.987,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "WARN",
+          "fft_stripe_ratio": 12.12,
+          "dominant_wavelength_m": 13.57,
+          "center_pivot_flag": false,
+          "reason": "Strong directional FFT stripe periodicity (anisotropy=12.1x, \u03bb\u224813.57m) \u2014 inspect for plowing/drains"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 4.35,
+          "core_max_neg_m": 0.44,
+          "core_max_pos_m": 0.57,
+          "snr_sigma": 9.34,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.987,
+    "dedup_hit": null
+  }
+]

@@ -1,5 +1,5 @@
 {
-  "project": "CHTHONOS v1.0 — Multi-Modal Archaeological Forensics",
+  "project": "CHTHONOS v2.0 — Operation Stratigraphy: Multi-Modal Archaeological Forensics",
   "investigator": "Michael Sechrest",
   "portal_url": "https://mjsechrest2.github.io/chthonos-archaeological-forensics/",
   "repository_url": "https://github.com/mjsechrest2/chthonos-archaeological-forensics",
@@ -387,6 +387,166 @@
           "portal_url": "https://www.gob.pe/cultura",
           "secondary_portal_url": "https://enlinea.cultura.pe/",
           "verification_source": "gob.pe / cultura.gob.pe"
+        }
+      ]
+    },
+    {
+      "theater_id": "GERMANY_NRW_DGM",
+      "theater_name": "Germany (NRW) — Rhineland & Westphalia Bare-Earth LiDAR (Geobasis NRW 1m DGM)",
+      "contacts": [
+        {
+          "organization": "LVR-Amt für Bodendenkmalpflege im Rheinland",
+          "contact_name": "Steve Bödecker (M.A., Prospektion & Limesprojekt)",
+          "role": "Scientific Officer for Archaeological Prospection, Airborne Laser Scanning & Lower Germanic Limes (Rhineland)",
+          "email": "steve.boedecker@lvr.de",
+          "secondary_email": "bodendenkmalpflege@lvr.de",
+          "portal_url": "https://bodendenkmalpflege.lvr.de/",
+          "verification_source": "deutsche-limeskommission.de / lvr.de"
+        },
+        {
+          "organization": "LWL-Archäologie für Westfalen",
+          "contact_name": "Dr. Bettina Tremmel (Fachreferat Provinzialrömische Archäologie)",
+          "role": "Roman Military Camps (Lippe / Haltern) & Westphalian Archaeological Prospection",
+          "email": "bettina.tremmel@lwl.org",
+          "secondary_email": "lwl-archaeologie@lwl.org",
+          "portal_url": "https://www.lwl-archaeologie.de/",
+          "verification_source": "lwl-archaeologie.de / uni-heidelberg.de"
+        },
+        {
+          "organization": "Ruhr-Universität Bochum — Lehrstuhl für Ur- und Frühgeschichte",
+          "contact_name": "Dr. Baoquan Song",
+          "role": "Aerial Archaeology & Remote Sensing (Luftbildarchäologie, NRW & Roman Frontier)",
+          "email": "baoquan.song@rub.de",
+          "portal_url": "https://www.ruhr-uni-bochum.de/",
+          "verification_source": "ruhr-uni-bochum.de"
+        },
+        {
+          "organization": "Universität Bonn — Abteilung für Vor- und Frühgeschichtliche Archäologie",
+          "contact_name": "Prof. Dr. Jan Bemmann & Secretariat",
+          "role": "Prehistoric & Early Historic Archaeology (Rhineland landscape archaeology)",
+          "email": "sekretariat.vfgarch@uni-bonn.de",
+          "secondary_email": "jan.bemmann@uni-bonn.de",
+          "portal_url": "https://www.uni-bonn.de/",
+          "verification_source": "uni-bonn.de"
+        },
+        {
+          "organization": "Universität zu Köln — Archäologisches Institut",
+          "contact_name": "Archäologisches Institut Sekretariat",
+          "role": "Classical & Provincial Roman Archaeology, Rhineland remote sensing & GIS",
+          "email": "arch-inst@uni-koeln.de",
+          "portal_url": "https://archaeologie.phil-fak.uni-koeln.de/",
+          "verification_source": "uni-koeln.de"
+        }
+      ]
+    },
+    {
+      "theater_id": "BELGIUM_FLANDERS_DHMV",
+      "theater_name": "Belgium (Flanders) — Campine, Sonian Forest & Flanders Bare-Earth LiDAR (DHMV II 1m)",
+      "contacts": [
+        {
+          "organization": "Agentschap Onroerend Erfgoed Vlaanderen (Flanders Heritage Agency)",
+          "contact_name": "Centrale Archeologische Inventaris (CAI) & Heritage Desk",
+          "role": "Official Flemish archaeological inventory (CAI), monument protection, and LiDAR heritage management",
+          "email": "inventaris@onroerenderfgoed.be",
+          "secondary_email": "info@onroerenderfgoed.be",
+          "portal_url": "https://www.onroerenderfgoed.be/",
+          "verification_source": "onroerenderfgoed.be"
+        },
+        {
+          "organization": "Ghent University (UGent) — Department of Archaeology",
+          "contact_name": "Dr. Birger Stichelbaut",
+          "role": "Archaeological Remote Sensing, Airborne LiDAR & Conflict/Landscape Archaeology in Flanders",
+          "email": "birger.stichelbaut@ugent.be",
+          "portal_url": "https://www.ugent.be/lw/archeologie/",
+          "verification_source": "ugent.be"
+        },
+        {
+          "organization": "Ghent University (UGent) — Department of Archaeology",
+          "contact_name": "Dr. Wouter Gheyle",
+          "role": "Landscape Archaeology, Aerial Prospection & DHMV LiDAR Archaeological Survey",
+          "email": "Wouter.Gheyle@UGent.be",
+          "portal_url": "https://www.ugent.be/lw/archeologie/",
+          "verification_source": "ugent.be / patersangerskring.org"
+        },
+        {
+          "organization": "Ghent University (UGent) — Department of Archaeology",
+          "contact_name": "Prof. Dr. Wim De Clercq & Department Secretariat",
+          "role": "Professor of Historical & Roman Archaeology (Flanders rural landscapes, villas & earthworks)",
+          "email": "W.DeClercq@UGent.be",
+          "secondary_email": "archaeology@ugent.be",
+          "portal_url": "https://www.ugent.be/lw/archeologie/",
+          "verification_source": "ugent.be / acodugent.be"
+        }
+      ]
+    },
+    {
+      "theater_id": "WALES_LIDAR_1M",
+      "theater_name": "Wales — Uplands, Marches & Roman Frontier Bare-Earth LiDAR (NRW 1m DTM)",
+      "contacts": [
+        {
+          "organization": "Royal Commission on the Ancient and Historical Monuments of Wales (RCAHMW)",
+          "contact_name": "National Monuments Record of Wales (NMRW / Coflein)",
+          "role": "National archaeological archive (Coflein), aerial survey & LiDAR mapping for Wales",
+          "email": "nmr.wales@rcahmw.gov.uk",
+          "portal_url": "https://rcahmw.gov.uk/",
+          "verification_source": "gov.wales / rcahmw.gov.uk"
+        },
+        {
+          "organization": "Royal Commission on the Ancient and Historical Monuments of Wales (RCAHMW)",
+          "contact_name": "Dr. Toby Driver",
+          "role": "Senior Investigator (Aerial Survey) — hillforts, prehistoric enclosures, Roman forts & LiDAR",
+          "email": "toby.driver@rcahmw.gov.uk",
+          "portal_url": "https://rcahmw.gov.uk/",
+          "verification_source": "archaeologists.net / rcahmw.gov.uk"
+        },
+        {
+          "organization": "Heneb: The Trust for Welsh Archaeology",
+          "contact_name": "Historic Environment Record (HER) & Pan-Wales Archaeology Team",
+          "role": "Merged Welsh Archaeological Trusts managing the pan-Wales HER and regional LiDAR surveys",
+          "email": "her@heneb.org.uk",
+          "secondary_email": "info@heneb.org.uk",
+          "portal_url": "https://heneb.org.uk/",
+          "verification_source": "heneb.org.uk"
+        },
+        {
+          "organization": "Cadw (Welsh Government Historic Environment Service)",
+          "contact_name": "Scheduled Monuments Team",
+          "role": "Statutory Scheduled Monument records, conservation & heritage protection in Wales",
+          "email": "scheduledmonuments@gov.wales",
+          "portal_url": "https://cadw.gov.wales/",
+          "verification_source": "gov.wales"
+        }
+      ]
+    },
+    {
+      "theater_id": "ESTONIA_MAAAMET_1M",
+      "theater_name": "Estonia — Baltic Forest Barrows & Hillforts Bare-Earth LiDAR (Maa-amet 1m DTM)",
+      "contacts": [
+        {
+          "organization": "Muinsuskaitseamet (National Heritage Board of Estonia)",
+          "contact_name": "Nele Kangert (Archaeological Finds Adviser) & Heritage Desk",
+          "role": "National Register of Cultural Monuments, archaeological heritage protection & ALS prospection",
+          "email": "info@muinsuskaitseamet.ee",
+          "secondary_email": "nele.kangert@muinsuskaitseamet.ee",
+          "portal_url": "https://www.muinsuskaitseamet.ee/",
+          "verification_source": "muinsuskaitseamet.ee"
+        },
+        {
+          "organization": "University of Tartu — Institute of History and Archaeology",
+          "contact_name": "Prof. Aivar Kriiska (Head of Department of Archaeology)",
+          "role": "Prehistoric & Laboratory Archaeology, Baltic forest landscape & ALS/LiDAR archaeology",
+          "email": "aivar.kriiska@ut.ee",
+          "secondary_email": "ajalugu@ut.ee",
+          "portal_url": "https://ajalugu-arheoloogia.ut.ee/",
+          "verification_source": "ut.ee / ra.ee"
+        },
+        {
+          "organization": "University of Tartu — Department of Archaeology",
+          "contact_name": "Dr. Mari Tõrv",
+          "role": "Associate Professor of Archaeology & Deputy Head of Research",
+          "email": "mari.torv@ut.ee",
+          "portal_url": "https://ajalugu-arheoloogia.ut.ee/",
+          "verification_source": "ut.ee"
         }
       ]
     }

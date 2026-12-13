@@ -1,0 +1,88 @@
+{
+  "campaign": "CHTHONOS v2.0 Wave 4 Expansion",
+  "generated_utc": "2026-12-13T21:28:52.301351+00:00",
+  "calibration_frozen": true,
+  "totals": {
+    "tiles_attempted": 75,
+    "tiles_screened": 71,
+    "total_area_km2": 41.141,
+    "raw_detections": 2034,
+    "auto_killed_modern": 24,
+    "auto_killed_known": 15,
+    "forwarded_to_redteam": 53
+  },
+  "theaters": {
+    "NETHERLANDS_AHN4": {
+      "theater": "NETHERLANDS_AHN4",
+      "wave": "v2_expansion_wave4",
+      "tiles_attempted": 22,
+      "tiles_screened": 22,
+      "total_area_km2": 7.368,
+      "raw_detections": 612,
+      "auto_killed_modern": 13,
+      "auto_killed_known": 15,
+      "forwarded_to_redteam": 20,
+      "elapsed_s": 414.9
+    },
+    "UK_ENGLAND_LIDAR": {
+      "theater": "UK_ENGLAND_LIDAR",
+      "wave": "v2_expansion_wave4",
+      "tiles_attempted": 12,
+      "tiles_screened": 11,
+      "total_area_km2": 7.058,
+      "raw_detections": 470,
+      "auto_killed_modern": 0,
+      "auto_killed_known": 0,
+      "forwarded_to_redteam": 3,
+      "elapsed_s": 246.8
+    },
+    "SWITZERLAND_ALTI3D": {
+      "theater": "SWITZERLAND_ALTI3D",
+      "wave": "v2_expansion_wave4",
+      "tiles_attempted": 10,
+      "tiles_screened": 10,
+      "total_area_km2": 3.606,
+      "raw_detections": 409,
+      "auto_killed_modern": 5,
+      "auto_killed_known": 0,
+      "forwarded_to_redteam": 3,
+      "elapsed_s": 264.8
+    },
+    "US_3DEP_LIDAR": {
+      "theater": "US_3DEP_LIDAR",
+      "wave": "v2_expansion_wave4",
+      "tiles_attempted": 12,
+      "tiles_screened": 9,
+      "total_area_km2": 8.909,
+      "raw_detections": 304,
+      "auto_killed_modern": 1,
+      "auto_killed_known": 0,
+      "forwarded_to_redteam": 6,
+      "elapsed_s": 237.5
+    },
+    "MENA_ARID": {
+      "theater": "MENA_ARID",
+      "wave": "v2_expansion_wave4",
+      "tiles_attempted": 12,
+      "tiles_screened": 12,
+      "total_area_km2": 9.72,
+      "raw_detections": 155,
+      "auto_killed_modern": 3,
+      "auto_killed_known": 0,
+      "forwarded_to_redteam": 16,
+      "elapsed_s": 241.2
+    },
+    "SOUTH_AMERICA_ANDEAN": {
+      "theater": "SOUTH_AMERICA_ANDEAN",
+      "wave": "v2_expansion_wave4",
+      "tiles_attempted": 7,
+      "tiles_screened": 7,
+      "total_area_km2": 4.48,
+      "raw_detections": 84,
+      "auto_killed_modern": 2,
+      "auto_killed_known": 0,
+      "forwarded_to_redteam": 5,
+      "elapsed_s": 180.4
+    }
+  }
+}

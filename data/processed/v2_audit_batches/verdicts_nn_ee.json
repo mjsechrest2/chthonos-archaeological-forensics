@@ -1,0 +1,67 @@
+{
+  "CHT-EE-001": [
+    "KILLED_NATURAL",
+    "Visual audit (1m Maa-amet DTM VAT/SLRM/SVF + Optical): classic sinuous meandering sub-canopy woodland stream channel and oxbow loop in Padise Forest."
+  ],
+  "CHT-EE-002": [
+    "KILLED_NATURAL",
+    "Visual audit (1m Maa-amet DTM VAT/SLRM/SVF + Optical): adjacent braided meander loops of the same natural sub-canopy stream channel in Padise Forest."
+  ],
+  "CHT-EE-003": [
+    "KILLED_NATURAL",
+    "Visual audit (1m Maa-amet DTM VAT/SLRM/SVF + Optical): incised winding woodland stream/channelized drainage watercourse in Kunda Forest."
+  ],
+  "CHT-EE-004": [
+    "KILLED_NATURAL",
+    "Visual audit (1m Maa-amet DTM VAT/SLRM/SVF + Optical): natural South Estonian glacial kame-and-kettle moraine hummock topography transected by straight E-W forestry ride near Kambja."
+  ],
+  "CHT-EE-005": [
+    "KILLED_NATURAL",
+    "Visual audit (1m Maa-amet DTM VAT/SLRM/SVF + Optical): parallel linear post-glacial Ancylus/Littorina coastal beach ridges (rannavallid) in Lahemaa Viitna forest."
+  ],
+  "CHT-EE-006": [
+    "KILLED_NATURAL",
+    "Visual audit (1m Maa-amet DTM VAT/SLRM/SVF + Optical): branching natural incised forest stream gully in Kunda Forest."
+  ],
+  "CHT-EE-007": [
+    "KILLED_NATURAL",
+    "Visual audit (1m Maa-amet DTM VAT/SLRM/SVF + Optical): natural bog lake shoreline with flat TIN-interpolated water surface and shoreline drainage ditch in Rannametsa."
+  ],
+  "CHT-EE-008": [
+    "KILLED_NATURAL",
+    "Visual audit (1m Maa-amet DTM VAT/SLRM/SVF + Optical): textbook parallel post-glacial raised coastal beach ridges (rannavallid) under pine forest at Saaremaa Viidumae."
+  ],
+  "CHT-EE-009": [
+    "KILLED_NATURAL",
+    "Visual audit (1m Maa-amet DTM VAT/SLRM/SVF + Optical): elongated natural post-glacial sand/beach ridge and forestry track in Lahemaa Viitna."
+  ],
+  "CHT-EE-010": {
+    "status": "IRONCLAD_SURVIVOR",
+    "morphology": "arid_stone_enclosure",
+    "reason": "Visual audit (1m Maa-amet DTM VAT/SLRM/SVF + Optical): unmistakable sub-canopy Saaremaa Iron Age / prehistoric dry-stone banked enclosure (~80m x 65m curvilinear/polygonal perimeter wall) containing a prominent +35cm central stone cairn/mound (SNR=8.75sigma, Sym=0.89, P=0.816) beneath dense alvar woodland on Kaarma Terrace, completely invisible in optical imagery and stratigraphically distinct from modern drainage ditches 85m W; zero Wikidata/OSM overlap."
+  },
+  "CHT-EE-011": [
+    "KILLED_MODERN",
+    "Visual audit (1m Maa-amet DTM VAT/SLRM/SVF + Optical): unmistakable sharp zigzagging WWII (1941/1944) military infantry firing trench system beneath forest canopy at Saaremaa Viidumae."
+  ],
+  "CHT-EE-012": [
+    "KILLED_MODERN",
+    "Visual audit (1m Maa-amet DTM VAT/SLRM/SVF + Optical): straight modern agricultural drainage ditch T-junction bordering plowed arable field on Saaremaa Leisi alvar."
+  ],
+  "CHT-EE-013": [
+    "KILLED_NATURAL",
+    "Visual audit (1m Maa-amet DTM VAT/SLRM/SVF + Optical): natural post-glacial raised shoreline escarpment crossed by straight modern forestry drainage ditches in Lahemaa."
+  ],
+  "CHT-EE-014": [
+    "KILLED_NATURAL",
+    "Visual audit (1m Maa-amet DTM VAT/SLRM/SVF + Optical): continuous SW-NE linear post-glacial raised coastal beach ridge (rannavall) under Lahemaa pine forest."
+  ],
+  "CHT-EE-015": [
+    "PROVISIONAL_HOLD",
+    "Visual audit (1m Maa-amet DTM VAT/SLRM/SVF + Optical): prominent +30cm sub-canopy mound/platform directly adjacent to crisp multi-room rectilinear stone foundation ruins inside rectangular ditched alvar woodland parcel (Saaremaa Pihtla); held pending Maa-amet historical map check to separate prehistoric stone-grave/settlement from abandoned 19th/20th-c. farmstead (taluase)."
+  ],
+  "CHT-EE-016": [
+    "KILLED_MODERN",
+    "Visual audit (1m Maa-amet DTM VAT/SLRM/SVF + Optical): compact steep-sided +55cm circular dugout/mound terminating twin parallel NW-SE track/berm lines on Saaremaa Sorve Peninsula; characteristic of 1944 WWII coastal fortification/bunker emplacement."
+  ]
+}

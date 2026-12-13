@@ -1,7 +1,7 @@
 # Theater 6: South America (Andean Coast & Foothills) — High-Res Optical & C-Band SAR Survey
 
-**Pipeline:** CHTHONOS v1.0 Multi-Modal Archaeological Forensics  
-**Generated (UTC):** 2026-12-13T17:27:42Z  
+**Pipeline:** CHTHONOS v2.0 (Operation Stratigraphy) Multi-Modal Archaeological Forensics  
+**Generated (UTC):** 2026-12-13T22:01:07Z  
 **Sensors:** Esri World Imagery (0.3m–0.6m), Sentinel-1 RTC C-Band SAR (VV/VH), COP-DEM  
 **Exclusion Registries:** Wikidata SPARQL, OSM Overpass  
 
@@ -11,13 +11,13 @@
 
 | Metric | Value |
 |---|---|
-| Candidates Audited (Automated + Visual Red-Team) | **51** |
+| Candidates Audited (Automated + Visual Red-Team) | **56** |
 | **Ironclad Uncharted Survivors** | **0** |
 | Provisional Holds | 1 |
-| Red-Team Falsified Kills | 50 (98.0% kill rate) |
-| Kills Breakdown (Modern / Natural / Known / Low-SNR) | 10 / 21 / 1 / 18 |
-| Survey Tiles Screened | 0 |
-| Area Screened (km²) | 0.00 km² |
+| Red-Team Falsified Kills | 55 (98.2% kill rate) |
+| Kills Breakdown (Modern / Natural / Known / Low-SNR) | 15 / 21 / 1 / 18 |
+| Survey Tiles Screened | 42 |
+| Area Screened (km²) | 32.83 km² |
 
 ---
 
@@ -36,10 +36,14 @@ High kill rates are an intentional hallmark of CHTHONOS scientific rigor: every 
 | CHT-SA-021 | `-9.50637, -78.28123` | arid stone enclosure | **KILLED_MODERN** | Visual audit (Optical): modern straight irrigation canal and roadside rubble spoil heaps. |
 | CHT-SA-022 | `-9.50710, -78.28112` | arid stone enclosure | **KILLED_MODERN** | Visual audit (Optical): modern gravel road margin and disturbed rubble/spoil beside canal. |
 | CHT-SA-023 | `-9.50183, -78.28515` | arid stone enclosure | **KILLED_NATURAL** | Visual audit (Optical): natural eroded desert bedrock hill spur and drainage gullies. |
+| CHT-SA-101 | `-18.37488, -70.29594` | arid stone enclosure | **KILLED_MODERN** | Visual audit (z18 Esri Optical + S1 SAR): modern fenced industrial/agricultural compound with rectangular sheet-metal buildings and graded dirt roads on Pampa Chacalluta. |
 | CHT-SA-034 | `-14.84268, -75.08397` | arid stone enclosure | **KILLED_NATURAL** | Visual audit (1.15m Optical): dendritic natural dry desert arroyos on Pampa de Socos. |
+| CHT-SA-102 | `-22.46794, -68.98190` | arid stone enclosure | **KILLED_MODERN** | Visual audit (z18 Esri Optical + S1 SAR): modern concrete canal/culvert crossing over dark marshy drainage channel west of Calama. |
+| CHT-SA-103 | `-22.48199, -68.89817` | arid stone enclosure | **KILLED_MODERN** | Visual audit (z18 Esri Optical + S1 SAR): intersecting modern 4x4 desert dirt vehicle tracks crossing flat pampa near Topater. |
 | CHT-SA-035 | `-14.84245, -75.08472` | arid stone enclosure | **KILLED_NATURAL** | Visual audit (1.15m Optical): dendritic natural dry desert arroyos and bedrock ridges on Pampa de Socos. |
 | CHT-SA-036 | `-19.01878, -68.34810` | arid stone enclosure | **KILLED_NATURAL** | Visual audit (1.13m Optical): meandering Altiplano dry stream channel near Salar de Coipasa. |
 | CHT-SA-024 | `-14.54361, -75.17432` | arid stone enclosure | **KILLED_KNOWN** | Auto-killed by H_known_registry (KNOWN_REGISTRY_MATCH, 137m from recorded OSM historic site). |
+| CHT-SA-104 | `-22.41671, -68.89013` | arid stone enclosure | **KILLED_MODERN** | Visual audit (z18 Esri Optical + S1 SAR): curving modern desert dirt vehicle tracks winding across barren foothill terrain north of Calama. |
 | CHT-SA-037 | `-17.85509, -70.48402` | arid stone enclosure | **KILLED_NATURAL** | Visual audit (1.14m Optical): braided natural desert wash on Pampa de La Yarada. |
 | CHT-SA-001 | `-9.51332, -78.26298` | arid stone enclosure | **KILLED_NATURAL** | Visual audit (Optical): rugged natural arid Andean coastal foothill rock scree and rills, no coherent masonry. |
 | CHT-SA-038 | `-17.85428, -70.48270` | arid stone enclosure | **KILLED_MODERN** | Visual audit (1.14m Optical): modern bright white/blue shed or water tank beside straight desert road and wash. |
@@ -56,6 +60,7 @@ High kill rates are an intentional hallmark of CHTHONOS scientific rigor: every 
 | CHT-SA-044 | `-14.84246, -75.08747` | arid stone enclosure | **KILLED_NATURAL** | Visual audit (1.15m Optical): natural eroded desert bedrock hillocks and arroyos on Pampa de Socos. |
 | CHT-SA-003 | `-9.19249, -78.31889` | arid stone enclosure | **KILLED_LOW_SNR** | Visual audit: Esri zoom=18 grey 'Map data not yet available' placeholder tile (97.9% placeholder pixels). |
 | CHT-SA-004 | `-9.19384, -78.31834` | arid stone enclosure | **KILLED_LOW_SNR** | Visual audit: Esri zoom=18 grey 'Map data not yet available' placeholder tile (98.4% placeholder pixels). |
+| CHT-SA-105 | `-22.42328, -68.88690` | arid stone enclosure | **KILLED_MODERN** | Visual audit (z18 Esri Optical + S1 SAR): modern straight graded highway/railway embankment with roadside culvert and dark scrub dump. |
 | CHT-SA-005 | `-9.51503, -78.26270` | arid stone enclosure | **KILLED_LOW_SNR** | Visual audit: Esri zoom=18 grey 'Map data not yet available' placeholder tile (97.5% placeholder pixels). |
 | CHT-SA-045 | `-19.93566, -69.63454` | arid stone enclosure | **KILLED_MODERN** | Visual audit (1.12m Optical): straight modern desert vehicle track/pipeline scar in Tarapacá. |
 | CHT-SA-046 | `-19.01744, -68.34640` | arid stone enclosure | **KILLED_NATURAL** | Visual audit (1.13m Optical): natural Altiplano salt-pan deflation patch and dark desert shrubs. |

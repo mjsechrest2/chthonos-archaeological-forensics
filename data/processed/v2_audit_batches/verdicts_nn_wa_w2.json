@@ -1,0 +1,31 @@
+{
+  "CHT-WA-007": [
+    "KILLED_MODERN",
+    "Visual audit (1m Wales DTM VAT/SLRM/SVF + Optical): modern agricultural hedgerow/ditch junction with excavated farm pond (-54cm) and hedge-side clearance mound on Anglesey."
+  ],
+  "CHT-WA-008": [
+    "KILLED_MODERN",
+    "Visual audit (1m Wales DTM VAT/SLRM/SVF + Optical): small rectangular +75cm agricultural/drainage concrete or soil pad aligned parallel to straight modern marsh ditches at Newborough."
+  ],
+  "CHT-WA-009": [
+    "KILLED_NATURAL",
+    "Visual audit (1m Wales DTM VAT/SLRM/SVF + Optical): natural glacial bedrock outcrop ridge (bare rock exposed in optical imagery) inside pasture near Llanerchymedd."
+  ],
+  "CHT-WA-010": [
+    "KILLED_NATURAL",
+    "Visual audit (1m Wales DTM VAT/SLRM/SVF + Optical): natural parallel downslope upland drainage rills and rocky bracken-covered outcrop hummocks on Preseli slope."
+  ],
+  "CHT-WA-011": {
+    "status": "IRONCLAD_SURVIVOR",
+    "morphology": "barrow_mound",
+    "reason": "Visual audit (1m Wales DTM VAT/SLRM/SVF + Optical + S2): crisp ~22m plowed-down circular barrow mound (+38cm symmetric dome identical in E-W and N-S cross-sections with flanking -15cm ring-ditch troughs, SNR=8.22sigma, Sym=0.94, S2 cropmark BF=+0.72, P=0.790) paired with an adjacent sub-surface mound/enclosure earthwork 20-45m WNW beneath flat featureless green pasture in the Brynsiencyn/Llanidan ritual landscape on Anglesey; zero Wikidata/OSM heritage overlap."
+  },
+  "CHT-WA-012": [
+    "KILLED_NATURAL",
+    "Visual audit (1m Wales DTM VAT/SLRM/SVF + Optical): deep natural incised SW-NE upland stream gully on Mynydd Eppynt."
+  ],
+  "CHT-WA-013": [
+    "KILLED_MODERN",
+    "Visual audit (1m Wales DTM VAT/SLRM/SVF + Optical): straight woodland-edge hedgerow bank and drainage ditch bordering rocky woodland outcrops near Brynsiencyn."
+  ]
+}

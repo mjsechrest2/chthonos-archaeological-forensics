@@ -1,0 +1,18 @@
+{
+  "campaign": "CHTHONOS v2.0 Wales Wave 2 - Dry Ridge-Top & Lowland Barrow Plateaus",
+  "wave": 2,
+  "zones": [
+    {"zone_id":"WA-15","theater":"WALES_LIDAR_1M","country":"United Kingdom (Wales)","region":"Anglesey Newborough Interior Terrace","lat":53.175,"lon":-4.345,"half_size_m":400,"res_m":1.0,"area_km2":0.64,"landcover":"flat_lowland_heath","corridor":"Anglesey prehistoric barrow/megalithic terrace"},
+    {"zone_id":"WA-16","theater":"WALES_LIDAR_1M","country":"United Kingdom (Wales)","region":"Anglesey Llanerchymedd Plateau","lat":53.320,"lon":-4.340,"half_size_m":400,"res_m":1.0,"area_km2":0.64,"landcover":"flat_lowland_pasture","corridor":"Central Anglesey prehistoric barrow plateau"},
+    {"zone_id":"WA-17","theater":"WALES_LIDAR_1M","country":"United Kingdom (Wales)","region":"Anglesey Brynsiencyn / Llanidan","lat":53.195,"lon":-4.270,"half_size_m":400,"res_m":1.0,"area_km2":0.64,"landcover":"flat_lowland_pasture","corridor":"Menai Strait Neolithic/Bronze Age ritual landscape"},
+    {"zone_id":"WA-18","theater":"WALES_LIDAR_1M","country":"United Kingdom (Wales)","region":"Gower Fairwood & Clyne Common","lat":51.605,"lon":-4.060,"half_size_m":400,"res_m":1.0,"area_km2":0.64,"landcover":"open_flat_common","corridor":"Gower flat heathland Bronze Age round barrows"},
+    {"zone_id":"WA-19","theater":"WALES_LIDAR_1M","country":"United Kingdom (Wales)","region":"Gower Cefn Bryn West Crest","lat":51.588,"lon":-4.178,"half_size_m":400,"res_m":1.0,"area_km2":0.64,"landcover":"open_dry_ridge","corridor":"Cefn Bryn dry ridge Bronze Age cairn cemetery"},
+    {"zone_id":"WA-20","theater":"WALES_LIDAR_1M","country":"United Kingdom (Wales)","region":"Glamorgan Mynydd Eglwysilan Crest","lat":51.612,"lon":-3.275,"half_size_m":400,"res_m":1.0,"area_km2":0.64,"landcover":"open_dry_plateau","corridor":"Mynydd Eglwysilan Bronze Age round cairn plateau"},
+    {"zone_id":"WA-21","theater":"WALES_LIDAR_1M","country":"United Kingdom (Wales)","region":"Glamorgan Mynydd Margam Dry Crest","lat":51.585,"lon":-3.735,"half_size_m":400,"res_m":1.0,"area_km2":0.64,"landcover":"open_dry_plateau","corridor":"Margam upland Bronze Age cairn ridge"},
+    {"zone_id":"WA-22","theater":"WALES_LIDAR_1M","country":"United Kingdom (Wales)","region":"Powys Mynydd Eppynt Dry Bench","lat":52.052,"lon":-3.575,"half_size_m":400,"res_m":1.0,"area_km2":0.64,"landcover":"open_dry_plateau","corridor":"Mynydd Eppynt dry interfluve barrow bench"},
+    {"zone_id":"WA-23","theater":"WALES_LIDAR_1M","country":"United Kingdom (Wales)","region":"Radnorshire Begwns / Glascwm Crest","lat":52.142,"lon":-3.225,"half_size_m":400,"res_m":1.0,"area_km2":0.64,"landcover":"open_flat_common","corridor":"Begwns flat common Bronze Age round barrows"},
+    {"zone_id":"WA-24","theater":"WALES_LIDAR_1M","country":"United Kingdom (Wales)","region":"Denbighshire Brenig / Hiraethog Crest","lat":53.085,"lon":-3.545,"half_size_m":400,"res_m":1.0,"area_km2":0.64,"landcover":"open_dry_plateau","corridor":"Brenig Bronze Age barrow cemetery periphery"},
+    {"zone_id":"WA-25","theater":"WALES_LIDAR_1M","country":"United Kingdom (Wales)","region":"Pembrokeshire Preseli Dry Crest","lat":51.968,"lon":-4.745,"half_size_m":400,"res_m":1.0,"area_km2":0.64,"landcover":"open_dry_ridge","corridor":"Preseli Hills Bronze Age cairn crest"},
+    {"zone_id":"WA-26","theater":"WALES_LIDAR_1M","country":"United Kingdom (Wales)","region":"Carmarthenshire Black Mountain Bench","lat":51.855,"lon":-3.865,"half_size_m":400,"res_m":1.0,"area_km2":0.64,"landcover":"open_dry_plateau","corridor":"Mynydd Du limestone cairn plateau"}
+  ]
+}

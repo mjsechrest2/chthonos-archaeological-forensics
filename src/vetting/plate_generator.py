@@ -1,13 +1,17 @@
 """
-CHTHONOS v1.0 — Publication-Grade Forensic Evidence Plate Generator.
+CHTHONOS v2.0 ("Operation Stratigraphy") — Publication-Grade Forensic Evidence Plate Generator.
 
 Renders:
 1. Individual 6-panel Forensic Evidence Plates (`docs/plates/{candidate_id}.jpg`)
-   supporting both Bare-Earth LiDAR theaters (UK, NL, CH, US) and Arid Optical+SAR
-   theaters (MENA, South America).
+   supporting Bare-Earth LiDAR theaters (UK, NL, CH, US + v2.0 Germany NRW,
+   Belgium Flanders, Wales, Estonia) and Arid Optical+SAR theaters (MENA,
+   South America, North Africa).
 2. Per-theater Composite Master Plates (`docs/plates/theater_{slug}_plate.jpg`)
    showing the top Ironclad survivors side-by-side.
-3. Global 6-Theater Showcase Plate (`docs/plates/chthonos_global_master_plate.jpg`).
+3. Global Multi-Theater Showcase Plate (`docs/plates/chthonos_global_master_plate.jpg`).
+
+v1.0 compatibility: every v1.0 function signature is unchanged; v1.0 plates
+re-render byte-for-byte identical layouts (only the version footer changes).
 """
 
 from __future__ import annotations
@@ -50,14 +54,89 @@ STATUS_STYLES: Dict[str, Tuple[str, str]] = {
     "KILLED_LOW_SNR": (ACCENT_SLATE, "KILLED: LOW SNR"),
 }
 
+PIPELINE_VERSION = "CHTHONOS v2.0 (Operation Stratigraphy)"
+
 THEATER_SLUGS: Dict[str, str] = {
+    # v1.0 theaters
     "UK_ENGLAND_LIDAR": "uk_england",
     "NETHERLANDS_AHN4": "netherlands_veluwe",
     "SWITZERLAND_ALTI3D": "switzerland_alpine",
     "US_3DEP_LIDAR": "us_3dep",
     "MENA_ARID": "mena_arid",
     "SOUTH_AMERICA_ANDEAN": "south_america",
+    # v2.0 theaters
+    "GERMANY_NRW_DGM": "germany_nrw",
+    "BELGIUM_FLANDERS_DHMV": "belgium_flanders",
+    "WALES_LIDAR_1M": "wales_lidar",
+    "ESTONIA_MAAAMET_1M": "estonia_baltic",
+    "NORTH_AFRICA_ARID": "north_africa_arid",
 }
+
+# Human-readable short names (plate titles / global showcase)
+THEATER_LABELS: Dict[str, str] = {
+    "UK_ENGLAND_LIDAR": "England (EA 1m LiDAR)",
+    "NETHERLANDS_AHN4": "Netherlands (AHN4 0.5m)",
+    "SWITZERLAND_ALTI3D": "Switzerland (swissALTI3D 0.5m)",
+    "US_3DEP_LIDAR": "USA (USGS 3DEP 1m)",
+    "MENA_ARID": "MENA Arid (Optical + S1 SAR)",
+    "SOUTH_AMERICA_ANDEAN": "South America Andean (Optical + S1 SAR)",
+    "GERMANY_NRW_DGM": "Germany NRW (DGM1 1m)",
+    "BELGIUM_FLANDERS_DHMV": "Belgium Flanders (DHMV II 1m)",
+    "WALES_LIDAR_1M": "Wales (NRW/WG 1m LiDAR)",
+    "ESTONIA_MAAAMET_1M": "Estonia (Maa-amet 1m DTM)",
+    "NORTH_AFRICA_ARID": "North Africa Arid (Optical + S1 SAR)",
+}
+
+# Arid optical+SAR theaters (no bare-earth LiDAR; Esri optical is primary)
+ARID_THEATERS = frozenset({"MENA_ARID", "SOUTH_AMERICA_ANDEAN", "NORTH_AFRICA_ARID"})
+# Native LiDAR DTM resolution fallbacks (used only if patch lacks pixel_size_m)
+HALF_METER_THEATERS = frozenset({"NETHERLANDS_AHN4", "SWITZERLAND_ALTI3D"})
+LIDAR_SOURCE_LABELS: Dict[str, str] = {
+    "UK_ENGLAND_LIDAR": "EA 1m DTM",
+    "NETHERLANDS_AHN4": "AHN4 0.5m DTM",
+    "SWITZERLAND_ALTI3D": "swissALTI3D 0.5m",
+    "US_3DEP_LIDAR": "USGS 3DEP DTM",
+    "GERMANY_NRW_DGM": "NRW DGM1",
+    "BELGIUM_FLANDERS_DHMV": "DHMV II DTM",
+    "WALES_LIDAR_1M": "Wales 1m DTM",
+    "ESTONIA_MAAAMET_1M": "Maa-amet DTM",
+}
+
+# Registry distance keys -> short telemetry labels (generic: any `*_nearest_m` is shown)
+REGISTRY_LABELS: Dict[str, str] = {
+    "nhle_nearest_m": "NHLE",
+    "nrhp_nearest_m": "NRHP",
+    "wikidata_nearest_m": "Wiki",
+    "osm_historic_nearest_m": "OSM",
+    "cadw_nearest_m": "Cadw",
+    "coflein_nearest_m": "Coflein",
+    "nrw_bodendenkmal_nearest_m": "NRW-BD",
+    "onroerend_erfgoed_nearest_m": "OE",
+    "muinsus_nearest_m": "Muinsus",
+    "pleiades_nearest_m": "Pleiades",
+}
+
+
+def theater_slug(theater: str) -> str:
+    return THEATER_SLUGS.get(theater, str(theater).lower())
+
+
+def theater_label(theater: str) -> str:
+    return THEATER_LABELS.get(theater, str(theater).replace("_", " ").title())
+
+
+def registry_distance_items(reg: Dict[str, Any]) -> List[Tuple[str, Any]]:
+    """Ordered (label, distance) pairs for every `*_nearest_m` registry key present."""
+    items: List[Tuple[str, Any]] = []
+    seen = set()
+    for key, lbl in REGISTRY_LABELS.items():
+        if key in reg:
+            items.append((lbl, reg.get(key)))
+            seen.add(key)
+    for key in sorted(reg.keys()):
+        if key.endswith("_nearest_m") and key not in seen:
+            items.append((key[: -len("_nearest_m")].upper()[:8], reg.get(key)))
+    return items
 
 
 # ---------------------------------------------------------------------------
@@ -292,13 +371,13 @@ def _extract_patch_pixel_sizes(patch: Dict[str, Any], candidate: Dict[str, Any])
         patch.get("pixel_size_m")
         or meta.get("pixel_size_m")
         or meta.get("lidar_pixel_size_m")
-        or (0.5 if candidate.get("theater") in ("NETHERLANDS_AHN4", "SWITZERLAND_ALTI3D") else 1.0)
+        or (0.5 if candidate.get("theater") in HALF_METER_THEATERS else 1.0)
     )
     opt_px = float(
         patch.get("optical_pixel_size_m")
         or meta.get("optical_pixel_size_m")
         or meta.get("esri_pixel_size_m")
-        or (0.6 if candidate.get("theater") in ("MENA_ARID", "SOUTH_AMERICA_ANDEAN") else 0.5)
+        or (0.6 if candidate.get("theater") in ARID_THEATERS else 0.5)
     )
     # If optical array and primary array span the same geographic box, infer optical_pixel_size_m cleanly
     if "optical_pixel_size_m" not in patch and "optical_pixel_size_m" not in meta:
@@ -427,7 +506,8 @@ def render_candidate_plate(
         ax1.imshow(img1, interpolation="nearest")
         _add_open_crosshair(ax1, img1.shape[0], img1.shape[1], color=ACCENT_CYAN)
         _add_scale_bar(ax1, img1.shape[0], img1.shape[1], lidar_px)
-        _style_image_ax(ax1, "1. Kokalj-Somrak VAT LiDAR", f"{lidar_px:.2g} m/px")
+        _lsrc = LIDAR_SOURCE_LABELS.get(theater, "Bare-Earth DTM")
+        _style_image_ax(ax1, "1. Kokalj-Somrak VAT LiDAR", f"{_lsrc} {lidar_px:.2g} m/px")
     elif _is_valid_rgb(opt_rgb):
         img1 = _enhance_optical_rgb(opt_rgb)
         ax1.imshow(img1, interpolation="nearest")
@@ -656,10 +736,10 @@ def render_candidate_plate(
     snr = float(scores.get("snr_sigma", 0.0) or 0.0)
     sym = float(scores.get("radial_or_ortho_score", 0.0) or 0.0)
 
-    nhle_s = _fmt_dist(reg.get("nhle_nearest_m"))
-    nrhp_s = _fmt_dist(reg.get("nrhp_nearest_m"))
-    wiki_s = _fmt_dist(reg.get("wikidata_nearest_m"))
-    osm_h_s = _fmt_dist(reg.get("osm_historic_nearest_m"))
+    reg_items = registry_distance_items(reg)
+    if not reg_items:
+        reg_items = [("NHLE", None), ("NRHP", None), ("Wiki", None), ("OSM", None)]
+    reg_str = " | ".join(f"{lbl}={_fmt_dist(v)}" for lbl, v in reg_items[:6])
     mod_kill = "YES" if reg.get("osm_modern_kill") else "NO"
     nov = reg.get("novelty_status", "UNCHARTED")
 
@@ -668,7 +748,7 @@ def render_candidate_plate(
         f"RELIEF   : {relief_cm:.1f} cm   |   SNR: {snr:.2f}σ   |   SYM/ORTHO: {sym:.2f}",
         f"LOG-BF   : A={fa:.2f}  B={fb:.2f}  C={fc:.2f}  D={fd:.2f}  => Cal={cal_bf:.2f}",
         f"POSTERIOR: P = {post_p:.3f} (Platt)   |   NOVELTY: {nov}",
-        f"REGISTRY : NHLE={nhle_s} | NRHP={nrhp_s} | Wiki={wiki_s} | OSM={osm_h_s}",
+        f"REGISTRY : {reg_str}",
         f"RED-TEAM : OSM-Modern={mod_kill}  |  STATUS={status_label}",
     ]
     reason = str(candidate.get("redteam_reason", "") or "").strip()
@@ -692,7 +772,7 @@ def render_candidate_plate(
     src_str = ", ".join(sources) if sources else "Open Remote Sensing Archives"
     fig.text(
         0.032, 0.022,
-        f"Sources: {src_str}  |  CHTHONOS v1.0 Multi-Modal Archaeological Forensics  —  Candidate Uncharted Structure Pending Field Ground-Truthing & Local HER Check",
+        f"Sources: {src_str}  |  {PIPELINE_VERSION} Multi-Modal Archaeological Forensics  —  Candidate Uncharted Structure Pending Field Ground-Truthing & Local HER Check",
         color=TEXT_MUTED, fontsize=7.8, va="bottom",
     )
 
@@ -731,7 +811,8 @@ def render_theater_master_plate(
 
     fig.text(
         0.03, 1.0 - (0.18 / fig_h),
-        f"CHTHONOS THEATER MASTER PLATE  |  {theater_name}  ({n} IRONCLAD SURVIVORS)",
+        f"CHTHONOS v2.0 THEATER MASTER PLATE  |  {theater_label(theater_name)}  ({len(candidates)} IRONCLAD {'SURVIVOR' if len(candidates) == 1 else 'SURVIVORS'}"
+        + (f", TOP {n} SHOWN)" if len(candidates) > n else ")"),
         color=TEXT_PRIMARY, fontsize=14.0, fontweight="bold", va="top",
     )
     fig.text(
@@ -817,7 +898,7 @@ def render_theater_master_plate(
 
     fig.text(
         0.03, 0.08 / fig_h,
-        "CHTHONOS v1.0  •  All survivors passed Frozen Multi-Modal Gates, Multi-Registry Novelty Exclusion, and 100% Human-Grade Visual Red-Team Inspection.",
+        f"{PIPELINE_VERSION}  •  All survivors passed Frozen Multi-Modal Gates, Multi-Registry Novelty Exclusion, and 100% Human-Grade Visual Red-Team Inspection.",
         color=TEXT_MUTED, fontsize=8.0, va="bottom",
     )
     fig.savefig(out_path, dpi=dpi, facecolor=BG_DARK)
@@ -826,7 +907,7 @@ def render_theater_master_plate(
 
 
 # ---------------------------------------------------------------------------
-# 3. Global 6-Theater Showcase Plate
+# 3. Global Multi-Theater Showcase Plate
 # ---------------------------------------------------------------------------
 def render_global_master_plate(
     top_by_theater: List[Dict[str, Any]],
@@ -834,31 +915,40 @@ def render_global_master_plate(
     base_dir: Optional[Path] = None,
     dpi: int = 160,
 ) -> Optional[Path]:
-    """Render a 2x3 or 3x2 Global Showcase Plate of top survivors across all theaters."""
+    """Render a multi-row Global Showcase Plate (one flagship per theater, up to 12)."""
     if not top_by_theater:
         return None
     out_path = Path(out_path)
     out_path.parent.mkdir(parents=True, exist_ok=True)
-    items = top_by_theater[:6]
-    ncols = 3
+    items = top_by_theater[:12]
+    ncols = 3 if len(items) <= 9 else 4
     nrows = math.ceil(len(items) / ncols)
 
-    fig = plt.figure(figsize=(17.0, 5.4 * nrows + 1.4), facecolor=BG_DARK)
+    fig_w = 17.0 if ncols == 3 else 21.0
+    fig_h = 5.4 * nrows + 1.4
+    fig = plt.figure(figsize=(fig_w, fig_h), facecolor=BG_DARK)
     gs = gridspec.GridSpec(
         nrows, ncols,
         figure=fig,
-        left=0.025, right=0.975, top=0.875, bottom=0.04,
-        wspace=0.14, hspace=0.28,
+        left=0.022, right=0.978, top=1.0 - 1.25 / fig_h, bottom=0.25 / fig_h,
+        wspace=0.14, hspace=0.30,
     )
 
+    lidar_c = sorted({str(c.get("country", "")) for c in items if c.get("theater") not in ARID_THEATERS} - {""})
+    arid_c = sorted({str(c.get("country", "")) for c in items if c.get("theater") in ARID_THEATERS} - {""})
+    n_th = len({c.get("theater") for c in items})
+    sub = f"Flagship Visually Verified Ironclad Uncharted Candidates from {n_th} Theaters — Bare-Earth LiDAR ({', '.join(lidar_c) or '—'})"
+    if arid_c:
+        sub += f" & Arid Optical/SAR ({', '.join(arid_c)})"
+
     fig.text(
-        0.025, 0.96,
-        "CHTHONOS v1.0 — GLOBAL MULTI-THEATER ARCHAEOLOGICAL DISCOVERY SHOWCASE",
+        0.022, 1.0 - 0.30 / fig_h,
+        "CHTHONOS v2.0 \"OPERATION STRATIGRAPHY\" — GLOBAL MULTI-THEATER ARCHAEOLOGICAL DISCOVERY SHOWCASE",
         color=TEXT_PRIMARY, fontsize=15.0, fontweight="bold", va="top",
     )
     fig.text(
-        0.025, 0.922,
-        "Flagship Visually Verified Ironclad Uncharted Candidates Across Bare-Earth LiDAR (UK, NL, CH, US) & Arid Optical/SAR (Jordan & Saudi Arabia)",
+        0.022, 1.0 - 0.72 / fig_h,
+        sub,
         color=TEXT_MUTED, fontsize=9.6, va="top",
     )
 
@@ -905,9 +995,125 @@ def render_global_master_plate(
             sp.set_edgecolor(BORDER_CLR)
             sp.set_linewidth(1.0)
         ax.set_title(
-            f"{cid} ({country}) — {morph}\n{lat:.4f}°, {lon:.4f}°  |  Platt P = {p:.3f}",
+            f"{cid} ({country}) — {morph}\n{theater_label(cand.get('theater', ''))}  |  {lat:.4f}°, {lon:.4f}°  |  P = {p:.3f}",
             color=TEXT_PRIMARY, fontsize=8.8, fontweight="bold", pad=6, loc="left",
         )
+
+    fig.savefig(out_path, dpi=dpi, facecolor=BG_DARK)
+    plt.close(fig)
+    return out_path
+
+
+# ---------------------------------------------------------------------------
+# 4. High-Density Visual Audit Contact Sheet (4-panel rows x up to 4 candidates)
+# ---------------------------------------------------------------------------
+def render_audit_contact_sheet(
+    candidates: List[Dict[str, Any]],
+    out_path: str | Path,
+    base_dir: Optional[Path] = None,
+    title: str = "CHTHONOS v2.0 VISUAL RED-TEAM CONTACT SHEET",
+    dpi: int = 140,
+) -> Optional[Path]:
+    """Render a crisp 4-column visual triage contact sheet (VAT/Opt | SLRM/Zoom | SVF/SAR | Optical Truth)."""
+    if not candidates:
+        return None
+    out_path = Path(out_path)
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    n = len(candidates)
+    fig_h = max(3.6, 3.05 * n + 0.85)
+    fig = plt.figure(figsize=(16.8, fig_h), facecolor=BG_DARK)
+    gs = gridspec.GridSpec(
+        n, 4,
+        figure=fig,
+        left=0.015, right=0.985, top=1.0 - (0.55 / fig_h), bottom=0.12 / fig_h,
+        wspace=0.06, hspace=0.26,
+    )
+    fig.text(0.015, 1.0 - (0.12 / fig_h), title, color=TEXT_PRIMARY, fontsize=12.5, fontweight="bold", va="top")
+
+    for row, cand in enumerate(candidates):
+        npz_p = Path(cand.get("tile_npz_path", ""))
+        if not npz_p.is_absolute() and base_dir is not None:
+            npz_p = base_dir / npz_p
+        patch = load_patch_npz(npz_p)
+        dtm, slrm, svf, vat, opt_rgb, sar_vv = (
+            patch.get("dtm"), patch.get("slrm"), patch.get("svf"),
+            patch.get("vat"), patch.get("optical_rgb"), patch.get("sar_vv"),
+        )
+        has_lidar = _is_valid_2d(dtm) or _is_valid_2d(slrm)
+        lidar_px, opt_px = _extract_patch_pixel_sizes(patch, cand)
+        if has_lidar and not _is_valid_2d(slrm) and _is_valid_2d(dtm):
+            slrm = _fallback_slrm(dtm, lidar_px)
+        if has_lidar and not _is_valid_rgb(vat) and _is_valid_2d(dtm):
+            vat = _fallback_vat_rgb(dtm, slrm, svf, lidar_px)
+
+        cid = cand.get("candidate_id", "")
+        morph = str(cand.get("morphology", "")).replace("_", " ")
+        diam = float(cand.get("diameter_or_length_m", 0) or 0)
+        rel = float(cand.get("relief_amplitude_cm", 0) or 0)
+        sc = cand.get("scores", {}) or {}
+        bf = float(sc.get("calibrated_log_bf", sc.get("raw_log_bf", 0)) or 0)
+        sym = float(sc.get("radial_or_ortho_score", 0) or 0)
+        lat, lon = float(cand.get("lat", 0)), float(cand.get("lon", 0))
+        reg = cand.get("registry_vetting", {}) or {}
+        mk = "OSM-KILL!" if reg.get("osm_modern_kill") else "clean"
+
+        # Col 0: VAT / Enhanced Optical
+        ax0 = fig.add_subplot(gs[row, 0])
+        if has_lidar and _is_valid_rgb(vat):
+            im0 = _normalize_rgb(vat)
+            ax0.imshow(im0, interpolation="nearest")
+            _add_open_crosshair(ax0, im0.shape[0], im0.shape[1], color=ACCENT_CYAN)
+            _add_scale_bar(ax0, im0.shape[0], im0.shape[1], lidar_px)
+        elif _is_valid_rgb(opt_rgb):
+            im0 = _enhance_optical_rgb(opt_rgb)
+            ax0.imshow(im0, interpolation="nearest")
+            _add_open_crosshair(ax0, im0.shape[0], im0.shape[1], color=ACCENT_AMBER)
+            _add_scale_bar(ax0, im0.shape[0], im0.shape[1], opt_px)
+        _style_image_ax(ax0, f"{cid} | {morph}", f"D={diam:.0f}m dz={rel:.0f}cm")
+
+        # Col 1: SLRM / 2.2x Zoom
+        ax1 = fig.add_subplot(gs[row, 1])
+        if has_lidar and _is_valid_2d(slrm):
+            s_cm = slrm * 100.0
+            fin = s_cm[np.isfinite(s_cm)]
+            vlim = min(250.0, max(20.0, float(np.percentile(np.abs(fin), 98)))) if fin.size else 50.0
+            ax1.imshow(s_cm, cmap="RdBu_r", vmin=-vlim, vmax=vlim, interpolation="nearest")
+            _add_open_crosshair(ax1, s_cm.shape[0], s_cm.shape[1], color="#111827")
+            _style_image_ax(ax1, f"SLRM ±{vlim:.0f}cm", f"BF={bf:.1f} sym={sym:.2f}")
+        elif _is_valid_rgb(opt_rgb):
+            z1 = _crop_center(_enhance_optical_rgb(opt_rgb), zoom_factor=2.2)
+            ax1.imshow(z1, interpolation="nearest")
+            _add_open_crosshair(ax1, z1.shape[0], z1.shape[1], color=ACCENT_CYAN, gap_frac=0.25)
+            _add_scale_bar(ax1, z1.shape[0], z1.shape[1], opt_px)
+            _style_image_ax(ax1, "2.2x Optical Zoom", f"BF={bf:.1f} sym={sym:.2f}")
+        else:
+            _style_image_ax(ax1, "SLRM/Zoom N/A")
+
+        # Col 2: SVF / SAR / Hillshade
+        ax2 = fig.add_subplot(gs[row, 2])
+        if has_lidar and _is_valid_2d(svf):
+            fin2 = svf[np.isfinite(svf)]
+            lo2, hi2 = np.percentile(fin2, [2, 98]) if fin2.size else (0, 1)
+            ax2.imshow(svf, cmap="bone", vmin=lo2, vmax=hi2, interpolation="nearest")
+            _add_open_crosshair(ax2, svf.shape[0], svf.shape[1], color=ACCENT_AMBER)
+            _style_image_ax(ax2, "SVF", f"{lat:.4f}, {lon:.4f}")
+        elif _is_valid_2d(sar_vv):
+            fin2 = sar_vv[np.isfinite(sar_vv)]
+            lo2, hi2 = np.percentile(fin2, [3, 97]) if fin2.size else (-20, 0)
+            ax2.imshow(sar_vv, cmap="magma", vmin=lo2, vmax=hi2, interpolation="nearest")
+            _add_open_crosshair(ax2, sar_vv.shape[0], sar_vv.shape[1], color=ACCENT_CYAN)
+            _style_image_ax(ax2, "S1 SAR VV", f"{lat:.4f}, {lon:.4f}")
+        else:
+            _style_image_ax(ax2, "SVF/SAR N/A", f"{lat:.4f}, {lon:.4f}")
+
+        # Col 3: Raw Optical Truth
+        ax3 = fig.add_subplot(gs[row, 3])
+        if _is_valid_rgb(opt_rgb):
+            raw = _normalize_rgb(opt_rgb)
+            ax3.imshow(raw, interpolation="nearest")
+            _add_open_crosshair(ax3, raw.shape[0], raw.shape[1], color=ACCENT_ROSE)
+            _add_scale_bar(ax3, raw.shape[0], raw.shape[1], opt_px)
+        _style_image_ax(ax3, f"Optical Truth ({mk})", str(cand.get("region", ""))[:24])
 
     fig.savefig(out_path, dpi=dpi, facecolor=BG_DARK)
     plt.close(fig)

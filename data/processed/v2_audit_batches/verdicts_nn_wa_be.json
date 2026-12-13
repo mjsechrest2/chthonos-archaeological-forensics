@@ -1,0 +1,75 @@
+{
+  "CHT-WA-001": [
+    "KILLED_NATURAL",
+    "Visual audit (1m Wales DTM VAT/SLRM/SVF + Optical): incised natural upland moorland stream gully intersected by straight peat drainage grip on Mynydd Preseli East."
+  ],
+  "CHT-WA-002": [
+    "KILLED_NATURAL",
+    "Visual audit (1m Wales DTM VAT/SLRM/SVF + Optical): natural upland stream channel crossed by straight moorland bridleway track on Llanbedr Hill."
+  ],
+  "CHT-WA-003": [
+    "KILLED_NATURAL",
+    "Visual audit (1m Wales DTM VAT/SLRM/SVF + Optical): natural rocky moorland outcrop, scree hummocks, and bog headwater hollow on Llanbedr Hill."
+  ],
+  "CHT-WA-004": [
+    "KILLED_NATURAL",
+    "Visual audit (1m Wales DTM VAT/SLRM/SVF + Optical): classic tight S-bend natural meandering moorland stream channel on Mynydd Hiraethog."
+  ],
+  "CHT-WA-005": [
+    "KILLED_NATURAL",
+    "Visual audit (1m Wales DTM VAT/SLRM/SVF + Optical): adjacent meander loop of the same natural incised moorland stream on Mynydd Hiraethog."
+  ],
+  "CHT-WA-006": [
+    "KILLED_MODERN",
+    "Visual audit (1m Wales DTM VAT/SLRM/SVF + Optical): modern tree-lined sunken agricultural lane, hedgerow banks, and pasture gateway on Cefn Bryn."
+  ],
+  "CHT-BE-001": [
+    "KILLED_MODERN",
+    "Visual audit (1m Flanders DHMV II VAT/SLRM/SVF + Optical): modern channelized winding agricultural drainage canal/stream (beek) with raised spoil banks in Averbode."
+  ],
+  "CHT-BE-002": [
+    "KILLED_NATURAL",
+    "Visual audit (1m Flanders DHMV II VAT/SLRM/SVF + Optical): natural parabolic inland drift-sand dune ridges (landduinen) on Kalmthoutse Heide North."
+  ],
+  "CHT-BE-003": [
+    "KILLED_NATURAL",
+    "Visual audit (1m Flanders DHMV II VAT/SLRM/SVF + Optical): natural hummocky drift-sand dunes and wind deflation hollows on Kalmthoutse Heide North."
+  ],
+  "CHT-BE-004": [
+    "KILLED_MODERN",
+    "Visual audit (1m Flanders DHMV II VAT/SLRM/SVF + Optical): straight forestry road embankment and parallel conifer plantation plowing furrows in Ravels."
+  ],
+  "CHT-BE-005": [
+    "KILLED_MODERN",
+    "Visual audit (1m Flanders DHMV II VAT/SLRM/SVF + Optical): modern graded gravel industrial/sand lot adjacent to straight railway/road embankment in Lommel Kattenbos."
+  ],
+  "CHT-BE-006": [
+    "KILLED_MODERN",
+    "Visual audit (1m Flanders DHMV II VAT/SLRM/SVF + Optical): straight forestry firebreak track and irregular plantation-edge spoil/dune mounds in Hoge Kempen."
+  ],
+  "CHT-BE-007": [
+    "PROVISIONAL_HOLD",
+    "Visual audit (1m Flanders DHMV II VAT/SLRM/SVF + Optical): crisp ~45m rectilinear moated platform (-80cm ditch, +30cm inner platform) under trees in Kalmthoutse Heide South; plausible Flemish medieval site met walgracht, held pending CAI archival check due to residential villa/swimming pool 45m N."
+  ],
+  "CHT-BE-008": {
+    "status": "IRONCLAD_SURVIVOR",
+    "morphology": "rectilinear_enclosure",
+    "reason": "Visual audit (1m Flanders DHMV II VAT/SLRM/SVF + Optical): extraordinary ~96m x 80m sub-canopy rounded-corner ('playing-card') rectilinear/oval bank-and-ditch earthwork enclosure (+25cm rampart, -22cm continuous flanking ditch clearly symmetric in both E-W and N-S cross-sections, SNR=8.77sigma, Sym/Ortho=0.87, P=0.758) beneath unbroken Campine forest in Ravels Wolfsdonk, stratigraphically pre-dating straight modern forestry tracks and plantation ridges that cut across it; zero Wikidata/OSM overlap."
+  },
+  "CHT-BE-009": [
+    "KILLED_MODERN",
+    "Visual audit (1m Flanders DHMV II VAT/SLRM/SVF + Optical): perpendicular 4-way modern forestry drainage ditch crossroads in Pijnven Overpelt."
+  ],
+  "CHT-BE-010": [
+    "KILLED_MODERN",
+    "Visual audit (1m Flanders DHMV II VAT/SLRM/SVF + Optical): straight woodland-edge boundary ditch bordering flat plowed arable field near Postel/Mol."
+  ],
+  "CHT-BE-011": [
+    "KILLED_MODERN",
+    "Visual audit (1m Flanders DHMV II VAT/SLRM/SVF + Optical): triangular modern forestry track and drainage ditch junction in clearcut Pijnven forest."
+  ],
+  "CHT-BE-012": [
+    "KILLED_MODERN",
+    "Visual audit (1m Flanders DHMV II VAT/SLRM/SVF + Optical): parallel modern forestry plantation drainage ridges and faint cross-tracks near Postel/Mol."
+  ]
+}

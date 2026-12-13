@@ -1,0 +1,231 @@
+{
+  "stats": {
+    "theater": "SOUTH_AMERICA_ANDEAN",
+    "wave": "v2_expansion_wave4",
+    "tiles_attempted": 7,
+    "tiles_screened": 7,
+    "total_area_km2": 4.48,
+    "raw_detections": 84,
+    "auto_killed_modern": 2,
+    "auto_killed_known": 0,
+    "forwarded_to_redteam": 5,
+    "elapsed_s": 180.4
+  },
+  "candidates": [
+    {
+      "theater": "SOUTH_AMERICA_ANDEAN",
+      "country": "Chile",
+      "region": "Arica - Pampa Chacalluta Arid Plain",
+      "zone_id": "SAW4-11",
+      "lat": -18.374883,
+      "lon": -70.295937,
+      "morphology": "arid_stone_enclosure",
+      "diameter_or_length_m": 28.0,
+      "width_m": 28.0,
+      "relief_amplitude_cm": 24.6,
+      "canopy_occluded": false,
+      "data_sources": [
+        "Esri_z18_0.57m_Optical",
+        "Sentinel1_RTC_SAR",
+        "COP_DEM_GLO30"
+      ],
+      "scores": {
+        "family_a_lidar_bf": 0.0,
+        "family_b_cropmark_bf": 0.0,
+        "family_c_sar_optical_bf": 12.58,
+        "family_d_context_bf": 1.2,
+        "raw_log_bf": 13.596,
+        "calibrated_log_bf": 1.4106,
+        "posterior_prob": 0.8039,
+        "radial_or_ortho_score": 0.699,
+        "snr_sigma": 7.98
+      },
+      "registry_vetting": {
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "osm_modern_tags": [],
+        "novelty_status": "UNCHARTED_CANDIDATE"
+      },
+      "redteam_status": "PENDING",
+      "redteam_reason": "",
+      "candidate_id": "CHT-SA-101",
+      "plate_path": "docs/plates/CHT-SA-101.jpg",
+      "tile_npz_path": "data/processed/patches/CHT-SA-101.npz"
+    },
+    {
+      "theater": "SOUTH_AMERICA_ANDEAN",
+      "country": "Chile",
+      "region": "Antofagasta - Calama West Pampa Margin",
+      "zone_id": "SAW4-18",
+      "lat": -22.467937,
+      "lon": -68.981896,
+      "morphology": "arid_stone_enclosure",
+      "diameter_or_length_m": 62.0,
+      "width_m": 62.0,
+      "relief_amplitude_cm": 7.2,
+      "canopy_occluded": false,
+      "data_sources": [
+        "Esri_z18_0.55m_Optical",
+        "Sentinel1_RTC_SAR",
+        "COP_DEM_GLO30"
+      ],
+      "scores": {
+        "family_a_lidar_bf": 0.0,
+        "family_b_cropmark_bf": 0.0,
+        "family_c_sar_optical_bf": 12.364,
+        "family_d_context_bf": 1.2,
+        "raw_log_bf": 13.381,
+        "calibrated_log_bf": 1.3775,
+        "posterior_prob": 0.7986,
+        "radial_or_ortho_score": 0.792,
+        "snr_sigma": 11.42
+      },
+      "registry_vetting": {
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "osm_modern_tags": [],
+        "novelty_status": "UNCHARTED_CANDIDATE"
+      },
+      "redteam_status": "PENDING",
+      "redteam_reason": "",
+      "candidate_id": "CHT-SA-102",
+      "plate_path": "docs/plates/CHT-SA-102.jpg",
+      "tile_npz_path": "data/processed/patches/CHT-SA-102.npz"
+    },
+    {
+      "theater": "SOUTH_AMERICA_ANDEAN",
+      "country": "Chile",
+      "region": "Antofagasta - Calama / Topater Arid Pampa",
+      "zone_id": "SAW4-13",
+      "lat": -22.48199,
+      "lon": -68.898169,
+      "morphology": "arid_stone_enclosure",
+      "diameter_or_length_m": 48.0,
+      "width_m": 38.0,
+      "relief_amplitude_cm": 5.4,
+      "canopy_occluded": false,
+      "data_sources": [
+        "Esri_z18_0.55m_Optical",
+        "Sentinel1_RTC_SAR",
+        "COP_DEM_GLO30"
+      ],
+      "scores": {
+        "family_a_lidar_bf": 0.0,
+        "family_b_cropmark_bf": 0.0,
+        "family_c_sar_optical_bf": 12.257,
+        "family_d_context_bf": 1.2,
+        "raw_log_bf": 13.274,
+        "calibrated_log_bf": 1.3609,
+        "posterior_prob": 0.7959,
+        "radial_or_ortho_score": 0.667,
+        "snr_sigma": 11.8
+      },
+      "registry_vetting": {
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "osm_modern_tags": [],
+        "novelty_status": "UNCHARTED_CANDIDATE"
+      },
+      "redteam_status": "PENDING",
+      "redteam_reason": "",
+      "candidate_id": "CHT-SA-103",
+      "plate_path": "docs/plates/CHT-SA-103.jpg",
+      "tile_npz_path": "data/processed/patches/CHT-SA-103.npz"
+    },
+    {
+      "theater": "SOUTH_AMERICA_ANDEAN",
+      "country": "Chile",
+      "region": "Antofagasta - Calama North / Rio Loa Pampa",
+      "zone_id": "SAW4-14",
+      "lat": -22.416714,
+      "lon": -68.890127,
+      "morphology": "arid_stone_enclosure",
+      "diameter_or_length_m": 28.0,
+      "width_m": 24.0,
+      "relief_amplitude_cm": 9.1,
+      "canopy_occluded": false,
+      "data_sources": [
+        "Esri_z18_0.55m_Optical",
+        "Sentinel1_RTC_SAR",
+        "COP_DEM_GLO30"
+      ],
+      "scores": {
+        "family_a_lidar_bf": 0.0,
+        "family_b_cropmark_bf": 0.0,
+        "family_c_sar_optical_bf": 11.621,
+        "family_d_context_bf": 1.2,
+        "raw_log_bf": 12.638,
+        "calibrated_log_bf": 1.263,
+        "posterior_prob": 0.7796,
+        "radial_or_ortho_score": 0.572,
+        "snr_sigma": 10.84
+      },
+      "registry_vetting": {
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "osm_modern_tags": [],
+        "novelty_status": "UNCHARTED_CANDIDATE"
+      },
+      "redteam_status": "PENDING",
+      "redteam_reason": "",
+      "candidate_id": "CHT-SA-104",
+      "plate_path": "docs/plates/CHT-SA-104.jpg",
+      "tile_npz_path": "data/processed/patches/CHT-SA-104.npz"
+    },
+    {
+      "theater": "SOUTH_AMERICA_ANDEAN",
+      "country": "Chile",
+      "region": "Antofagasta - Calama North / Rio Loa Pampa",
+      "zone_id": "SAW4-14",
+      "lat": -22.42328,
+      "lon": -68.886903,
+      "morphology": "arid_stone_enclosure",
+      "diameter_or_length_m": 42.0,
+      "width_m": 42.0,
+      "relief_amplitude_cm": 7.5,
+      "canopy_occluded": false,
+      "data_sources": [
+        "Esri_z18_0.55m_Optical",
+        "Sentinel1_RTC_SAR",
+        "COP_DEM_GLO30"
+      ],
+      "scores": {
+        "family_a_lidar_bf": 0.0,
+        "family_b_cropmark_bf": 0.0,
+        "family_c_sar_optical_bf": 10.386,
+        "family_d_context_bf": 1.2,
+        "raw_log_bf": 11.403,
+        "calibrated_log_bf": 1.073,
+        "posterior_prob": 0.7452,
+        "radial_or_ortho_score": 0.71,
+        "snr_sigma": 7.37
+      },
+      "registry_vetting": {
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "osm_modern_tags": [],
+        "novelty_status": "UNCHARTED_CANDIDATE"
+      },
+      "redteam_status": "PENDING",
+      "redteam_reason": "",
+      "candidate_id": "CHT-SA-105",
+      "plate_path": "docs/plates/CHT-SA-105.jpg",
+      "tile_npz_path": "data/processed/patches/CHT-SA-105.npz"
+    }
+  ]
+}

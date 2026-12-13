@@ -1,0 +1,352 @@
+[
+  {
+    "candidate_id": "CHT-DE-013",
+    "theater": "GERMANY_NRW_DGM",
+    "country": "Germany",
+    "region": "Senne Augustdorf / Oerlinghausen",
+    "zone_id": "DE-22",
+    "corridor": "Senne / Teutoburg sandy barrow woods",
+    "lat": 51.917568,
+    "lon": 8.714343,
+    "morphology": "barrow_mound",
+    "diameter_or_length_m": 34.0,
+    "width_m": 34.0,
+    "relief_amplitude_cm": 197.8,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.356,
+    "data_sources": [
+      "NRW_1m_DGM",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 13.964,
+      "family_b_cropmark_bf": 0.27,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 15.965,
+      "calibrated_log_bf": 1.7751,
+      "posterior_prob": 0.8551,
+      "radial_or_ortho_score": 0.976,
+      "snr_sigma": 8.82
+    },
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 132.4,
+      "azimuth_coverage": 1.0,
+      "compactness": 0.994,
+      "plow_fft_score": 0.0,
+      "mean_slope_deg": 10.93,
+      "from_rect_v2": false,
+      "s2_features": {
+        "delta_ndvi_z": 0.423,
+        "ndre_z": -0.514,
+        "swir_soil_z": -0.726,
+        "persistence": 0.5,
+        "ndvi_dry_local": 0.214,
+        "ndvi_dry_tile_p90": 0.477
+      },
+      "meta_features": {
+        "scale_m": 34.0,
+        "dipole_sign": "positive",
+        "center_slrm_cm": 101.9,
+        "tile_mad_cm": 16.99
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "plate_path": "docs/plates/CHT-DE-013.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-DE-013.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.121,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 2.47,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 3.28,
+          "core_max_neg_m": 0.57,
+          "core_max_pos_m": 1.1,
+          "snr_sigma": 8.82,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.121,
+    "dedup_hit": null
+  },
+  {
+    "candidate_id": "CHT-DE-014",
+    "theater": "GERMANY_NRW_DGM",
+    "country": "Germany",
+    "region": "Hohe Mark Rekener Wald Interior",
+    "zone_id": "DE-21",
+    "corridor": "Hohe Mark deep pine barrow forest",
+    "lat": 51.812012,
+    "lon": 7.034752,
+    "morphology": "barrow_mound",
+    "diameter_or_length_m": 14.0,
+    "width_m": 14.0,
+    "relief_amplitude_cm": 96.7,
+    "canopy_occluded": false,
+    "canopy_fraction": 0.082,
+    "data_sources": [
+      "NRW_1m_DGM",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 13.355,
+      "family_b_cropmark_bf": 0.571,
+      "family_c_sar_optical_bf": 0.0,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 14.792,
+      "calibrated_log_bf": 1.5946,
+      "posterior_prob": 0.8313,
+      "radial_or_ortho_score": 0.844,
+      "snr_sigma": 14.72
+    },
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 31.4,
+      "azimuth_coverage": 1.0,
+      "compactness": 0.961,
+      "plow_fft_score": 0.0,
+      "mean_slope_deg": 7.46,
+      "from_rect_v2": false,
+      "s2_features": {
+        "delta_ndvi_z": -1.149,
+        "ndre_z": 0.9,
+        "swir_soil_z": 1.41,
+        "persistence": 0.667,
+        "ndvi_dry_local": 0.558,
+        "ndvi_dry_tile_p90": 0.546
+      },
+      "meta_features": {
+        "scale_m": 14.0,
+        "dipole_sign": "positive",
+        "center_slrm_cm": 22.7,
+        "tile_mad_cm": 5.33
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "plate_path": "docs/plates/CHT-DE-014.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-DE-014.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [
+        "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=9.4x, \u03bb\u224815.52m) \u2014 inspect for plowing/drains"
+      ],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0021,
+          "optical_canopy_frac": 0.033,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "WARN",
+          "fft_stripe_ratio": 9.4,
+          "dominant_wavelength_m": 15.52,
+          "center_pivot_flag": false,
+          "reason": "Strong directional FFT stripe periodicity (anisotropy=9.4x, \u03bb\u224815.52m) \u2014 inspect for plowing/drains"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 3.75,
+          "core_max_neg_m": 1.18,
+          "core_max_pos_m": 0.78,
+          "snr_sigma": 14.72,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.033,
+    "dedup_hit": null
+  },
+  {
+    "candidate_id": "CHT-DE-015",
+    "theater": "GERMANY_NRW_DGM",
+    "country": "Germany",
+    "region": "Wahner Heide Altenrath Interior",
+    "zone_id": "DE-17",
+    "corridor": "Wahner Heide prehistoric barrow terrace",
+    "lat": 50.859169,
+    "lon": 7.176974,
+    "morphology": "barrow_mound",
+    "diameter_or_length_m": 14.0,
+    "width_m": 14.0,
+    "relief_amplitude_cm": 157.8,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.974,
+    "data_sources": [
+      "NRW_1m_DGM",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 12.914,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 14.739,
+      "calibrated_log_bf": 1.5865,
+      "posterior_prob": 0.8301,
+      "radial_or_ortho_score": 0.871,
+      "snr_sigma": 9.34
+    },
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 64.7,
+      "azimuth_coverage": 1.0,
+      "compactness": 0.968,
+      "plow_fft_score": 0.0,
+      "mean_slope_deg": 12.26,
+      "from_rect_v2": false,
+      "s2_features": {
+        "delta_ndvi_z": 0.018,
+        "ndre_z": 0.573,
+        "swir_soil_z": 0.394,
+        "persistence": 0.0,
+        "ndvi_dry_local": 0.541,
+        "ndvi_dry_tile_p90": 0.561
+      },
+      "meta_features": {
+        "scale_m": 14.0,
+        "dipole_sign": "positive",
+        "center_slrm_cm": 56.0,
+        "tile_mad_cm": 15.49
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": 259.0,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "plate_path": "docs/plates/CHT-DE-015.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-DE-015.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": "osm_historic_nearest_m",
+          "nearest_m": 259.0,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 1.0,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 1.92,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 3.76,
+          "core_max_neg_m": 0.46,
+          "core_max_pos_m": 1.0,
+          "snr_sigma": 9.34,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 1.0,
+    "dedup_hit": null
+  }
+]

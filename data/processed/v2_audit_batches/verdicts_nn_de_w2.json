@@ -1,0 +1,15 @@
+{
+  "CHT-DE-013": {
+    "status": "IRONCLAD_SURVIVOR",
+    "morphology": "barrow_mound",
+    "reason": "Visual audit (1m NRW DGM1 VAT/SLRM/SVF + Optical + S2): textbook 34m circular Neolithic/Bronze Age turf burial barrow (Plaggengrabhuegel, +115cm dome, Sym=0.98, SNR=8.82sigma, P=0.855) encircled by a razor-sharp continuous -60cm ring-ditch on Truppenuebungsplatz Senne near Augustdorf; zero Wikidata/OSM overlap (vehicle tracks skirt flanks and nick crest, making it a high-priority heritage archival/preservation check with LWL-Archaeologie fuer Westfalen)."
+  },
+  "CHT-DE-014": [
+    "KILLED_MODERN",
+    "Visual audit (1m NRW DGM1 VAT/SLRM/SVF + Optical): deep straight modern drainage ditch and bank along woodland-arable parcel edge in Hohe Mark."
+  ],
+  "CHT-DE-015": [
+    "KILLED_MODERN",
+    "Visual audit (1m NRW DGM1 VAT/SLRM/SVF + Optical): sharp angular military/training trench (-80cm) and raised spoil parapet beside dirt track on Wahner Heide former military training ground."
+  ]
+}

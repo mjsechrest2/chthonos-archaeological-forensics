@@ -1,0 +1,444 @@
+{
+  "CHT-UK-101": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual audit (1m EA VAT/SLRM/SVF + Optical): modern Salisbury Plain military/agricultural dirt track junction and roadside earth bank directly south of concrete hardstanding."
+  },
+  "CHT-UK-102": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual audit (1m EA VAT/SLRM/SVF + Optical): irregular woodland chalk/marl extraction pits with crescentic spoil dumps under Weeting Heath trees, not a rectilinear enclosure."
+  },
+  "CHT-UK-103": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual audit (1m EA VAT/SLRM/SVF + Optical): adjacent woodland extraction pit complex with deep negative depressions (-50cm+) and irregular spoil heaps."
+  },
+  "CHT-CH-101": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual audit (0.5m swissALTI3D VAT/SLRM/SVF + 0.1m SWISSIMAGE): irregular steep-sided spoil mound (+85cm) directly abutting straight NW-SE forestry logging track intersection and small modern square structure."
+  },
+  "CHT-CH-102": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual audit (0.5m swissALTI3D VAT/SLRM/SVF + 0.1m SWISSIMAGE): modern paved agricultural road embankment and roadside drainage ditch crossing flat plowed fields."
+  },
+  "CHT-CH-103": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual audit (0.5m swissALTI3D VAT/SLRM/SVF + 0.1m SWISSIMAGE): modern agricultural road and roadside ditch intersection across open arable fields."
+  },
+  "CHT-US-101": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual audit (USGS 3DEP VAT/SLRM/SVF + Optical): modern excavated rectangular farm pond with standing water and curved SE spoil levee at agricultural field corner."
+  },
+  "CHT-US-102": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual audit (USGS 3DEP VAT/SLRM/SVF + Optical): irregular logging/clearcut spoil hummocks along straight forestry access road in cutover pine stand; off-center peak."
+  },
+  "CHT-US-103": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual audit (USGS 3DEP VAT/SLRM/SVF + Optical): linear cluster of modern forestry excavation/slash spoil mounds directly bordering straight E-W logging road."
+  },
+  "CHT-US-104": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual audit (USGS 3DEP VAT/SLRM/SVF + Optical): modern rural residence/homestead yard, driveway, and rectangular property fencing clearly visible in optical imagery."
+  },
+  "CHT-US-105": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual audit (USGS 3DEP VAT/SLRM/SVF + Optical): modern Wisconsin farmstead with white-roofed barn, outbuildings, and gravel access driveway."
+  },
+  "CHT-US-106": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual audit (USGS 3DEP VAT/SLRM/SVF + Optical): modern rural homestead, county road embankment, and rectangular tree-lined pasture fenceline."
+  },
+  "CHT-MENA-101": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual audit (0.5m Esri Optical + S1 SAR): natural irregular pale limestone/marl outcrop margin against dark basalt flow; no geometric enclosure walls."
+  },
+  "CHT-MENA-102": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual audit (Esri Optical + S1 SAR): natural curved pale sand/playa lobe bordered by dark lava flow edge in Harrat Khaybar."
+  },
+  "CHT-MENA-103": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual audit (Esri Optical + S1 SAR): modern urban residential town block with white courtyard buildings and paved street grid in Fezzan."
+  },
+  "CHT-MENA-104": {
+    "status": "IRONCLAD_SURVIVOR",
+    "reason": "Visual audit (0.50m Esri z18 Optical + 2.2x Zoom + S1 C-Band SAR): unmistakable prehistoric Black Desert bi-cellular / figure-8 dark basalt dry-stone enclosure (~42m N-S x 22m E-W) with crisp continuous perimeter masonry, central dividing wall/cairn, and two pale wind-swept interior chambers isolated on flat alluvial qa (Burqu North, Jordan); zero Wikidata/OSM/Pleiades overlap (SNR=11.36sigma, P=0.800).",
+    "morphology": "arid_stone_enclosure"
+  },
+  "CHT-MENA-105": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual audit (Esri Optical + S1 SAR): natural rocky basalt outcrop ridges and patchy pale sediment; no coherent anthropogenic masonry."
+  },
+  "CHT-MENA-106": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual audit (0.5m Esri Optical + S1 SAR): natural wind-sculpted aeolian yardangs and parallel sand tails in Egypt Western Desert."
+  },
+  "CHT-MENA-107": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual audit (Esri Optical + S1 SAR): natural sandstone boulder talus slope meeting flat red sand sheet north of AlUla."
+  },
+  "CHT-MENA-108": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual audit (1.08m Esri Optical + S1 SAR): dark basalt lava surface crossed by curved modern desert dirt vehicle tracks; no closed stone structure."
+  },
+  "CHT-MENA-109": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual audit (Esri Optical + S1 SAR): natural bright limestone/marl basin patch surrounded by dark basalt harra."
+  },
+  "CHT-MENA-110": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual audit (Esri Optical + S1 SAR): natural irregular dark lava outcrop and pale sediment patches on Harrat Uwayrid."
+  },
+  "CHT-MENA-111": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual audit (0.5m Esri Optical + S1 SAR): natural wind-eroded sandstone yardangs and desert deflation streaks."
+  },
+  "CHT-MENA-112": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual audit (Esri Optical + S1 SAR): natural weathered sandstone inselberg outcrop and sand-filled joints."
+  },
+  "CHT-MENA-113": {
+    "status": "KILLED_LOW_SNR",
+    "reason": "Visual audit (Esri Optical + S1 SAR): low-contrast blurry desert floor patch on Messak Settafet with no discernible anthropogenic walls."
+  },
+  "CHT-MENA-114": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual audit (Esri Optical + S1 SAR): natural radiating basalt drainage rills converging on pale playa sediment patch."
+  },
+  "CHT-MENA-115": {
+    "status": "PROVISIONAL_HOLD",
+    "reason": "Visual audit (0.51m Esri z18 Optical + S1 SAR): rough ~30m circular dark basalt rubble cairn/ring on pale Wisad qa floor; plausible collapsed prehistoric basalt structure but masonry walls too weathered/ambiguous for Ironclad promotion without higher-res imagery."
+  },
+  "CHT-MENA-116": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual audit (0.51m Esri z18 Optical + S1 SAR): short curved dark basalt ridge/berm along desert wadi wash lacking enclosed anthropogenic architecture."
+  },
+  "CHT-NL-101": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual audit (0.5m AHN4 VAT/SLRM/SVF + Optical): modern residential homestead, white building, fenced garden, and yard berm."
+  },
+  "CHT-NL-102": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual audit (0.5m AHN4 VAT/SLRM/SVF + Optical): elongated irregular Veluwe drift-sand ridge transected by straight forestry track."
+  },
+  "CHT-NL-103": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual audit (0.5m AHN4 VAT/SLRM/SVF + Optical): chaotic cluster of irregular drift-sand/spoil hummocks and -60cm depression adjacent to excavated woodland pond; off-center peak at -25m."
+  },
+  "CHT-NL-104": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual audit (0.5m AHN4 VAT/SLRM/SVF + Optical): classic natural curvilinear Veluwe parabolic drift-sand dune ridge (stuifzandrug)."
+  },
+  "CHT-NL-105": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual audit (0.5m AHN4 VAT/SLRM/SVF + Optical): scattered drift-sand micro-hummocks and dense conifer canopy laser-dropout noise."
+  },
+  "CHT-NL-106": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual audit (0.5m AHN4 VAT/SLRM/SVF + Optical): straight diagonal forestry road embankment and flanking drainage ditch."
+  },
+  "CHT-NL-107": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual audit (0.5m AHN4 VAT/SLRM/SVF + Optical): elongated linear drift-sand ridge / forestry boundary bank under dense conifer canopy."
+  },
+  "CHT-NL-108": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual audit (0.5m AHN4 VAT/SLRM/SVF + Optical): parallel straight modern heathland sand tracks and firebreak embankments in Soesterduinen."
+  },
+  "CHT-NL-109": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual audit (0.5m AHN4 VAT/SLRM/SVF + Optical): extensive field of 15+ irregular natural drift-sand/periglacial hummocks and hollows."
+  },
+  "CHT-NL-110": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual audit (0.5m AHN4 VAT/SLRM/SVF + Optical): irregular heathland drift-sand ridges and tracks on Planken Wambuis."
+  },
+  "CHT-NL-111": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual audit (0.5m AHN4 VAT/SLRM/SVF + Optical): parallel straight tree-lined agricultural pasture drainage ditches and field berm."
+  },
+  "CHT-NL-112": {
+    "status": "IRONCLAD_SURVIVOR",
+    "reason": "Visual audit (0.5m AHN4 VAT/SLRM/SVF + Optical + S2): museum-textbook ~30m circular leveled burial barrow (+26cm symmetric dome in both E-W and N-S profiles, Sym=0.95, SNR=5.68sigma) encircled by a continuous -12cm circular ring-ditch (~45m outer diameter) in flat open Veluwe meadow near Wolfheze; zero Wikidata/OSM overlap.",
+    "morphology": "barrow_mound"
+  },
+  "CHT-NL-113": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual audit (0.5m AHN4 VAT/SLRM/SVF + Optical): Y-shaped forestry track intersection and triangular roadside spoil wedge."
+  },
+  "CHT-NL-114": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual audit (0.5m AHN4 VAT/SLRM/SVF + Optical): curving forestry road and drainage ditch junction in Boswachterij Anloo."
+  },
+  "CHT-NL-115": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual audit (0.5m AHN4 VAT/SLRM/SVF + Optical): 4-way heathland track crossroads and sand deflation hollows on Sallandse Heuvelrug."
+  },
+  "CHT-NL-116": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual audit (0.5m AHN4 VAT/SLRM/SVF + Optical): diagonal straight forestry road and boundary bank intersection near Rhenen."
+  },
+  "CHT-NL-117": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual audit (0.5m AHN4 VAT/SLRM/SVF + Optical): heathland sand blowouts, deflation hollows, and foot tracks on Sallandse Heuvelrug."
+  },
+  "CHT-NL-118": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual audit (0.5m AHN4 VAT/SLRM/SVF + Optical): radiating bundle of sunken historic/forestry cart tracks (karrensporen) near Doorn."
+  },
+  "CHT-NL-119": {
+    "status": "PROVISIONAL_HOLD",
+    "reason": "Visual audit (0.5m AHN4 VAT/SLRM/SVF + Optical): compact ~18m circular positive mound (+35cm dome, Sym=0.94, SNR=5.35sigma) under forest canopy in Epe/Renderklippen barrow corridor; held pending field check because a diagonal forestry track/ditch clips its SW flank."
+  },
+  "CHT-NL-120": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual audit (0.5m AHN4 VAT/SLRM/SVF + Optical): Y-shaped forestry track intersection under woodland canopy near Epe."
+  },
+  "CHT-SA-101": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual audit (z18 Esri Optical + S1 SAR): modern fenced industrial/agricultural compound with rectangular sheet-metal buildings and graded dirt roads on Pampa Chacalluta."
+  },
+  "CHT-SA-102": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual audit (z18 Esri Optical + S1 SAR): modern concrete canal/culvert crossing over dark marshy drainage channel west of Calama."
+  },
+  "CHT-SA-103": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual audit (z18 Esri Optical + S1 SAR): intersecting modern 4x4 desert dirt vehicle tracks crossing flat pampa near Topater."
+  },
+  "CHT-SA-104": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual audit (z18 Esri Optical + S1 SAR): curving modern desert dirt vehicle tracks winding across barren foothill terrain north of Calama."
+  },
+  "CHT-SA-105": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual audit (z18 Esri Optical + S1 SAR): modern straight graded highway/railway embankment with roadside culvert and dark scrub dump."
+  },
+  "CHT-DE-001": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual audit (1m NRW DGM VAT/SLRM/SVF + Optical): straight woodland-edge boundary drainage ditch forming a 4-way modern agricultural parcel corner south of Reichswald."
+  },
+  "CHT-DE-002": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual audit (1m NRW DGM VAT/SLRM/SVF + Optical): woodland-edge drainage bank/ditch separating rough shell-pocked Reichswald forest floor from flat plowed arable field."
+  },
+  "CHT-DE-003": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual audit (1m NRW DGM VAT/SLRM/SVF + Optical): 4-way straight forestry track crossroads inside Reichswald East with nearby WWII shell craters."
+  },
+  "CHT-DE-004": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual audit (1m NRW DGM VAT/SLRM/SVF + Optical): modern farmstead, paved road, and deep rectangular agricultural drainage ditch corner."
+  },
+  "CHT-DE-005": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual audit (1m NRW DGM VAT/SLRM/SVF + Optical): modern straight forest access road and rectangular woodland-edge parcel boundary ditch in Davert Forest."
+  },
+  "CHT-DE-006": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual audit (1m NRW DGM VAT/SLRM/SVF + Optical): curved Autobahn highway on-ramp directly west of modern excavated stormwater retention basin (Regenrueckhaltebecken) in Senne."
+  },
+  "CHT-DE-007": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual audit (1m NRW DGM VAT/SLRM/SVF + Optical): straight road embankment, woodland-edge parcel ditch, and small natural stream meander in Davert Forest."
+  },
+  "CHT-DE-008": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual audit (1m NRW DGM VAT/SLRM/SVF + Optical): modern rectangular forest parcel corner bounded by deep straight agricultural drainage ditches near Borkenberge."
+  },
+  "CHT-DE-009": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual audit (1m NRW DGM VAT/SLRM/SVF + Optical): incised natural stream channel and eroded terrace gully crossing pasture near Huenxer Wald."
+  },
+  "CHT-DE-010": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual audit (1m NRW DGM VAT/SLRM/SVF + Optical): deep elongated excavated gravel/sand extraction pit overgrown with trees inside flat arable field near Wesel."
+  },
+  "CHT-DE-011": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual audit (1m NRW DGM VAT/SLRM/SVF + Optical): natural triangular terrace spur flanked by incised stream gully and modern field road."
+  },
+  "CHT-DE-012": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual audit (1m NRW DGM VAT/SLRM/SVF + Optical): modern rectilinear woodland parcel enclosure containing twin -100cm deep circular military/flak or Cold War Brachter Wald depot pits adjacent to modern greenhouses."
+  },
+  "CHT-WA-001": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual audit (1m Wales DTM VAT/SLRM/SVF + Optical): incised natural upland moorland stream gully intersected by straight peat drainage grip on Mynydd Preseli East."
+  },
+  "CHT-WA-002": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual audit (1m Wales DTM VAT/SLRM/SVF + Optical): natural upland stream channel crossed by straight moorland bridleway track on Llanbedr Hill."
+  },
+  "CHT-WA-003": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual audit (1m Wales DTM VAT/SLRM/SVF + Optical): natural rocky moorland outcrop, scree hummocks, and bog headwater hollow on Llanbedr Hill."
+  },
+  "CHT-WA-004": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual audit (1m Wales DTM VAT/SLRM/SVF + Optical): classic tight S-bend natural meandering moorland stream channel on Mynydd Hiraethog."
+  },
+  "CHT-WA-005": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual audit (1m Wales DTM VAT/SLRM/SVF + Optical): adjacent meander loop of the same natural incised moorland stream on Mynydd Hiraethog."
+  },
+  "CHT-WA-006": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual audit (1m Wales DTM VAT/SLRM/SVF + Optical): modern tree-lined sunken agricultural lane, hedgerow banks, and pasture gateway on Cefn Bryn."
+  },
+  "CHT-BE-001": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual audit (1m Flanders DHMV II VAT/SLRM/SVF + Optical): modern channelized winding agricultural drainage canal/stream (beek) with raised spoil banks in Averbode."
+  },
+  "CHT-BE-002": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual audit (1m Flanders DHMV II VAT/SLRM/SVF + Optical): natural parabolic inland drift-sand dune ridges (landduinen) on Kalmthoutse Heide North."
+  },
+  "CHT-BE-003": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual audit (1m Flanders DHMV II VAT/SLRM/SVF + Optical): natural hummocky drift-sand dunes and wind deflation hollows on Kalmthoutse Heide North."
+  },
+  "CHT-BE-004": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual audit (1m Flanders DHMV II VAT/SLRM/SVF + Optical): straight forestry road embankment and parallel conifer plantation plowing furrows in Ravels."
+  },
+  "CHT-BE-005": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual audit (1m Flanders DHMV II VAT/SLRM/SVF + Optical): modern graded gravel industrial/sand lot adjacent to straight railway/road embankment in Lommel Kattenbos."
+  },
+  "CHT-BE-006": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual audit (1m Flanders DHMV II VAT/SLRM/SVF + Optical): straight forestry firebreak track and irregular plantation-edge spoil/dune mounds in Hoge Kempen."
+  },
+  "CHT-BE-007": {
+    "status": "PROVISIONAL_HOLD",
+    "reason": "Visual audit (1m Flanders DHMV II VAT/SLRM/SVF + Optical): crisp ~45m rectilinear moated platform (-80cm ditch, +30cm inner platform) under trees in Kalmthoutse Heide South; plausible Flemish medieval site met walgracht, held pending CAI archival check due to residential villa/swimming pool 45m N."
+  },
+  "CHT-BE-008": {
+    "status": "IRONCLAD_SURVIVOR",
+    "reason": "Visual audit (1m Flanders DHMV II VAT/SLRM/SVF + Optical): extraordinary ~96m x 80m sub-canopy rounded-corner ('playing-card') rectilinear/oval bank-and-ditch earthwork enclosure (+25cm rampart, -22cm continuous flanking ditch clearly symmetric in both E-W and N-S cross-sections, SNR=8.77sigma, Sym/Ortho=0.87, P=0.758) beneath unbroken Campine forest in Ravels Wolfsdonk, stratigraphically pre-dating straight modern forestry tracks and plantation ridges that cut across it; zero Wikidata/OSM overlap.",
+    "morphology": "rectilinear_enclosure"
+  },
+  "CHT-BE-009": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual audit (1m Flanders DHMV II VAT/SLRM/SVF + Optical): perpendicular 4-way modern forestry drainage ditch crossroads in Pijnven Overpelt."
+  },
+  "CHT-BE-010": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual audit (1m Flanders DHMV II VAT/SLRM/SVF + Optical): straight woodland-edge boundary ditch bordering flat plowed arable field near Postel/Mol."
+  },
+  "CHT-BE-011": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual audit (1m Flanders DHMV II VAT/SLRM/SVF + Optical): triangular modern forestry track and drainage ditch junction in clearcut Pijnven forest."
+  },
+  "CHT-BE-012": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual audit (1m Flanders DHMV II VAT/SLRM/SVF + Optical): parallel modern forestry plantation drainage ridges and faint cross-tracks near Postel/Mol."
+  },
+  "CHT-EE-001": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual audit (1m Maa-amet DTM VAT/SLRM/SVF + Optical): classic sinuous meandering sub-canopy woodland stream channel and oxbow loop in Padise Forest."
+  },
+  "CHT-EE-002": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual audit (1m Maa-amet DTM VAT/SLRM/SVF + Optical): adjacent braided meander loops of the same natural sub-canopy stream channel in Padise Forest."
+  },
+  "CHT-EE-003": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual audit (1m Maa-amet DTM VAT/SLRM/SVF + Optical): incised winding woodland stream/channelized drainage watercourse in Kunda Forest."
+  },
+  "CHT-EE-004": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual audit (1m Maa-amet DTM VAT/SLRM/SVF + Optical): natural South Estonian glacial kame-and-kettle moraine hummock topography transected by straight E-W forestry ride near Kambja."
+  },
+  "CHT-EE-005": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual audit (1m Maa-amet DTM VAT/SLRM/SVF + Optical): parallel linear post-glacial Ancylus/Littorina coastal beach ridges (rannavallid) in Lahemaa Viitna forest."
+  },
+  "CHT-EE-006": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual audit (1m Maa-amet DTM VAT/SLRM/SVF + Optical): branching natural incised forest stream gully in Kunda Forest."
+  },
+  "CHT-EE-007": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual audit (1m Maa-amet DTM VAT/SLRM/SVF + Optical): natural bog lake shoreline with flat TIN-interpolated water surface and shoreline drainage ditch in Rannametsa."
+  },
+  "CHT-EE-008": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual audit (1m Maa-amet DTM VAT/SLRM/SVF + Optical): textbook parallel post-glacial raised coastal beach ridges (rannavallid) under pine forest at Saaremaa Viidumae."
+  },
+  "CHT-EE-009": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual audit (1m Maa-amet DTM VAT/SLRM/SVF + Optical): elongated natural post-glacial sand/beach ridge and forestry track in Lahemaa Viitna."
+  },
+  "CHT-EE-010": {
+    "status": "IRONCLAD_SURVIVOR",
+    "reason": "Visual audit (1m Maa-amet DTM VAT/SLRM/SVF + Optical): unmistakable sub-canopy Saaremaa Iron Age / prehistoric dry-stone banked enclosure (~80m x 65m curvilinear/polygonal perimeter wall) containing a prominent +35cm central stone cairn/mound (SNR=8.75sigma, Sym=0.89, P=0.816) beneath dense alvar woodland on Kaarma Terrace, completely invisible in optical imagery and stratigraphically distinct from modern drainage ditches 85m W; zero Wikidata/OSM overlap.",
+    "morphology": "annular_ringwork"
+  },
+  "CHT-EE-011": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual audit (1m Maa-amet DTM VAT/SLRM/SVF + Optical): unmistakable sharp zigzagging WWII (1941/1944) military infantry firing trench system beneath forest canopy at Saaremaa Viidumae."
+  },
+  "CHT-EE-012": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual audit (1m Maa-amet DTM VAT/SLRM/SVF + Optical): straight modern agricultural drainage ditch T-junction bordering plowed arable field on Saaremaa Leisi alvar."
+  },
+  "CHT-EE-013": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual audit (1m Maa-amet DTM VAT/SLRM/SVF + Optical): natural post-glacial raised shoreline escarpment crossed by straight modern forestry drainage ditches in Lahemaa."
+  },
+  "CHT-EE-014": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual audit (1m Maa-amet DTM VAT/SLRM/SVF + Optical): continuous SW-NE linear post-glacial raised coastal beach ridge (rannavall) under Lahemaa pine forest."
+  },
+  "CHT-EE-015": {
+    "status": "PROVISIONAL_HOLD",
+    "reason": "Visual audit (1m Maa-amet DTM VAT/SLRM/SVF + Optical): prominent +30cm sub-canopy mound/platform directly adjacent to crisp multi-room rectilinear stone foundation ruins inside rectangular ditched alvar woodland parcel (Saaremaa Pihtla); held pending Maa-amet historical map check to separate prehistoric stone-grave/settlement from abandoned 19th/20th-c. farmstead (taluase)."
+  },
+  "CHT-EE-016": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual audit (1m Maa-amet DTM VAT/SLRM/SVF + Optical): compact steep-sided +55cm circular dugout/mound terminating twin parallel NW-SE track/berm lines on Saaremaa Sorve Peninsula; characteristic of 1944 WWII coastal fortification/bunker emplacement."
+  },
+  "CHT-DE-013": {
+    "status": "IRONCLAD_SURVIVOR",
+    "reason": "Visual audit (1m NRW DGM1 VAT/SLRM/SVF + Optical + S2): textbook 34m circular Neolithic/Bronze Age turf burial barrow (Plaggengrabhuegel, +115cm dome, Sym=0.98, SNR=8.82sigma, P=0.855) encircled by a razor-sharp continuous -60cm ring-ditch on Truppenuebungsplatz Senne near Augustdorf; zero Wikidata/OSM overlap (vehicle tracks skirt flanks and nick crest, making it a high-priority heritage archival/preservation check with LWL-Archaeologie fuer Westfalen).",
+    "morphology": "barrow_mound"
+  },
+  "CHT-DE-014": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual audit (1m NRW DGM1 VAT/SLRM/SVF + Optical): deep straight modern drainage ditch and bank along woodland-arable parcel edge in Hohe Mark."
+  },
+  "CHT-DE-015": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual audit (1m NRW DGM1 VAT/SLRM/SVF + Optical): sharp angular military/training trench (-80cm) and raised spoil parapet beside dirt track on Wahner Heide former military training ground."
+  },
+  "CHT-WA-007": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual audit (1m Wales DTM VAT/SLRM/SVF + Optical): modern agricultural hedgerow/ditch junction with excavated farm pond (-54cm) and hedge-side clearance mound on Anglesey."
+  },
+  "CHT-WA-008": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual audit (1m Wales DTM VAT/SLRM/SVF + Optical): small rectangular +75cm agricultural/drainage concrete or soil pad aligned parallel to straight modern marsh ditches at Newborough."
+  },
+  "CHT-WA-009": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual audit (1m Wales DTM VAT/SLRM/SVF + Optical): natural glacial bedrock outcrop ridge (bare rock exposed in optical imagery) inside pasture near Llanerchymedd."
+  },
+  "CHT-WA-010": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual audit (1m Wales DTM VAT/SLRM/SVF + Optical): natural parallel downslope upland drainage rills and rocky bracken-covered outcrop hummocks on Preseli slope."
+  },
+  "CHT-WA-011": {
+    "status": "IRONCLAD_SURVIVOR",
+    "reason": "Visual audit (1m Wales DTM VAT/SLRM/SVF + Optical + S2): crisp ~22m plowed-down circular barrow mound (+38cm symmetric dome identical in E-W and N-S cross-sections with flanking -15cm ring-ditch troughs, SNR=8.22sigma, Sym=0.94, S2 cropmark BF=+0.72, P=0.790) paired with an adjacent sub-surface mound/enclosure earthwork 20-45m WNW beneath flat featureless green pasture in the Brynsiencyn/Llanidan ritual landscape on Anglesey; zero Wikidata/OSM heritage overlap.",
+    "morphology": "barrow_mound"
+  },
+  "CHT-WA-012": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual audit (1m Wales DTM VAT/SLRM/SVF + Optical): deep natural incised SW-NE upland stream gully on Mynydd Eppynt."
+  },
+  "CHT-WA-013": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual audit (1m Wales DTM VAT/SLRM/SVF + Optical): straight woodland-edge hedgerow bank and drainage ditch bordering rocky woodland outcrops near Brynsiencyn."
+  }
+}

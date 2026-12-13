@@ -1,7 +1,7 @@
 {
   "type": "FeatureCollection",
-  "name": "CHTHONOS_v1_Ironclad_Uncharted_Candidates",
-  "generated_utc": "2026-12-13T17:27:42Z",
+  "name": "CHTHONOS_v2_Ironclad_Uncharted_Candidates",
+  "generated_utc": "2026-12-13T22:01:07Z",
   "features": [
     {
       "type": "Feature",
@@ -48,6 +48,53 @@
         "data_sources": "PDOK_AHN4_0.5m_DTM; Sentinel2_L2A; Esri_0.3m",
         "google_maps_url": "https://www.google.com/maps/@?api=1&map_action=map&center=52.169540,5.878102&zoom=18&basemap=satellite",
         "osm_url": "https://www.openstreetmap.org/?mlat=52.169540&mlon=5.878102#map=17/52.169540/5.878102"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8.714343,
+          51.917568
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-DE-013",
+        "theater": "GERMANY_NRW_DGM",
+        "country": "Germany",
+        "region": "Senne Augustdorf / Oerlinghausen",
+        "lat": 51.917568,
+        "lon": 8.714343,
+        "morphology": "barrow_mound",
+        "diameter_or_length_m": 34.0,
+        "width_m": 34.0,
+        "relief_amplitude_cm": 197.8,
+        "canopy_occluded": true,
+        "family_a_lidar_bf": 13.964,
+        "family_b_cropmark_bf": 0.27,
+        "family_c_sar_optical_bf": 1.1,
+        "family_d_context_bf": 1.2,
+        "raw_log_bf": 15.965,
+        "calibrated_log_bf": 1.7751,
+        "posterior_prob": 0.8551,
+        "radial_or_ortho_score": 0.976,
+        "snr_sigma": 8.82,
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "novelty_status": "UNCHARTED_CANDIDATE",
+        "fft_stripe_ratio": 2.47,
+        "mean_slope_deg": 3.28,
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "redteam_reason": "Visual audit (1m NRW DGM1 VAT/SLRM/SVF + Optical + S2): textbook 34m circular Neolithic/Bronze Age turf burial barrow (Plaggengrabhuegel, +115cm dome, Sym=0.98, SNR=8.82sigma, P=0.855) encircled by a razor-sharp continuous -60cm ring-ditch on Truppenuebungsplatz Senne near Augustdorf; zero Wikidata/OSM overlap (vehicle tracks skirt flanks and nick crest, making it a high-priority heritage archival/preservation check with LWL-Archaeologie fuer Westfalen).",
+        "visual_inspected": true,
+        "plate_path": "docs/plates/CHT-DE-013.jpg",
+        "data_sources": "NRW_1m_DGM; Sentinel2_L2A; Esri_World_Imagery_z17",
+        "google_maps_url": "https://www.google.com/maps/@?api=1&map_action=map&center=51.917568,8.714343&zoom=18&basemap=satellite",
+        "osm_url": "https://www.openstreetmap.org/?mlat=51.917568&mlon=8.714343#map=17/51.917568/8.714343"
       }
     },
     {
@@ -337,6 +384,53 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          22.501631,
+          58.312323
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-EE-010",
+        "theater": "ESTONIA_MAAAMET_1M",
+        "country": "Estonia",
+        "region": "Saaremaa Kaarma Terrace",
+        "lat": 58.312323,
+        "lon": 22.501631,
+        "morphology": "annular_ringwork",
+        "diameter_or_length_m": 34.0,
+        "width_m": 34.0,
+        "relief_amplitude_cm": 65.8,
+        "canopy_occluded": true,
+        "family_a_lidar_bf": 12.288,
+        "family_b_cropmark_bf": 0.0,
+        "family_c_sar_optical_bf": 1.1,
+        "family_d_context_bf": 1.2,
+        "raw_log_bf": 14.114,
+        "calibrated_log_bf": 1.4902,
+        "posterior_prob": 0.8161,
+        "radial_or_ortho_score": 0.89,
+        "snr_sigma": 8.75,
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "novelty_status": "UNCHARTED_CANDIDATE",
+        "fft_stripe_ratio": 3.59,
+        "mean_slope_deg": 1.72,
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "redteam_reason": "Visual audit (1m Maa-amet DTM VAT/SLRM/SVF + Optical): unmistakable sub-canopy Saaremaa Iron Age / prehistoric dry-stone banked enclosure (~80m x 65m curvilinear/polygonal perimeter wall) containing a prominent +35cm central stone cairn/mound (SNR=8.75sigma, Sym=0.89, P=0.816) beneath dense alvar woodland on Kaarma Terrace, completely invisible in optical imagery and stratigraphically distinct from modern drainage ditches 85m W; zero Wikidata/OSM overlap.",
+        "visual_inspected": true,
+        "plate_path": "docs/plates/CHT-EE-010.jpg",
+        "data_sources": "Estonia_MaaAmet_1m_DTM; Sentinel2_L2A; Esri_World_Imagery_z17",
+        "google_maps_url": "https://www.google.com/maps/@?api=1&map_action=map&center=58.312323,22.501631&zoom=18&basemap=satellite",
+        "osm_url": "https://www.openstreetmap.org/?mlat=58.312323&mlon=22.501631#map=17/58.312323/22.501631"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           7.3086,
           46.924447
         ]
@@ -525,6 +619,53 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          37.914862,
+          32.635406
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-MENA-104",
+        "theater": "MENA_ARID",
+        "country": "Jordan",
+        "region": "Harrat al-Sham - Burqu North Basalt Plain",
+        "lat": 32.635406,
+        "lon": 37.914862,
+        "morphology": "arid_stone_enclosure",
+        "diameter_or_length_m": 28.0,
+        "width_m": 24.0,
+        "relief_amplitude_cm": 15.7,
+        "canopy_occluded": false,
+        "family_a_lidar_bf": 0.0,
+        "family_b_cropmark_bf": 0.0,
+        "family_c_sar_optical_bf": 12.436,
+        "family_d_context_bf": 1.2,
+        "raw_log_bf": 13.453,
+        "calibrated_log_bf": 1.3885,
+        "posterior_prob": 0.8004,
+        "radial_or_ortho_score": 0.549,
+        "snr_sigma": 11.36,
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "novelty_status": "UNCHARTED_CANDIDATE",
+        "fft_stripe_ratio": 0.0,
+        "mean_slope_deg": null,
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "redteam_reason": "Visual audit (0.50m Esri z18 Optical + 2.2x Zoom + S1 C-Band SAR): unmistakable prehistoric Black Desert bi-cellular / figure-8 dark basalt dry-stone enclosure (~42m N-S x 22m E-W) with crisp continuous perimeter masonry, central dividing wall/cairn, and two pale wind-swept interior chambers isolated on flat alluvial qa (Burqu North, Jordan); zero Wikidata/OSM/Pleiades overlap (SNR=11.36sigma, P=0.800).",
+        "visual_inspected": true,
+        "plate_path": "docs/plates/CHT-MENA-104.jpg",
+        "data_sources": "Esri_z18_0.50m_Optical; Sentinel1_RTC_SAR; COP_DEM_GLO30",
+        "google_maps_url": "https://www.google.com/maps/@?api=1&map_action=map&center=32.635406,37.914862&zoom=18&basemap=satellite",
+        "osm_url": "https://www.openstreetmap.org/?mlat=32.635406&mlon=37.914862#map=17/32.635406/37.914862"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           0.676059,
           52.453651
         ]
@@ -565,6 +706,53 @@
         "data_sources": "EA_1m_DTM; Sentinel2_L2A; Esri_0.3m",
         "google_maps_url": "https://www.google.com/maps/@?api=1&map_action=map&center=52.453651,0.676059&zoom=18&basemap=satellite",
         "osm_url": "https://www.openstreetmap.org/?mlat=52.453651&mlon=0.676059#map=17/52.453651/0.676059"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.272137,
+          53.192315
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-WA-011",
+        "theater": "WALES_LIDAR_1M",
+        "country": "United Kingdom (Wales)",
+        "region": "Anglesey Brynsiencyn / Llanidan",
+        "lat": 53.192315,
+        "lon": -4.272137,
+        "morphology": "barrow_mound",
+        "diameter_or_length_m": 22.0,
+        "width_m": 22.0,
+        "relief_amplitude_cm": 56.4,
+        "canopy_occluded": false,
+        "family_a_lidar_bf": 11.488,
+        "family_b_cropmark_bf": 0.72,
+        "family_c_sar_optical_bf": 0.0,
+        "family_d_context_bf": 1.2,
+        "raw_log_bf": 13.034,
+        "calibrated_log_bf": 1.324,
+        "posterior_prob": 0.7899,
+        "radial_or_ortho_score": 0.935,
+        "snr_sigma": 8.22,
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "novelty_status": "UNCHARTED_CANDIDATE",
+        "fft_stripe_ratio": 2.27,
+        "mean_slope_deg": 1.34,
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "redteam_reason": "Visual audit (1m Wales DTM VAT/SLRM/SVF + Optical + S2): crisp ~22m plowed-down circular barrow mound (+38cm symmetric dome identical in E-W and N-S cross-sections with flanking -15cm ring-ditch troughs, SNR=8.22sigma, Sym=0.94, S2 cropmark BF=+0.72, P=0.790) paired with an adjacent sub-surface mound/enclosure earthwork 20-45m WNW beneath flat featureless green pasture in the Brynsiencyn/Llanidan ritual landscape on Anglesey; zero Wikidata/OSM heritage overlap.",
+        "visual_inspected": true,
+        "plate_path": "docs/plates/CHT-WA-011.jpg",
+        "data_sources": "Wales_1m_DTM; Sentinel2_L2A; Esri_World_Imagery_z17",
+        "google_maps_url": "https://www.google.com/maps/@?api=1&map_action=map&center=53.192315,-4.272137&zoom=18&basemap=satellite",
+        "osm_url": "https://www.openstreetmap.org/?mlat=53.192315&mlon=-4.272137#map=17/53.192315/-4.272137"
       }
     },
     {
@@ -666,6 +854,53 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          4.976413,
+          51.382134
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-BE-008",
+        "theater": "BELGIUM_FLANDERS_DHMV",
+        "country": "Belgium",
+        "region": "Ravels Wolfsdonk",
+        "lat": 51.382134,
+        "lon": 4.976413,
+        "morphology": "rectilinear_enclosure",
+        "diameter_or_length_m": 96.0,
+        "width_m": 96.0,
+        "relief_amplitude_cm": 134.1,
+        "canopy_occluded": true,
+        "family_a_lidar_bf": 10.843,
+        "family_b_cropmark_bf": 0.0,
+        "family_c_sar_optical_bf": 0.0,
+        "family_d_context_bf": 1.2,
+        "raw_log_bf": 11.86,
+        "calibrated_log_bf": 1.1433,
+        "posterior_prob": 0.7583,
+        "radial_or_ortho_score": 0.868,
+        "snr_sigma": 8.77,
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "novelty_status": "UNCHARTED_CANDIDATE",
+        "fft_stripe_ratio": 4.3,
+        "mean_slope_deg": 2.16,
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "redteam_reason": "Visual audit (1m Flanders DHMV II VAT/SLRM/SVF + Optical): extraordinary ~96m x 80m sub-canopy rounded-corner ('playing-card') rectilinear/oval bank-and-ditch earthwork enclosure (+25cm rampart, -22cm continuous flanking ditch clearly symmetric in both E-W and N-S cross-sections, SNR=8.77sigma, Sym/Ortho=0.87, P=0.758) beneath unbroken Campine forest in Ravels Wolfsdonk, stratigraphically pre-dating straight modern forestry tracks and plantation ridges that cut across it; zero Wikidata/OSM overlap.",
+        "visual_inspected": true,
+        "plate_path": "docs/plates/CHT-BE-008.jpg",
+        "data_sources": "Flanders_DHMV_II_1m_DTM; Sentinel2_L2A; Esri_World_Imagery_z17",
+        "google_maps_url": "https://www.google.com/maps/@?api=1&map_action=map&center=51.382134,4.976413&zoom=18&basemap=satellite",
+        "osm_url": "https://www.openstreetmap.org/?mlat=51.382134&mlon=4.976413#map=17/51.382134/4.976413"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           37.547831,
           31.945266
         ]
@@ -706,6 +941,53 @@
         "data_sources": "Esri_0.51m_Optical; Sentinel1_RTC_SAR; COP_DEM_GLO30",
         "google_maps_url": "https://www.google.com/maps/@?api=1&map_action=map&center=31.945266,37.547831&zoom=18&basemap=satellite",
         "osm_url": "https://www.openstreetmap.org/?mlat=31.945266&mlon=37.547831#map=17/31.945266/37.547831"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.801602,
+          52.009036
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-NL-112",
+        "theater": "NETHERLANDS_AHN4",
+        "country": "Netherlands",
+        "region": "Gelderland - Veluwe (Wolfheze / Bilderberg Woods)",
+        "lat": 52.009036,
+        "lon": 5.801602,
+        "morphology": "barrow_mound",
+        "diameter_or_length_m": 34.0,
+        "width_m": 34.0,
+        "relief_amplitude_cm": 36.1,
+        "canopy_occluded": false,
+        "family_a_lidar_bf": 10.661,
+        "family_b_cropmark_bf": 0.0,
+        "family_c_sar_optical_bf": 0.0,
+        "family_d_context_bf": 1.2,
+        "raw_log_bf": 11.678,
+        "calibrated_log_bf": 1.1153,
+        "posterior_prob": 0.7531,
+        "radial_or_ortho_score": 0.95,
+        "snr_sigma": 5.68,
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "novelty_status": "UNCHARTED_CANDIDATE",
+        "fft_stripe_ratio": 6.01,
+        "mean_slope_deg": 0.9,
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "redteam_reason": "Visual audit (0.5m AHN4 VAT/SLRM/SVF + Optical + S2): museum-textbook ~30m circular leveled burial barrow (+26cm symmetric dome in both E-W and N-S profiles, Sym=0.95, SNR=5.68sigma) encircled by a continuous -12cm circular ring-ditch (~45m outer diameter) in flat open Veluwe meadow near Wolfheze; zero Wikidata/OSM overlap.",
+        "visual_inspected": true,
+        "plate_path": "docs/plates/CHT-NL-112.jpg",
+        "data_sources": "PDOK_AHN4_0.5m_DTM; Sentinel2_L2A; Esri_0.3m",
+        "google_maps_url": "https://www.google.com/maps/@?api=1&map_action=map&center=52.009036,5.801602&zoom=18&basemap=satellite",
+        "osm_url": "https://www.openstreetmap.org/?mlat=52.009036&mlon=5.801602#map=17/52.009036/5.801602"
       }
     }
   ]

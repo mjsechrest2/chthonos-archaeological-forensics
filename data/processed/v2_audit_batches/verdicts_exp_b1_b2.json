@@ -1,0 +1,196 @@
+{
+  "CHT-UK-101": [
+    "KILLED_MODERN",
+    "Visual audit (1m EA VAT/SLRM/SVF + Optical): modern Salisbury Plain military/agricultural dirt track junction and roadside earth bank directly south of concrete hardstanding."
+  ],
+  "CHT-UK-102": [
+    "KILLED_MODERN",
+    "Visual audit (1m EA VAT/SLRM/SVF + Optical): irregular woodland chalk/marl extraction pits with crescentic spoil dumps under Weeting Heath trees, not a rectilinear enclosure."
+  ],
+  "CHT-UK-103": [
+    "KILLED_MODERN",
+    "Visual audit (1m EA VAT/SLRM/SVF + Optical): adjacent woodland extraction pit complex with deep negative depressions (-50cm+) and irregular spoil heaps."
+  ],
+  "CHT-CH-101": [
+    "KILLED_MODERN",
+    "Visual audit (0.5m swissALTI3D VAT/SLRM/SVF + 0.1m SWISSIMAGE): irregular steep-sided spoil mound (+85cm) directly abutting straight NW-SE forestry logging track intersection and small modern square structure."
+  ],
+  "CHT-CH-102": [
+    "KILLED_MODERN",
+    "Visual audit (0.5m swissALTI3D VAT/SLRM/SVF + 0.1m SWISSIMAGE): modern paved agricultural road embankment and roadside drainage ditch crossing flat plowed fields."
+  ],
+  "CHT-CH-103": [
+    "KILLED_MODERN",
+    "Visual audit (0.5m swissALTI3D VAT/SLRM/SVF + 0.1m SWISSIMAGE): modern agricultural road and roadside ditch intersection across open arable fields."
+  ],
+  "CHT-US-101": [
+    "KILLED_MODERN",
+    "Visual audit (USGS 3DEP VAT/SLRM/SVF + Optical): modern excavated rectangular farm pond with standing water and curved SE spoil levee at agricultural field corner."
+  ],
+  "CHT-US-102": [
+    "KILLED_MODERN",
+    "Visual audit (USGS 3DEP VAT/SLRM/SVF + Optical): irregular logging/clearcut spoil hummocks along straight forestry access road in cutover pine stand; off-center peak."
+  ],
+  "CHT-US-103": [
+    "KILLED_MODERN",
+    "Visual audit (USGS 3DEP VAT/SLRM/SVF + Optical): linear cluster of modern forestry excavation/slash spoil mounds directly bordering straight E-W logging road."
+  ],
+  "CHT-US-104": [
+    "KILLED_MODERN",
+    "Visual audit (USGS 3DEP VAT/SLRM/SVF + Optical): modern rural residence/homestead yard, driveway, and rectangular property fencing clearly visible in optical imagery."
+  ],
+  "CHT-US-105": [
+    "KILLED_MODERN",
+    "Visual audit (USGS 3DEP VAT/SLRM/SVF + Optical): modern Wisconsin farmstead with white-roofed barn, outbuildings, and gravel access driveway."
+  ],
+  "CHT-US-106": [
+    "KILLED_MODERN",
+    "Visual audit (USGS 3DEP VAT/SLRM/SVF + Optical): modern rural homestead, county road embankment, and rectangular tree-lined pasture fenceline."
+  ],
+  "CHT-MENA-101": [
+    "KILLED_NATURAL",
+    "Visual audit (0.5m Esri Optical + S1 SAR): natural irregular pale limestone/marl outcrop margin against dark basalt flow; no geometric enclosure walls."
+  ],
+  "CHT-MENA-102": [
+    "KILLED_NATURAL",
+    "Visual audit (Esri Optical + S1 SAR): natural curved pale sand/playa lobe bordered by dark lava flow edge in Harrat Khaybar."
+  ],
+  "CHT-MENA-103": [
+    "KILLED_MODERN",
+    "Visual audit (Esri Optical + S1 SAR): modern urban residential town block with white courtyard buildings and paved street grid in Fezzan."
+  ],
+  "CHT-MENA-104": {
+    "status": "IRONCLAD_SURVIVOR",
+    "morphology": "arid_stone_enclosure",
+    "reason": "Visual audit (0.50m Esri z18 Optical + 2.2x Zoom + S1 C-Band SAR): unmistakable prehistoric Black Desert bi-cellular / figure-8 dark basalt dry-stone enclosure (~42m N-S x 22m E-W) with crisp continuous perimeter masonry, central dividing wall/cairn, and two pale wind-swept interior chambers isolated on flat alluvial qa (Burqu North, Jordan); zero Wikidata/OSM/Pleiades overlap (SNR=11.36sigma, P=0.800)."
+  },
+  "CHT-MENA-105": [
+    "KILLED_NATURAL",
+    "Visual audit (Esri Optical + S1 SAR): natural rocky basalt outcrop ridges and patchy pale sediment; no coherent anthropogenic masonry."
+  ],
+  "CHT-MENA-106": [
+    "KILLED_NATURAL",
+    "Visual audit (0.5m Esri Optical + S1 SAR): natural wind-sculpted aeolian yardangs and parallel sand tails in Egypt Western Desert."
+  ],
+  "CHT-MENA-107": [
+    "KILLED_NATURAL",
+    "Visual audit (Esri Optical + S1 SAR): natural sandstone boulder talus slope meeting flat red sand sheet north of AlUla."
+  ],
+  "CHT-MENA-108": [
+    "KILLED_NATURAL",
+    "Visual audit (1.08m Esri Optical + S1 SAR): dark basalt lava surface crossed by curved modern desert dirt vehicle tracks; no closed stone structure."
+  ],
+  "CHT-MENA-109": [
+    "KILLED_NATURAL",
+    "Visual audit (Esri Optical + S1 SAR): natural bright limestone/marl basin patch surrounded by dark basalt harra."
+  ],
+  "CHT-MENA-110": [
+    "KILLED_NATURAL",
+    "Visual audit (Esri Optical + S1 SAR): natural irregular dark lava outcrop and pale sediment patches on Harrat Uwayrid."
+  ],
+  "CHT-MENA-111": [
+    "KILLED_NATURAL",
+    "Visual audit (0.5m Esri Optical + S1 SAR): natural wind-eroded sandstone yardangs and desert deflation streaks."
+  ],
+  "CHT-MENA-112": [
+    "KILLED_NATURAL",
+    "Visual audit (Esri Optical + S1 SAR): natural weathered sandstone inselberg outcrop and sand-filled joints."
+  ],
+  "CHT-MENA-113": [
+    "KILLED_LOW_SNR",
+    "Visual audit (Esri Optical + S1 SAR): low-contrast blurry desert floor patch on Messak Settafet with no discernible anthropogenic walls."
+  ],
+  "CHT-MENA-114": [
+    "KILLED_NATURAL",
+    "Visual audit (Esri Optical + S1 SAR): natural radiating basalt drainage rills converging on pale playa sediment patch."
+  ],
+  "CHT-MENA-115": [
+    "PROVISIONAL_HOLD",
+    "Visual audit (0.51m Esri z18 Optical + S1 SAR): rough ~30m circular dark basalt rubble cairn/ring on pale Wisad qa floor; plausible collapsed prehistoric basalt structure but masonry walls too weathered/ambiguous for Ironclad promotion without higher-res imagery."
+  ],
+  "CHT-MENA-116": [
+    "KILLED_NATURAL",
+    "Visual audit (0.51m Esri z18 Optical + S1 SAR): short curved dark basalt ridge/berm along desert wadi wash lacking enclosed anthropogenic architecture."
+  ],
+  "CHT-NL-101": [
+    "KILLED_MODERN",
+    "Visual audit (0.5m AHN4 VAT/SLRM/SVF + Optical): modern residential homestead, white building, fenced garden, and yard berm."
+  ],
+  "CHT-NL-102": [
+    "KILLED_NATURAL",
+    "Visual audit (0.5m AHN4 VAT/SLRM/SVF + Optical): elongated irregular Veluwe drift-sand ridge transected by straight forestry track."
+  ],
+  "CHT-NL-103": [
+    "KILLED_NATURAL",
+    "Visual audit (0.5m AHN4 VAT/SLRM/SVF + Optical): chaotic cluster of irregular drift-sand/spoil hummocks and -60cm depression adjacent to excavated woodland pond; off-center peak at -25m."
+  ],
+  "CHT-NL-104": [
+    "KILLED_NATURAL",
+    "Visual audit (0.5m AHN4 VAT/SLRM/SVF + Optical): classic natural curvilinear Veluwe parabolic drift-sand dune ridge (stuifzandrug)."
+  ],
+  "CHT-NL-105": [
+    "KILLED_NATURAL",
+    "Visual audit (0.5m AHN4 VAT/SLRM/SVF + Optical): scattered drift-sand micro-hummocks and dense conifer canopy laser-dropout noise."
+  ],
+  "CHT-NL-106": [
+    "KILLED_MODERN",
+    "Visual audit (0.5m AHN4 VAT/SLRM/SVF + Optical): straight diagonal forestry road embankment and flanking drainage ditch."
+  ],
+  "CHT-NL-107": [
+    "KILLED_NATURAL",
+    "Visual audit (0.5m AHN4 VAT/SLRM/SVF + Optical): elongated linear drift-sand ridge / forestry boundary bank under dense conifer canopy."
+  ],
+  "CHT-NL-108": [
+    "KILLED_MODERN",
+    "Visual audit (0.5m AHN4 VAT/SLRM/SVF + Optical): parallel straight modern heathland sand tracks and firebreak embankments in Soesterduinen."
+  ],
+  "CHT-NL-109": [
+    "KILLED_NATURAL",
+    "Visual audit (0.5m AHN4 VAT/SLRM/SVF + Optical): extensive field of 15+ irregular natural drift-sand/periglacial hummocks and hollows."
+  ],
+  "CHT-NL-110": [
+    "KILLED_NATURAL",
+    "Visual audit (0.5m AHN4 VAT/SLRM/SVF + Optical): irregular heathland drift-sand ridges and tracks on Planken Wambuis."
+  ],
+  "CHT-NL-111": [
+    "KILLED_MODERN",
+    "Visual audit (0.5m AHN4 VAT/SLRM/SVF + Optical): parallel straight tree-lined agricultural pasture drainage ditches and field berm."
+  ],
+  "CHT-NL-112": {
+    "status": "IRONCLAD_SURVIVOR",
+    "morphology": "barrow_mound",
+    "reason": "Visual audit (0.5m AHN4 VAT/SLRM/SVF + Optical + S2): museum-textbook ~30m circular leveled burial barrow (+26cm symmetric dome in both E-W and N-S profiles, Sym=0.95, SNR=5.68sigma) encircled by a continuous -12cm circular ring-ditch (~45m outer diameter) in flat open Veluwe meadow near Wolfheze; zero Wikidata/OSM overlap."
+  },
+  "CHT-NL-113": [
+    "KILLED_MODERN",
+    "Visual audit (0.5m AHN4 VAT/SLRM/SVF + Optical): Y-shaped forestry track intersection and triangular roadside spoil wedge."
+  ],
+  "CHT-NL-114": [
+    "KILLED_MODERN",
+    "Visual audit (0.5m AHN4 VAT/SLRM/SVF + Optical): curving forestry road and drainage ditch junction in Boswachterij Anloo."
+  ],
+  "CHT-NL-115": [
+    "KILLED_MODERN",
+    "Visual audit (0.5m AHN4 VAT/SLRM/SVF + Optical): 4-way heathland track crossroads and sand deflation hollows on Sallandse Heuvelrug."
+  ],
+  "CHT-NL-116": [
+    "KILLED_MODERN",
+    "Visual audit (0.5m AHN4 VAT/SLRM/SVF + Optical): diagonal straight forestry road and boundary bank intersection near Rhenen."
+  ],
+  "CHT-NL-117": [
+    "KILLED_NATURAL",
+    "Visual audit (0.5m AHN4 VAT/SLRM/SVF + Optical): heathland sand blowouts, deflation hollows, and foot tracks on Sallandse Heuvelrug."
+  ],
+  "CHT-NL-118": [
+    "KILLED_MODERN",
+    "Visual audit (0.5m AHN4 VAT/SLRM/SVF + Optical): radiating bundle of sunken historic/forestry cart tracks (karrensporen) near Doorn."
+  ],
+  "CHT-NL-119": [
+    "PROVISIONAL_HOLD",
+    "Visual audit (0.5m AHN4 VAT/SLRM/SVF + Optical): compact ~18m circular positive mound (+35cm dome, Sym=0.94, SNR=5.35sigma) under forest canopy in Epe/Renderklippen barrow corridor; held pending field check because a diagonal forestry track/ditch clips its SW flank."
+  ],
+  "CHT-NL-120": [
+    "KILLED_MODERN",
+    "Visual audit (0.5m AHN4 VAT/SLRM/SVF + Optical): Y-shaped forestry track intersection under woodland canopy near Epe."
+  ]
+}

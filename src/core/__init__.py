@@ -6,6 +6,10 @@ from .connectors import (
     fetch_ch_alti3d_dtm,
     fetch_ch_swissimage,
     fetch_us_3dep_dtm,
+    fetch_de_nrw_dtm,
+    fetch_be_flanders_dtm,
+    fetch_wales_dtm,
+    fetch_ee_maaamet_dtm,
     fetch_cop_dem,
     fetch_esri_imagery,
     fetch_sentinel2_cropmark,
@@ -23,6 +27,7 @@ from .lidar_viz import (
 )
 from .detectors import (
     detect_lidar_structures,
+    detect_rectilinear_earthworks_v2,
     detect_arid_optical_structures,
 )
 from .bayesian_fusion import (
@@ -45,6 +50,10 @@ __all__ = [
     "fetch_ch_alti3d_dtm",
     "fetch_ch_swissimage",
     "fetch_us_3dep_dtm",
+    "fetch_de_nrw_dtm",
+    "fetch_be_flanders_dtm",
+    "fetch_wales_dtm",
+    "fetch_ee_maaamet_dtm",
     "fetch_cop_dem",
     "fetch_esri_imagery",
     "fetch_sentinel2_cropmark",
@@ -58,6 +67,7 @@ __all__ = [
     "compute_vat_rgb",
     "extract_profiles",
     "detect_lidar_structures",
+    "detect_rectilinear_earthworks_v2",
     "detect_arid_optical_structures",
     "score_candidate",
     "load_frozen_gates",

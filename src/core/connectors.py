@@ -1449,3 +1449,287 @@ def fetch_sentinel1_sar(
     if use_cache:
         _save_cache("s1_sar", params, result, meta, is_dict=True)
     return result, meta
+
+
+# ---------------------------------------------------------------------------
+# 8. CHTHONOS v2.0 National Bare-Earth 1m LiDAR DTM Connectors
+#    - Germany NRW 1m DGM (EPSG:25832)
+#    - Belgium Flanders 1m DHMV II (EPSG:31370)
+#    - Wales 1m LiDAR DTM (EPSG:27700)
+#    - Estonia Maa-amet 1m Bare-Earth DTM (EPSG:3301)
+# ---------------------------------------------------------------------------
+
+def _extract_geotiff_bytes(resp: requests.Response, service_label: str) -> bytes:
+    """Extract GeoTIFF bytes from either a direct image/tiff or multipart/related WCS response."""
+    ct = resp.headers.get("Content-Type", "").lower()
+    if "tiff" in ct:
+        return resp.content
+    if "multipart" in ct:
+        from email.parser import BytesParser
+        from email.policy import default as email_default_policy
+
+        raw_msg = (
+            f"Content-Type: {resp.headers.get('Content-Type')}\r\nMIME-Version: 1.0\r\n\r\n".encode("latin1")
+            + resp.content
+        )
+        msg = BytesParser(policy=email_default_policy).parsebytes(raw_msg)
+        for part in msg.walk():
+            pct = (part.get_content_type() or "").lower()
+            if "tiff" in pct or "octet-stream" in pct:
+                payload = part.get_payload(decode=True)
+                if payload and (payload[:4] in (b"II*\x00", b"MM\x00*", b"II+\x00", b"MM\x00+")):
+                    return payload
+        # Fallback: scan for TIFF magic header inside multipart payload
+        for magic in (b"II*\x00", b"MM\x00*"):
+            idx = resp.content.find(magic)
+            if idx != -1:
+                return resp.content[idx:]
+    raise RuntimeError(
+        f"{service_label} did not return GeoTIFF (status={resp.status_code}, ct={ct}): {resp.text[:240]}"
+    )
+
+
+def _fetch_wcs2_dtm(
+    *,
+    cache_prefix: str,
+    wcs_url: str,
+    coverage_id: str,
+    crs_str: str,
+    source_tag: str,
+    lat: float,
+    lon: float,
+    half_size_m: float = 350.0,
+    res_m: float = 1.0,
+    use_cache: bool = True,
+    timeout: int = 45,
+) -> Tuple[np.ndarray, Dict[str, Any]]:
+    """Shared WCS 2.0.1 GetCoverage helper returning (dtm_float32, meta_dict)."""
+    params = {
+        "lat": round(float(lat), 6),
+        "lon": round(float(lon), 6),
+        "half_size_m": float(half_size_m),
+        "res_m": float(res_m),
+    }
+    if use_cache:
+        cached = _load_cache(cache_prefix, params)
+        if cached is not None:
+            return cached
+
+    tr = _get_transformer("EPSG:4326", crs_str)
+    cx, cy = tr.transform(float(lon), float(lat))
+    res_f = float(res_m)
+    min_x = math.floor((cx - half_size_m) / 1.0) * 1.0
+    max_x = math.ceil((cx + half_size_m) / 1.0) * 1.0
+    min_y = math.floor((cy - half_size_m) / 1.0) * 1.0
+    max_y = math.ceil((cy + half_size_m) / 1.0) * 1.0
+
+    query = [
+        ("SERVICE", "WCS"),
+        ("VERSION", "2.0.1"),
+        ("REQUEST", "GetCoverage"),
+        ("COVERAGEID", coverage_id),
+        ("FORMAT", "image/tiff"),
+        ("SUBSET", f"x({min_x},{max_x})"),
+        ("SUBSET", f"y({min_y},{max_y})"),
+    ]
+    last_err: Optional[Exception] = None
+    tiff_bytes: Optional[bytes] = None
+    for attempt in range(4):
+        try:
+            resp = _get_session().get(wcs_url, params=query, timeout=timeout)
+            if resp.status_code == 200:
+                tiff_bytes = _extract_geotiff_bytes(resp, source_tag)
+                break
+            last_err = RuntimeError(f"{source_tag} WCS failed ({resp.status_code}): {resp.text[:250]}")
+        except Exception as exc:
+            last_err = exc
+        if attempt < 3:
+            time.sleep(1.5 * (attempt + 1))
+
+    if tiff_bytes is None:
+        raise last_err or RuntimeError(f"{source_tag} WCS failed after retries")
+    with MemoryFile(tiff_bytes) as mem:
+        with mem.open() as src:
+            raw = _mask_nodata_float32(src.read(1), src.nodata)
+            native_res = float(abs(src.res[0]))
+            if abs(res_f - native_res) > 0.05:
+                width = max(1, int(round((max_x - min_x) / res_f)))
+                height = max(1, int(round((max_y - min_y) / res_f)))
+                dst_tf = transform_from_bounds(min_x, min_y, max_x, max_y, width, height)
+                out = np.full((height, width), np.nan, dtype=np.float32)
+                reproject(
+                    source=raw,
+                    destination=out,
+                    src_transform=src.transform,
+                    src_crs=src.crs or crs_str,
+                    src_nodata=np.nan,
+                    dst_transform=dst_tf,
+                    dst_crs=crs_str,
+                    dst_nodata=np.nan,
+                    resampling=Resampling.bilinear,
+                )
+                arr, tf, pix_m = out, dst_tf, res_f
+            else:
+                arr, tf, pix_m = raw, src.transform, native_res
+
+    meta = _make_meta(
+        crs_str=crs_str,
+        transform=tf,
+        shape=arr.shape,
+        pixel_size_m=pix_m,
+        source=source_tag,
+        center_lat=lat,
+        center_lon=lon,
+        extra={
+            "coverage_id": coverage_id,
+            "native_res_m": native_res,
+            "valid_fraction": float(np.mean(np.isfinite(arr))),
+        },
+    )
+    if use_cache:
+        _save_cache(cache_prefix, params, arr, meta)
+    return arr, meta
+
+
+def fetch_de_nrw_dtm(
+    lat: float,
+    lon: float,
+    half_size_m: float = 350.0,
+    res_m: float = 1.0,
+    use_cache: bool = True,
+) -> Tuple[np.ndarray, Dict[str, Any]]:
+    """Fetch Germany NRW 1m Bare-Earth LiDAR DGM via Geobasis NRW WCS 2.0.1 (EPSG:25832)."""
+    return _fetch_wcs2_dtm(
+        cache_prefix="de_nrw_dtm",
+        wcs_url="https://www.wcs.nrw.de/geobasis/wcs_nw_dgm",
+        coverage_id="nw_dgm",
+        crs_str="EPSG:25832",
+        source_tag="DE_NRW_DGM_1m",
+        lat=lat,
+        lon=lon,
+        half_size_m=half_size_m,
+        res_m=res_m,
+        use_cache=use_cache,
+    )
+
+
+def fetch_be_flanders_dtm(
+    lat: float,
+    lon: float,
+    half_size_m: float = 350.0,
+    res_m: float = 1.0,
+    use_cache: bool = True,
+) -> Tuple[np.ndarray, Dict[str, Any]]:
+    """Fetch Belgium Flanders 1m Bare-Earth LiDAR DHMV II DTM via Digitaal Vlaanderen WCS 2.0.1 (EPSG:31370)."""
+    return _fetch_wcs2_dtm(
+        cache_prefix="be_flanders_dtm",
+        wcs_url="https://geo.api.vlaanderen.be/DHMV/wcs",
+        coverage_id="DHMVII_DTM_1m",
+        crs_str="EPSG:31370",
+        source_tag="BE_FLANDERS_DHMVII_1m",
+        lat=lat,
+        lon=lon,
+        half_size_m=half_size_m,
+        res_m=res_m,
+        use_cache=use_cache,
+    )
+
+
+def fetch_wales_dtm(
+    lat: float,
+    lon: float,
+    half_size_m: float = 350.0,
+    res_m: float = 1.0,
+    use_cache: bool = True,
+) -> Tuple[np.ndarray, Dict[str, Any]]:
+    """Fetch Wales 1m Bare-Earth LiDAR DTM via DataMapWales national 32-bit COG (EPSG:27700)."""
+    params = {
+        "lat": round(float(lat), 6),
+        "lon": round(float(lon), 6),
+        "half_size_m": float(half_size_m),
+        "res_m": float(res_m),
+    }
+    if use_cache:
+        cached = _load_cache("wales_dtm", params)
+        if cached is not None:
+            return cached
+
+    tr = _get_transformer("EPSG:4326", "EPSG:27700")
+    cx, cy = tr.transform(float(lon), float(lat))
+    res_f = float(res_m)
+    min_x = math.floor((cx - half_size_m) / res_f) * res_f
+    max_x = math.ceil((cx + half_size_m) / res_f) * res_f
+    min_y = math.floor((cy - half_size_m) / res_f) * res_f
+    max_y = math.ceil((cy + half_size_m) / res_f) * res_f
+    width = max(1, int(round((max_x - min_x) / res_f)))
+    height = max(1, int(round((max_y - min_y) / res_f)))
+    dst_tf = transform_from_bounds(min_x, min_y, max_x, max_y, width, height)
+    dst_arr = np.full((height, width), np.nan, dtype=np.float32)
+
+    cog_url = "https://dmwproductionblob.blob.core.windows.net/cogs/lidar/wales_dtm_32bit_cog.tif"
+    with rasterio.Env(**GDAL_COG_ENV):
+        with rasterio.open(cog_url) as src:
+            ix0 = max(min_x, src.bounds.left)
+            iy0 = max(min_y, src.bounds.bottom)
+            ix1 = min(max_x, src.bounds.right)
+            iy1 = min(max_y, src.bounds.top)
+            if ix1 <= ix0 or iy1 <= iy0:
+                raise RuntimeError(f"Wales 1m DTM COG does not cover ({lat:.5f}, {lon:.5f})")
+            win = window_from_bounds(ix0, iy0, ix1, iy1, src.transform)
+            raw = _mask_nodata_float32(src.read(1, window=win, boundless=False), src.nodata)
+            src_tf = src.window_transform(win)
+            native_res = float(abs(src.res[0]))
+            reproject(
+                source=raw,
+                destination=dst_arr,
+                src_transform=src_tf,
+                src_crs=src.crs or "EPSG:27700",
+                src_nodata=np.nan,
+                dst_transform=dst_tf,
+                dst_crs="EPSG:27700",
+                dst_nodata=np.nan,
+                resampling=Resampling.bilinear,
+            )
+
+    if float(np.mean(np.isfinite(dst_arr))) < 0.05:
+        raise RuntimeError(f"Wales 1m DTM has <5% valid pixels at ({lat:.5f}, {lon:.5f})")
+
+    meta = _make_meta(
+        crs_str="EPSG:27700",
+        transform=dst_tf,
+        shape=dst_arr.shape,
+        pixel_size_m=res_f,
+        source="WALES_LIDAR_1m_COG",
+        center_lat=lat,
+        center_lon=lon,
+        extra={
+            "cog_url": cog_url,
+            "native_res_m": native_res,
+            "valid_fraction": float(np.mean(np.isfinite(dst_arr))),
+        },
+    )
+    if use_cache:
+        _save_cache("wales_dtm", params, dst_arr, meta)
+    return dst_arr, meta
+
+
+def fetch_ee_maaamet_dtm(
+    lat: float,
+    lon: float,
+    half_size_m: float = 350.0,
+    res_m: float = 1.0,
+    use_cache: bool = True,
+) -> Tuple[np.ndarray, Dict[str, Any]]:
+    """Fetch Estonia 1m Bare-Earth LiDAR DTM via Maa-amet WCS 2.0.1 (EPSG:3301)."""
+    return _fetch_wcs2_dtm(
+        cache_prefix="ee_maaamet_dtm",
+        wcs_url="https://teenus.maaamet.ee/ows/wcs-dtm",
+        coverage_id="dtm-1",
+        crs_str="EPSG:3301",
+        source_tag="EE_MAAAMET_DTM_1m",
+        lat=lat,
+        lon=lon,
+        half_size_m=half_size_m,
+        res_m=res_m,
+        use_cache=use_cache,
+    )

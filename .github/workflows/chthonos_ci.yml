@@ -1,0 +1,132 @@
+name: CHTHONOS CI — Catalog, Portal & Physics Integrity
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+
+jobs:
+  validate-data-and-portal:
+    name: Validate Catalog Schema, GeoJSON & Portal Sync
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Validate Ironclad Catalog, GeoJSON, Audit Log, Plates & Portal Sync
+        run: |
+          python - <<'EOF'
+          import json
+          import os
+          import csv
+
+          # 1. Verify required docs/data files exist and parse cleanly
+          required_json = [
+              "docs/data/chthonos_ironclad_catalog.json",
+              "docs/data/chthonos_ironclad_catalog.geojson",
+              "docs/data/chthonos_redteam_audit.json",
+              "docs/data/chthonos_validation_summary.json",
+              "docs/data/chthonos_portal_data.json",
+              "outreach/researcher_directory.json",
+          ]
+          for path in required_json:
+              assert os.path.exists(path), f"Missing required file: {path}"
+              with open(path, "r", encoding="utf-8") as f:
+                  json.load(f)
+
+          # 2. Verify Ironclad Catalog schema & GeoJSON parity
+          with open("docs/data/chthonos_ironclad_catalog.json", "r", encoding="utf-8") as f:
+              catalog = json.load(f)
+          survivors = catalog["candidates"] if isinstance(catalog, dict) and "candidates" in catalog else catalog
+          assert isinstance(survivors, list) and len(survivors) >= 15, f"Unexpected survivor count: {len(survivors)}"
+
+          with open("docs/data/chthonos_ironclad_catalog.geojson", "r", encoding="utf-8") as f:
+              gj = json.load(f)
+          assert gj.get("type") == "FeatureCollection", "GeoJSON must be a FeatureCollection"
+          features = gj.get("features", [])
+          assert len(features) == len(survivors), f"GeoJSON feature count {len(features)} != catalog {len(survivors)}"
+
+          required_keys = {"candidate_id", "theater", "lat", "lon", "morphology", "scores", "redteam_status"}
+          seen_ids = set()
+          for s in survivors:
+              missing = required_keys - set(s.keys())
+              assert not missing, f"{s.get('candidate_id')} missing keys: {missing}"
+              cid = s["candidate_id"]
+              assert cid not in seen_ids, f"Duplicate candidate_id: {cid}"
+              seen_ids.add(cid)
+              assert -90 <= float(s["lat"]) <= 90, f"Invalid lat for {cid}"
+              assert -180 <= float(s["lon"]) <= 180, f"Invalid lon for {cid}"
+              plate = s.get("plate_path") or f"docs/plates/{cid}.jpg"
+              if not plate.startswith("docs/"):
+                  plate = os.path.join("docs", plate)
+              assert os.path.exists(plate), f"Missing evidence plate for {cid}: {plate}"
+
+          # 3. Verify CSV & KML exist and are non-empty
+          for path in [
+              "docs/data/chthonos_ironclad_catalog.csv",
+              "docs/data/chthonos_ironclad_catalog.kml",
+              "docs/data/chthonos_redteam_audit.csv",
+          ]:
+              assert os.path.exists(path) and os.path.getsize(path) > 100, f"Missing or empty: {path}"
+
+          with open("docs/data/chthonos_ironclad_catalog.csv", "r", encoding="utf-8") as f:
+              rows = list(csv.DictReader(f))
+          assert len(rows) == len(survivors), f"CSV rows {len(rows)} != catalog {len(survivors)}"
+
+          # 4. Verify docs/index.html, docs/.nojekyll & illustrated PDF dossier
+          assert os.path.exists("docs/.nojekyll"), "Missing docs/.nojekyll"
+          assert os.path.exists("docs/index.html"), "Missing docs/index.html"
+          with open("docs/index.html", "r", encoding="utf-8") as f:
+              html = f.read()
+          assert "CHTHONOS" in html and "chthonos_global_master_plate.jpg" in html
+          assert "CHTHONOS_v2_Discovery_Dossier.pdf" in html
+          assert os.path.exists("docs/plates/chthonos_global_master_plate.jpg")
+          pdf_path = "docs/data/CHTHONOS_v2_Discovery_Dossier.pdf"
+          assert os.path.exists(pdf_path) and os.path.getsize(pdf_path) > 50000, f"Missing/tiny PDF: {pdf_path}"
+          with open(pdf_path, "rb") as pf:
+              assert pf.read(5) == b"%PDF-", "Invalid PDF magic bytes"
+
+          # 5. Verify portal data sync
+          with open("docs/data/chthonos_portal_data.json", "r", encoding="utf-8") as f:
+              pdata = json.load(f)
+          p_survivors = pdata.get("survivors", [])
+          assert len(p_survivors) == len(survivors), f"Portal survivors {len(p_survivors)} != catalog {len(survivors)}"
+
+          print(f"CI PASSED: {len(survivors)} Ironclad survivors, {len(features)} GeoJSON features, all plates & portal data synced.")
+          EOF
+
+  unit-tests:
+    name: Core Physics & Scoring Unit Tests (Offline)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install core dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install numpy scipy scikit-learn pytest
+
+      - name: Run offline physics & Bayesian fusion tests
+        run: |
+          python - <<'EOF'
+          from src.core.bayesian_fusion import apply_platt_calibration, load_frozen_gates
+
+          gates = load_frozen_gates()
+          assert gates.get("frozen") is True
+          res = apply_platt_calibration(gates["min_raw_log_bf"], gates)
+          p_gate = res["posterior_prob"]
+          assert 0.70 < p_gate < 0.85, f"Unexpected calibrated prob: {p_gate}"
+          print("Core frozen-gate Platt calibration smoke test PASSED:", res)
+          EOF

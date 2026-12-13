@@ -20,12 +20,13 @@ import math
 from typing import Any, Dict, List, Optional, Tuple
 
 import numpy as np
+from scipy.fft import next_fast_len, irfft2, rfft2
 from scipy.ndimage import gaussian_filter, maximum_filter, zoom as nd_zoom
 from scipy.signal import fftconvolve
 from skimage.transform import probabilistic_hough_line
 
 from .connectors import pixel_to_wgs84, wgs84_to_pixel
-from .lidar_viz import compute_multi_slrm, compute_slrm
+from .lidar_viz import compute_multi_slrm, compute_slrm, compute_svf
 
 
 # ---------------------------------------------------------------------------
@@ -388,6 +389,7 @@ def detect_lidar_structures(
     meta: Dict[str, Any],
     min_snr: float = 3.2,
     max_candidates: int = 25,
+    include_rectilinear_v2: bool = False,
 ) -> List[Dict[str, Any]]:
     """Detect archaeological earthworks in a bare-earth LiDAR DTM.
 
@@ -849,7 +851,528 @@ def detect_lidar_structures(
                 "_work_pix": work_pix,
             })
 
+    if include_rectilinear_v2:
+        rect_v2_cands = detect_rectilinear_earthworks_v2(
+            dtm,
+            pixel_size_m=pixel_size_m,
+            meta=meta,
+            min_snr=min_snr,
+            max_candidates=max(10, int(max_candidates)),
+        )
+        for rc in rect_v2_cands:
+            rc_copy = dict(rc)
+            rc_copy["_work_r"] = int(round(float(rc_copy["row"]) * scale_factor))
+            rc_copy["_work_c"] = int(round(float(rc_copy["col"]) * scale_factor))
+            rc_copy["_work_pix"] = work_pix
+            raw_cands.append(rc_copy)
+
     kept = _nms_candidates(raw_cands, min_dist_m=24.0)[: int(max_candidates)]
+    for d in kept:
+        d.pop("_work_r", None)
+        d.pop("_work_c", None)
+        d.pop("_work_pix", None)
+    return kept
+
+
+# ---------------------------------------------------------------------------
+# 1b. CHTHONOS v2.0 Specialized Rectilinear Earthwork Detector
+#     (Roman Marching Camps, Medieval Moated Manors, Prehistoric Enclosures)
+# ---------------------------------------------------------------------------
+
+def _make_rect_v2_kernel(
+    length_px: float,
+    width_px: float,
+    angle_deg: float,
+    wall_w_px: float = 2.6,
+    corner_round_frac: float = 0.12,
+) -> np.ndarray:
+    """Oriented rounded-corner ("playing-card") rectilinear bank-ditch perimeter kernel."""
+    diag = math.hypot(length_px, width_px) * 0.5 + 2.6 * wall_w_px
+    half = int(math.ceil(diag))
+    yy, xx = np.mgrid[-half : half + 1, -half : half + 1].astype(np.float32)
+    th = math.radians(angle_deg)
+    ct, st = math.cos(th), math.sin(th)
+    xr = xx * ct + yy * st
+    yr = -xx * st + yy * ct
+    hl, hw = length_px * 0.5, width_px * 0.5
+    rc = min(hl, hw) * float(corner_round_frac)
+
+    # Signed distance to rounded rectangle perimeter (0 on wall, >0 outside, <0 inside)
+    qx = np.abs(xr) - max(1.0, hl - rc)
+    qy = np.abs(yr) - max(1.0, hw - rc)
+    sdf = np.hypot(np.maximum(qx, 0.0), np.maximum(qy, 0.0)) + np.minimum(np.maximum(qx, qy), 0.0) - rc
+
+    w = max(1.5, float(wall_w_px))
+    wall = np.exp(-0.5 * (sdf / w) ** 2)
+    flank_out = np.exp(-0.5 * ((sdf - 1.9 * w) / (1.15 * w)) ** 2)
+    flank_in = np.exp(-0.5 * ((sdf + 1.9 * w) / (1.15 * w)) ** 2)
+    k = wall - 0.52 * flank_out - 0.48 * flank_in
+    mask = (np.abs(xr) <= hl + 3.0 * w) & (np.abs(yr) <= hw + 3.0 * w)
+    k[~mask] = 0.0
+    k[mask] -= float(np.mean(k[mask]))
+    norm = float(np.sqrt(np.sum(k ** 2))) + 1e-8
+    return (k / norm).astype(np.float32)
+
+
+def _verify_rect_v2_candidate(
+    slrm: np.ndarray,
+    svf_local: np.ndarray,
+    r: int,
+    c: int,
+    length_px: float,
+    width_px: float,
+    angle_deg: float,
+    sign: float,
+) -> Dict[str, float]:
+    """Verify >=3/4 continuous bank/moat sides, interior coherence, and outer-perimeter isolation."""
+    zero = {
+        "valid": 0.0,
+        "sides_verified": 0.0,
+        "wall_coverage": 0.0,
+        "ortho_score": 0.0,
+        "wall_contrast_m": 0.0,
+        "svf_contrast": 0.0,
+        "relief_amp_m": 0.0,
+        "interior_elev_m": 0.0,
+        "interior_flatness": 0.0,
+        "isolation_score": 0.0,
+        "corner_coherence": 0.0,
+    }
+    h, w = slrm.shape
+    hl, hw = length_px * 0.5, width_px * 0.5
+    # Need extra margin to inspect collinear outer-perimeter extensions past corners
+    ext_len = max(6.0, 0.35 * min(length_px, width_px))
+    rad = int(math.ceil(math.hypot(hl + ext_len, hw + ext_len))) + 4
+    r0, r1 = max(0, r - rad), min(h, r + rad + 1)
+    c0, c1 = max(0, c - rad), min(w, c + rad + 1)
+    patch = slrm[r0:r1, c0:c1]
+    svf_p = svf_local[r0:r1, c0:c1]
+    if patch.size < 144 or np.mean(np.isfinite(patch)) < 0.72:
+        return zero
+
+    yy, xx = np.mgrid[r0:r1, c0:c1]
+    dy = (yy - r).astype(np.float32)
+    dx = (xx - c).astype(np.float32)
+    th = math.radians(angle_deg)
+    ct, st = math.cos(th), math.sin(th)
+    xr = dx * ct + dy * st
+    yr = -dx * st + dy * ct
+    bw = max(2.2, min(hl, hw) * 0.14)
+    valid = np.isfinite(patch) & np.isfinite(svf_p)
+
+    # 4 sides: +x, -x, +y, -y (trimmed slightly from corners for straight wall runs)
+    side_specs = [
+        (xr - hl, yr, hw),
+        (xr + hl, yr, hw),
+        (yr - hw, xr, hl),
+        (yr + hw, xr, hl),
+    ]
+    interior_mask = (np.abs(xr) <= max(2.0, hl - 1.65 * bw)) & (np.abs(yr) <= max(2.0, hw - 1.65 * bw)) & valid
+    exterior_mask = (
+        (np.abs(xr) <= hl + 2.8 * bw)
+        & (np.abs(yr) <= hw + 2.8 * bw)
+        & ((np.abs(xr) >= hl + 1.25 * bw) | (np.abs(yr) >= hw + 1.25 * bw))
+        & valid
+    )
+    if np.sum(interior_mask) < 16 or np.sum(exterior_mask) < 16:
+        return zero
+
+    side_contrasts: List[float] = []
+    side_svf_contrasts: List[float] = []
+    side_continuities: List[float] = []
+    ext_contrasts: List[float] = []
+
+    for perp, para, half_span in side_specs:
+        # Wall band and symmetric inner/outer flanks
+        wall_m = (np.abs(perp) <= bw) & (np.abs(para) <= half_span * 0.85) & valid
+        flank_out_m = (np.abs(np.abs(perp) - 2.1 * bw) <= bw) & (np.abs(para) <= half_span * 0.88) & valid
+        if np.sum(wall_m) < 6 or np.sum(flank_out_m) < 6:
+            continue
+        f_med = float(np.median(patch[flank_out_m]))
+        w_med = float(np.median(patch[wall_m]))
+        c_slrm = sign * (w_med - f_med)
+        c_svf = sign * (float(np.median(svf_p[wall_m])) - float(np.median(svf_p[flank_out_m])))
+
+        # Sub-segment continuity along 3 thirds of the wall (ensures continuous rampart/moat, not isolated bump)
+        seg_ok = 0
+        seg_cnt = 0
+        edges = np.linspace(-half_span * 0.82, half_span * 0.82, 4)
+        for s_idx in range(3):
+            sm = wall_m & (para >= edges[s_idx]) & (para <= edges[s_idx + 1])
+            if np.sum(sm) >= 2:
+                seg_cnt += 1
+                if sign * (float(np.median(patch[sm])) - f_med) > 0.025:
+                    seg_ok += 1
+        cont = (seg_ok / seg_cnt) if seg_cnt > 0 else 0.0
+        side_contrasts.append(c_slrm)
+        side_svf_contrasts.append(c_svf)
+        side_continuities.append(cont)
+
+        # Collinear outer extensions past BOTH corners: detects modern field boundaries / road grids!
+        ext_wall_m = (
+            (np.abs(perp) <= bw)
+            & (np.abs(para) >= half_span + 1.4 * bw)
+            & (np.abs(para) <= half_span + 1.4 * bw + ext_len)
+            & valid
+        )
+        ext_flank_m = (
+            (np.abs(np.abs(perp) - 2.1 * bw) <= bw)
+            & (np.abs(para) >= half_span + 1.4 * bw)
+            & (np.abs(para) <= half_span + 1.4 * bw + ext_len)
+            & valid
+        )
+        if np.sum(ext_wall_m) >= 5 and np.sum(ext_flank_m) >= 5:
+            ext_c = sign * (float(np.median(patch[ext_wall_m])) - float(np.median(patch[ext_flank_m])))
+            ext_contrasts.append(max(0.0, ext_c))
+
+    if len(side_contrasts) < 4:
+        return zero
+
+    sc = np.asarray(side_contrasts, dtype=np.float32)
+    svfc = np.asarray(side_svf_contrasts, dtype=np.float32)
+    cont_a = np.asarray(side_continuities, dtype=np.float32)
+
+    # A side is verified if it shows >=3.5cm SLRM bank/moat relief (or >=2.5cm + reinforcing SVF) AND >=2/3 sub-segments continuous
+    side_pass = ((sc > 0.035) | ((sc > 0.025) & (svfc > 0.004))) & (cont_a >= 0.65)
+    sides_verified = int(np.sum(side_pass))
+    wall_cov = float(sides_verified / 4.0)
+
+    # Corner turn coherence: check the 4 corners (±hl, ±hw)
+    corner_ok = 0
+    for sx in (-1.0, 1.0):
+        for sy in (-1.0, 1.0):
+            cdist = np.hypot(xr - sx * hl * 0.92, yr - sy * hw * 0.92)
+            cm = (cdist <= 1.6 * bw) & valid
+            cf = (cdist > 1.8 * bw) & (cdist <= 3.4 * bw) & valid
+            if np.sum(cm) >= 3 and np.sum(cf) >= 4:
+                if sign * (float(np.median(patch[cm])) - float(np.median(patch[cf]))) > 0.025:
+                    corner_ok += 1
+    corner_coh = float(corner_ok / 4.0)
+
+    # Mean contrast over verified sides (or top 3 sides)
+    top3 = np.sort(sc)[1:]
+    mean_c = float(np.mean(top3))
+    std_c = float(np.std(top3))
+    cv = std_c / (abs(mean_c) + 0.05)
+
+    # Outer-perimeter isolation: finite enclosure walls STOP at corners, whereas modern field-grid ditches keep going!
+    mean_ext = float(np.mean(ext_contrasts)) if ext_contrasts else 0.0
+    iso_ratio = 1.0 - (mean_ext / (max(mean_c, 0.04)))
+    isolation_score = float(np.clip(iso_ratio, 0.0, 1.0))
+
+    # Interior flatness / coherence vs perimeter relief
+    int_std = float(np.std(patch[interior_mask]))
+    perim_mask = (
+        (np.abs(xr) <= hl + 1.2 * bw)
+        & (np.abs(yr) <= hw + 1.2 * bw)
+        & ((np.abs(xr) >= max(1.0, hl - 1.2 * bw)) | (np.abs(yr) >= max(1.0, hw - 1.2 * bw)))
+        & valid
+    )
+    perim_std = float(np.std(patch[perim_mask])) if np.sum(perim_mask) >= 12 else float(np.std(patch[valid]))
+    flatness = float(np.clip(1.0 - 0.55 * (int_std / (perim_std + 0.02)), 0.15, 1.0))
+
+    mean_svf_c = float(np.mean(np.sort(svfc)[1:]))
+    svf_bonus = float(np.clip(mean_svf_c / 0.02, 0.0, 0.15))
+    ortho_score = float(
+        np.clip(
+            wall_cov
+            * (1.0 - 0.38 * min(cv, 1.4))
+            * (0.55 + 0.25 * flatness + 0.20 * isolation_score)
+            + svf_bonus,
+            0.0,
+            1.0,
+        )
+    )
+    interior_elev = float(np.median(patch[interior_mask]) - np.median(patch[exterior_mask]))
+    box_vals = patch[valid & (np.abs(xr) <= hl + 2.2 * bw) & (np.abs(yr) <= hw + 2.2 * bw)]
+    amp = float(np.percentile(box_vals, 98) - np.percentile(box_vals, 2)) if box_vals.size > 16 else abs(mean_c)
+
+    return {
+        "valid": 1.0,
+        "sides_verified": float(sides_verified),
+        "wall_coverage": wall_cov,
+        "ortho_score": ortho_score,
+        "wall_contrast_m": abs(mean_c),
+        "svf_contrast": mean_svf_c,
+        "relief_amp_m": amp,
+        "interior_elev_m": interior_elev,
+        "interior_flatness": flatness,
+        "isolation_score": isolation_score,
+        "corner_coherence": corner_coh,
+    }
+
+
+def detect_rectilinear_earthworks_v2(
+    dtm: np.ndarray,
+    pixel_size_m: float,
+    meta: Dict[str, Any],
+    min_snr: float = 3.2,
+    max_candidates: int = 15,
+) -> List[Dict[str, Any]]:
+    """CHTHONOS v2.0 specialized rectilinear earthwork detector (side lengths 28m–180m).
+
+    Targets uncharted rectilinear ancient enclosures, Roman temporary marching camps
+    ("playing-card" rounded corners), medieval moated manors (sites met walgracht),
+    and prehistoric rectilinear platforms.
+
+    Combines multi-scale SLRM + Sky-View Factor (SVF) positive-bank / negative-moat
+    templates across orientations 0°..85° (15° steps) and aspect ratios (1.0, 1.4),
+    enforcing:
+      (a) >= 3 of 4 distinct sides show continuous bank or moat relief,
+      (b) flat/coherent interior vs perimeter rampart/ditch contrast,
+      (c) outer-perimeter collinear isolation & 2D FFT plow-line rejection.
+    """
+    if dtm.ndim != 2 or min(dtm.shape) < 48:
+        return []
+    if float(np.mean(np.isfinite(dtm))) < 0.25:
+        return []
+
+    pix_orig = float(pixel_size_m)
+    h_orig, w_orig = dtm.shape
+
+    # Standardize working grid to ~1.0m/px for fine/medium scales and ~2.0m/px for large camps (90m–180m)
+    scale_1m = 1.0
+    if pix_orig < 0.8 and max(h_orig, w_orig) > 650:
+        scale_1m = pix_orig / 1.0
+        med = float(np.nanmedian(dtm))
+        filled = np.where(np.isfinite(dtm), dtm, med).astype(np.float32)
+        dtm_1m = nd_zoom(filled, scale_1m, order=1).astype(np.float32)
+        valid_ds = nd_zoom(np.isfinite(dtm).astype(np.float32), scale_1m, order=0) > 0.5
+        dtm_1m[~valid_ds] = np.nan
+        pix_1m = pix_orig / scale_1m
+    else:
+        dtm_1m = dtm.astype(np.float32, copy=False)
+        pix_1m = pix_orig
+
+    h1, w1 = dtm_1m.shape
+    valid_1m = np.isfinite(dtm_1m)
+    slrms_1m = compute_multi_slrm(dtm_1m, pix_1m, scales_m=(10.0, 22.0, 42.0))
+    slrm_med_1m = slrms_1m["slrm_22m"]
+    slrm_lrg_1m = slrms_1m["slrm_42m"]
+    norm_med_1m, mad_med_m = _robust_normalize(slrm_med_1m)
+    norm_lrg_1m, _ = _robust_normalize(slrm_lrg_1m)
+    tile_mad_cm = round(float(mad_med_m * 100.0), 2)
+
+    # Local high-pass SVF reinforces crisp rampart crests (+) and moat trenches (-)
+    svf_1m = compute_svf(dtm_1m, pix_1m, n_dirs=12, max_radius_px=max(8, int(round(14.0 / pix_1m))))
+    svf_bg_1m = gaussian_filter(np.nan_to_num(svf_1m, nan=float(np.nanmedian(svf_1m))), sigma=max(4.0, 18.0 / pix_1m))
+    svf_loc_1m = np.where(valid_1m, svf_1m - svf_bg_1m, np.nan).astype(np.float32)
+    norm_svf_1m, _ = _robust_normalize(svf_loc_1m)
+
+    feat_med_1m = (0.72 * norm_med_1m + 0.28 * norm_svf_1m).astype(np.float32)
+    feat_lrg_1m = (0.76 * norm_lrg_1m + 0.24 * norm_svf_1m).astype(np.float32)
+
+    # Coarse 2.0m working grid for medium-large rectilinear enclosures / Roman marching camps (>= 58m)
+    scale_2m = 0.5 * scale_1m if pix_1m < 1.5 and min(h1, w1) >= 180 else scale_1m
+    if scale_2m < scale_1m:
+        med1 = float(np.nanmedian(dtm_1m))
+        dtm_2m = nd_zoom(np.where(valid_1m, dtm_1m, med1), 0.5, order=1).astype(np.float32)
+        valid_2m = nd_zoom(valid_1m.astype(np.float32), 0.5, order=0) > 0.5
+        dtm_2m[~valid_2m] = np.nan
+        pix_2m = pix_1m * 2.0
+        slrm_med_2m = nd_zoom(np.nan_to_num(slrm_med_1m, nan=0.0), 0.5, order=1).astype(np.float32)
+        slrm_med_2m[~valid_2m] = np.nan
+        slrm_2m = nd_zoom(np.nan_to_num(slrm_lrg_1m, nan=0.0), 0.5, order=1).astype(np.float32)
+        slrm_2m[~valid_2m] = np.nan
+        svf_loc_2m = nd_zoom(np.nan_to_num(svf_loc_1m, nan=0.0), 0.5, order=1).astype(np.float32)
+        svf_loc_2m[~valid_2m] = np.nan
+        feat_med_2m = nd_zoom(feat_med_1m, 0.5, order=1).astype(np.float32)
+        feat_med_2m[~valid_2m] = 0.0
+        feat_2m = nd_zoom(feat_lrg_1m, 0.5, order=1).astype(np.float32)
+        feat_2m[~valid_2m] = 0.0
+    else:
+        dtm_2m, valid_2m, pix_2m = dtm_1m, valid_1m, pix_1m
+        slrm_med_2m, slrm_2m, svf_loc_2m = slrm_med_1m, slrm_lrg_1m, svf_loc_1m
+        feat_med_2m, feat_2m = feat_med_1m, feat_lrg_1m
+
+    # Precomputed FFT cache per (grid_key, fft_shape) so each image FFT is computed only once!
+    _fft_cache: Dict[Tuple[str, int, int], np.ndarray] = {}
+
+    def _fast_correlate_same(img: np.ndarray, grid_key: str, kern: np.ndarray) -> np.ndarray:
+        ih, iw = img.shape
+        kh, kw = kern.shape
+        fh = next_fast_len(ih + kh - 1)
+        fw = next_fast_len(iw + kw - 1)
+        ckey = (grid_key, fh, fw)
+        f_img = _fft_cache.get(ckey)
+        if f_img is None:
+            f_img = rfft2(img, s=(fh, fw))
+            _fft_cache[ckey] = f_img
+        f_k = rfft2(kern, s=(fh, fw))
+        full = irfft2(f_img * f_k, s=(fh, fw))
+        r0 = (kh - 1) // 2
+        c0 = (kw - 1) // 2
+        return full[r0 : r0 + ih, c0 : c0 + iw].astype(np.float32, copy=False)
+
+    # Side lengths spanning 28m–180m across aspect ratios 1.0 and 1.4
+    # Orientations 0°..75° in 15° steps; for aspect=1.4 we test both (L, W) and (W, L) -> full 0°..165° coverage!
+    orientations_deg = (0.0, 15.0, 30.0, 45.0, 60.0, 75.0)
+    template_specs: List[Tuple[float, float, float]] = [
+        # (length_m, width_m, aspect_ratio)
+        (32.0, 32.0, 1.0),
+        (44.0, 31.0, 1.4),
+        (31.0, 44.0, 1.4),
+        (48.0, 48.0, 1.0),
+        (66.0, 47.0, 1.4),
+        (47.0, 66.0, 1.4),
+        (68.0, 68.0, 1.0),
+        (94.0, 67.0, 1.4),
+        (67.0, 94.0, 1.4),
+        (96.0, 96.0, 1.0),
+        (132.0, 94.0, 1.4),
+        (94.0, 132.0, 1.4),
+        (132.0, 132.0, 1.0),
+        (174.0, 124.0, 1.4),
+        (124.0, 174.0, 1.4),
+        (172.0, 172.0, 1.0),
+    ]
+
+    raw_cands: List[Dict[str, Any]] = []
+    border_m = 14.0
+
+    for len_m, wid_m, aspect in template_specs:
+        max_side = max(len_m, wid_m)
+        min_side = min(len_m, wid_m)
+        use_coarse = max_side >= 58.0 and scale_2m < scale_1m
+        if use_coarse:
+            w_dtm, w_valid, w_pix, w_scale = dtm_2m, valid_2m, pix_2m, scale_2m
+            w_slrm = slrm_med_2m if max_side <= 72.0 else slrm_2m
+            w_svf = svf_loc_2m
+            w_feat = feat_med_2m if max_side <= 72.0 else feat_2m
+            gkey = "2m_med" if max_side <= 72.0 else "2m_lrg"
+        else:
+            w_dtm, w_valid, w_pix, w_scale = dtm_1m, valid_1m, pix_1m, scale_1m
+            w_slrm = slrm_med_1m if max_side <= 72.0 else slrm_lrg_1m
+            w_svf = svf_loc_1m
+            w_feat = feat_med_1m if max_side <= 72.0 else feat_lrg_1m
+            gkey = "1m_med" if max_side <= 72.0 else "1m_lrg"
+
+        wh, ww = w_dtm.shape
+        len_px = len_m / w_pix
+        wid_px = wid_m / w_pix
+        if min(len_px, wid_px) < 10.0 or max(len_px, wid_px) * 1.32 > min(wh, ww):
+            continue
+
+        b_px = max(int(math.ceil(border_m / w_pix)), int(math.ceil(max(len_px, wid_px) * 0.54)))
+        if b_px * 2 + 12 >= min(wh, ww):
+            continue
+
+        wall_w_px = max(1.8, min(len_px, wid_px) * 0.085)
+        best_snr = np.zeros((wh, ww), dtype=np.float32)
+        best_ang = np.zeros((wh, ww), dtype=np.float32)
+        best_sgn = np.ones((wh, ww), dtype=np.float32)
+
+        for ang in orientations_deg:
+            kern = _make_rect_v2_kernel(len_px, wid_px, ang, wall_w_px=wall_w_px, corner_round_frac=0.12)
+            resp = _fast_correlate_same(w_feat, gkey, kern)
+            resp[:b_px, :] = 0.0
+            resp[-b_px:, :] = 0.0
+            resp[:, :b_px] = 0.0
+            resp[:, -b_px:] = 0.0
+            resp[~w_valid] = 0.0
+            inner = resp[b_px:-b_px, b_px:-b_px]
+            mad_r = float(np.median(np.abs(inner - float(np.median(inner))))) * 1.4826 + 1e-6
+            snr_a = resp / mad_r
+            abs_snr = np.abs(snr_a)
+            better = abs_snr > best_snr
+            best_snr[better] = abs_snr[better]
+            best_ang[better] = ang
+            best_sgn[better] = np.where(snr_a[better] >= 0, 1.0, -1.0)
+
+        nms_sz = max(13, int(round(min(len_px, wid_px) * 0.8)) | 1)
+        loc_max = (best_snr == maximum_filter(best_snr, size=nms_sz)) & (best_snr >= float(min_snr))
+        ys, xs = np.where(loc_max)
+        if ys.size == 0:
+            continue
+
+        order = np.argsort(best_snr[ys, xs])[::-1][:8]
+        for idx in order:
+            r, c = int(ys[idx]), int(xs[idx])
+            snr_val = float(best_snr[r, c])
+            ang = float(best_ang[r, c])
+            sgn = float(best_sgn[r, c])
+
+            ver = _verify_rect_v2_candidate(w_slrm, w_svf, r, c, len_px, wid_px, ang, sign=sgn)
+            if ver["valid"] < 0.5:
+                continue
+            # (a) Require >= 3 of 4 distinct continuous sides + >= 2 corner turns
+            if ver["sides_verified"] < 3.0 or ver["corner_coherence"] < 0.49:
+                continue
+            if ver["ortho_score"] < 0.42 or ver["wall_contrast_m"] < 0.045:
+                continue
+            # (c) Reject infinitely extending modern field boundaries / road grids
+            if ver["isolation_score"] < 0.32:
+                continue
+
+            # Reject deep karst/quarry pits
+            rc_core = max(2, int(round(min(len_px, wid_px) * 0.25)))
+            core_sub = w_slrm[max(0, r - rc_core) : min(wh, r + rc_core + 1), max(0, c - rc_core) : min(ww, c + rc_core + 1)]
+            core_vals = core_sub[np.isfinite(core_sub)]
+            center_cm = float(np.median(core_vals) * 100.0) if core_vals.size > 0 else 0.0
+            if center_cm < -65.0:
+                continue
+
+            # (c2) 2D FFT plow-line rejection (computed on 1m SLRM for furrow wavelength accuracy)
+            r1m = int(round(r * (pix_2m / pix_1m))) if use_coarse else r
+            c1m = int(round(c * (pix_2m / pix_1m))) if use_coarse else c
+            pr1 = max(28, int(round(max_side * 0.65 / pix_1m)))
+            p0, p1 = max(0, r1m - pr1), min(h1, r1m + pr1)
+            q0, q1 = max(0, c1m - pr1), min(w1, c1m + pr1)
+            plow_score = _compute_plow_fft_score(slrm_med_1m[p0:p1, q0:q1])
+            if plow_score > 0.62:
+                continue
+
+            relief_cm = max(ver["relief_amp_m"] * 100.0, ver["wall_contrast_m"] * 100.0)
+            if relief_cm < 10.0:
+                continue
+
+            slope_deg = _mean_local_slope_deg(w_dtm, r, c, max(6, int(round(min(len_px, wid_px) * 0.5))), w_pix)
+            orig_r = int(round(r / w_scale))
+            orig_c = int(round(c / w_scale))
+            lat, lon = pixel_to_wgs84(orig_r, orig_c, meta)
+
+            # Normalize orientation to major axis in [0, 180)
+            eff_ang = (ang + 90.0) % 180.0 if wid_m > len_m else ang
+            morph = "stepped_platform" if (ver["interior_elev_m"] > 0.35 and sgn > 0) else "rectilinear_enclosure"
+            raw_cands.append({
+                "lat": round(lat, 6),
+                "lon": round(lon, 6),
+                "row": orig_r,
+                "col": orig_c,
+                "morphology": morph,
+                "diameter_or_length_m": round(float(max_side), 1),
+                "width_m": round(float(min_side), 1),
+                "relief_amplitude_cm": round(relief_cm, 1),
+                "bank_ditch_contrast_cm": round(ver["wall_contrast_m"] * 100.0, 1),
+                "center_slrm_cm": round(center_cm, 1),
+                "tile_mad_cm": tile_mad_cm,
+                "snr_sigma": round(snr_val, 2),
+                "radial_or_ortho_score": round(ver["ortho_score"], 3),
+                "azimuth_coverage": round(ver["wall_coverage"], 3),
+                "compactness": round(float(min_side / max_side), 3),
+                "plow_fft_score": round(plow_score, 3),
+                "mean_slope_deg": round(slope_deg, 2),
+                "detector_family": "lidar",
+                "meta_features": {
+                    "detector_version": "rectilinear_v2",
+                    "orientation_deg": round(float(eff_ang), 1),
+                    "aspect_ratio": round(float(aspect), 2),
+                    "sides_verified": int(ver["sides_verified"]),
+                    "corner_coherence": round(ver["corner_coherence"], 3),
+                    "isolation_score": round(ver["isolation_score"], 3),
+                    "interior_flatness": round(ver["interior_flatness"], 3),
+                    "svf_contrast": round(ver["svf_contrast"], 4),
+                    "interior_elevation_cm": round(ver["interior_elev_m"] * 100.0, 1),
+                    "dipole_sign": "positive_bank" if sgn > 0 else "negative_moat",
+                    "center_slrm_cm": round(center_cm, 1),
+                    "tile_mad_cm": tile_mad_cm,
+                },
+                "_work_r": r1m,
+                "_work_c": c1m,
+                "_work_pix": pix_1m,
+            })
+
+    kept = _nms_candidates(raw_cands, min_dist_m=36.0)[: int(max_candidates)]
     for d in kept:
         d.pop("_work_r", None)
         d.pop("_work_c", None)

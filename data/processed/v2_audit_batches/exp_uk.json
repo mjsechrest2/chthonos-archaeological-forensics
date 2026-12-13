@@ -1,0 +1,278 @@
+[
+  {
+    "candidate_id": "CHT-UK-101",
+    "theater": "UK_ENGLAND_LIDAR",
+    "country": "United Kingdom",
+    "region": "Wiltshire - Salisbury Plain (Tilshead / Chitterne Down)",
+    "zone_id": "UKW4-10",
+    "lat": 51.223781,
+    "lon": -2.015509,
+    "morphology": "barrow_mound",
+    "diameter_or_length_m": 34.0,
+    "width_m": 34.0,
+    "relief_amplitude_cm": 134.8,
+    "canopy_occluded": true,
+    "data_sources": [
+      "EA_1m_DTM",
+      "Sentinel2_L2A",
+      "Esri_0.3m"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 12.523,
+      "family_b_cropmark_bf": 1.17,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 0.126,
+      "raw_log_bf": 14.406,
+      "calibrated_log_bf": 1.5351,
+      "posterior_prob": 0.8228,
+      "radial_or_ortho_score": 0.819,
+      "snr_sigma": 9.54
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": 360.5,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "plate_path": "docs/plates/CHT-UK-101.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-UK-101.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": "nhle_nearest_m",
+          "nearest_m": 360.5,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.638,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 1.94,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 4.16,
+          "core_max_neg_m": 0.58,
+          "core_max_pos_m": 0.61,
+          "snr_sigma": 9.54,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.638,
+    "dedup_hit": null
+  },
+  {
+    "candidate_id": "CHT-UK-102",
+    "theater": "UK_ENGLAND_LIDAR",
+    "country": "United Kingdom",
+    "region": "Norfolk - Breckland (Weeting Heath / Santon Downham)",
+    "zone_id": "UKW4-19",
+    "lat": 52.464865,
+    "lon": 0.624296,
+    "morphology": "rectilinear_enclosure",
+    "diameter_or_length_m": 32.0,
+    "width_m": 32.0,
+    "relief_amplitude_cm": 122.3,
+    "canopy_occluded": true,
+    "data_sources": [
+      "EA_1m_DTM",
+      "Sentinel2_L2A",
+      "Esri_0.3m"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 11.019,
+      "family_b_cropmark_bf": 0.27,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 13.02,
+      "calibrated_log_bf": 1.3219,
+      "posterior_prob": 0.7895,
+      "radial_or_ortho_score": 0.66,
+      "snr_sigma": 12.62
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": 418.8,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": 437.0,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "plate_path": "docs/plates/CHT-UK-102.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-UK-102.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": "nhle_nearest_m",
+          "nearest_m": 418.8,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.992,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 2.19,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 2.01,
+          "core_max_neg_m": 0.52,
+          "core_max_pos_m": 0.43,
+          "snr_sigma": 12.62,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.992,
+    "dedup_hit": null
+  },
+  {
+    "candidate_id": "CHT-UK-103",
+    "theater": "UK_ENGLAND_LIDAR",
+    "country": "United Kingdom",
+    "region": "Norfolk - Breckland (Weeting Heath / Santon Downham)",
+    "zone_id": "UKW4-19",
+    "lat": 52.463824,
+    "lon": 0.624175,
+    "morphology": "rectilinear_enclosure",
+    "diameter_or_length_m": 68.0,
+    "width_m": 68.0,
+    "relief_amplitude_cm": 105.6,
+    "canopy_occluded": true,
+    "data_sources": [
+      "EA_1m_DTM",
+      "Sentinel2_L2A",
+      "Esri_0.3m"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 10.048,
+      "family_b_cropmark_bf": 0.27,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 12.049,
+      "calibrated_log_bf": 1.1724,
+      "posterior_prob": 0.7636,
+      "radial_or_ortho_score": 0.696,
+      "snr_sigma": 8.48
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": 346.2,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": 364.0,
+      "osm_historic_nearest_m": 360.0,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "plate_path": "docs/plates/CHT-UK-103.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-UK-103.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": "nhle_nearest_m",
+          "nearest_m": 346.2,
+          "exclusion_radius_m": 106.2,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.949,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 1.64,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 1.94,
+          "core_max_neg_m": 0.53,
+          "core_max_pos_m": 0.47,
+          "snr_sigma": 8.48,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.949,
+    "dedup_hit": null
+  }
+]

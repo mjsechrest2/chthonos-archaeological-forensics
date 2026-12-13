@@ -1,7 +1,7 @@
 # Theater 1: United Kingdom (England) — 1m Bare-Earth LiDAR Sub-Canopy Survey
 
-**Pipeline:** CHTHONOS v1.0 Multi-Modal Archaeological Forensics  
-**Generated (UTC):** 2026-12-13T17:27:42Z  
+**Pipeline:** CHTHONOS v2.0 (Operation Stratigraphy) Multi-Modal Archaeological Forensics  
+**Generated (UTC):** 2026-12-13T22:01:07Z  
 **Sensors:** UK Environment Agency 1m LiDAR DTM (2022 Composite), Sentinel-2 L2A Multi-Season Cropmarks, Esri 0.3m–0.6m Optical  
 **Exclusion Registries:** Historic England NHLE (Scheduled Monuments & Listed Buildings), Wikidata SPARQL, OSM Overpass  
 
@@ -11,13 +11,13 @@
 
 | Metric | Value |
 |---|---|
-| Candidates Audited (Automated + Visual Red-Team) | **38** |
+| Candidates Audited (Automated + Visual Red-Team) | **41** |
 | **Ironclad Uncharted Survivors** | **3** |
 | Provisional Holds | 2 |
-| Red-Team Falsified Kills | 33 (86.8% kill rate) |
-| Kills Breakdown (Modern / Natural / Known / Low-SNR) | 27 / 6 / 0 / 0 |
-| Survey Tiles Screened | 15 |
-| Area Screened (km²) | 0.00 km² |
+| Red-Team Falsified Kills | 36 (87.8% kill rate) |
+| Kills Breakdown (Modern / Natural / Known / Low-SNR) | 30 / 6 / 0 / 0 |
+| Survey Tiles Screened | 56 |
+| Area Screened (km²) | 35.93 km² |
 
 ### Theater Master Composite Evidence Plate
 
@@ -92,6 +92,7 @@ High kill rates are an intentional hallmark of CHTHONOS scientific rigor: every 
 | CHT-UK-028 | `50.73414, -2.14248` | barrow mound | **KILLED_MODERN** | Visual audit (VAT/SLRM/Optical): modern gravel forestry road crossing drainage ditch dead-center in Panel 4. |
 | CHT-UK-035 | `50.67350, -2.07153` | barrow mound | **KILLED_MODERN** | Visual audit (VAT/SLRM/Optical): elongated heathland hummock immediately adjacent to straight diagonal firebreak/track visible in Panel 4. |
 | CHT-UK-027 | `51.18327, -1.42612` | barrow mound | **KILLED_MODERN** | Visual audit (VAT/SLRM/Optical): forestry drainage track intersection immediately adjacent to modern building in Panel 4. |
+| CHT-UK-101 | `51.22378, -2.01551` | barrow mound | **KILLED_MODERN** | Visual audit (1m EA VAT/SLRM/SVF + Optical): modern Salisbury Plain military/agricultural dirt track junction and roadside earth bank directly south of concrete hardstanding. |
 | CHT-UK-021 | `50.92470, -1.67559` | barrow mound | **KILLED_MODERN** | Visual audit (VAT/SLRM/Optical): hummocky New Forest gravel-extraction pits & spoil heaps beside gravel track/clearing. |
 | CHT-UK-025 | `50.85755, -1.55451` | barrow mound | **KILLED_MODERN** | Visual audit (VAT/SLRM): hummocky gravel extraction workings and irregular spoil heaps under Denny Wood. |
 | CHT-UK-032 | `51.27811, -1.61852` | barrow mound | **KILLED_MODERN** | Visual audit (VAT/SLRM/Optical): straight woodland boundary trackway & ditch intersection along field edge. |
@@ -100,6 +101,8 @@ High kill rates are an intentional hallmark of CHTHONOS scientific rigor: every 
 | CHT-UK-033 | `51.27928, -1.62021` | barrow mound | **KILLED_MODERN** | Visual audit (VAT/SLRM/Optical) + H_agri_plow_fft (24.5x): straight woodland-edge boundary bank/ditch. |
 | CHT-UK-022 | `50.92167, -1.67311` | rectilinear enclosure | **KILLED_MODERN** | Visual audit (VAT/SLRM): braided parallel woodland holloways/trackways, not a closed rectilinear enclosure. |
 | CHT-UK-031 | `51.15482, -0.71196` | barrow mound | **KILLED_MODERN** | Visual audit (VAT/SLRM/Optical): military training heathland tracks and disturbed sand craters on Hankley/Thursley Common. |
+| CHT-UK-102 | `52.46487, 0.62430` | rectilinear enclosure | **KILLED_MODERN** | Visual audit (1m EA VAT/SLRM/SVF + Optical): irregular woodland chalk/marl extraction pits with crescentic spoil dumps under Weeting Heath trees, not a rectilinear enclosure. |
+| CHT-UK-103 | `52.46382, 0.62418` | rectilinear enclosure | **KILLED_MODERN** | Visual audit (1m EA VAT/SLRM/SVF + Optical): adjacent woodland extraction pit complex with deep negative depressions (-50cm+) and irregular spoil heaps. |
 
 ---
 

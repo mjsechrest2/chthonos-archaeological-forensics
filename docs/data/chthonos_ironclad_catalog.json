@@ -1,8 +1,6 @@
 {
-  "pipeline": "CHTHONOS v1.0 Final Ironclad Uncharted Candidates",
-  "generated_utc": "2026-12-13T17:27:42Z",
-  "count": 15,
-  "caveat": "All entries are remote-sensing Candidate Uncharted Structures that passed frozen multi-modal statistical gates, multi-registry exclusion (NHLE/NRHP/Wikidata/OSM), and 100% human-grade visual red-team inspection. Field ground-truthing and local HER/SHPO archival verification remain required prior to formal archaeological designation.",
+  "version": "2.0",
+  "count": 21,
   "candidates": [
     {
       "candidate_id": "CHT-NL-003",
@@ -63,7 +61,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "IRONCLAD_SURVIVOR",
-      "redteam_reason": "Visual audit (0.5m AHN4 VAT/SLRM/SVF/Optical): razor-sharp 36m sub-canopy circular ringwork (+60cm continuous earthen rampart enclosing flat -75cm interior, Sym=0.87, SNR=12.6\u03c3) completely concealed under Veluwe pine/birch woodland with zero modern infrastructure or Wikidata/OSM heritage record.",
+      "redteam_reason": "Visual audit (0.5m AHN4 VAT/SLRM/SVF/Optical): razor-sharp 36m sub-canopy circular ringwork (+60cm continuous earthen rampart enclosing flat -75cm interior, Sym=0.87, SNR=12.6σ) completely concealed under Veluwe pine/birch woodland with zero modern infrastructure or Wikidata/OSM heritage record.",
       "plate_path": "docs/plates/CHT-NL-003.jpg",
       "tile_npz_path": "data/processed/patches/CHT-NL-003.npz",
       "mundane_null_audit": {
@@ -115,6 +113,124 @@
       },
       "optical_canopy_frac": 0.156,
       "visual_audit_timestamp": "2026-12-13T17:26:43Z",
+      "visual_inspected": true
+    },
+    {
+      "candidate_id": "CHT-DE-013",
+      "theater": "GERMANY_NRW_DGM",
+      "country": "Germany",
+      "region": "Senne Augustdorf / Oerlinghausen",
+      "zone_id": "DE-22",
+      "corridor": "Senne / Teutoburg sandy barrow woods",
+      "lat": 51.917568,
+      "lon": 8.714343,
+      "morphology": "barrow_mound",
+      "diameter_or_length_m": 34.0,
+      "width_m": 34.0,
+      "relief_amplitude_cm": 197.8,
+      "canopy_occluded": true,
+      "canopy_fraction": 0.356,
+      "data_sources": [
+        "NRW_1m_DGM",
+        "Sentinel2_L2A",
+        "Esri_World_Imagery_z17"
+      ],
+      "scores": {
+        "family_a_lidar_bf": 13.964,
+        "family_b_cropmark_bf": 0.27,
+        "family_c_sar_optical_bf": 1.1,
+        "family_d_context_bf": 1.2,
+        "raw_log_bf": 15.965,
+        "calibrated_log_bf": 1.7751,
+        "posterior_prob": 0.8551,
+        "radial_or_ortho_score": 0.976,
+        "snr_sigma": 8.82
+      },
+      "detector_metrics": {
+        "bank_ditch_contrast_cm": 132.4,
+        "azimuth_coverage": 1.0,
+        "compactness": 0.994,
+        "plow_fft_score": 0.0,
+        "mean_slope_deg": 10.93,
+        "from_rect_v2": false,
+        "s2_features": {
+          "delta_ndvi_z": 0.423,
+          "ndre_z": -0.514,
+          "swir_soil_z": -0.726,
+          "persistence": 0.5,
+          "ndvi_dry_local": 0.214,
+          "ndvi_dry_tile_p90": 0.477
+        },
+        "meta_features": {
+          "scale_m": 34.0,
+          "dipole_sign": "positive",
+          "center_slrm_cm": 101.9,
+          "tile_mad_cm": 16.99
+        }
+      },
+      "registry_vetting": {
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "osm_modern_tags": [],
+        "novelty_status": "UNCHARTED_CANDIDATE"
+      },
+      "redteam_status": "IRONCLAD_SURVIVOR",
+      "redteam_reason": "Visual audit (1m NRW DGM1 VAT/SLRM/SVF + Optical + S2): textbook 34m circular Neolithic/Bronze Age turf burial barrow (Plaggengrabhuegel, +115cm dome, Sym=0.98, SNR=8.82sigma, P=0.855) encircled by a razor-sharp continuous -60cm ring-ditch on Truppenuebungsplatz Senne near Augustdorf; zero Wikidata/OSM overlap (vehicle tracks skirt flanks and nick crest, making it a high-priority heritage archival/preservation check with LWL-Archaeologie fuer Westfalen).",
+      "plate_path": "docs/plates/CHT-DE-013.jpg",
+      "tile_npz_path": "data/processed/patches/CHT-DE-013.npz",
+      "mundane_null_audit": {
+        "auto_triage": "PASS_TO_VISUAL_AUDIT",
+        "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+        "warnings": [],
+        "tests": {
+          "H_known_registry": {
+            "hypothesis": "H_known_registry",
+            "status": "PASS",
+            "nearest_source": null,
+            "nearest_m": null,
+            "exclusion_radius_m": 85.0,
+            "reason": "Uncharted across queried heritage registries"
+          },
+          "H_modern": {
+            "hypothesis": "H_modern",
+            "status": "PASS",
+            "osm_modern_kill": false,
+            "osm_modern_tags": [],
+            "bright_artificial_frac": 0.0,
+            "optical_canopy_frac": 0.121,
+            "reason": "No OSM modern infrastructure or artificial surface signature"
+          },
+          "H_agri_plow_fft": {
+            "hypothesis": "H_agri_plow_fft",
+            "status": "PASS",
+            "fft_stripe_ratio": 2.47,
+            "dominant_wavelength_m": null,
+            "center_pivot_flag": false,
+            "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+          },
+          "H_geology_karst_slope": {
+            "hypothesis": "H_geology_karst_slope",
+            "status": "PASS",
+            "mean_slope_deg": 3.28,
+            "core_max_neg_m": 0.57,
+            "core_max_pos_m": 1.1,
+            "snr_sigma": 8.82,
+            "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+          },
+          "H_forestry_track": {
+            "hypothesis": "H_forestry_track",
+            "status": "PASS",
+            "edge_continuity_frac": 0.0,
+            "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+          }
+        }
+      },
+      "optical_canopy_frac": 0.121,
+      "dedup_hit": null,
+      "visual_audit_timestamp": "2026-12-13T22:01:01Z",
       "visual_inspected": true
     },
     {
@@ -292,7 +408,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "IRONCLAD_SURVIVOR",
-      "redteam_reason": "Visual audit (EA 1m VAT/SLRM/SVF/Optical): museum-textbook 34m Bronze Age bell/bowl barrow mound (+90cm smooth circular dome, Sym=0.96, SNR=12.8\u03c3, P=0.845) surrounded by a razor-sharp continuous circular ring-ditch (-18cm) and subtle outer berm on New Forest Hatchet Moor, 378m from nearest NHLE Scheduled Monument with zero modern infrastructure or Wikidata/OSM heritage record.",
+      "redteam_reason": "Visual audit (EA 1m VAT/SLRM/SVF/Optical): museum-textbook 34m Bronze Age bell/bowl barrow mound (+90cm smooth circular dome, Sym=0.96, SNR=12.8σ, P=0.845) surrounded by a razor-sharp continuous circular ring-ditch (-18cm) and subtle outer berm on New Forest Hatchet Moor, 378m from nearest NHLE Scheduled Monument with zero modern infrastructure or Wikidata/OSM heritage record.",
       "plate_path": "docs/plates/CHT-UK-034.jpg",
       "tile_npz_path": "data/processed/patches/CHT-UK-034.npz",
       "mundane_null_audit": {
@@ -349,7 +465,7 @@
     {
       "theater": "US_3DEP_LIDAR",
       "country": "United States",
-      "region": "Alabama \u2014 Black Warrior River Wooded Terrace (Hale Co.)",
+      "region": "Alabama — Black Warrior River Wooded Terrace (Hale Co.)",
       "zone_id": "US-AL-30",
       "lat": 33.042228,
       "lon": -87.602188,
@@ -384,7 +500,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "IRONCLAD_SURVIVOR",
-      "redteam_reason": "Visual audit (3DEP VAT/SLRM/SVF/Optical): razor-sharp ~22m sub-canopy conical mound (+78cm symmetrical smooth dome with shallow -25cm ring moat/borrow ditch, Sym=0.91, SNR=13.4\u03c3, P=0.845) on Black Warrior River wooded terrace (~5km N of Moundville), 100% invisible under unbroken forest canopy with zero NRHP/Wikidata/OSM record.",
+      "redteam_reason": "Visual audit (3DEP VAT/SLRM/SVF/Optical): razor-sharp ~22m sub-canopy conical mound (+78cm symmetrical smooth dome with shallow -25cm ring moat/borrow ditch, Sym=0.91, SNR=13.4σ, P=0.845) on Black Warrior River wooded terrace (~5km N of Moundville), 100% invisible under unbroken forest canopy with zero NRHP/Wikidata/OSM record.",
       "candidate_id": "CHT-US-024",
       "plate_path": "docs/plates/CHT-US-024.jpg",
       "tile_npz_path": "data/processed/patches/CHT-US-024.npz",
@@ -498,7 +614,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "IRONCLAD_SURVIVOR",
-      "redteam_reason": "Visual audit (0.5m AHN4 VAT/SLRM/SVF/Optical): extraordinary sub-canopy cluster of three crisp geometric earthworks (central 24m circular ring-bank +55cm, Sym=0.97; twin 24m circular ring-bank 45m N; 65m\u00d720m elongated oval ring-bank/langbed 55m NW) completely invisible under unbroken Veluwe forest canopy (candidate prehistoric barrow/langbed vs historic military earthwork \u2014 pending RCE/Archis check).",
+      "redteam_reason": "Visual audit (0.5m AHN4 VAT/SLRM/SVF/Optical): extraordinary sub-canopy cluster of three crisp geometric earthworks (central 24m circular ring-bank +55cm, Sym=0.97; twin 24m circular ring-bank 45m N; 65m×20m elongated oval ring-bank/langbed 55m NW) completely invisible under unbroken Veluwe forest canopy (candidate prehistoric barrow/langbed vs historic military earthwork — pending RCE/Archis check).",
       "plate_path": "docs/plates/CHT-NL-015.jpg",
       "tile_npz_path": "data/processed/patches/CHT-NL-015.npz",
       "mundane_null_audit": {
@@ -611,7 +727,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "IRONCLAD_SURVIVOR",
-      "redteam_reason": "Visual audit (0.5m AHN4 VAT/SLRM/SVF/Optical): unmistakable ~38m sub-canopy circular Veluwe burial barrow (grafheuvel, +45cm symmetrical dome with slight central pit, Sym=0.91, SNR=10.8\u03c3) completely concealed beneath pine/oak canopy with zero Wikidata/OSM record.",
+      "redteam_reason": "Visual audit (0.5m AHN4 VAT/SLRM/SVF/Optical): unmistakable ~38m sub-canopy circular Veluwe burial barrow (grafheuvel, +45cm symmetrical dome with slight central pit, Sym=0.91, SNR=10.8σ) completely concealed beneath pine/oak canopy with zero Wikidata/OSM record.",
       "plate_path": "docs/plates/CHT-NL-014.jpg",
       "tile_npz_path": "data/processed/patches/CHT-NL-014.npz",
       "mundane_null_audit": {
@@ -782,6 +898,124 @@
       "visual_inspected": true
     },
     {
+      "candidate_id": "CHT-EE-010",
+      "theater": "ESTONIA_MAAAMET_1M",
+      "country": "Estonia",
+      "region": "Saaremaa Kaarma Terrace",
+      "zone_id": "EE-01",
+      "corridor": "Saaremaa Iron Age stone-cist graves",
+      "lat": 58.312323,
+      "lon": 22.501631,
+      "morphology": "annular_ringwork",
+      "diameter_or_length_m": 34.0,
+      "width_m": 34.0,
+      "relief_amplitude_cm": 65.8,
+      "canopy_occluded": true,
+      "canopy_fraction": 0.388,
+      "data_sources": [
+        "Estonia_MaaAmet_1m_DTM",
+        "Sentinel2_L2A",
+        "Esri_World_Imagery_z17"
+      ],
+      "scores": {
+        "family_a_lidar_bf": 12.288,
+        "family_b_cropmark_bf": 0.0,
+        "family_c_sar_optical_bf": 1.1,
+        "family_d_context_bf": 1.2,
+        "raw_log_bf": 14.114,
+        "calibrated_log_bf": 1.4902,
+        "posterior_prob": 0.8161,
+        "radial_or_ortho_score": 0.89,
+        "snr_sigma": 8.75
+      },
+      "detector_metrics": {
+        "bank_ditch_contrast_cm": 41.4,
+        "azimuth_coverage": 1.0,
+        "compactness": 0.972,
+        "plow_fft_score": 0.0,
+        "mean_slope_deg": 3.8,
+        "from_rect_v2": false,
+        "s2_features": {
+          "delta_ndvi_z": -0.919,
+          "ndre_z": -0.151,
+          "swir_soil_z": -0.267,
+          "persistence": 0.25,
+          "ndvi_dry_local": 0.581,
+          "ndvi_dry_tile_p90": 0.606
+        },
+        "meta_features": {
+          "scale_m": 34.0,
+          "dipole_sign": "positive",
+          "center_slrm_cm": 36.5,
+          "tile_mad_cm": 6.93
+        }
+      },
+      "registry_vetting": {
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "osm_modern_tags": [],
+        "novelty_status": "UNCHARTED_CANDIDATE"
+      },
+      "redteam_status": "IRONCLAD_SURVIVOR",
+      "redteam_reason": "Visual audit (1m Maa-amet DTM VAT/SLRM/SVF + Optical): unmistakable sub-canopy Saaremaa Iron Age / prehistoric dry-stone banked enclosure (~80m x 65m curvilinear/polygonal perimeter wall) containing a prominent +35cm central stone cairn/mound (SNR=8.75sigma, Sym=0.89, P=0.816) beneath dense alvar woodland on Kaarma Terrace, completely invisible in optical imagery and stratigraphically distinct from modern drainage ditches 85m W; zero Wikidata/OSM overlap.",
+      "plate_path": "docs/plates/CHT-EE-010.jpg",
+      "tile_npz_path": "data/processed/patches/CHT-EE-010.npz",
+      "mundane_null_audit": {
+        "auto_triage": "PASS_TO_VISUAL_AUDIT",
+        "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+        "warnings": [],
+        "tests": {
+          "H_known_registry": {
+            "hypothesis": "H_known_registry",
+            "status": "PASS",
+            "nearest_source": null,
+            "nearest_m": null,
+            "exclusion_radius_m": 85.0,
+            "reason": "Uncharted across queried heritage registries"
+          },
+          "H_modern": {
+            "hypothesis": "H_modern",
+            "status": "PASS",
+            "osm_modern_kill": false,
+            "osm_modern_tags": [],
+            "bright_artificial_frac": 0.0003,
+            "optical_canopy_frac": 0.059,
+            "reason": "No OSM modern infrastructure or artificial surface signature"
+          },
+          "H_agri_plow_fft": {
+            "hypothesis": "H_agri_plow_fft",
+            "status": "PASS",
+            "fft_stripe_ratio": 3.59,
+            "dominant_wavelength_m": null,
+            "center_pivot_flag": false,
+            "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+          },
+          "H_geology_karst_slope": {
+            "hypothesis": "H_geology_karst_slope",
+            "status": "PASS",
+            "mean_slope_deg": 1.72,
+            "core_max_neg_m": 0.22,
+            "core_max_pos_m": 0.35,
+            "snr_sigma": 8.75,
+            "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+          },
+          "H_forestry_track": {
+            "hypothesis": "H_forestry_track",
+            "status": "PASS",
+            "edge_continuity_frac": 0.0,
+            "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+          }
+        }
+      },
+      "optical_canopy_frac": 0.059,
+      "dedup_hit": null,
+      "visual_audit_timestamp": "2026-12-13T22:01:01Z",
+      "visual_inspected": true
+    },
+    {
       "candidate_id": "CHT-CH-025",
       "theater": "SWITZERLAND_ALTI3D",
       "country": "Switzerland",
@@ -843,7 +1077,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "IRONCLAD_SURVIVOR",
-      "redteam_reason": "Visual audit (0.5m swissALTI3D VAT/SLRM/SVF + 0.1m SWISSIMAGE): razor-sharp 16m sub-canopy circular burial barrow (Grabh\u00fcgel, +45cm smooth symmetrical dome with faint -15cm ring-ditch, Sym=0.93, SNR=9.1\u03c3, P=0.816) on dead-flat Bern Forst moraine plateau, completely invisible beneath dense canopy in 0.1m SWISSIMAGE with zero Wikidata/OSM heritage record.",
+      "redteam_reason": "Visual audit (0.5m swissALTI3D VAT/SLRM/SVF + 0.1m SWISSIMAGE): razor-sharp 16m sub-canopy circular burial barrow (Grabhügel, +45cm smooth symmetrical dome with faint -15cm ring-ditch, Sym=0.93, SNR=9.1σ, P=0.816) on dead-flat Bern Forst moraine plateau, completely invisible beneath dense canopy in 0.1m SWISSIMAGE with zero Wikidata/OSM heritage record.",
       "plate_path": "docs/plates/CHT-CH-025.jpg",
       "tile_npz_path": "data/processed/patches/CHT-CH-025.npz",
       "mundane_null_audit": {
@@ -900,7 +1134,7 @@
     {
       "theater": "US_3DEP_LIDAR",
       "country": "United States",
-      "region": "New Mexico \u2014 Chaco East / Torreon Bench (Sandoval Co.)",
+      "region": "New Mexico — Chaco East / Torreon Bench (Sandoval Co.)",
       "zone_id": "US-NM-10",
       "lat": 35.935006,
       "lon": -107.485351,
@@ -935,7 +1169,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "IRONCLAD_SURVIVOR",
-      "redteam_reason": "Visual audit (3DEP VAT/SLRM/SVF/Optical): crisp ~35m\u00d735m horseshoe/rectilinear rubble-mound enclosure (+45cm raised perimeter walls on W/N/SE enclosing a sunken -30cm circular central depression, Sym=0.78, SNR=13.8\u03c3) on flat San Juan Basin sagebrush bench (Chaco East), isolated from washes/roads with zero NRHP/Wikidata/OSM record \u2014 classic Ancestral Puebloan small-house roomblock + kiva morphology.",
+      "redteam_reason": "Visual audit (3DEP VAT/SLRM/SVF/Optical): crisp ~35m×35m horseshoe/rectilinear rubble-mound enclosure (+45cm raised perimeter walls on W/N/SE enclosing a sunken -30cm circular central depression, Sym=0.78, SNR=13.8σ) on flat San Juan Basin sagebrush bench (Chaco East), isolated from washes/roads with zero NRHP/Wikidata/OSM record — classic Ancestral Puebloan small-house roomblock + kiva morphology.",
       "candidate_id": "CHT-US-019",
       "plate_path": "docs/plates/CHT-US-019.jpg",
       "tile_npz_path": "data/processed/patches/CHT-US-019.npz",
@@ -1052,7 +1286,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "IRONCLAD_SURVIVOR",
-      "redteam_reason": "Visual audit (0.5m swissALTI3D VAT/SLRM/SVF + 0.1m SWISSIMAGE): stunning pair of twin sub-canopy circular burial barrows (Grabh\u00fcgel) on dead-flat Bern Forst moraine plateau (4.8\u00b0 slope): dead-center 15m smooth circular dome (+55cm, Sym=0.96, P=0.804) paired with twin +75cm circular barrow 20m directly South, 100% concealed beneath unbroken dense forest canopy in 0.1m SWISSIMAGE with zero Wikidata/OSM record.",
+      "redteam_reason": "Visual audit (0.5m swissALTI3D VAT/SLRM/SVF + 0.1m SWISSIMAGE): stunning pair of twin sub-canopy circular burial barrows (Grabhügel) on dead-flat Bern Forst moraine plateau (4.8° slope): dead-center 15m smooth circular dome (+55cm, Sym=0.96, P=0.804) paired with twin +75cm circular barrow 20m directly South, 100% concealed beneath unbroken dense forest canopy in 0.1m SWISSIMAGE with zero Wikidata/OSM record.",
       "plate_path": "docs/plates/CHT-CH-019.jpg",
       "tile_npz_path": "data/processed/patches/CHT-CH-019.npz",
       "mundane_null_audit": {
@@ -1109,7 +1343,7 @@
     {
       "theater": "MENA_ARID",
       "country": "Jordan",
-      "region": "Harrat al-Sham \u2014 Burqu Southwest Basalt Margin",
+      "region": "Harrat al-Sham — Burqu Southwest Basalt Margin",
       "zone_id": "MENA-JO-05",
       "lat": 32.56399,
       "lon": 37.891036,
@@ -1144,7 +1378,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "IRONCLAD_SURVIVOR",
-      "redteam_reason": "Visual audit (0.50m Optical + S1-RTC SAR): unmistakable prehistoric basalt-walled multi-cellular stone wheel/compound enclosure ('Works of the Old Men', ~35m compound with crisp dark dry-stone walls & bright silt courts, bright S1 VV backscatter -7.5 dB, SNR=13.0\u03c3) in remote Burqu South Harrat al-Sham with zero modern tracks/buildings or Wikidata/OSM record.",
+      "redteam_reason": "Visual audit (0.50m Optical + S1-RTC SAR): unmistakable prehistoric basalt-walled multi-cellular stone wheel/compound enclosure ('Works of the Old Men', ~35m compound with crisp dark dry-stone walls & bright silt courts, bright S1 VV backscatter -7.5 dB, SNR=13.0σ) in remote Burqu South Harrat al-Sham with zero modern tracks/buildings or Wikidata/OSM record.",
       "candidate_id": "CHT-MENA-002",
       "plate_path": "docs/plates/CHT-MENA-002.jpg",
       "tile_npz_path": "data/processed/patches/CHT-MENA-002.npz",
@@ -1197,6 +1431,100 @@
       },
       "optical_canopy_frac": 0.168,
       "visual_audit_timestamp": "2026-12-13T17:26:43Z",
+      "visual_inspected": true
+    },
+    {
+      "theater": "MENA_ARID",
+      "country": "Jordan",
+      "region": "Harrat al-Sham - Burqu North Basalt Plain",
+      "zone_id": "MENAW4-01",
+      "lat": 32.635406,
+      "lon": 37.914862,
+      "morphology": "arid_stone_enclosure",
+      "diameter_or_length_m": 28.0,
+      "width_m": 24.0,
+      "relief_amplitude_cm": 15.7,
+      "canopy_occluded": false,
+      "data_sources": [
+        "Esri_z18_0.50m_Optical",
+        "Sentinel1_RTC_SAR",
+        "COP_DEM_GLO30"
+      ],
+      "scores": {
+        "family_a_lidar_bf": 0.0,
+        "family_b_cropmark_bf": 0.0,
+        "family_c_sar_optical_bf": 12.436,
+        "family_d_context_bf": 1.2,
+        "raw_log_bf": 13.453,
+        "calibrated_log_bf": 1.3885,
+        "posterior_prob": 0.8004,
+        "radial_or_ortho_score": 0.549,
+        "snr_sigma": 11.36
+      },
+      "registry_vetting": {
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "osm_modern_tags": [],
+        "novelty_status": "UNCHARTED_CANDIDATE"
+      },
+      "redteam_status": "IRONCLAD_SURVIVOR",
+      "redteam_reason": "Visual audit (0.50m Esri z18 Optical + 2.2x Zoom + S1 C-Band SAR): unmistakable prehistoric Black Desert bi-cellular / figure-8 dark basalt dry-stone enclosure (~42m N-S x 22m E-W) with crisp continuous perimeter masonry, central dividing wall/cairn, and two pale wind-swept interior chambers isolated on flat alluvial qa (Burqu North, Jordan); zero Wikidata/OSM/Pleiades overlap (SNR=11.36sigma, P=0.800).",
+      "candidate_id": "CHT-MENA-104",
+      "plate_path": "docs/plates/CHT-MENA-104.jpg",
+      "tile_npz_path": "data/processed/patches/CHT-MENA-104.npz",
+      "mundane_null_audit": {
+        "auto_triage": "PASS_TO_VISUAL_AUDIT",
+        "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+        "warnings": [],
+        "tests": {
+          "H_known_registry": {
+            "hypothesis": "H_known_registry",
+            "status": "PASS",
+            "nearest_source": null,
+            "nearest_m": null,
+            "exclusion_radius_m": 85.0,
+            "reason": "Uncharted across queried heritage registries"
+          },
+          "H_modern": {
+            "hypothesis": "H_modern",
+            "status": "PASS",
+            "osm_modern_kill": false,
+            "osm_modern_tags": [],
+            "bright_artificial_frac": 0.0,
+            "optical_canopy_frac": 0.014,
+            "reason": "No OSM modern infrastructure or artificial surface signature"
+          },
+          "H_agri_plow_fft": {
+            "hypothesis": "H_agri_plow_fft",
+            "status": "PASS",
+            "fft_stripe_ratio": 0.0,
+            "dominant_wavelength_m": null,
+            "center_pivot_flag": false,
+            "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+          },
+          "H_geology_karst_slope": {
+            "hypothesis": "H_geology_karst_slope",
+            "status": "PASS",
+            "mean_slope_deg": null,
+            "core_max_neg_m": 0.0,
+            "core_max_pos_m": 0.0,
+            "snr_sigma": 11.36,
+            "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+          },
+          "H_forestry_track": {
+            "hypothesis": "H_forestry_track",
+            "status": "PASS",
+            "edge_continuity_frac": 0.0,
+            "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+          }
+        }
+      },
+      "optical_canopy_frac": 0.014,
+      "dedup_hit": null,
+      "visual_audit_timestamp": "2026-12-13T22:01:01Z",
       "visual_inspected": true
     },
     {
@@ -1262,7 +1590,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "IRONCLAD_SURVIVOR",
-      "redteam_reason": "Visual audit (EA 1m VAT/SLRM/SVF/Optical): crisp sub-canopy rectilinear double bank-and-ditch earthwork enclosure corner (+35..+55cm straight banks flanked by -35cm ditches, Sym=0.74, SNR=11.0\u03c3) completely concealed beneath unbroken Thetford Forest canopy (zero tracks/roads in optical Panel 4, 416m from nearest NHLE monument \u2014 candidate ancient/medieval Breckland rectilinear enclosure or warren bank).",
+      "redteam_reason": "Visual audit (EA 1m VAT/SLRM/SVF/Optical): crisp sub-canopy rectilinear double bank-and-ditch earthwork enclosure corner (+35..+55cm straight banks flanked by -35cm ditches, Sym=0.74, SNR=11.0σ) completely concealed beneath unbroken Thetford Forest canopy (zero tracks/roads in optical Panel 4, 416m from nearest NHLE monument — candidate ancient/medieval Breckland rectilinear enclosure or warren bank).",
       "plate_path": "docs/plates/CHT-UK-029.jpg",
       "tile_npz_path": "data/processed/patches/CHT-UK-029.npz",
       "mundane_null_audit": {
@@ -1317,9 +1645,127 @@
       "visual_inspected": true
     },
     {
+      "candidate_id": "CHT-WA-011",
+      "theater": "WALES_LIDAR_1M",
+      "country": "United Kingdom (Wales)",
+      "region": "Anglesey Brynsiencyn / Llanidan",
+      "zone_id": "WA-17",
+      "corridor": "Menai Strait Neolithic/Bronze Age ritual landscape",
+      "lat": 53.192315,
+      "lon": -4.272137,
+      "morphology": "barrow_mound",
+      "diameter_or_length_m": 22.0,
+      "width_m": 22.0,
+      "relief_amplitude_cm": 56.4,
+      "canopy_occluded": false,
+      "canopy_fraction": 0.2,
+      "data_sources": [
+        "Wales_1m_DTM",
+        "Sentinel2_L2A",
+        "Esri_World_Imagery_z17"
+      ],
+      "scores": {
+        "family_a_lidar_bf": 11.488,
+        "family_b_cropmark_bf": 0.72,
+        "family_c_sar_optical_bf": 0.0,
+        "family_d_context_bf": 1.2,
+        "raw_log_bf": 13.034,
+        "calibrated_log_bf": 1.324,
+        "posterior_prob": 0.7899,
+        "radial_or_ortho_score": 0.935,
+        "snr_sigma": 8.22
+      },
+      "detector_metrics": {
+        "bank_ditch_contrast_cm": 17.3,
+        "azimuth_coverage": 1.0,
+        "compactness": 0.984,
+        "plow_fft_score": 0.0,
+        "mean_slope_deg": 2.86,
+        "from_rect_v2": false,
+        "s2_features": {
+          "delta_ndvi_z": -0.33,
+          "ndre_z": 0.627,
+          "swir_soil_z": 0.583,
+          "persistence": 0.75,
+          "ndvi_dry_local": 0.607,
+          "ndvi_dry_tile_p90": 0.652
+        },
+        "meta_features": {
+          "scale_m": 22.0,
+          "dipole_sign": "positive",
+          "center_slrm_cm": 15.1,
+          "tile_mad_cm": 6.7
+        }
+      },
+      "registry_vetting": {
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "osm_modern_tags": [],
+        "novelty_status": "UNCHARTED_CANDIDATE"
+      },
+      "redteam_status": "IRONCLAD_SURVIVOR",
+      "redteam_reason": "Visual audit (1m Wales DTM VAT/SLRM/SVF + Optical + S2): crisp ~22m plowed-down circular barrow mound (+38cm symmetric dome identical in E-W and N-S cross-sections with flanking -15cm ring-ditch troughs, SNR=8.22sigma, Sym=0.94, S2 cropmark BF=+0.72, P=0.790) paired with an adjacent sub-surface mound/enclosure earthwork 20-45m WNW beneath flat featureless green pasture in the Brynsiencyn/Llanidan ritual landscape on Anglesey; zero Wikidata/OSM heritage overlap.",
+      "plate_path": "docs/plates/CHT-WA-011.jpg",
+      "tile_npz_path": "data/processed/patches/CHT-WA-011.npz",
+      "mundane_null_audit": {
+        "auto_triage": "PASS_TO_VISUAL_AUDIT",
+        "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+        "warnings": [],
+        "tests": {
+          "H_known_registry": {
+            "hypothesis": "H_known_registry",
+            "status": "PASS",
+            "nearest_source": null,
+            "nearest_m": null,
+            "exclusion_radius_m": 85.0,
+            "reason": "Uncharted across queried heritage registries"
+          },
+          "H_modern": {
+            "hypothesis": "H_modern",
+            "status": "PASS",
+            "osm_modern_kill": false,
+            "osm_modern_tags": [],
+            "bright_artificial_frac": 0.0,
+            "optical_canopy_frac": 1.0,
+            "reason": "No OSM modern infrastructure or artificial surface signature"
+          },
+          "H_agri_plow_fft": {
+            "hypothesis": "H_agri_plow_fft",
+            "status": "PASS",
+            "fft_stripe_ratio": 2.27,
+            "dominant_wavelength_m": null,
+            "center_pivot_flag": false,
+            "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+          },
+          "H_geology_karst_slope": {
+            "hypothesis": "H_geology_karst_slope",
+            "status": "PASS",
+            "mean_slope_deg": 1.34,
+            "core_max_neg_m": 0.21,
+            "core_max_pos_m": 0.26,
+            "snr_sigma": 8.22,
+            "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+          },
+          "H_forestry_track": {
+            "hypothesis": "H_forestry_track",
+            "status": "PASS",
+            "edge_continuity_frac": 0.0,
+            "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+          }
+        }
+      },
+      "optical_canopy_frac": 1.0,
+      "dedup_hit": null,
+      "visual_audit_timestamp": "2026-12-13T22:01:01Z",
+      "visual_inspected": true
+    },
+    {
       "theater": "MENA_ARID",
       "country": "Saudi Arabia",
-      "region": "Harrat Khaybar \u2014 Central Kite & Mustatil Field",
+      "region": "Harrat Khaybar — Central Kite & Mustatil Field",
       "zone_id": "MENA-SA-28",
       "lat": 25.793472,
       "lon": 40.087518,
@@ -1354,7 +1800,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "IRONCLAD_SURVIVOR",
-      "redteam_reason": "Visual audit (1.08m Esri Optical + S1-RTC SAR): unmistakable prehistoric Saudi basalt desert kite / pendant structure (~28\u201330m dark-stone circular/polygonal head enclosure with a crisp >150m straight stone guide wall extending NE and converging SW arm, bright S1 VV backscatter) in remote Harrat Khaybar with zero modern roads/buildings or Wikidata/OSM record.",
+      "redteam_reason": "Visual audit (1.08m Esri Optical + S1-RTC SAR): unmistakable prehistoric Saudi basalt desert kite / pendant structure (~28–30m dark-stone circular/polygonal head enclosure with a crisp >150m straight stone guide wall extending NE and converging SW arm, bright S1 VV backscatter) in remote Harrat Khaybar with zero modern roads/buildings or Wikidata/OSM record.",
       "candidate_id": "CHT-MENA-027",
       "plate_path": "docs/plates/CHT-MENA-027.jpg",
       "tile_npz_path": "data/processed/patches/CHT-MENA-027.npz",
@@ -1471,7 +1917,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "IRONCLAD_SURVIVOR",
-      "redteam_reason": "Visual audit (0.5m swissALTI3D VAT/SLRM/SVF + 0.1m SWISSIMAGE): crisp ~24m sub-canopy circular burial barrow (Grabh\u00fcgel, +32cm smooth symmetrical dome on dead-flat 3.5\u00b0 Hardwald glacial terrace, Sym=0.89, P=0.772), 345m from nearest Wikidata monument, completely invisible beneath unbroken canopy in 0.1m SWISSIMAGE.",
+      "redteam_reason": "Visual audit (0.5m swissALTI3D VAT/SLRM/SVF + 0.1m SWISSIMAGE): crisp ~24m sub-canopy circular burial barrow (Grabhügel, +32cm smooth symmetrical dome on dead-flat 3.5° Hardwald glacial terrace, Sym=0.89, P=0.772), 345m from nearest Wikidata monument, completely invisible beneath unbroken canopy in 0.1m SWISSIMAGE.",
       "plate_path": "docs/plates/CHT-CH-028.jpg",
       "tile_npz_path": "data/processed/patches/CHT-CH-028.npz",
       "mundane_null_audit": {
@@ -1526,9 +1972,135 @@
       "visual_inspected": true
     },
     {
+      "candidate_id": "CHT-BE-008",
+      "theater": "BELGIUM_FLANDERS_DHMV",
+      "country": "Belgium",
+      "region": "Ravels Wolfsdonk",
+      "zone_id": "BE-04",
+      "corridor": "Ravels heath barrows",
+      "lat": 51.382134,
+      "lon": 4.976413,
+      "morphology": "rectilinear_enclosure",
+      "diameter_or_length_m": 96.0,
+      "width_m": 96.0,
+      "relief_amplitude_cm": 134.1,
+      "canopy_occluded": true,
+      "canopy_fraction": 0.999,
+      "data_sources": [
+        "Flanders_DHMV_II_1m_DTM",
+        "Sentinel2_L2A",
+        "Esri_World_Imagery_z17"
+      ],
+      "scores": {
+        "family_a_lidar_bf": 10.843,
+        "family_b_cropmark_bf": 0.0,
+        "family_c_sar_optical_bf": 0.0,
+        "family_d_context_bf": 1.2,
+        "raw_log_bf": 11.86,
+        "calibrated_log_bf": 1.1433,
+        "posterior_prob": 0.7583,
+        "radial_or_ortho_score": 0.868,
+        "snr_sigma": 8.77
+      },
+      "detector_metrics": {
+        "bank_ditch_contrast_cm": 29.3,
+        "azimuth_coverage": 1.0,
+        "compactness": 1.0,
+        "plow_fft_score": 0.0,
+        "mean_slope_deg": 3.31,
+        "from_rect_v2": true,
+        "s2_features": {
+          "delta_ndvi_z": -0.698,
+          "ndre_z": -0.715,
+          "swir_soil_z": -0.374,
+          "persistence": 0.25,
+          "ndvi_dry_local": 0.473,
+          "ndvi_dry_tile_p90": 0.557
+        },
+        "meta_features": {
+          "detector_version": "rectilinear_v2",
+          "orientation_deg": 45.0,
+          "aspect_ratio": 1.0,
+          "sides_verified": 4,
+          "corner_coherence": 0.75,
+          "isolation_score": 0.933,
+          "interior_flatness": 0.348,
+          "svf_contrast": 0.006,
+          "interior_elevation_cm": -48.9,
+          "dipole_sign": "positive_bank",
+          "center_slrm_cm": -52.2,
+          "tile_mad_cm": 12.34
+        }
+      },
+      "registry_vetting": {
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "osm_modern_tags": [],
+        "novelty_status": "UNCHARTED_CANDIDATE"
+      },
+      "redteam_status": "IRONCLAD_SURVIVOR",
+      "redteam_reason": "Visual audit (1m Flanders DHMV II VAT/SLRM/SVF + Optical): extraordinary ~96m x 80m sub-canopy rounded-corner ('playing-card') rectilinear/oval bank-and-ditch earthwork enclosure (+25cm rampart, -22cm continuous flanking ditch clearly symmetric in both E-W and N-S cross-sections, SNR=8.77sigma, Sym/Ortho=0.87, P=0.758) beneath unbroken Campine forest in Ravels Wolfsdonk, stratigraphically pre-dating straight modern forestry tracks and plantation ridges that cut across it; zero Wikidata/OSM overlap.",
+      "plate_path": "docs/plates/CHT-BE-008.jpg",
+      "tile_npz_path": "data/processed/patches/CHT-BE-008.npz",
+      "mundane_null_audit": {
+        "auto_triage": "PASS_TO_VISUAL_AUDIT",
+        "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+        "warnings": [],
+        "tests": {
+          "H_known_registry": {
+            "hypothesis": "H_known_registry",
+            "status": "PASS",
+            "nearest_source": null,
+            "nearest_m": null,
+            "exclusion_radius_m": 131.4,
+            "reason": "Uncharted across queried heritage registries"
+          },
+          "H_modern": {
+            "hypothesis": "H_modern",
+            "status": "PASS",
+            "osm_modern_kill": false,
+            "osm_modern_tags": [],
+            "bright_artificial_frac": 0.0,
+            "optical_canopy_frac": 0.993,
+            "reason": "No OSM modern infrastructure or artificial surface signature"
+          },
+          "H_agri_plow_fft": {
+            "hypothesis": "H_agri_plow_fft",
+            "status": "PASS",
+            "fft_stripe_ratio": 4.3,
+            "dominant_wavelength_m": null,
+            "center_pivot_flag": false,
+            "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+          },
+          "H_geology_karst_slope": {
+            "hypothesis": "H_geology_karst_slope",
+            "status": "PASS",
+            "mean_slope_deg": 2.16,
+            "core_max_neg_m": 0.34,
+            "core_max_pos_m": 0.33,
+            "snr_sigma": 8.77,
+            "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+          },
+          "H_forestry_track": {
+            "hypothesis": "H_forestry_track",
+            "status": "PASS",
+            "edge_continuity_frac": 0.0,
+            "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+          }
+        }
+      },
+      "optical_canopy_frac": 0.993,
+      "dedup_hit": null,
+      "visual_audit_timestamp": "2026-12-13T22:01:01Z",
+      "visual_inspected": true
+    },
+    {
       "theater": "MENA_ARID",
       "country": "Jordan",
-      "region": "Harrat al-Sham \u2014 Wisad Pools East Basalt Plateau",
+      "region": "Harrat al-Sham — Wisad Pools East Basalt Plateau",
       "zone_id": "MENA-JO-01",
       "lat": 31.945266,
       "lon": 37.547831,
@@ -1563,7 +2135,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "IRONCLAD_SURVIVOR",
-      "redteam_reason": "Visual audit (0.51m Optical + S1-RTC SAR): unmistakable ~45\u201355m prehistoric multi-chambered basalt 'Wheel' stone enclosure ('Works of the Old Men') with radial spoke walls and bright cleared petal-like courts in remote Wisad Pools Harrat al-Sham, zero modern roads/buildings or Wikidata/OSM record.",
+      "redteam_reason": "Visual audit (0.51m Optical + S1-RTC SAR): unmistakable ~45–55m prehistoric multi-chambered basalt 'Wheel' stone enclosure ('Works of the Old Men') with radial spoke walls and bright cleared petal-like courts in remote Wisad Pools Harrat al-Sham, zero modern roads/buildings or Wikidata/OSM record.",
       "candidate_id": "CHT-MENA-014",
       "plate_path": "docs/plates/CHT-MENA-014.jpg",
       "tile_npz_path": "data/processed/patches/CHT-MENA-014.npz",
@@ -1616,6 +2188,100 @@
       },
       "optical_canopy_frac": 0.196,
       "visual_audit_timestamp": "2026-12-13T17:26:43Z",
+      "visual_inspected": true
+    },
+    {
+      "candidate_id": "CHT-NL-112",
+      "theater": "NETHERLANDS_AHN4",
+      "country": "Netherlands",
+      "region": "Gelderland - Veluwe (Wolfheze / Bilderberg Woods)",
+      "zone_id": "NLW4-11",
+      "lat": 52.009036,
+      "lon": 5.801602,
+      "morphology": "barrow_mound",
+      "diameter_or_length_m": 34.0,
+      "width_m": 34.0,
+      "relief_amplitude_cm": 36.1,
+      "canopy_occluded": false,
+      "data_sources": [
+        "PDOK_AHN4_0.5m_DTM",
+        "Sentinel2_L2A",
+        "Esri_0.3m"
+      ],
+      "scores": {
+        "family_a_lidar_bf": 10.661,
+        "family_b_cropmark_bf": 0.0,
+        "family_c_sar_optical_bf": 0.0,
+        "family_d_context_bf": 1.2,
+        "raw_log_bf": 11.678,
+        "calibrated_log_bf": 1.1153,
+        "posterior_prob": 0.7531,
+        "radial_or_ortho_score": 0.95,
+        "snr_sigma": 5.68
+      },
+      "registry_vetting": {
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "osm_modern_tags": [],
+        "novelty_status": "UNCHARTED_CANDIDATE"
+      },
+      "redteam_status": "IRONCLAD_SURVIVOR",
+      "redteam_reason": "Visual audit (0.5m AHN4 VAT/SLRM/SVF + Optical + S2): museum-textbook ~30m circular leveled burial barrow (+26cm symmetric dome in both E-W and N-S profiles, Sym=0.95, SNR=5.68sigma) encircled by a continuous -12cm circular ring-ditch (~45m outer diameter) in flat open Veluwe meadow near Wolfheze; zero Wikidata/OSM overlap.",
+      "plate_path": "docs/plates/CHT-NL-112.jpg",
+      "tile_npz_path": "data/processed/patches/CHT-NL-112.npz",
+      "mundane_null_audit": {
+        "auto_triage": "PASS_TO_VISUAL_AUDIT",
+        "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+        "warnings": [],
+        "tests": {
+          "H_known_registry": {
+            "hypothesis": "H_known_registry",
+            "status": "PASS",
+            "nearest_source": null,
+            "nearest_m": null,
+            "exclusion_radius_m": 85.0,
+            "reason": "Uncharted across queried heritage registries"
+          },
+          "H_modern": {
+            "hypothesis": "H_modern",
+            "status": "PASS",
+            "osm_modern_kill": false,
+            "osm_modern_tags": [],
+            "bright_artificial_frac": 0.0002,
+            "optical_canopy_frac": 0.403,
+            "reason": "No OSM modern infrastructure or artificial surface signature"
+          },
+          "H_agri_plow_fft": {
+            "hypothesis": "H_agri_plow_fft",
+            "status": "PASS",
+            "fft_stripe_ratio": 6.01,
+            "dominant_wavelength_m": 13.68,
+            "center_pivot_flag": false,
+            "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+          },
+          "H_geology_karst_slope": {
+            "hypothesis": "H_geology_karst_slope",
+            "status": "PASS",
+            "mean_slope_deg": 0.9,
+            "core_max_neg_m": 0.11,
+            "core_max_pos_m": 0.19,
+            "snr_sigma": 5.68,
+            "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+          },
+          "H_forestry_track": {
+            "hypothesis": "H_forestry_track",
+            "status": "PASS",
+            "edge_continuity_frac": 0.0,
+            "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+          }
+        }
+      },
+      "optical_canopy_frac": 0.403,
+      "dedup_hit": null,
+      "visual_audit_timestamp": "2026-12-13T22:01:01Z",
       "visual_inspected": true
     }
   ]
