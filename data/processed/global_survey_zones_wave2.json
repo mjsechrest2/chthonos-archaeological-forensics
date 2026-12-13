@@ -1,0 +1,55 @@
+{
+  "campaign": "CHTHONOS Global Discovery Campaign — Wave 2 (Post-Red-Team Refinement)",
+  "generated_utc": "2026-12-13T16:35:00Z",
+  "owner": "global-sweeper",
+  "summary": {
+    "total_zones": 37,
+    "total_area_km2": 32.44,
+    "theaters": {
+      "US_3DEP_LIDAR": {"zones": 13, "area_km2": 13.0},
+      "MENA_ARID": {"zones": 12, "area_km2": 9.72},
+      "SOUTH_AMERICA_ANDEAN": {"zones": 12, "area_km2": 9.72}
+    }
+  },
+  "zones": [
+    {"zone_id": "US-IN-21", "theater": "US_3DEP_LIDAR", "country": "United States", "region": "Indiana — White River Wooded Terrace (Madison Co.)", "lat": 40.122, "lon": -85.565, "half_size_m": 500, "area_km2": 1.0},
+    {"zone_id": "US-IN-22", "theater": "US_3DEP_LIDAR", "country": "United States", "region": "Indiana — Killbuck / White River Woods (Madison Co.)", "lat": 40.072, "lon": -85.675, "half_size_m": 500, "area_km2": 1.0},
+    {"zone_id": "US-IN-23", "theater": "US_3DEP_LIDAR", "country": "United States", "region": "Indiana — Ohio River Wooded Terrace (Warrick Co.)", "lat": 37.962, "lon": -87.385, "half_size_m": 500, "area_km2": 1.0},
+    {"zone_id": "US-IL-24", "theater": "US_3DEP_LIDAR", "country": "United States", "region": "Illinois — American Bottom Loess Bluff (Madison Co.)", "lat": 38.718, "lon": -89.968, "half_size_m": 500, "area_km2": 1.0},
+    {"zone_id": "US-IL-26", "theater": "US_3DEP_LIDAR", "country": "United States", "region": "Illinois — Ohio River / Bay Creek Terrace (Massac/Pope Co.)", "lat": 37.118, "lon": -88.435, "half_size_m": 500, "area_km2": 1.0},
+    {"zone_id": "US-TN-27", "theater": "US_3DEP_LIDAR", "country": "United States", "region": "Tennessee — Forked Deer River Wooded Terrace (Madison Co.)", "lat": 35.458, "lon": -88.615, "half_size_m": 500, "area_km2": 1.0},
+    {"zone_id": "US-TN-28", "theater": "US_3DEP_LIDAR", "country": "United States", "region": "Tennessee — Pinson North Wooded Ridge (Madison Co.)", "lat": 35.518, "lon": -88.705, "half_size_m": 500, "area_km2": 1.0},
+    {"zone_id": "US-TN-29", "theater": "US_3DEP_LIDAR", "country": "United States", "region": "Tennessee — Tennessee River Wooded Terrace (Hardin Co.)", "lat": 35.188, "lon": -88.348, "half_size_m": 500, "area_km2": 1.0},
+    {"zone_id": "US-AL-30", "theater": "US_3DEP_LIDAR", "country": "United States", "region": "Alabama — Black Warrior River Wooded Terrace (Hale Co.)", "lat": 33.045, "lon": -87.605, "half_size_m": 500, "area_km2": 1.0},
+    {"zone_id": "US-AL-31", "theater": "US_3DEP_LIDAR", "country": "United States", "region": "Alabama — Moundville South Wooded Levee (Hale Co.)", "lat": 32.955, "lon": -87.665, "half_size_m": 500, "area_km2": 1.0},
+    {"zone_id": "US-MS-32", "theater": "US_3DEP_LIDAR", "country": "United States", "region": "Mississippi — Natchez Loess Bluff Terrace (Adams Co.)", "lat": 31.662, "lon": -91.215, "half_size_m": 500, "area_km2": 1.0},
+    {"zone_id": "US-WI-33", "theater": "US_3DEP_LIDAR", "country": "United States", "region": "Wisconsin — Crawfish River Wooded Terrace (Jefferson Co.)", "lat": 43.095, "lon": -88.838, "half_size_m": 500, "area_km2": 1.0},
+    {"zone_id": "US-NM-34", "theater": "US_3DEP_LIDAR", "country": "United States", "region": "New Mexico — Chaco East Flat Mesa Bench (Sandoval Co.)", "lat": 35.915, "lon": -107.455, "half_size_m": 500, "area_km2": 1.0},
+
+    {"zone_id": "MENA-JO-21", "theater": "MENA_ARID", "country": "Jordan", "region": "Harrat al-Sham — Wisad Pools North Basalt Plateau", "lat": 31.975, "lon": 37.535, "half_size_m": 450, "area_km2": 0.81},
+    {"zone_id": "MENA-JO-22", "theater": "MENA_ARID", "country": "Jordan", "region": "Harrat al-Sham — Wisad Pools Southeast Lava Bench", "lat": 31.915, "lon": 37.575, "half_size_m": 450, "area_km2": 0.81},
+    {"zone_id": "MENA-JO-23", "theater": "MENA_ARID", "country": "Jordan", "region": "Harrat al-Sham — Burqu South-East Basalt Fringe", "lat": 32.545, "lon": 37.935, "half_size_m": 450, "area_km2": 0.81},
+    {"zone_id": "MENA-JO-24", "theater": "MENA_ARID", "country": "Jordan", "region": "Harrat al-Sham — Burqu West Harra Plain", "lat": 32.595, "lon": 37.845, "half_size_m": 450, "area_km2": 0.81},
+    {"zone_id": "MENA-JO-25", "theater": "MENA_ARID", "country": "Jordan", "region": "Harrat al-Sham — Wadi al-Qattafi East Mesas", "lat": 31.895, "lon": 37.445, "half_size_m": 450, "area_km2": 0.81},
+    {"zone_id": "MENA-JO-26", "theater": "MENA_ARID", "country": "Jordan", "region": "Harrat al-Sham — Safawi Northeast Kite Corridor", "lat": 32.265, "lon": 37.415, "half_size_m": 450, "area_km2": 0.81},
+    {"zone_id": "MENA-SA-27", "theater": "MENA_ARID", "country": "Saudi Arabia", "region": "Harrat Khaybar — North-West Volcanic Shelf", "lat": 25.865, "lon": 39.965, "half_size_m": 450, "area_km2": 0.81},
+    {"zone_id": "MENA-SA-28", "theater": "MENA_ARID", "country": "Saudi Arabia", "region": "Harrat Khaybar — Central Kite & Mustatil Field", "lat": 25.795, "lon": 40.085, "half_size_m": 450, "area_km2": 0.81},
+    {"zone_id": "MENA-SA-29", "theater": "MENA_ARID", "country": "Saudi Arabia", "region": "Harrat Khaybar — South-East Basalt Plateau", "lat": 25.695, "lon": 40.125, "half_size_m": 450, "area_km2": 0.81},
+    {"zone_id": "MENA-SA-30", "theater": "MENA_ARID", "country": "Saudi Arabia", "region": "AlUla Periphery — Harrat Uwayrid Central Plateau", "lat": 26.745, "lon": 37.625, "half_size_m": 450, "area_km2": 0.81},
+    {"zone_id": "MENA-SA-31", "theater": "MENA_ARID", "country": "Saudi Arabia", "region": "AlUla East — Basalt Funerary Corridor", "lat": 26.815, "lon": 38.185, "half_size_m": 450, "area_km2": 0.81},
+    {"zone_id": "MENA-SA-32", "theater": "MENA_ARID", "country": "Saudi Arabia", "region": "Khaybar-Fayd — Eastern Lava Plain", "lat": 26.145, "lon": 40.195, "half_size_m": 450, "area_km2": 0.81},
+
+    {"zone_id": "SA-PE-21", "theater": "SOUTH_AMERICA_ANDEAN", "country": "Peru", "region": "Ancash — Casma Valley East Dry Pampa", "lat": -9.465, "lon": -78.245, "half_size_m": 450, "area_km2": 0.81},
+    {"zone_id": "SA-PE-22", "theater": "SOUTH_AMERICA_ANDEAN", "country": "Peru", "region": "Ancash — Casma Sechin-Chankillo Desert Bench", "lat": -9.535, "lon": -78.225, "half_size_m": 450, "area_km2": 0.81},
+    {"zone_id": "SA-PE-23", "theater": "SOUTH_AMERICA_ANDEAN", "country": "Peru", "region": "Ancash — Casma North Alluvial Fan", "lat": -9.405, "lon": -78.185, "half_size_m": 450, "area_km2": 0.81},
+    {"zone_id": "SA-PE-28", "theater": "SOUTH_AMERICA_ANDEAN", "country": "Peru", "region": "La Libertad — Moche Valley Dry Quebrada Terrace", "lat": -8.125, "lon": -78.925, "half_size_m": 450, "area_km2": 0.81},
+    {"zone_id": "SA-PE-29", "theater": "SOUTH_AMERICA_ANDEAN", "country": "Peru", "region": "Lima — Supe Valley Lower Dry Terrace", "lat": -10.895, "lon": -77.545, "half_size_m": 450, "area_km2": 0.81},
+    {"zone_id": "SA-PE-30", "theater": "SOUTH_AMERICA_ANDEAN", "country": "Peru", "region": "Lima — Supe Valley Upper Dry Bench", "lat": -10.835, "lon": -77.455, "half_size_m": 450, "area_km2": 0.81},
+    {"zone_id": "SA-PE-31", "theater": "SOUTH_AMERICA_ANDEAN", "country": "Peru", "region": "Ica — Palpa West Pampa Margin", "lat": -14.545, "lon": -75.175, "half_size_m": 450, "area_km2": 0.81},
+    {"zone_id": "SA-PE-32", "theater": "SOUTH_AMERICA_ANDEAN", "country": "Peru", "region": "Ica — Ingenio Valley South Desert Terrace", "lat": -14.665, "lon": -75.135, "half_size_m": 450, "area_km2": 0.81},
+    {"zone_id": "SA-PE-33", "theater": "SOUTH_AMERICA_ANDEAN", "country": "Peru", "region": "Arequipa — Acari Valley Lower Desert Bench", "lat": -15.445, "lon": -74.645, "half_size_m": 450, "area_km2": 0.81},
+    {"zone_id": "SA-CL-34", "theater": "SOUTH_AMERICA_ANDEAN", "country": "Chile", "region": "Arica — Azapa Valley Dry Pampa Rim", "lat": -18.545, "lon": -70.025, "half_size_m": 450, "area_km2": 0.81},
+    {"zone_id": "SA-PE-35", "theater": "SOUTH_AMERICA_ANDEAN", "country": "Peru", "region": "Ancash — Casma South-West Pampa Margin", "lat": -9.505, "lon": -78.285, "half_size_m": 450, "area_km2": 0.81},
+    {"zone_id": "SA-PE-36", "theater": "SOUTH_AMERICA_ANDEAN", "country": "Peru", "region": "Ica — Nazca Eastern Pampa Bench", "lat": -14.815, "lon": -74.915, "half_size_m": 450, "area_km2": 0.81}
+  ]
+}

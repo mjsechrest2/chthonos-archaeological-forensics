@@ -1,0 +1,394 @@
+{
+  "project": "CHTHONOS v1.0 — Multi-Modal Archaeological Forensics",
+  "investigator": "Michael Sechrest",
+  "portal_url": "https://mjsechrest2.github.io/chthonos-archaeological-forensics/",
+  "repository_url": "https://github.com/mjsechrest2/chthonos-archaeological-forensics",
+  "verification_date": "2026-12-13",
+  "verification_policy": "All email addresses and official portals below were verified directly against institutional academic or government web sources via live web search. Zero fabricated or guessed contacts.",
+  "theaters": [
+    {
+      "theater_id": "UK_ENGLAND_LIDAR",
+      "theater_name": "United Kingdom — England Bare-Earth LiDAR (EA 1m DTM)",
+      "contacts": [
+        {
+          "organization": "Historic England — Aerial Investigation & Mapping / Remote Sensing",
+          "contact_name": "Aerial Investigation & Mapping Team",
+          "role": "National aerial archaeology, LiDAR mapping, and Aerial Archaeology Mapping Explorer",
+          "email": "RemoteSensing@HistoricEngland.org.uk",
+          "secondary_email": "gis@historicengland.org.uk",
+          "portal_url": "https://historicengland.org.uk/research/methods/airborne-remote-sensing/",
+          "verification_source": "Historic England / Council for British Archaeology (archaeologyuk.org) & api.gov.uk"
+        },
+        {
+          "organization": "Historic England — National Heritage List for England (NHLE)",
+          "contact_name": "Heritage List Enquiries",
+          "role": "National heritage register & Scheduled Monument archival cross-checking",
+          "email": "heritagelistenquiries@historicengland.org.uk",
+          "portal_url": "https://historicengland.org.uk/listing/the-list/",
+          "verification_source": "data.gov.uk / Historic England"
+        },
+        {
+          "organization": "University of Bradford — Landscape Research Centre / Archaeological Sciences",
+          "contact_name": "Prof. Vincent Gaffney",
+          "role": "Chair in Landscape Archaeology (Stonehenge Hidden Landscapes Project)",
+          "email": "v.l.gaffney@bradford.ac.uk",
+          "portal_url": "https://www.bradford.ac.uk/staff/vlgaffney/",
+          "verification_source": "University of Bradford / ORCID"
+        },
+        {
+          "organization": "University of Bradford — Archaeological Sciences",
+          "contact_name": "Prof. Chris Gaffney",
+          "role": "Professor of Archaeological Sciences (Geophysical prospection & non-invasive remote sensing)",
+          "email": "c.g.gaffney@bradford.ac.uk",
+          "portal_url": "https://www.bradford.ac.uk/",
+          "verification_source": "bradford.ac.uk"
+        },
+        {
+          "organization": "University of York — Department of Archaeology",
+          "contact_name": "Dr. James Taylor",
+          "role": "Senior Lecturer in Archaeology (Digital methods, applied GIS, airborne LiDAR landscape archaeology)",
+          "email": "james.taylor@york.ac.uk",
+          "portal_url": "https://www.york.ac.uk/archaeology/",
+          "verification_source": "york.ac.uk"
+        },
+        {
+          "organization": "University of York — Department of Archaeology",
+          "contact_name": "Prof. Jonathan Finch",
+          "role": "Professor of Archaeology (Landscape survey and historical landscapes)",
+          "email": "jonathan.finch@york.ac.uk",
+          "portal_url": "https://www.york.ac.uk/archaeology/",
+          "verification_source": "york.ac.uk"
+        },
+        {
+          "organization": "University of Exeter — Department of Archaeology & Remote Sensing",
+          "contact_name": "Dr. Mark Robinson",
+          "role": "Senior Lecturer in Archaeology & Remote Sensing",
+          "email": "m.robinson3@exeter.ac.uk",
+          "portal_url": "https://www.exeter.ac.uk/",
+          "verification_source": "exeter.ac.uk"
+        }
+      ]
+    },
+    {
+      "theater_id": "NETHERLANDS_AHN4_LIDAR",
+      "theater_name": "Netherlands — Veluwe & Lower Germanic Limes (PDOK AHN4 0.5m DTM)",
+      "contacts": [
+        {
+          "organization": "Rijksdienst voor het Cultureel Erfgoed (RCE — Cultural Heritage Agency of the Netherlands)",
+          "contact_name": "RCE InfoDesk / Archaeological Heritage",
+          "role": "National archaeological heritage registry (Archis) and monument conservation",
+          "email": "info@cultureelerfgoed.nl",
+          "secondary_email": "bibliotheek@cultureelerfgoed.nl",
+          "portal_url": "https://www.cultureelerfgoed.nl/contact",
+          "verification_source": "cultureelerfgoed.nl / overheid.nl"
+        },
+        {
+          "organization": "Utrecht University — Constructing the Limes Project",
+          "contact_name": "Dr. Saskia Stevens",
+          "role": "Associate Professor of Ancient History & Classical Civilization; PI, Constructing the Limes (Veluwe Roman camps)",
+          "email": "s.l.m.stevens@uu.nl",
+          "portal_url": "https://www.uu.nl/staff/SLMStevens",
+          "verification_source": "uu.nl"
+        },
+        {
+          "organization": "Leiden University — Faculty of Archaeology (Digital Archaeology & LiDAR)",
+          "contact_name": "Dr. Wouter Verschoof-van der Vaart",
+          "role": "Assistant Professor in Digital Archaeology (Automated LiDAR detection, AHN, Veluwe barrows & Celtic fields)",
+          "email": "w.b.verschoof@arch.leidenuniv.nl",
+          "portal_url": "https://www.universiteitleiden.nl/",
+          "verification_source": "universiteitleiden.nl"
+        },
+        {
+          "organization": "Heritage Quest (Erfgoed Gezocht) — Erfgoed Gelderland / Landschap Erfgoed Utrecht",
+          "contact_name": "Dr. Eva Kaptijn",
+          "role": "Citizen-Science LiDAR Archaeology Coordinator (Veluwe & Utrechtse Heuvelrug)",
+          "email": "e.kaptijn@erfgoedgelderland.nl",
+          "secondary_email": "e.kaptijn@landschaperfgoedutrecht.nl",
+          "portal_url": "https://www.universiteitleiden.nl/",
+          "verification_source": "universiteitleiden.nl"
+        }
+      ]
+    },
+    {
+      "theater_id": "SWITZERLAND_ALTI3D_LIDAR",
+      "theater_name": "Switzerland — Alpine & Plateau Bare-Earth LiDAR (swisstopo swissALTI3D 0.5m)",
+      "contacts": [
+        {
+          "organization": "Archäologie Schweiz (Swiss Archaeology)",
+          "contact_name": "National Secretariat",
+          "role": "Nationwide Swiss archaeological association and research network",
+          "email": "info@archaeologie-schweiz.ch",
+          "portal_url": "https://www.archaeologie-schweiz.ch/",
+          "verification_source": "swiss-archaeology.ch"
+        },
+        {
+          "organization": "Kantonsarchäologie Aargau",
+          "contact_name": "Cantonal Archaeology Department Aargau",
+          "role": "Cantonal archaeological survey, Vindonissa / Aargau LiDAR & GIS documentation",
+          "email": "archaeologie@ag.ch",
+          "portal_url": "https://www.ag.ch/archaeologie",
+          "verification_source": "ag.ch"
+        },
+        {
+          "organization": "Archäologischer Dienst des Kantons Bern (ADB)",
+          "contact_name": "Cantonal Archaeological Service Bern",
+          "role": "Cantonal archaeological survey & Hallstatt/Iron Age barrow records (Bern, Ins, Bremgartenwald)",
+          "email": "adb.sab@be.ch",
+          "portal_url": "https://www.kultur.bkd.be.ch/",
+          "verification_source": "be.ch"
+        },
+        {
+          "organization": "Amt für Archäologie Thurgau",
+          "contact_name": "Cantonal Archaeological Office Thurgau",
+          "role": "Cantonal archaeological inventory & Seerücken LiDAR surveys (Frauenfeld, Thurgau)",
+          "email": "archaeologie@tg.ch",
+          "portal_url": "https://archaeologie.tg.ch/",
+          "verification_source": "tg.ch / museumsverein.sh"
+        },
+        {
+          "organization": "Kantonsarchäologie Zürich (Amt für Raumentwicklung)",
+          "contact_name": "Cantonal Archaeology Office Zürich",
+          "role": "Cantonal archaeological spatial archives and LiDAR prospection",
+          "email": "are.archaeologie@bd.zh.ch",
+          "portal_url": "https://www.zh.ch/",
+          "verification_source": "zh.ch / PLOS ONE"
+        },
+        {
+          "organization": "Direction de l'archéologie cantonale (DAC) — Canton of Vaud",
+          "contact_name": "Archéologie cantonale Vaud",
+          "role": "Cantonal archaeological records and discovery reporting (Lausanne / Vaud)",
+          "email": "archeologie@vd.ch",
+          "portal_url": "https://www.vd.ch/",
+          "verification_source": "vd.ch"
+        },
+        {
+          "organization": "University of Basel — Department of Ancient Civilizations",
+          "contact_name": "Prof. Dr. Peter-Andrew Schwarz",
+          "role": "Professor of Provincial Roman Archaeology (Alpine Roman military camp LiDAR surveys)",
+          "email": "peter-andrew.schwarz@unibas.ch",
+          "portal_url": "https://daw.philhist.unibas.ch/",
+          "verification_source": "unibas.ch"
+        },
+        {
+          "organization": "University of Bern — Institute of Archaeological Sciences",
+          "contact_name": "Prof. em. Dr. Albert Hafner",
+          "role": "Prehistoric Archaeology & Alpine/Wetland Landscape Archaeology",
+          "email": "albert.hafner@unibe.ch",
+          "portal_url": "https://www.iaw.unibe.ch/",
+          "verification_source": "unibe.ch"
+        }
+      ]
+    },
+    {
+      "theater_id": "US_3DEP_LIDAR",
+      "theater_name": "United States — Woodland, Mississippian & Southwest LiDAR (USGS 3DEP 1m DTM)",
+      "contacts": [
+        {
+          "organization": "Ohio History Connection — Hopewell Ceremonial Earthworks & Archaeology",
+          "contact_name": "Dr. Brad Lepper",
+          "role": "Senior Archaeologist, World Heritage Program (Hopewell Ceremonial Earthworks)",
+          "email": "blepper@ohiohistory.org",
+          "portal_url": "https://www.ohiohistory.org/",
+          "verification_source": "osu.edu / Ohio History Connection"
+        },
+        {
+          "organization": "Ohio History Connection — State Historic Preservation Office / Archaeology",
+          "contact_name": "Ohio History Connection Archaeology Contact",
+          "role": "Ohio Archaeological Inventory & Preservation inquiries",
+          "email": "eschofield@ohiohistory.org",
+          "portal_url": "https://www.ohiohistory.org/",
+          "verification_source": "ohiohasit.com / Ohio History Connection"
+        },
+        {
+          "organization": "University of Arkansas — Center for Advanced Spatial Technologies (CAST)",
+          "contact_name": "CAST Research Team",
+          "role": "Archaeological geospatial sciences, LiDAR prospection, and remote sensing",
+          "email": "cast@uark.edu",
+          "portal_url": "https://cast.uark.edu/",
+          "verification_source": "uark.edu"
+        },
+        {
+          "organization": "Arkansas Archeological Survey",
+          "contact_name": "Survey Coordinating Office",
+          "role": "Statewide Mississippian & Woodland archaeological site files and research",
+          "email": "arkarch@uark.edu",
+          "portal_url": "https://archeology.uark.edu/",
+          "verification_source": "uark.edu"
+        },
+        {
+          "organization": "Chaco Research Archive — University of Virginia",
+          "contact_name": "Chaco Research Archive Editorial & GIS Team",
+          "role": "San Juan Basin / Chacoan Great House & road digital archive",
+          "email": "chaco@virginia.edu",
+          "portal_url": "https://www.chacoarchive.org/",
+          "verification_source": "chacoarchive.org"
+        },
+        {
+          "organization": "Illinois State Archaeological Survey (ISAS) — University of Illinois Urbana-Champaign",
+          "contact_name": "Dr. Alleen Betzenhauser (ISAS Director)",
+          "role": "Cahokia, Kincaid Mounds & statewide Illinois archaeological survey and site records",
+          "email": "betzenha@illinois.edu",
+          "portal_url": "https://isas.illinois.edu/",
+          "verification_source": "illinois.edu"
+        },
+        {
+          "organization": "Office of Archaeological Research (OAR) — University of Alabama (Moundville)",
+          "contact_name": "Matthew Gage (Director, OAR)",
+          "role": "Moundville Archaeological Park & Alabama Mississippian archaeological records",
+          "email": "oar@ua.edu",
+          "secondary_email": "mdgage@ua.edu",
+          "portal_url": "https://oar.museums.ua.edu/",
+          "verification_source": "ua.edu"
+        },
+        {
+          "organization": "Indiana University Museum of Archaeology & Anthropology (formerly Glenn A. Black Lab)",
+          "contact_name": "Dr. Domenique Sorresso / IUMAA",
+          "role": "Curator of Midwest Archaeology (Angel Mounds, Mounds State Park & Indiana earthworks)",
+          "email": "iumaa@iu.edu",
+          "secondary_email": "dsorres@iu.edu",
+          "portal_url": "https://iumaa.iu.edu/",
+          "verification_source": "iu.edu"
+        },
+        {
+          "organization": "Tennessee Division of Archaeology (TDEC)",
+          "contact_name": "Phil Hodge (State Archaeologist) & Paige Silcox (GIS / Site File Supervisor)",
+          "role": "Pinson Mounds, Shiloh Mounds & Tennessee state archaeological site file",
+          "email": "Phil.Hodge@tn.gov",
+          "secondary_email": "Paige.Silcox@tn.gov",
+          "portal_url": "https://www.tn.gov/environment/program-areas/arch-archaeology.html",
+          "verification_source": "tn.gov"
+        },
+        {
+          "organization": "Office of State Archaeology — University of Kentucky",
+          "contact_name": "Philip Mink (Director / State Archaeologist)",
+          "role": "Kentucky state archaeological site inventory, records reviews & Ohio River Valley earthworks",
+          "email": "ky-osa@uky.edu",
+          "secondary_email": "pbmink2@uky.edu",
+          "portal_url": "https://webbosa.uky.edu/",
+          "verification_source": "uky.edu"
+        },
+        {
+          "organization": "Louisiana Division of Archaeology (DCRT)",
+          "contact_name": "Rachel Watson (State Archaeologist)",
+          "role": "Louisiana state site files, Poverty Point & Lower Mississippi Valley mound landscapes",
+          "email": "rwatson@crt.la.gov",
+          "secondary_email": "povertypoint@crt.la.gov",
+          "portal_url": "https://www.crt.state.la.us/cultural-development/archaeology/",
+          "verification_source": "louisiana.gov / crt.la.gov"
+        },
+        {
+          "organization": "National Park Service — Midwest Archeological Center (MWAC)",
+          "contact_name": "MWAC Geophysical & Archeological Survey Program",
+          "role": "Federal Midwest archaeological remote sensing & Hopewell geophysical documentation",
+          "email": null,
+          "portal_url": "https://www.nps.gov/orgs/1935/index.htm",
+          "verification_source": "nps.gov (official portal submission)"
+        }
+      ]
+    },
+    {
+      "theater_id": "ARID_MENA_OPTICAL_SAR",
+      "theater_name": "Arid MENA — Harrat Khaybar, Badia & Arabian Desert (0.3m Optical + Sentinel-1/2)",
+      "contacts": [
+        {
+          "organization": "University of Oxford — EAMENA (Endangered Archaeology in the Middle East and North Africa)",
+          "contact_name": "EAMENA Database & Remote Sensing Team",
+          "role": "Satellite archaeological mapping, desert kites, stone structures, and open heritage database",
+          "email": "eamena@arch.ox.ac.uk",
+          "portal_url": "https://eamena.org/",
+          "verification_source": "eamena.org"
+        },
+        {
+          "organization": "APAAME (Aerial Photographic Archive for Archaeology in the Middle East)",
+          "contact_name": "Prof. David Kennedy & APAAME Archive",
+          "role": "Director of APAAME; aerial archaeology of Jordan & Arabian desert stone structures",
+          "email": "apaame-classics@uwa.edu.au",
+          "secondary_email": "david.kennedy@uwa.edu.au",
+          "portal_url": "https://www.apaame.org/",
+          "verification_source": "apaame.org / uwa.edu.au"
+        },
+        {
+          "organization": "University of Western Australia — AAKSA (Aerial Archaeology in the Kingdom of Saudi Arabia)",
+          "contact_name": "Dr. Hugh Thomas",
+          "role": "Co-Director, AAKSA Project (Mustatils, desert kites, funerary avenues in AlUla & Khaybar)",
+          "email": "hugh.thomas@uwa.edu.au",
+          "portal_url": "https://www.uwa.edu.au/",
+          "verification_source": "uwa.edu.au"
+        },
+        {
+          "organization": "University of Western Australia — AAKSA Project",
+          "contact_name": "Dr. Melissa Kennedy",
+          "role": "Co-Director, AAKSA Project (Neolithic Arabian desert stone monuments & remote sensing)",
+          "email": "melissa.kennedy@uwa.edu.au",
+          "portal_url": "https://www.uwa.edu.au/",
+          "verification_source": "PLOS ONE / uwa.edu.au"
+        },
+        {
+          "organization": "Harvard University — Department of Anthropology",
+          "contact_name": "Prof. Jason Ur",
+          "role": "Stephen Phillips Professor of Archaeology and Ethnology (Near Eastern satellite remote sensing)",
+          "email": "jasonur@fas.harvard.edu",
+          "portal_url": "https://anthropology.fas.harvard.edu/",
+          "verification_source": "harvard.edu"
+        }
+      ]
+    },
+    {
+      "theater_id": "SOUTH_AMERICA_ANDES_OPTICAL",
+      "theater_name": "South America / Peru — Coastal & Andean Geoglyphs, Compounds & Terraces",
+      "contacts": [
+        {
+          "organization": "Vanderbilt University — Spatial Analysis Research Laboratory (GeoPACHA)",
+          "contact_name": "Prof. Steven A. Wernke",
+          "role": "Professor and Chair of Anthropology; Co-Director of GeoPACHA (Geospatial Platform for Andean Culture, History and Archaeology)",
+          "email": "s.wernke@vanderbilt.edu",
+          "portal_url": "https://geopacha.org/",
+          "verification_source": "vanderbilt.edu / wernkelab.org"
+        },
+        {
+          "organization": "Brown University — Department of Anthropology (GeoPACHA)",
+          "contact_name": "Prof. Parker VanValkenburgh",
+          "role": "Associate Professor of Anthropology; Co-Director of GeoPACHA (Peruvian coast & highlands satellite survey)",
+          "email": "parker_vanvalkenburgh@brown.edu",
+          "portal_url": "https://geopacha.org/",
+          "verification_source": "brown.edu"
+        },
+        {
+          "organization": "Yamagata University — Institute of Nasca",
+          "contact_name": "Prof. Masato Sakai",
+          "role": "Professor of Cultural Anthropology & Andean Archaeology (Nasca geoglyphs & AI remote sensing)",
+          "email": "sakai@human.kj.yamagata-u.ac.jp",
+          "portal_url": "https://www.yamagata-u.ac.jp/en/",
+          "verification_source": "yamagata-u.ac.jp"
+        },
+        {
+          "organization": "Universidad de Tarapacá — Museo Arqueológico San Miguel de Azapa",
+          "contact_name": "Museo Arqueológico San Miguel de Azapa (MASMA)",
+          "role": "Azapa & Camarones Valley archaeology, Atacama geoglyphs and desert heritage (Arica, Chile)",
+          "email": "masma@gestion.uta.cl",
+          "secondary_email": "masma@uta.cl",
+          "portal_url": "https://patrimoniocultural.chinchorro.uta.cl/",
+          "verification_source": "uta.cl / registromuseoschile.cl"
+        },
+        {
+          "organization": "Consejo de Monumentos Nacionales de Chile (CMN)",
+          "contact_name": "Área de Patrimonio Arqueológico",
+          "role": "National archaeological heritage registry and site reporting for Chile (Azapa / Camarones)",
+          "email": "arqueologia@monumentos.gob.cl",
+          "secondary_email": "info@monumentos.gob.cl",
+          "portal_url": "https://www.monumentos.gob.cl/",
+          "verification_source": "monumentos.gob.cl"
+        },
+        {
+          "organization": "Ministerio de Cultura del Perú (Ministry of Culture, Peru)",
+          "contact_name": "Dirección General de Patrimonio Arqueológico Inmueble (DGPA)",
+          "role": "Official national archaeological heritage authority and virtual submission desk",
+          "email": null,
+          "portal_url": "https://www.gob.pe/cultura",
+          "secondary_portal_url": "https://enlinea.cultura.pe/",
+          "verification_source": "gob.pe / cultura.gob.pe"
+        }
+      ]
+    }
+  ]
+}

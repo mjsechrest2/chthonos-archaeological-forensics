@@ -1,0 +1,1187 @@
+{
+  "stats": {
+    "theater": "SWITZERLAND_ALTI3D",
+    "tiles_attempted": 12,
+    "tiles_screened": 12,
+    "total_area_km2": 4.327,
+    "raw_detections": 264,
+    "edge_or_quality_filtered": 195,
+    "registry_vetted": 42,
+    "auto_killed_modern": 10,
+    "auto_killed_known": 1,
+    "uncharted_before_gate": 22,
+    "uncharted_above_bf_gate": 22,
+    "forwarded_to_redteam": 15,
+    "min_raw_bf_gate": 5.5,
+    "elapsed_s": 415.8,
+    "zones": [
+      {
+        "zone_id": "CH-01",
+        "theater": "SWITZERLAND_ALTI3D",
+        "region": "Aargau - Cheisacher / B\u00f6zberg Jura Woods",
+        "lat": 47.511,
+        "lon": 8.135,
+        "ok": true,
+        "area_km2": 0.3606,
+        "valid_frac": 1.0,
+        "raw_detections": 22,
+        "edge_or_quality_filtered": 19,
+        "vetted_count": 3,
+        "auto_killed_modern": 1,
+        "auto_killed_known": 0,
+        "uncharted_hits": 2,
+        "stage1_s": 7.06,
+        "error": null
+      },
+      {
+        "zone_id": "CH-02",
+        "theater": "SWITZERLAND_ALTI3D",
+        "region": "Aargau - Lenzburg / Esterliturm Woods",
+        "lat": 47.372,
+        "lon": 8.181,
+        "ok": true,
+        "area_km2": 0.3606,
+        "valid_frac": 1.0,
+        "raw_detections": 22,
+        "edge_or_quality_filtered": 13,
+        "vetted_count": 6,
+        "auto_killed_modern": 2,
+        "auto_killed_known": 0,
+        "uncharted_hits": 4,
+        "stage1_s": 12.57,
+        "error": null
+      },
+      {
+        "zone_id": "CH-03",
+        "theater": "SWITZERLAND_ALTI3D",
+        "region": "Aargau - Suhrental / Unterkulm Forested Ridge",
+        "lat": 47.309,
+        "lon": 8.089,
+        "ok": true,
+        "area_km2": 0.3606,
+        "valid_frac": 1.0,
+        "raw_detections": 22,
+        "edge_or_quality_filtered": 20,
+        "vetted_count": 2,
+        "auto_killed_modern": 2,
+        "auto_killed_known": 0,
+        "uncharted_hits": 0,
+        "stage1_s": 12.74,
+        "error": null
+      },
+      {
+        "zone_id": "CH-04",
+        "theater": "SWITZERLAND_ALTI3D",
+        "region": "Aargau - Fricktal / Zeiningen Jura Woods",
+        "lat": 47.526,
+        "lon": 7.878,
+        "ok": true,
+        "area_km2": 0.3606,
+        "valid_frac": 1.0,
+        "raw_detections": 22,
+        "edge_or_quality_filtered": 20,
+        "vetted_count": 2,
+        "auto_killed_modern": 0,
+        "auto_killed_known": 0,
+        "uncharted_hits": 2,
+        "stage1_s": 19.78,
+        "error": null
+      },
+      {
+        "zone_id": "CH-05",
+        "theater": "SWITZERLAND_ALTI3D",
+        "region": "Solothurn - Bucheggberg Forested Ridge",
+        "lat": 47.14,
+        "lon": 7.448,
+        "ok": true,
+        "area_km2": 0.3606,
+        "valid_frac": 1.0,
+        "raw_detections": 22,
+        "edge_or_quality_filtered": 11,
+        "vetted_count": 6,
+        "auto_killed_modern": 3,
+        "auto_killed_known": 0,
+        "uncharted_hits": 3,
+        "stage1_s": 15.22,
+        "error": null
+      },
+      {
+        "zone_id": "CH-06",
+        "theater": "SWITZERLAND_ALTI3D",
+        "region": "Bern - Grauholz / Bantiger Forest",
+        "lat": 46.998,
+        "lon": 7.498,
+        "ok": true,
+        "area_km2": 0.3606,
+        "valid_frac": 1.0,
+        "raw_detections": 22,
+        "edge_or_quality_filtered": 22,
+        "vetted_count": 0,
+        "auto_killed_modern": 0,
+        "auto_killed_known": 0,
+        "uncharted_hits": 0,
+        "stage1_s": 10.01,
+        "error": null
+      },
+      {
+        "zone_id": "CH-07",
+        "theater": "SWITZERLAND_ALTI3D",
+        "region": "Bern - Forst / Neuenegg Woods",
+        "lat": 46.912,
+        "lon": 7.319,
+        "ok": true,
+        "area_km2": 0.3606,
+        "valid_frac": 1.0,
+        "raw_detections": 22,
+        "edge_or_quality_filtered": 8,
+        "vetted_count": 6,
+        "auto_killed_modern": 0,
+        "auto_killed_known": 0,
+        "uncharted_hits": 6,
+        "stage1_s": 8.98,
+        "error": null
+      },
+      {
+        "zone_id": "CH-08",
+        "theater": "SWITZERLAND_ALTI3D",
+        "region": "Bern - Seeland / Jensberg Forest",
+        "lat": 47.1085,
+        "lon": 7.269,
+        "ok": true,
+        "area_km2": 0.3606,
+        "valid_frac": 1.0,
+        "raw_detections": 22,
+        "edge_or_quality_filtered": 21,
+        "vetted_count": 1,
+        "auto_killed_modern": 0,
+        "auto_killed_known": 1,
+        "uncharted_hits": 0,
+        "stage1_s": 5.98,
+        "error": null
+      },
+      {
+        "zone_id": "CH-09",
+        "theater": "SWITZERLAND_ALTI3D",
+        "region": "Vaud - Bois de Jorat (Lausanne-Moudon Plateau)",
+        "lat": 46.591,
+        "lon": 6.698,
+        "ok": true,
+        "area_km2": 0.3606,
+        "valid_frac": 1.0,
+        "raw_detections": 22,
+        "edge_or_quality_filtered": 7,
+        "vetted_count": 6,
+        "auto_killed_modern": 0,
+        "auto_killed_known": 0,
+        "uncharted_hits": 6,
+        "stage1_s": 14.55,
+        "error": null
+      },
+      {
+        "zone_id": "CH-10",
+        "theater": "SWITZERLAND_ALTI3D",
+        "region": "Fribourg / Vaud - Bois de Ch\u00e2tel / Broye Ridge",
+        "lat": 46.85,
+        "lon": 7.026,
+        "ok": true,
+        "area_km2": 0.3606,
+        "valid_frac": 1.0,
+        "raw_detections": 22,
+        "edge_or_quality_filtered": 14,
+        "vetted_count": 6,
+        "auto_killed_modern": 2,
+        "auto_killed_known": 0,
+        "uncharted_hits": 4,
+        "stage1_s": 11.0,
+        "error": null
+      },
+      {
+        "zone_id": "CH-11",
+        "theater": "SWITZERLAND_ALTI3D",
+        "region": "Z\u00fcrich - Irchel Plateau Forest",
+        "lat": 47.539,
+        "lon": 8.606,
+        "ok": true,
+        "area_km2": 0.3606,
+        "valid_frac": 1.0,
+        "raw_detections": 22,
+        "edge_or_quality_filtered": 19,
+        "vetted_count": 3,
+        "auto_killed_modern": 0,
+        "auto_killed_known": 0,
+        "uncharted_hits": 3,
+        "stage1_s": 10.29,
+        "error": null
+      },
+      {
+        "zone_id": "CH-12",
+        "theater": "SWITZERLAND_ALTI3D",
+        "region": "Z\u00fcrich - Stadlerberg / Wehntal Forest",
+        "lat": 47.5395,
+        "lon": 8.4585,
+        "ok": true,
+        "area_km2": 0.3606,
+        "valid_frac": 1.0,
+        "raw_detections": 22,
+        "edge_or_quality_filtered": 21,
+        "vetted_count": 1,
+        "auto_killed_modern": 0,
+        "auto_killed_known": 0,
+        "uncharted_hits": 1,
+        "stage1_s": 7.81,
+        "error": null
+      }
+    ]
+  },
+  "candidates": [
+    {
+      "candidate_id": "CHT-CH-001",
+      "theater": "SWITZERLAND_ALTI3D",
+      "country": "Switzerland",
+      "region": "Bern - Forst / Neuenegg Woods",
+      "zone_id": "CH-07",
+      "corridor": "Aventicum - Brenodurum Roman road woodland",
+      "lat": 46.911137,
+      "lon": 7.318806,
+      "morphology": "barrow_mound",
+      "diameter_or_length_m": 52.0,
+      "width_m": 52.0,
+      "relief_amplitude_cm": 241.1,
+      "canopy_occluded": true,
+      "canopy_fraction": 0.557,
+      "data_sources": [
+        "swisstopo_ALTI3D_0.5m_DTM",
+        "Sentinel2_L2A",
+        "SWISSIMAGE_0.25m"
+      ],
+      "scores": {
+        "family_a_lidar_bf": 13.83,
+        "family_b_cropmark_bf": 0.0,
+        "family_c_sar_optical_bf": 1.1,
+        "family_d_context_bf": 1.2,
+        "raw_log_bf": 15.656,
+        "calibrated_log_bf": 1.7276,
+        "posterior_prob": 0.8491,
+        "radial_or_ortho_score": 0.793,
+        "snr_sigma": 11.24
+      },
+      "detector_metrics": {
+        "bank_ditch_contrast_cm": 97.1,
+        "azimuth_coverage": 1.0,
+        "compactness": 0.948,
+        "plow_fft_score": 0.0,
+        "mean_slope_deg": 12.15,
+        "s2_features": {
+          "delta_ndvi_z": -0.233,
+          "ndre_z": 0.094,
+          "swir_soil_z": -0.22,
+          "persistence": 0.0,
+          "ndvi_dry_local": 0.533
+        },
+        "meta_features": {
+          "scale_m": 52.0,
+          "dipole_sign": "positive"
+        }
+      },
+      "registry_vetting": {
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "osm_modern_tags": [],
+        "novelty_status": "UNCHARTED_CANDIDATE"
+      },
+      "redteam_status": "PENDING",
+      "redteam_reason": "",
+      "plate_path": "docs/plates/CHT-CH-001.jpg",
+      "tile_npz_path": "data/processed/patches/CHT-CH-001.npz"
+    },
+    {
+      "candidate_id": "CHT-CH-002",
+      "theater": "SWITZERLAND_ALTI3D",
+      "country": "Switzerland",
+      "region": "Z\u00fcrich - Irchel Plateau Forest",
+      "zone_id": "CH-11",
+      "corridor": "Rhine Limes / Irchel Roman watchtower & Hallstatt woods",
+      "lat": 47.538414,
+      "lon": 8.60325,
+      "morphology": "barrow_mound",
+      "diameter_or_length_m": 22.0,
+      "width_m": 22.0,
+      "relief_amplitude_cm": 219.1,
+      "canopy_occluded": true,
+      "canopy_fraction": 0.636,
+      "data_sources": [
+        "swisstopo_ALTI3D_0.5m_DTM",
+        "Sentinel2_L2A",
+        "SWISSIMAGE_0.25m"
+      ],
+      "scores": {
+        "family_a_lidar_bf": 13.811,
+        "family_b_cropmark_bf": 0.0,
+        "family_c_sar_optical_bf": 1.1,
+        "family_d_context_bf": 1.2,
+        "raw_log_bf": 15.637,
+        "calibrated_log_bf": 1.7246,
+        "posterior_prob": 0.8487,
+        "radial_or_ortho_score": 0.803,
+        "snr_sigma": 13.94
+      },
+      "detector_metrics": {
+        "bank_ditch_contrast_cm": 52.4,
+        "azimuth_coverage": 1.0,
+        "compactness": 0.951,
+        "plow_fft_score": 0.0,
+        "mean_slope_deg": 15.52,
+        "s2_features": {
+          "delta_ndvi_z": -0.218,
+          "ndre_z": -0.127,
+          "swir_soil_z": -0.158,
+          "persistence": 0.25,
+          "ndvi_dry_local": 0.573
+        },
+        "meta_features": {
+          "scale_m": 22.0,
+          "dipole_sign": "positive"
+        }
+      },
+      "registry_vetting": {
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "osm_modern_tags": [],
+        "novelty_status": "UNCHARTED_CANDIDATE"
+      },
+      "redteam_status": "PENDING",
+      "redteam_reason": "",
+      "plate_path": "docs/plates/CHT-CH-002.jpg",
+      "tile_npz_path": "data/processed/patches/CHT-CH-002.npz"
+    },
+    {
+      "candidate_id": "CHT-CH-003",
+      "theater": "SWITZERLAND_ALTI3D",
+      "country": "Switzerland",
+      "region": "Z\u00fcrich - Irchel Plateau Forest",
+      "zone_id": "CH-11",
+      "corridor": "Rhine Limes / Irchel Roman watchtower & Hallstatt woods",
+      "lat": 47.538263,
+      "lon": 8.60658,
+      "morphology": "annular_ringwork",
+      "diameter_or_length_m": 24.0,
+      "width_m": 24.0,
+      "relief_amplitude_cm": 241.2,
+      "canopy_occluded": true,
+      "canopy_fraction": 0.4,
+      "data_sources": [
+        "swisstopo_ALTI3D_0.5m_DTM",
+        "Sentinel2_L2A",
+        "SWISSIMAGE_0.25m"
+      ],
+      "scores": {
+        "family_a_lidar_bf": 12.904,
+        "family_b_cropmark_bf": 0.0,
+        "family_c_sar_optical_bf": 1.1,
+        "family_d_context_bf": 1.2,
+        "raw_log_bf": 14.73,
+        "calibrated_log_bf": 1.585,
+        "posterior_prob": 0.8299,
+        "radial_or_ortho_score": 0.692,
+        "snr_sigma": 12.96
+      },
+      "detector_metrics": {
+        "bank_ditch_contrast_cm": 37.8,
+        "azimuth_coverage": 1.0,
+        "compactness": 0.923,
+        "plow_fft_score": 0.0,
+        "mean_slope_deg": 16.55,
+        "s2_features": {
+          "delta_ndvi_z": -0.623,
+          "ndre_z": -0.046,
+          "swir_soil_z": -0.134,
+          "persistence": 0.0,
+          "ndvi_dry_local": 0.598
+        },
+        "meta_features": {
+          "scale_m": 24.0,
+          "dipole_sign": "negative_ditch"
+        }
+      },
+      "registry_vetting": {
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "osm_modern_tags": [],
+        "novelty_status": "UNCHARTED_CANDIDATE"
+      },
+      "redteam_status": "PENDING",
+      "redteam_reason": "",
+      "plate_path": "docs/plates/CHT-CH-003.jpg",
+      "tile_npz_path": "data/processed/patches/CHT-CH-003.npz"
+    },
+    {
+      "candidate_id": "CHT-CH-004",
+      "theater": "SWITZERLAND_ALTI3D",
+      "country": "Switzerland",
+      "region": "Aargau - Lenzburg / Esterliturm Woods",
+      "zone_id": "CH-02",
+      "corridor": "Vindonissa southern hinterland Hallstatt & Roman ridge",
+      "lat": 47.371894,
+      "lon": 8.178167,
+      "morphology": "barrow_mound",
+      "diameter_or_length_m": 14.0,
+      "width_m": 14.0,
+      "relief_amplitude_cm": 143.9,
+      "canopy_occluded": true,
+      "canopy_fraction": 0.859,
+      "data_sources": [
+        "swisstopo_ALTI3D_0.5m_DTM",
+        "Sentinel2_L2A",
+        "SWISSIMAGE_0.25m"
+      ],
+      "scores": {
+        "family_a_lidar_bf": 12.755,
+        "family_b_cropmark_bf": 1.143,
+        "family_c_sar_optical_bf": 1.1,
+        "family_d_context_bf": 1.2,
+        "raw_log_bf": 15.327,
+        "calibrated_log_bf": 1.6769,
+        "posterior_prob": 0.8425,
+        "radial_or_ortho_score": 0.812,
+        "snr_sigma": 9.98
+      },
+      "detector_metrics": {
+        "bank_ditch_contrast_cm": 55.5,
+        "azimuth_coverage": 1.0,
+        "compactness": 0.953,
+        "plow_fft_score": 0.0,
+        "mean_slope_deg": 12.99,
+        "s2_features": {
+          "delta_ndvi_z": -1.458,
+          "ndre_z": -0.687,
+          "swir_soil_z": -1.203,
+          "persistence": 0.75,
+          "ndvi_dry_local": 0.497
+        },
+        "meta_features": {
+          "scale_m": 14.0,
+          "dipole_sign": "positive"
+        }
+      },
+      "registry_vetting": {
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "osm_modern_tags": [],
+        "novelty_status": "UNCHARTED_CANDIDATE"
+      },
+      "redteam_status": "PENDING",
+      "redteam_reason": "",
+      "plate_path": "docs/plates/CHT-CH-004.jpg",
+      "tile_npz_path": "data/processed/patches/CHT-CH-004.npz"
+    },
+    {
+      "candidate_id": "CHT-CH-005",
+      "theater": "SWITZERLAND_ALTI3D",
+      "country": "Switzerland",
+      "region": "Vaud - Bois de Jorat (Lausanne-Moudon Plateau)",
+      "zone_id": "CH-09",
+      "corridor": "Lousonna - Minnodunum - Aventicum forest corridor",
+      "lat": 46.589267,
+      "lon": 6.701037,
+      "morphology": "barrow_mound",
+      "diameter_or_length_m": 22.0,
+      "width_m": 22.0,
+      "relief_amplitude_cm": 185.5,
+      "canopy_occluded": true,
+      "canopy_fraction": 0.688,
+      "data_sources": [
+        "swisstopo_ALTI3D_0.5m_DTM",
+        "Sentinel2_L2A",
+        "SWISSIMAGE_0.25m"
+      ],
+      "scores": {
+        "family_a_lidar_bf": 11.679,
+        "family_b_cropmark_bf": 0.0,
+        "family_c_sar_optical_bf": 1.1,
+        "family_d_context_bf": 1.2,
+        "raw_log_bf": 13.504,
+        "calibrated_log_bf": 1.3964,
+        "posterior_prob": 0.8016,
+        "radial_or_ortho_score": 0.741,
+        "snr_sigma": 9.36
+      },
+      "detector_metrics": {
+        "bank_ditch_contrast_cm": 35.9,
+        "azimuth_coverage": 1.0,
+        "compactness": 0.935,
+        "plow_fft_score": 0.0,
+        "mean_slope_deg": 8.5,
+        "s2_features": {
+          "delta_ndvi_z": -0.85,
+          "ndre_z": -0.568,
+          "swir_soil_z": -0.572,
+          "persistence": 0.25,
+          "ndvi_dry_local": 0.469
+        },
+        "meta_features": {
+          "scale_m": 22.0,
+          "dipole_sign": "positive"
+        }
+      },
+      "registry_vetting": {
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "osm_modern_tags": [],
+        "novelty_status": "UNCHARTED_CANDIDATE"
+      },
+      "redteam_status": "PENDING",
+      "redteam_reason": "",
+      "plate_path": "docs/plates/CHT-CH-005.jpg",
+      "tile_npz_path": "data/processed/patches/CHT-CH-005.npz"
+    },
+    {
+      "candidate_id": "CHT-CH-006",
+      "theater": "SWITZERLAND_ALTI3D",
+      "country": "Switzerland",
+      "region": "Vaud - Bois de Jorat (Lausanne-Moudon Plateau)",
+      "zone_id": "CH-09",
+      "corridor": "Lousonna - Minnodunum - Aventicum forest corridor",
+      "lat": 46.592148,
+      "lon": 6.700006,
+      "morphology": "rectilinear_enclosure",
+      "diameter_or_length_m": 52.0,
+      "width_m": 44.0,
+      "relief_amplitude_cm": 214.2,
+      "canopy_occluded": true,
+      "canopy_fraction": 0.747,
+      "data_sources": [
+        "swisstopo_ALTI3D_0.5m_DTM",
+        "Sentinel2_L2A",
+        "SWISSIMAGE_0.25m"
+      ],
+      "scores": {
+        "family_a_lidar_bf": 11.985,
+        "family_b_cropmark_bf": 0.0,
+        "family_c_sar_optical_bf": 1.1,
+        "family_d_context_bf": 0.552,
+        "raw_log_bf": 13.323,
+        "calibrated_log_bf": 1.3685,
+        "posterior_prob": 0.7971,
+        "radial_or_ortho_score": 0.498,
+        "snr_sigma": 11.49
+      },
+      "detector_metrics": {
+        "bank_ditch_contrast_cm": 46.3,
+        "azimuth_coverage": 1.0,
+        "compactness": 0.846,
+        "plow_fft_score": 0.0,
+        "mean_slope_deg": 7.81,
+        "s2_features": {
+          "delta_ndvi_z": -0.12,
+          "ndre_z": 0.056,
+          "swir_soil_z": -0.072,
+          "persistence": 0.0,
+          "ndvi_dry_local": 0.489
+        },
+        "meta_features": {
+          "orientation_deg": 67.5,
+          "interior_elevation_cm": -29.4,
+          "dipole_sign": "negative_ditch"
+        }
+      },
+      "registry_vetting": {
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "osm_modern_tags": [],
+        "novelty_status": "UNCHARTED_CANDIDATE"
+      },
+      "redteam_status": "PENDING",
+      "redteam_reason": "",
+      "plate_path": "docs/plates/CHT-CH-006.jpg",
+      "tile_npz_path": "data/processed/patches/CHT-CH-006.npz"
+    },
+    {
+      "candidate_id": "CHT-CH-007",
+      "theater": "SWITZERLAND_ALTI3D",
+      "country": "Switzerland",
+      "region": "Fribourg / Vaud - Bois de Ch\u00e2tel / Broye Ridge",
+      "zone_id": "CH-10",
+      "corridor": "Aventicum (Avenches) immediate wooded hills",
+      "lat": 46.851084,
+      "lon": 7.027512,
+      "morphology": "barrow_mound",
+      "diameter_or_length_m": 22.0,
+      "width_m": 22.0,
+      "relief_amplitude_cm": 103.7,
+      "canopy_occluded": true,
+      "canopy_fraction": 0.888,
+      "data_sources": [
+        "swisstopo_ALTI3D_0.5m_DTM",
+        "Sentinel2_L2A",
+        "SWISSIMAGE_0.25m"
+      ],
+      "scores": {
+        "family_a_lidar_bf": 11.223,
+        "family_b_cropmark_bf": 0.0,
+        "family_c_sar_optical_bf": 1.1,
+        "family_d_context_bf": 1.006,
+        "raw_log_bf": 12.895,
+        "calibrated_log_bf": 1.3026,
+        "posterior_prob": 0.7863,
+        "radial_or_ortho_score": 0.81,
+        "snr_sigma": 8.57
+      },
+      "detector_metrics": {
+        "bank_ditch_contrast_cm": 23.3,
+        "azimuth_coverage": 1.0,
+        "compactness": 0.952,
+        "plow_fft_score": 0.0,
+        "mean_slope_deg": 8.6,
+        "s2_features": {
+          "delta_ndvi_z": 0.65,
+          "ndre_z": 0.427,
+          "swir_soil_z": 0.264,
+          "persistence": 0.0,
+          "ndvi_dry_local": 0.587
+        },
+        "meta_features": {
+          "scale_m": 22.0,
+          "dipole_sign": "positive"
+        }
+      },
+      "registry_vetting": {
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "osm_modern_tags": [],
+        "novelty_status": "UNCHARTED_CANDIDATE"
+      },
+      "redteam_status": "PENDING",
+      "redteam_reason": "",
+      "plate_path": "docs/plates/CHT-CH-007.jpg",
+      "tile_npz_path": "data/processed/patches/CHT-CH-007.npz"
+    },
+    {
+      "candidate_id": "CHT-CH-008",
+      "theater": "SWITZERLAND_ALTI3D",
+      "country": "Switzerland",
+      "region": "Fribourg / Vaud - Bois de Ch\u00e2tel / Broye Ridge",
+      "zone_id": "CH-10",
+      "corridor": "Aventicum (Avenches) immediate wooded hills",
+      "lat": 46.851922,
+      "lon": 7.02799,
+      "morphology": "barrow_mound",
+      "diameter_or_length_m": 34.0,
+      "width_m": 34.0,
+      "relief_amplitude_cm": 307.2,
+      "canopy_occluded": true,
+      "canopy_fraction": 0.83,
+      "data_sources": [
+        "swisstopo_ALTI3D_0.5m_DTM",
+        "Sentinel2_L2A",
+        "SWISSIMAGE_0.25m"
+      ],
+      "scores": {
+        "family_a_lidar_bf": 11.821,
+        "family_b_cropmark_bf": 0.0,
+        "family_c_sar_optical_bf": 1.1,
+        "family_d_context_bf": 1.2,
+        "raw_log_bf": 13.647,
+        "calibrated_log_bf": 1.4184,
+        "posterior_prob": 0.8051,
+        "radial_or_ortho_score": 0.583,
+        "snr_sigma": 8.93
+      },
+      "detector_metrics": {
+        "bank_ditch_contrast_cm": 82.4,
+        "azimuth_coverage": 1.0,
+        "compactness": 0.896,
+        "plow_fft_score": 0.0,
+        "mean_slope_deg": 12.27,
+        "s2_features": {
+          "delta_ndvi_z": -0.147,
+          "ndre_z": -0.071,
+          "swir_soil_z": 0.142,
+          "persistence": 0.25,
+          "ndvi_dry_local": 0.578
+        },
+        "meta_features": {
+          "scale_m": 34.0,
+          "dipole_sign": "positive"
+        }
+      },
+      "registry_vetting": {
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "osm_modern_tags": [],
+        "novelty_status": "UNCHARTED_CANDIDATE"
+      },
+      "redteam_status": "PENDING",
+      "redteam_reason": "",
+      "plate_path": "docs/plates/CHT-CH-008.jpg",
+      "tile_npz_path": "data/processed/patches/CHT-CH-008.npz"
+    },
+    {
+      "candidate_id": "CHT-CH-009",
+      "theater": "SWITZERLAND_ALTI3D",
+      "country": "Switzerland",
+      "region": "Aargau - Lenzburg / Esterliturm Woods",
+      "zone_id": "CH-02",
+      "corridor": "Vindonissa southern hinterland Hallstatt & Roman ridge",
+      "lat": 47.371151,
+      "lon": 8.180394,
+      "morphology": "rectilinear_enclosure",
+      "diameter_or_length_m": 52.0,
+      "width_m": 44.0,
+      "relief_amplitude_cm": 289.4,
+      "canopy_occluded": true,
+      "canopy_fraction": 0.729,
+      "data_sources": [
+        "swisstopo_ALTI3D_0.5m_DTM",
+        "Sentinel2_L2A",
+        "SWISSIMAGE_0.25m"
+      ],
+      "scores": {
+        "family_a_lidar_bf": 11.798,
+        "family_b_cropmark_bf": 0.0,
+        "family_c_sar_optical_bf": 1.1,
+        "family_d_context_bf": 1.2,
+        "raw_log_bf": 13.624,
+        "calibrated_log_bf": 1.4148,
+        "posterior_prob": 0.8045,
+        "radial_or_ortho_score": 0.489,
+        "snr_sigma": 11.45
+      },
+      "detector_metrics": {
+        "bank_ditch_contrast_cm": 53.4,
+        "azimuth_coverage": 1.0,
+        "compactness": 0.846,
+        "plow_fft_score": 0.436,
+        "mean_slope_deg": 11.2,
+        "s2_features": {
+          "delta_ndvi_z": 0.0,
+          "ndre_z": 0.303,
+          "swir_soil_z": 0.321,
+          "persistence": 0.0,
+          "ndvi_dry_local": 0.584
+        },
+        "meta_features": {
+          "orientation_deg": 67.5,
+          "interior_elevation_cm": -25.5,
+          "dipole_sign": "negative_ditch"
+        }
+      },
+      "registry_vetting": {
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": 255.5,
+        "osm_modern_kill": false,
+        "osm_modern_tags": [],
+        "novelty_status": "UNCHARTED_CANDIDATE"
+      },
+      "redteam_status": "PENDING",
+      "redteam_reason": "",
+      "plate_path": "docs/plates/CHT-CH-009.jpg",
+      "tile_npz_path": "data/processed/patches/CHT-CH-009.npz"
+    },
+    {
+      "candidate_id": "CHT-CH-010",
+      "theater": "SWITZERLAND_ALTI3D",
+      "country": "Switzerland",
+      "region": "Solothurn - Bucheggberg Forested Ridge",
+      "zone_id": "CH-05",
+      "corridor": "Salodurum (Solothurn) - Petinesca wooded plateau",
+      "lat": 47.140268,
+      "lon": 7.449185,
+      "morphology": "annular_ringwork",
+      "diameter_or_length_m": 16.0,
+      "width_m": 16.0,
+      "relief_amplitude_cm": 246.0,
+      "canopy_occluded": true,
+      "canopy_fraction": 0.771,
+      "data_sources": [
+        "swisstopo_ALTI3D_0.5m_DTM",
+        "Sentinel2_L2A",
+        "SWISSIMAGE_0.25m"
+      ],
+      "scores": {
+        "family_a_lidar_bf": 11.197,
+        "family_b_cropmark_bf": 0.0,
+        "family_c_sar_optical_bf": 1.1,
+        "family_d_context_bf": 0.666,
+        "raw_log_bf": 12.618,
+        "calibrated_log_bf": 1.26,
+        "posterior_prob": 0.779,
+        "radial_or_ortho_score": 0.749,
+        "snr_sigma": 8.62
+      },
+      "detector_metrics": {
+        "bank_ditch_contrast_cm": 19.5,
+        "azimuth_coverage": 1.0,
+        "compactness": 0.937,
+        "plow_fft_score": 0.0,
+        "mean_slope_deg": 10.46,
+        "s2_features": {
+          "delta_ndvi_z": 0.361,
+          "ndre_z": 0.614,
+          "swir_soil_z": 0.135,
+          "persistence": 0.0,
+          "ndvi_dry_local": 0.556
+        },
+        "meta_features": {
+          "scale_m": 16.0,
+          "dipole_sign": "positive"
+        }
+      },
+      "registry_vetting": {
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "osm_modern_tags": [],
+        "novelty_status": "UNCHARTED_CANDIDATE"
+      },
+      "redteam_status": "PENDING",
+      "redteam_reason": "",
+      "plate_path": "docs/plates/CHT-CH-010.jpg",
+      "tile_npz_path": "data/processed/patches/CHT-CH-010.npz"
+    },
+    {
+      "candidate_id": "CHT-CH-011",
+      "theater": "SWITZERLAND_ALTI3D",
+      "country": "Switzerland",
+      "region": "Solothurn - Bucheggberg Forested Ridge",
+      "zone_id": "CH-05",
+      "corridor": "Salodurum (Solothurn) - Petinesca wooded plateau",
+      "lat": 47.138406,
+      "lon": 7.448657,
+      "morphology": "rectilinear_enclosure",
+      "diameter_or_length_m": 32.0,
+      "width_m": 32.0,
+      "relief_amplitude_cm": 177.3,
+      "canopy_occluded": true,
+      "canopy_fraction": 0.831,
+      "data_sources": [
+        "swisstopo_ALTI3D_0.5m_DTM",
+        "Sentinel2_L2A",
+        "SWISSIMAGE_0.25m"
+      ],
+      "scores": {
+        "family_a_lidar_bf": 10.583,
+        "family_b_cropmark_bf": 0.0,
+        "family_c_sar_optical_bf": 1.1,
+        "family_d_context_bf": 1.2,
+        "raw_log_bf": 12.409,
+        "calibrated_log_bf": 1.2278,
+        "posterior_prob": 0.7734,
+        "radial_or_ortho_score": 0.567,
+        "snr_sigma": 8.14
+      },
+      "detector_metrics": {
+        "bank_ditch_contrast_cm": 30.2,
+        "azimuth_coverage": 1.0,
+        "compactness": 1.0,
+        "plow_fft_score": 0.0,
+        "mean_slope_deg": 11.23,
+        "s2_features": {
+          "delta_ndvi_z": -0.109,
+          "ndre_z": 0.241,
+          "swir_soil_z": -0.462,
+          "persistence": 0.0,
+          "ndvi_dry_local": 0.543
+        },
+        "meta_features": {
+          "orientation_deg": 22.5,
+          "interior_elevation_cm": -11.8,
+          "dipole_sign": "negative_ditch"
+        }
+      },
+      "registry_vetting": {
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "osm_modern_tags": [],
+        "novelty_status": "UNCHARTED_CANDIDATE"
+      },
+      "redteam_status": "PENDING",
+      "redteam_reason": "",
+      "plate_path": "docs/plates/CHT-CH-011.jpg",
+      "tile_npz_path": "data/processed/patches/CHT-CH-011.npz"
+    },
+    {
+      "candidate_id": "CHT-CH-012",
+      "theater": "SWITZERLAND_ALTI3D",
+      "country": "Switzerland",
+      "region": "Bern - Forst / Neuenegg Woods",
+      "zone_id": "CH-07",
+      "corridor": "Aventicum - Brenodurum Roman road woodland",
+      "lat": 46.910105,
+      "lon": 7.32184,
+      "morphology": "annular_ringwork",
+      "diameter_or_length_m": 52.0,
+      "width_m": 52.0,
+      "relief_amplitude_cm": 407.8,
+      "canopy_occluded": true,
+      "canopy_fraction": 0.58,
+      "data_sources": [
+        "swisstopo_ALTI3D_0.5m_DTM",
+        "Sentinel2_L2A",
+        "SWISSIMAGE_0.25m"
+      ],
+      "scores": {
+        "family_a_lidar_bf": 11.951,
+        "family_b_cropmark_bf": 1.17,
+        "family_c_sar_optical_bf": 1.1,
+        "family_d_context_bf": 1.2,
+        "raw_log_bf": 14.543,
+        "calibrated_log_bf": 1.5563,
+        "posterior_prob": 0.8258,
+        "radial_or_ortho_score": 0.445,
+        "snr_sigma": 10.48
+      },
+      "detector_metrics": {
+        "bank_ditch_contrast_cm": 70.6,
+        "azimuth_coverage": 1.0,
+        "compactness": 0.861,
+        "plow_fft_score": 0.0,
+        "mean_slope_deg": 14.23,
+        "s2_features": {
+          "delta_ndvi_z": 1.132,
+          "ndre_z": 0.884,
+          "swir_soil_z": 0.423,
+          "persistence": 1.0,
+          "ndvi_dry_local": 0.587
+        },
+        "meta_features": {
+          "scale_m": 52.0,
+          "dipole_sign": "positive"
+        }
+      },
+      "registry_vetting": {
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "osm_modern_tags": [],
+        "novelty_status": "UNCHARTED_CANDIDATE"
+      },
+      "redteam_status": "PENDING",
+      "redteam_reason": "",
+      "plate_path": "docs/plates/CHT-CH-012.jpg",
+      "tile_npz_path": "data/processed/patches/CHT-CH-012.npz"
+    },
+    {
+      "candidate_id": "CHT-CH-013",
+      "theater": "SWITZERLAND_ALTI3D",
+      "country": "Switzerland",
+      "region": "Z\u00fcrich - Stadlerberg / Wehntal Forest",
+      "zone_id": "CH-12",
+      "corridor": "L\u00e4gern - Stadlerberg prehistoric hillfort & tumuli woods",
+      "lat": 47.54161,
+      "lon": 8.455806,
+      "morphology": "barrow_mound",
+      "diameter_or_length_m": 22.0,
+      "width_m": 22.0,
+      "relief_amplitude_cm": 297.5,
+      "canopy_occluded": true,
+      "canopy_fraction": 0.71,
+      "data_sources": [
+        "swisstopo_ALTI3D_0.5m_DTM",
+        "Sentinel2_L2A",
+        "SWISSIMAGE_0.25m"
+      ],
+      "scores": {
+        "family_a_lidar_bf": 11.128,
+        "family_b_cropmark_bf": 0.27,
+        "family_c_sar_optical_bf": 1.1,
+        "family_d_context_bf": 1.2,
+        "raw_log_bf": 13.13,
+        "calibrated_log_bf": 1.3388,
+        "posterior_prob": 0.7923,
+        "radial_or_ortho_score": 0.831,
+        "snr_sigma": 6.84
+      },
+      "detector_metrics": {
+        "bank_ditch_contrast_cm": 63.1,
+        "azimuth_coverage": 1.0,
+        "compactness": 0.958,
+        "plow_fft_score": 0.208,
+        "mean_slope_deg": 17.79,
+        "s2_features": {
+          "delta_ndvi_z": -0.092,
+          "ndre_z": 0.458,
+          "swir_soil_z": 0.316,
+          "persistence": 0.5,
+          "ndvi_dry_local": 0.569
+        },
+        "meta_features": {
+          "scale_m": 22.0,
+          "dipole_sign": "positive"
+        }
+      },
+      "registry_vetting": {
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": 310.0,
+        "osm_historic_nearest_m": 331.1,
+        "osm_modern_kill": false,
+        "osm_modern_tags": [],
+        "novelty_status": "UNCHARTED_CANDIDATE"
+      },
+      "redteam_status": "PENDING",
+      "redteam_reason": "",
+      "plate_path": "docs/plates/CHT-CH-013.jpg",
+      "tile_npz_path": "data/processed/patches/CHT-CH-013.npz"
+    },
+    {
+      "candidate_id": "CHT-CH-014",
+      "theater": "SWITZERLAND_ALTI3D",
+      "country": "Switzerland",
+      "region": "Aargau - Cheisacher / B\u00f6zberg Jura Woods",
+      "zone_id": "CH-01",
+      "corridor": "Vindonissa - Augusta Raurica Roman B\u00f6zberg pass woods",
+      "lat": 47.512382,
+      "lon": 8.132428,
+      "morphology": "rectilinear_enclosure",
+      "diameter_or_length_m": 32.0,
+      "width_m": 32.0,
+      "relief_amplitude_cm": 233.7,
+      "canopy_occluded": false,
+      "canopy_fraction": 0.11,
+      "data_sources": [
+        "swisstopo_ALTI3D_0.5m_DTM",
+        "Sentinel2_L2A",
+        "SWISSIMAGE_0.25m"
+      ],
+      "scores": {
+        "family_a_lidar_bf": 10.031,
+        "family_b_cropmark_bf": 0.72,
+        "family_c_sar_optical_bf": 0.0,
+        "family_d_context_bf": 1.2,
+        "raw_log_bf": 11.577,
+        "calibrated_log_bf": 1.0998,
+        "posterior_prob": 0.7502,
+        "radial_or_ortho_score": 0.449,
+        "snr_sigma": 8.0
+      },
+      "detector_metrics": {
+        "bank_ditch_contrast_cm": 46.2,
+        "azimuth_coverage": 1.0,
+        "compactness": 1.0,
+        "plow_fft_score": 0.0,
+        "mean_slope_deg": 17.54,
+        "s2_features": {
+          "delta_ndvi_z": 0.299,
+          "ndre_z": 0.328,
+          "swir_soil_z": -0.122,
+          "persistence": 0.75,
+          "ndvi_dry_local": 0.494
+        },
+        "meta_features": {
+          "orientation_deg": 45.0,
+          "interior_elevation_cm": -27.8,
+          "dipole_sign": "negative_ditch"
+        }
+      },
+      "registry_vetting": {
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "osm_modern_tags": [],
+        "novelty_status": "UNCHARTED_CANDIDATE"
+      },
+      "redteam_status": "PENDING",
+      "redteam_reason": "",
+      "plate_path": "docs/plates/CHT-CH-014.jpg",
+      "tile_npz_path": "data/processed/patches/CHT-CH-014.npz"
+    },
+    {
+      "candidate_id": "CHT-CH-015",
+      "theater": "SWITZERLAND_ALTI3D",
+      "country": "Switzerland",
+      "region": "Aargau - Fricktal / Zeiningen Jura Woods",
+      "zone_id": "CH-04",
+      "corridor": "Augusta Raurica eastern Jura forest hinterland",
+      "lat": 47.525714,
+      "lon": 7.875436,
+      "morphology": "annular_ringwork",
+      "diameter_or_length_m": 16.0,
+      "width_m": 16.0,
+      "relief_amplitude_cm": 247.8,
+      "canopy_occluded": true,
+      "canopy_fraction": 0.776,
+      "data_sources": [
+        "swisstopo_ALTI3D_0.5m_DTM",
+        "Sentinel2_L2A",
+        "SWISSIMAGE_0.25m"
+      ],
+      "scores": {
+        "family_a_lidar_bf": 9.882,
+        "family_b_cropmark_bf": 1.17,
+        "family_c_sar_optical_bf": 1.1,
+        "family_d_context_bf": 1.2,
+        "raw_log_bf": 12.474,
+        "calibrated_log_bf": 1.2378,
+        "posterior_prob": 0.7752,
+        "radial_or_ortho_score": 0.427,
+        "snr_sigma": 8.07
+      },
+      "detector_metrics": {
+        "bank_ditch_contrast_cm": 36.2,
+        "azimuth_coverage": 0.875,
+        "compactness": 0.857,
+        "plow_fft_score": 0.0,
+        "mean_slope_deg": 12.38,
+        "s2_features": {
+          "delta_ndvi_z": -0.005,
+          "ndre_z": -0.42,
+          "swir_soil_z": -0.245,
+          "persistence": 1.0,
+          "ndvi_dry_local": 0.573
+        },
+        "meta_features": {
+          "scale_m": 16.0,
+          "dipole_sign": "negative_ditch"
+        }
+      },
+      "registry_vetting": {
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "osm_modern_tags": [],
+        "novelty_status": "UNCHARTED_CANDIDATE"
+      },
+      "redteam_status": "PENDING",
+      "redteam_reason": "",
+      "plate_path": "docs/plates/CHT-CH-015.jpg",
+      "tile_npz_path": "data/processed/patches/CHT-CH-015.npz"
+    }
+  ]
+}

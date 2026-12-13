@@ -1,0 +1,137 @@
+{
+  "campaign": "CHTHONOS South America Wave 3 \u2014 Flat Arid Desert Pampa & Altiplano",
+  "zones": [
+    {
+      "zone_id": "SA-PE-43",
+      "country": "Peru",
+      "region": "Ica \u2014 Pampa de Socos / Taruga Dry Mesa",
+      "lat": -14.875,
+      "lon": -75.045,
+      "theater": "SOUTH_AMERICA_ANDEAN",
+      "half_size_m": 450,
+      "area_km2": 0.81,
+      "verified_zoom": 17,
+      "slope_med_deg": 0.92
+    },
+    {
+      "zone_id": "SA-BO-51",
+      "country": "Bolivia",
+      "region": "Oruro \u2014 Sajama / Curahuara Arid Altiplano Pampa",
+      "lat": -18.085,
+      "lon": -68.785,
+      "theater": "SOUTH_AMERICA_ANDEAN",
+      "half_size_m": 450,
+      "area_km2": 0.81,
+      "verified_zoom": 17,
+      "slope_med_deg": 2.89
+    },
+    {
+      "zone_id": "SA-BO-52",
+      "country": "Bolivia",
+      "region": "Oruro \u2014 Turco / Carangas Arid Stone Corral Pampa",
+      "lat": -18.215,
+      "lon": -68.185,
+      "theater": "SOUTH_AMERICA_ANDEAN",
+      "half_size_m": 450,
+      "area_km2": 0.81,
+      "verified_zoom": 17,
+      "slope_med_deg": 0.29
+    },
+    {
+      "zone_id": "SA-BO-53",
+      "country": "Bolivia",
+      "region": "Oruro \u2014 Sabaya / Salar de Coipasa North Margin",
+      "lat": -19.015,
+      "lon": -68.345,
+      "theater": "SOUTH_AMERICA_ANDEAN",
+      "half_size_m": 450,
+      "area_km2": 0.81,
+      "verified_zoom": 17,
+      "slope_med_deg": 0.4
+    },
+    {
+      "zone_id": "SA-PE-55",
+      "country": "Peru",
+      "region": "Tacna \u2014 Pampa de La Yarada / Sama Dry Desert",
+      "lat": -17.855,
+      "lon": -70.485,
+      "theater": "SOUTH_AMERICA_ANDEAN",
+      "half_size_m": 450,
+      "area_km2": 0.81,
+      "verified_zoom": 17,
+      "slope_med_deg": 1.13
+    },
+    {
+      "zone_id": "SA-CL-58",
+      "country": "Chile",
+      "region": "Tarapaca \u2014 Tiliviche / Zapiga Dry Pampa Margin",
+      "lat": -19.545,
+      "lon": -69.925,
+      "theater": "SOUTH_AMERICA_ANDEAN",
+      "half_size_m": 450,
+      "area_km2": 0.81,
+      "verified_zoom": 17,
+      "slope_med_deg": 1.07
+    },
+    {
+      "zone_id": "SA-CL-59",
+      "country": "Chile",
+      "region": "Tarapaca \u2014 Huara / Unita Dry Desert Pampa",
+      "lat": -19.935,
+      "lon": -69.635,
+      "theater": "SOUTH_AMERICA_ANDEAN",
+      "half_size_m": 450,
+      "area_km2": 0.81,
+      "verified_zoom": 17,
+      "slope_med_deg": 1.47
+    },
+    {
+      "zone_id": "SA-CL-64",
+      "country": "Chile",
+      "region": "Antofagasta \u2014 Toconao / Salar de Atacama East Bench",
+      "lat": -23.165,
+      "lon": -67.985,
+      "theater": "SOUTH_AMERICA_ANDEAN",
+      "half_size_m": 450,
+      "area_km2": 0.81,
+      "verified_zoom": 17,
+      "slope_med_deg": 5.25
+    },
+    {
+      "zone_id": "SA-BO-66",
+      "country": "Bolivia",
+      "region": "Oruro \u2014 Turco South Altiplano Stone Plain",
+      "lat": -18.265,
+      "lon": -68.125,
+      "theater": "SOUTH_AMERICA_ANDEAN",
+      "half_size_m": 450,
+      "area_km2": 0.81,
+      "verified_zoom": 17,
+      "slope_med_deg": 0.36
+    },
+    {
+      "zone_id": "SA-PE-68",
+      "country": "Peru",
+      "region": "Ica \u2014 Pampa de San Jose East Mesa",
+      "lat": -14.705,
+      "lon": -75.105,
+      "theater": "SOUTH_AMERICA_ANDEAN",
+      "half_size_m": 450,
+      "area_km2": 0.81,
+      "verified_zoom": 17,
+      "slope_med_deg": 1.63
+    },
+    {
+      "zone_id": "SA-PE-69",
+      "country": "Peru",
+      "region": "Ica \u2014 Pampa de Socos West Flat Mesa",
+      "lat": -14.845,
+      "lon": -75.085,
+      "theater": "SOUTH_AMERICA_ANDEAN",
+      "half_size_m": 450,
+      "area_km2": 0.81,
+      "verified_zoom": 17,
+      "slope_med_deg": 2.42
+    }
+  ]
+}

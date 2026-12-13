@@ -1,0 +1,1257 @@
+{
+  "stats": {
+    "theater": "UK_ENGLAND_LIDAR",
+    "tiles_attempted": 16,
+    "tiles_screened": 15,
+    "total_area_km2": 9.624,
+    "raw_detections": 330,
+    "edge_or_quality_filtered": 114,
+    "registry_vetted": 88,
+    "auto_killed_modern": 17,
+    "auto_killed_known": 2,
+    "uncharted_before_gate": 48,
+    "uncharted_above_bf_gate": 48,
+    "forwarded_to_redteam": 15,
+    "min_raw_bf_gate": 5.5,
+    "elapsed_s": 485.9,
+    "zones": [
+      {
+        "zone_id": "UK-01",
+        "theater": "UK_ENGLAND_LIDAR",
+        "region": "Northumberland - Redesdale / Dere Street Fringe",
+        "lat": 55.2685,
+        "lon": -2.238,
+        "ok": true,
+        "area_km2": 0.6416,
+        "valid_frac": 1.0,
+        "raw_detections": 22,
+        "edge_or_quality_filtered": 1,
+        "vetted_count": 6,
+        "auto_killed_modern": 0,
+        "auto_killed_known": 0,
+        "uncharted_hits": 6,
+        "stage1_s": 4.39,
+        "error": null
+      },
+      {
+        "zone_id": "UK-02",
+        "theater": "UK_ENGLAND_LIDAR",
+        "region": "Northumberland - Harwood Forest Edge",
+        "lat": 55.209,
+        "lon": -1.976,
+        "ok": true,
+        "area_km2": 0.6416,
+        "valid_frac": 1.0,
+        "raw_detections": 22,
+        "edge_or_quality_filtered": 3,
+        "vetted_count": 6,
+        "auto_killed_modern": 0,
+        "auto_killed_known": 0,
+        "uncharted_hits": 6,
+        "stage1_s": 12.74,
+        "error": null
+      },
+      {
+        "zone_id": "UK-03",
+        "theater": "UK_ENGLAND_LIDAR",
+        "region": "Northumberland - Slaley Forest / Hexhamshire",
+        "lat": 54.892,
+        "lon": -2.045,
+        "ok": true,
+        "area_km2": 0.6416,
+        "valid_frac": 1.0,
+        "raw_detections": 22,
+        "edge_or_quality_filtered": 11,
+        "vetted_count": 6,
+        "auto_killed_modern": 0,
+        "auto_killed_known": 0,
+        "uncharted_hits": 6,
+        "stage1_s": 16.5,
+        "error": null
+      },
+      {
+        "zone_id": "UK-04",
+        "theater": "UK_ENGLAND_LIDAR",
+        "region": "Cumbria - Whinfell Forest / Eden Valley",
+        "lat": 54.634,
+        "lon": -2.671,
+        "ok": true,
+        "area_km2": 0.6416,
+        "valid_frac": 1.0,
+        "raw_detections": 22,
+        "edge_or_quality_filtered": 8,
+        "vetted_count": 6,
+        "auto_killed_modern": 5,
+        "auto_killed_known": 0,
+        "uncharted_hits": 1,
+        "stage1_s": 15.01,
+        "error": null
+      },
+      {
+        "zone_id": "UK-05",
+        "theater": "UK_ENGLAND_LIDAR",
+        "region": "Cumbria - Greystoke Forest / Inglewood Fringe",
+        "lat": 54.682,
+        "lon": -2.905,
+        "ok": true,
+        "area_km2": 0.6416,
+        "valid_frac": 1.0,
+        "raw_detections": 22,
+        "edge_or_quality_filtered": 7,
+        "vetted_count": 6,
+        "auto_killed_modern": 0,
+        "auto_killed_known": 0,
+        "uncharted_hits": 6,
+        "stage1_s": 12.22,
+        "error": null
+      },
+      {
+        "zone_id": "UK-06",
+        "theater": "UK_ENGLAND_LIDAR",
+        "region": "North Yorkshire - Cropton Forest / Cawthorn Fringe",
+        "lat": 54.316,
+        "lon": -0.824,
+        "ok": true,
+        "area_km2": 0.6416,
+        "valid_frac": 1.0,
+        "raw_detections": 22,
+        "edge_or_quality_filtered": 6,
+        "vetted_count": 6,
+        "auto_killed_modern": 0,
+        "auto_killed_known": 0,
+        "uncharted_hits": 6,
+        "stage1_s": 9.05,
+        "error": null
+      },
+      {
+        "zone_id": "UK-07",
+        "theater": "UK_ENGLAND_LIDAR",
+        "region": "North Yorkshire - Dalby Forest / Staindale",
+        "lat": 54.294,
+        "lon": -0.635,
+        "ok": false,
+        "area_km2": 0.0,
+        "valid_frac": 0.0,
+        "raw_detections": 0,
+        "edge_or_quality_filtered": 0,
+        "vetted_count": 0,
+        "auto_killed_modern": 0,
+        "auto_killed_known": 0,
+        "uncharted_hits": 0,
+        "stage1_s": 15.59,
+        "error": "DTM fetch failed: UK EA 1m DTM unavailable at (54.29400, -0.63500); attempted tiles=['SE88ne'], WCS status=429"
+      },
+      {
+        "zone_id": "UK-08",
+        "theater": "UK_ENGLAND_LIDAR",
+        "region": "North Yorkshire - Yearsley / Howardian Hills Woods",
+        "lat": 54.165,
+        "lon": -1.089,
+        "ok": true,
+        "area_km2": 0.6416,
+        "valid_frac": 1.0,
+        "raw_detections": 22,
+        "edge_or_quality_filtered": 8,
+        "vetted_count": 6,
+        "auto_killed_modern": 2,
+        "auto_killed_known": 0,
+        "uncharted_hits": 4,
+        "stage1_s": 13.27,
+        "error": null
+      },
+      {
+        "zone_id": "UK-09",
+        "theater": "UK_ENGLAND_LIDAR",
+        "region": "Gloucestershire - Forest of Dean (Highmeadow Woods)",
+        "lat": 51.829,
+        "lon": -2.634,
+        "ok": true,
+        "area_km2": 0.6416,
+        "valid_frac": 1.0,
+        "raw_detections": 22,
+        "edge_or_quality_filtered": 9,
+        "vetted_count": 6,
+        "auto_killed_modern": 3,
+        "auto_killed_known": 0,
+        "uncharted_hits": 3,
+        "stage1_s": 12.63,
+        "error": null
+      },
+      {
+        "zone_id": "UK-10",
+        "theater": "UK_ENGLAND_LIDAR",
+        "region": "Gloucestershire - Forest of Dean (Blakeney Hill)",
+        "lat": 51.773,
+        "lon": -2.519,
+        "ok": true,
+        "area_km2": 0.6416,
+        "valid_frac": 1.0,
+        "raw_detections": 22,
+        "edge_or_quality_filtered": 17,
+        "vetted_count": 4,
+        "auto_killed_modern": 0,
+        "auto_killed_known": 1,
+        "uncharted_hits": 3,
+        "stage1_s": 10.82,
+        "error": null
+      },
+      {
+        "zone_id": "UK-11",
+        "theater": "UK_ENGLAND_LIDAR",
+        "region": "Gloucestershire - Forest of Dean (Speech House Woods)",
+        "lat": 51.805,
+        "lon": -2.556,
+        "ok": true,
+        "area_km2": 0.6416,
+        "valid_frac": 1.0,
+        "raw_detections": 22,
+        "edge_or_quality_filtered": 8,
+        "vetted_count": 6,
+        "auto_killed_modern": 3,
+        "auto_killed_known": 0,
+        "uncharted_hits": 3,
+        "stage1_s": 10.77,
+        "error": null
+      },
+      {
+        "zone_id": "UK-12",
+        "theater": "UK_ENGLAND_LIDAR",
+        "region": "Wiltshire - Grovely Wood (Wylye Valley Ridge)",
+        "lat": 51.106,
+        "lon": -1.93,
+        "ok": true,
+        "area_km2": 0.6416,
+        "valid_frac": 1.0,
+        "raw_detections": 22,
+        "edge_or_quality_filtered": 4,
+        "vetted_count": 6,
+        "auto_killed_modern": 0,
+        "auto_killed_known": 0,
+        "uncharted_hits": 6,
+        "stage1_s": 14.86,
+        "error": null
+      },
+      {
+        "zone_id": "UK-13",
+        "theater": "UK_ENGLAND_LIDAR",
+        "region": "Wiltshire - Savernake Forest (South Woods)",
+        "lat": 51.391,
+        "lon": -1.674,
+        "ok": true,
+        "area_km2": 0.6416,
+        "valid_frac": 1.0,
+        "raw_detections": 22,
+        "edge_or_quality_filtered": 4,
+        "vetted_count": 6,
+        "auto_killed_modern": 0,
+        "auto_killed_known": 0,
+        "uncharted_hits": 6,
+        "stage1_s": 12.4,
+        "error": null
+      },
+      {
+        "zone_id": "UK-14",
+        "theater": "UK_ENGLAND_LIDAR",
+        "region": "Dorset / Wiltshire - Cranborne Chase Woods",
+        "lat": 50.955,
+        "lon": -2.055,
+        "ok": true,
+        "area_km2": 0.6416,
+        "valid_frac": 1.0,
+        "raw_detections": 22,
+        "edge_or_quality_filtered": 8,
+        "vetted_count": 6,
+        "auto_killed_modern": 3,
+        "auto_killed_known": 1,
+        "uncharted_hits": 2,
+        "stage1_s": 12.55,
+        "error": null
+      },
+      {
+        "zone_id": "UK-15",
+        "theater": "UK_ENGLAND_LIDAR",
+        "region": "West Sussex - Eartham / Slindon Woods (South Downs)",
+        "lat": 50.8795,
+        "lon": -0.625,
+        "ok": true,
+        "area_km2": 0.6416,
+        "valid_frac": 1.0,
+        "raw_detections": 22,
+        "edge_or_quality_filtered": 4,
+        "vetted_count": 6,
+        "auto_killed_modern": 0,
+        "auto_killed_known": 0,
+        "uncharted_hits": 6,
+        "stage1_s": 9.65,
+        "error": null
+      },
+      {
+        "zone_id": "UK-16",
+        "theater": "UK_ENGLAND_LIDAR",
+        "region": "Devon - Haldon Forest / Dartmoor Eastern Fringe",
+        "lat": 50.647,
+        "lon": -3.575,
+        "ok": true,
+        "area_km2": 0.6416,
+        "valid_frac": 1.0,
+        "raw_detections": 22,
+        "edge_or_quality_filtered": 16,
+        "vetted_count": 6,
+        "auto_killed_modern": 1,
+        "auto_killed_known": 0,
+        "uncharted_hits": 5,
+        "stage1_s": 11.63,
+        "error": null
+      }
+    ]
+  },
+  "candidates": [
+    {
+      "candidate_id": "CHT-UK-001",
+      "theater": "UK_ENGLAND_LIDAR",
+      "country": "United Kingdom",
+      "region": "Northumberland - Harwood Forest Edge",
+      "zone_id": "UK-02",
+      "corridor": "Devil's Causeway / Simonside upland fringe",
+      "lat": 55.20743,
+      "lon": -1.97743,
+      "morphology": "rectilinear_enclosure",
+      "diameter_or_length_m": 32.0,
+      "width_m": 32.0,
+      "relief_amplitude_cm": 128.2,
+      "canopy_occluded": false,
+      "canopy_fraction": 0.251,
+      "data_sources": [
+        "EA_1m_DTM",
+        "Sentinel2_L2A",
+        "Esri_0.3m"
+      ],
+      "scores": {
+        "family_a_lidar_bf": 14.0,
+        "family_b_cropmark_bf": 0.571,
+        "family_c_sar_optical_bf": 0.0,
+        "family_d_context_bf": 1.2,
+        "raw_log_bf": 15.437,
+        "calibrated_log_bf": 1.6939,
+        "posterior_prob": 0.8447,
+        "radial_or_ortho_score": 0.864,
+        "snr_sigma": 16.53
+      },
+      "detector_metrics": {
+        "bank_ditch_contrast_cm": 40.7,
+        "azimuth_coverage": 1.0,
+        "compactness": 1.0,
+        "plow_fft_score": 0.0,
+        "mean_slope_deg": 5.69,
+        "s2_features": {
+          "delta_ndvi_z": -0.343,
+          "ndre_z": 0.073,
+          "swir_soil_z": -0.232,
+          "persistence": 0.667,
+          "ndvi_dry_local": 0.541
+        },
+        "meta_features": {
+          "orientation_deg": 45.0,
+          "interior_elevation_cm": -8.0,
+          "dipole_sign": "negative_ditch"
+        }
+      },
+      "registry_vetting": {
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "osm_modern_tags": [],
+        "novelty_status": "UNCHARTED_CANDIDATE"
+      },
+      "redteam_status": "PENDING",
+      "redteam_reason": "",
+      "plate_path": "docs/plates/CHT-UK-001.jpg",
+      "tile_npz_path": "data/processed/patches/CHT-UK-001.npz"
+    },
+    {
+      "candidate_id": "CHT-UK-002",
+      "theater": "UK_ENGLAND_LIDAR",
+      "country": "United Kingdom",
+      "region": "Northumberland - Redesdale / Dere Street Fringe",
+      "zone_id": "UK-01",
+      "corridor": "Dere Street Roman Road / High Rochester hinterland",
+      "lat": 55.267838,
+      "lon": -2.241404,
+      "morphology": "annular_ringwork",
+      "diameter_or_length_m": 24.0,
+      "width_m": 24.0,
+      "relief_amplitude_cm": 199.2,
+      "canopy_occluded": true,
+      "canopy_fraction": 0.959,
+      "data_sources": [
+        "EA_1m_DTM",
+        "Sentinel2_L2A",
+        "Esri_0.3m"
+      ],
+      "scores": {
+        "family_a_lidar_bf": 13.627,
+        "family_b_cropmark_bf": 1.17,
+        "family_c_sar_optical_bf": 1.1,
+        "family_d_context_bf": 1.2,
+        "raw_log_bf": 16.218,
+        "calibrated_log_bf": 1.8141,
+        "posterior_prob": 0.8599,
+        "radial_or_ortho_score": 0.767,
+        "snr_sigma": 15.52
+      },
+      "detector_metrics": {
+        "bank_ditch_contrast_cm": 26.2,
+        "azimuth_coverage": 1.0,
+        "compactness": 0.942,
+        "plow_fft_score": 0.0,
+        "mean_slope_deg": 9.2,
+        "s2_features": {
+          "delta_ndvi_z": 0.531,
+          "ndre_z": -0.669,
+          "swir_soil_z": -0.135,
+          "persistence": 1.0,
+          "ndvi_dry_local": 0.509
+        },
+        "meta_features": {
+          "scale_m": 24.0,
+          "dipole_sign": "negative_ditch"
+        }
+      },
+      "registry_vetting": {
+        "nhle_nearest_m": 351.6,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": 352.0,
+        "osm_historic_nearest_m": 214.5,
+        "osm_modern_kill": false,
+        "osm_modern_tags": [],
+        "novelty_status": "UNCHARTED_CANDIDATE"
+      },
+      "redteam_status": "PENDING",
+      "redteam_reason": "",
+      "plate_path": "docs/plates/CHT-UK-002.jpg",
+      "tile_npz_path": "data/processed/patches/CHT-UK-002.npz"
+    },
+    {
+      "candidate_id": "CHT-UK-003",
+      "theater": "UK_ENGLAND_LIDAR",
+      "country": "United Kingdom",
+      "region": "Northumberland - Harwood Forest Edge",
+      "zone_id": "UK-02",
+      "corridor": "Devil's Causeway / Simonside upland fringe",
+      "lat": 55.207069,
+      "lon": -1.970862,
+      "morphology": "rectilinear_enclosure",
+      "diameter_or_length_m": 32.0,
+      "width_m": 32.0,
+      "relief_amplitude_cm": 146.5,
+      "canopy_occluded": true,
+      "canopy_fraction": 0.368,
+      "data_sources": [
+        "EA_1m_DTM",
+        "Sentinel2_L2A",
+        "Esri_0.3m"
+      ],
+      "scores": {
+        "family_a_lidar_bf": 13.555,
+        "family_b_cropmark_bf": 0.0,
+        "family_c_sar_optical_bf": 1.1,
+        "family_d_context_bf": 1.2,
+        "raw_log_bf": 15.38,
+        "calibrated_log_bf": 1.6851,
+        "posterior_prob": 0.8436,
+        "radial_or_ortho_score": 0.563,
+        "snr_sigma": 16.88
+      },
+      "detector_metrics": {
+        "bank_ditch_contrast_cm": 44.2,
+        "azimuth_coverage": 1.0,
+        "compactness": 1.0,
+        "plow_fft_score": 0.0,
+        "mean_slope_deg": 5.43,
+        "s2_features": {
+          "delta_ndvi_z": -0.045,
+          "ndre_z": -0.246,
+          "swir_soil_z": 0.02,
+          "persistence": 0.333,
+          "ndvi_dry_local": 0.538
+        },
+        "meta_features": {
+          "orientation_deg": 45.0,
+          "interior_elevation_cm": -2.7,
+          "dipole_sign": "negative_ditch"
+        }
+      },
+      "registry_vetting": {
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "osm_modern_tags": [],
+        "novelty_status": "UNCHARTED_CANDIDATE"
+      },
+      "redteam_status": "PENDING",
+      "redteam_reason": "",
+      "plate_path": "docs/plates/CHT-UK-003.jpg",
+      "tile_npz_path": "data/processed/patches/CHT-UK-003.npz"
+    },
+    {
+      "candidate_id": "CHT-UK-004",
+      "theater": "UK_ENGLAND_LIDAR",
+      "country": "United Kingdom",
+      "region": "Dorset / Wiltshire - Cranborne Chase Woods",
+      "zone_id": "UK-14",
+      "corridor": "Ackling Dyke Roman road & prehistoric chase woodland",
+      "lat": 50.953869,
+      "lon": -2.059209,
+      "morphology": "barrow_mound",
+      "diameter_or_length_m": 14.0,
+      "width_m": 14.0,
+      "relief_amplitude_cm": 89.9,
+      "canopy_occluded": true,
+      "canopy_fraction": 1.0,
+      "data_sources": [
+        "EA_1m_DTM",
+        "Sentinel2_L2A",
+        "Esri_0.3m"
+      ],
+      "scores": {
+        "family_a_lidar_bf": 14.0,
+        "family_b_cropmark_bf": 1.17,
+        "family_c_sar_optical_bf": 1.1,
+        "family_d_context_bf": 0.916,
+        "raw_log_bf": 16.395,
+        "calibrated_log_bf": 1.8413,
+        "posterior_prob": 0.8631,
+        "radial_or_ortho_score": 0.97,
+        "snr_sigma": 13.57
+      },
+      "detector_metrics": {
+        "bank_ditch_contrast_cm": 36.3,
+        "azimuth_coverage": 1.0,
+        "compactness": 0.993,
+        "plow_fft_score": 0.0,
+        "mean_slope_deg": 7.65,
+        "s2_features": {
+          "delta_ndvi_z": 0.805,
+          "ndre_z": 1.211,
+          "swir_soil_z": 0.898,
+          "persistence": 1.0,
+          "ndvi_dry_local": 0.645
+        },
+        "meta_features": {
+          "scale_m": 14.0,
+          "dipole_sign": "positive"
+        }
+      },
+      "registry_vetting": {
+        "nhle_nearest_m": 389.6,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": 402.0,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "osm_modern_tags": [],
+        "novelty_status": "UNCHARTED_CANDIDATE"
+      },
+      "redteam_status": "PENDING",
+      "redteam_reason": "",
+      "plate_path": "docs/plates/CHT-UK-004.jpg",
+      "tile_npz_path": "data/processed/patches/CHT-UK-004.npz"
+    },
+    {
+      "candidate_id": "CHT-UK-005",
+      "theater": "UK_ENGLAND_LIDAR",
+      "country": "United Kingdom",
+      "region": "North Yorkshire - Yearsley / Howardian Hills Woods",
+      "zone_id": "UK-08",
+      "corridor": "Howardian Hills Iron Age & Roman Malton hinterland",
+      "lat": 54.16372,
+      "lon": -1.094334,
+      "morphology": "barrow_mound",
+      "diameter_or_length_m": 22.0,
+      "width_m": 22.0,
+      "relief_amplitude_cm": 95.9,
+      "canopy_occluded": true,
+      "canopy_fraction": 1.0,
+      "data_sources": [
+        "EA_1m_DTM",
+        "Sentinel2_L2A",
+        "Esri_0.3m"
+      ],
+      "scores": {
+        "family_a_lidar_bf": 13.274,
+        "family_b_cropmark_bf": 0.0,
+        "family_c_sar_optical_bf": 1.1,
+        "family_d_context_bf": 1.186,
+        "raw_log_bf": 15.088,
+        "calibrated_log_bf": 1.6401,
+        "posterior_prob": 0.8376,
+        "radial_or_ortho_score": 0.941,
+        "snr_sigma": 12.03
+      },
+      "detector_metrics": {
+        "bank_ditch_contrast_cm": 29.6,
+        "azimuth_coverage": 1.0,
+        "compactness": 0.985,
+        "plow_fft_score": 0.0,
+        "mean_slope_deg": 5.75,
+        "s2_features": {
+          "delta_ndvi_z": -0.082,
+          "ndre_z": 0.226,
+          "swir_soil_z": -0.377,
+          "persistence": 0.0,
+          "ndvi_dry_local": 0.529
+        },
+        "meta_features": {
+          "scale_m": 22.0,
+          "dipole_sign": "positive"
+        }
+      },
+      "registry_vetting": {
+        "nhle_nearest_m": 327.2,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": 339.0,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "osm_modern_tags": [],
+        "novelty_status": "UNCHARTED_CANDIDATE"
+      },
+      "redteam_status": "PENDING",
+      "redteam_reason": "",
+      "plate_path": "docs/plates/CHT-UK-005.jpg",
+      "tile_npz_path": "data/processed/patches/CHT-UK-005.npz"
+    },
+    {
+      "candidate_id": "CHT-UK-006",
+      "theater": "UK_ENGLAND_LIDAR",
+      "country": "United Kingdom",
+      "region": "Dorset / Wiltshire - Cranborne Chase Woods",
+      "zone_id": "UK-14",
+      "corridor": "Ackling Dyke Roman road & prehistoric chase woodland",
+      "lat": 50.956369,
+      "lon": -2.058771,
+      "morphology": "annular_ringwork",
+      "diameter_or_length_m": 16.0,
+      "width_m": 16.0,
+      "relief_amplitude_cm": 106.1,
+      "canopy_occluded": true,
+      "canopy_fraction": 1.0,
+      "data_sources": [
+        "EA_1m_DTM",
+        "Sentinel2_L2A",
+        "Esri_0.3m"
+      ],
+      "scores": {
+        "family_a_lidar_bf": 14.0,
+        "family_b_cropmark_bf": 1.683,
+        "family_c_sar_optical_bf": 1.1,
+        "family_d_context_bf": 1.2,
+        "raw_log_bf": 17.023,
+        "calibrated_log_bf": 1.938,
+        "posterior_prob": 0.8741,
+        "radial_or_ortho_score": 0.905,
+        "snr_sigma": 19.84
+      },
+      "detector_metrics": {
+        "bank_ditch_contrast_cm": 9.1,
+        "azimuth_coverage": 1.0,
+        "compactness": 0.976,
+        "plow_fft_score": 0.0,
+        "mean_slope_deg": 6.79,
+        "s2_features": {
+          "delta_ndvi_z": -1.533,
+          "ndre_z": -1.222,
+          "swir_soil_z": -0.488,
+          "persistence": 1.0,
+          "ndvi_dry_local": 0.468
+        },
+        "meta_features": {
+          "scale_m": 16.0,
+          "dipole_sign": "positive"
+        }
+      },
+      "registry_vetting": {
+        "nhle_nearest_m": 235.5,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": 284.0,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "osm_modern_tags": [],
+        "novelty_status": "UNCHARTED_CANDIDATE"
+      },
+      "redteam_status": "PENDING",
+      "redteam_reason": "",
+      "plate_path": "docs/plates/CHT-UK-006.jpg",
+      "tile_npz_path": "data/processed/patches/CHT-UK-006.npz"
+    },
+    {
+      "candidate_id": "CHT-UK-007",
+      "theater": "UK_ENGLAND_LIDAR",
+      "country": "United Kingdom",
+      "region": "Northumberland - Slaley Forest / Hexhamshire",
+      "zone_id": "UK-03",
+      "corridor": "Dere Street / Hadrian's Wall southern hinterland",
+      "lat": 54.893575,
+      "lon": -2.047685,
+      "morphology": "annular_ringwork",
+      "diameter_or_length_m": 110.0,
+      "width_m": 110.0,
+      "relief_amplitude_cm": 228.5,
+      "canopy_occluded": false,
+      "canopy_fraction": 0.998,
+      "data_sources": [
+        "EA_1m_DTM",
+        "Sentinel2_L2A",
+        "Esri_0.3m"
+      ],
+      "scores": {
+        "family_a_lidar_bf": 13.201,
+        "family_b_cropmark_bf": 2.757,
+        "family_c_sar_optical_bf": 0.0,
+        "family_d_context_bf": 1.2,
+        "raw_log_bf": 16.42,
+        "calibrated_log_bf": 1.8452,
+        "posterior_prob": 0.8636,
+        "radial_or_ortho_score": 0.642,
+        "snr_sigma": 10.54
+      },
+      "detector_metrics": {
+        "bank_ditch_contrast_cm": 89.8,
+        "azimuth_coverage": 1.0,
+        "compactness": 0.911,
+        "plow_fft_score": 0.0,
+        "mean_slope_deg": 9.71,
+        "s2_features": {
+          "delta_ndvi_z": 2.99,
+          "ndre_z": 1.314,
+          "swir_soil_z": 0.894,
+          "persistence": 1.0,
+          "ndvi_dry_local": 0.592
+        },
+        "meta_features": {
+          "scale_m": 110.0,
+          "dipole_sign": "negative_ditch"
+        }
+      },
+      "registry_vetting": {
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "osm_modern_tags": [],
+        "novelty_status": "UNCHARTED_CANDIDATE"
+      },
+      "redteam_status": "PENDING",
+      "redteam_reason": "",
+      "plate_path": "docs/plates/CHT-UK-007.jpg",
+      "tile_npz_path": "data/processed/patches/CHT-UK-007.npz"
+    },
+    {
+      "candidate_id": "CHT-UK-008",
+      "theater": "UK_ENGLAND_LIDAR",
+      "country": "United Kingdom",
+      "region": "West Sussex - Eartham / Slindon Woods (South Downs)",
+      "zone_id": "UK-15",
+      "corridor": "Stane Street Roman road & South Downs chalk woodland",
+      "lat": 50.876544,
+      "lon": -0.620904,
+      "morphology": "barrow_mound",
+      "diameter_or_length_m": 14.0,
+      "width_m": 14.0,
+      "relief_amplitude_cm": 105.5,
+      "canopy_occluded": true,
+      "canopy_fraction": 0.992,
+      "data_sources": [
+        "EA_1m_DTM",
+        "Sentinel2_L2A",
+        "Esri_0.3m"
+      ],
+      "scores": {
+        "family_a_lidar_bf": 13.405,
+        "family_b_cropmark_bf": 0.72,
+        "family_c_sar_optical_bf": 1.1,
+        "family_d_context_bf": 1.2,
+        "raw_log_bf": 15.698,
+        "calibrated_log_bf": 1.734,
+        "posterior_prob": 0.8499,
+        "radial_or_ortho_score": 0.859,
+        "snr_sigma": 12.86
+      },
+      "detector_metrics": {
+        "bank_ditch_contrast_cm": 38.0,
+        "azimuth_coverage": 1.0,
+        "compactness": 0.965,
+        "plow_fft_score": 0.0,
+        "mean_slope_deg": 9.5,
+        "s2_features": {
+          "delta_ndvi_z": 0.753,
+          "ndre_z": 0.215,
+          "swir_soil_z": 0.624,
+          "persistence": 0.75,
+          "ndvi_dry_local": 0.6
+        },
+        "meta_features": {
+          "scale_m": 14.0,
+          "dipole_sign": "positive"
+        }
+      },
+      "registry_vetting": {
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "osm_modern_tags": [],
+        "novelty_status": "UNCHARTED_CANDIDATE"
+      },
+      "redteam_status": "PENDING",
+      "redteam_reason": "",
+      "plate_path": "docs/plates/CHT-UK-008.jpg",
+      "tile_npz_path": "data/processed/patches/CHT-UK-008.npz"
+    },
+    {
+      "candidate_id": "CHT-UK-009",
+      "theater": "UK_ENGLAND_LIDAR",
+      "country": "United Kingdom",
+      "region": "Wiltshire - Savernake Forest (South Woods)",
+      "zone_id": "UK-13",
+      "corridor": "Cunetio (Mildenhall) Roman road junction forest",
+      "lat": 51.389094,
+      "lon": -1.671473,
+      "morphology": "barrow_mound",
+      "diameter_or_length_m": 34.0,
+      "width_m": 34.0,
+      "relief_amplitude_cm": 226.8,
+      "canopy_occluded": true,
+      "canopy_fraction": 0.96,
+      "data_sources": [
+        "EA_1m_DTM",
+        "Sentinel2_L2A",
+        "Esri_0.3m"
+      ],
+      "scores": {
+        "family_a_lidar_bf": 13.237,
+        "family_b_cropmark_bf": 0.0,
+        "family_c_sar_optical_bf": 1.1,
+        "family_d_context_bf": 1.2,
+        "raw_log_bf": 15.063,
+        "calibrated_log_bf": 1.6363,
+        "posterior_prob": 0.837,
+        "radial_or_ortho_score": 0.783,
+        "snr_sigma": 9.86
+      },
+      "detector_metrics": {
+        "bank_ditch_contrast_cm": 91.4,
+        "azimuth_coverage": 1.0,
+        "compactness": 0.946,
+        "plow_fft_score": 0.0,
+        "mean_slope_deg": 9.07,
+        "s2_features": {
+          "delta_ndvi_z": -0.09,
+          "ndre_z": 0.298,
+          "swir_soil_z": 0.106,
+          "persistence": 0.25,
+          "ndvi_dry_local": 0.578
+        },
+        "meta_features": {
+          "scale_m": 34.0,
+          "dipole_sign": "positive"
+        }
+      },
+      "registry_vetting": {
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "osm_modern_tags": [],
+        "novelty_status": "UNCHARTED_CANDIDATE"
+      },
+      "redteam_status": "PENDING",
+      "redteam_reason": "",
+      "plate_path": "docs/plates/CHT-UK-009.jpg",
+      "tile_npz_path": "data/processed/patches/CHT-UK-009.npz"
+    },
+    {
+      "candidate_id": "CHT-UK-010",
+      "theater": "UK_ENGLAND_LIDAR",
+      "country": "United Kingdom",
+      "region": "West Sussex - Eartham / Slindon Woods (South Downs)",
+      "zone_id": "UK-15",
+      "corridor": "Stane Street Roman road & South Downs chalk woodland",
+      "lat": 50.876942,
+      "lon": -0.62952,
+      "morphology": "annular_ringwork",
+      "diameter_or_length_m": 16.0,
+      "width_m": 16.0,
+      "relief_amplitude_cm": 89.7,
+      "canopy_occluded": true,
+      "canopy_fraction": 0.98,
+      "data_sources": [
+        "EA_1m_DTM",
+        "Sentinel2_L2A",
+        "Esri_0.3m"
+      ],
+      "scores": {
+        "family_a_lidar_bf": 13.199,
+        "family_b_cropmark_bf": 2.345,
+        "family_c_sar_optical_bf": 1.1,
+        "family_d_context_bf": 1.2,
+        "raw_log_bf": 16.784,
+        "calibrated_log_bf": 1.9012,
+        "posterior_prob": 0.87,
+        "radial_or_ortho_score": 0.715,
+        "snr_sigma": 16.81
+      },
+      "detector_metrics": {
+        "bank_ditch_contrast_cm": 15.9,
+        "azimuth_coverage": 1.0,
+        "compactness": 0.929,
+        "plow_fft_score": 0.227,
+        "mean_slope_deg": 7.67,
+        "s2_features": {
+          "delta_ndvi_z": 0.98,
+          "ndre_z": 2.959,
+          "swir_soil_z": 0.302,
+          "persistence": 1.0,
+          "ndvi_dry_local": 0.559
+        },
+        "meta_features": {
+          "scale_m": 16.0,
+          "dipole_sign": "negative_ditch"
+        }
+      },
+      "registry_vetting": {
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "osm_modern_tags": [],
+        "novelty_status": "UNCHARTED_CANDIDATE"
+      },
+      "redteam_status": "PENDING",
+      "redteam_reason": "",
+      "plate_path": "docs/plates/CHT-UK-010.jpg",
+      "tile_npz_path": "data/processed/patches/CHT-UK-010.npz"
+    },
+    {
+      "candidate_id": "CHT-UK-011",
+      "theater": "UK_ENGLAND_LIDAR",
+      "country": "United Kingdom",
+      "region": "Gloucestershire - Forest of Dean (Highmeadow Woods)",
+      "zone_id": "UK-09",
+      "corridor": "Wye Valley / Forest of Dean Romano-British enclosures",
+      "lat": 51.829304,
+      "lon": -2.633048,
+      "morphology": "barrow_mound",
+      "diameter_or_length_m": 14.0,
+      "width_m": 14.0,
+      "relief_amplitude_cm": 195.7,
+      "canopy_occluded": true,
+      "canopy_fraction": 0.967,
+      "data_sources": [
+        "EA_1m_DTM",
+        "Sentinel2_L2A",
+        "Esri_0.3m"
+      ],
+      "scores": {
+        "family_a_lidar_bf": 14.0,
+        "family_b_cropmark_bf": 0.0,
+        "family_c_sar_optical_bf": 1.1,
+        "family_d_context_bf": 0.872,
+        "raw_log_bf": 15.573,
+        "calibrated_log_bf": 1.7148,
+        "posterior_prob": 0.8475,
+        "radial_or_ortho_score": 0.937,
+        "snr_sigma": 11.69
+      },
+      "detector_metrics": {
+        "bank_ditch_contrast_cm": 96.2,
+        "azimuth_coverage": 1.0,
+        "compactness": 0.984,
+        "plow_fft_score": 0.0,
+        "mean_slope_deg": 15.43,
+        "s2_features": {
+          "delta_ndvi_z": 0.407,
+          "ndre_z": 0.751,
+          "swir_soil_z": 0.429,
+          "persistence": 0.0,
+          "ndvi_dry_local": 0.624
+        },
+        "meta_features": {
+          "scale_m": 14.0,
+          "dipole_sign": "positive"
+        }
+      },
+      "registry_vetting": {
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "osm_modern_tags": [],
+        "novelty_status": "UNCHARTED_CANDIDATE"
+      },
+      "redteam_status": "PENDING",
+      "redteam_reason": "",
+      "plate_path": "docs/plates/CHT-UK-011.jpg",
+      "tile_npz_path": "data/processed/patches/CHT-UK-011.npz"
+    },
+    {
+      "candidate_id": "CHT-UK-012",
+      "theater": "UK_ENGLAND_LIDAR",
+      "country": "United Kingdom",
+      "region": "Wiltshire - Savernake Forest (South Woods)",
+      "zone_id": "UK-13",
+      "corridor": "Cunetio (Mildenhall) Roman road junction forest",
+      "lat": 51.388136,
+      "lon": -1.66954,
+      "morphology": "annular_ringwork",
+      "diameter_or_length_m": 36.0,
+      "width_m": 36.0,
+      "relief_amplitude_cm": 194.3,
+      "canopy_occluded": true,
+      "canopy_fraction": 0.967,
+      "data_sources": [
+        "EA_1m_DTM",
+        "Sentinel2_L2A",
+        "Esri_0.3m"
+      ],
+      "scores": {
+        "family_a_lidar_bf": 12.824,
+        "family_b_cropmark_bf": 1.17,
+        "family_c_sar_optical_bf": 1.1,
+        "family_d_context_bf": 1.2,
+        "raw_log_bf": 15.416,
+        "calibrated_log_bf": 1.6906,
+        "posterior_prob": 0.8443,
+        "radial_or_ortho_score": 0.82,
+        "snr_sigma": 11.6
+      },
+      "detector_metrics": {
+        "bank_ditch_contrast_cm": 25.2,
+        "azimuth_coverage": 1.0,
+        "compactness": 0.955,
+        "plow_fft_score": 0.0,
+        "mean_slope_deg": 8.55,
+        "s2_features": {
+          "delta_ndvi_z": -0.173,
+          "ndre_z": -0.369,
+          "swir_soil_z": 0.055,
+          "persistence": 1.0,
+          "ndvi_dry_local": 0.596
+        },
+        "meta_features": {
+          "scale_m": 36.0,
+          "dipole_sign": "positive"
+        }
+      },
+      "registry_vetting": {
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "osm_modern_tags": [],
+        "novelty_status": "UNCHARTED_CANDIDATE"
+      },
+      "redteam_status": "PENDING",
+      "redteam_reason": "",
+      "plate_path": "docs/plates/CHT-UK-012.jpg",
+      "tile_npz_path": "data/processed/patches/CHT-UK-012.npz"
+    },
+    {
+      "candidate_id": "CHT-UK-013",
+      "theater": "UK_ENGLAND_LIDAR",
+      "country": "United Kingdom",
+      "region": "Northumberland - Redesdale / Dere Street Fringe",
+      "zone_id": "UK-01",
+      "corridor": "Dere Street Roman Road / High Rochester hinterland",
+      "lat": 55.270742,
+      "lon": -2.240934,
+      "morphology": "annular_ringwork",
+      "diameter_or_length_m": 24.0,
+      "width_m": 24.0,
+      "relief_amplitude_cm": 152.6,
+      "canopy_occluded": false,
+      "canopy_fraction": 0.199,
+      "data_sources": [
+        "EA_1m_DTM",
+        "Sentinel2_L2A",
+        "Esri_0.3m"
+      ],
+      "scores": {
+        "family_a_lidar_bf": 12.543,
+        "family_b_cropmark_bf": 2.101,
+        "family_c_sar_optical_bf": 0.0,
+        "family_d_context_bf": 1.2,
+        "raw_log_bf": 15.206,
+        "calibrated_log_bf": 1.6583,
+        "posterior_prob": 0.84,
+        "radial_or_ortho_score": 0.762,
+        "snr_sigma": 12.92
+      },
+      "detector_metrics": {
+        "bank_ditch_contrast_cm": 16.5,
+        "azimuth_coverage": 1.0,
+        "compactness": 0.941,
+        "plow_fft_score": 0.0,
+        "mean_slope_deg": 8.0,
+        "s2_features": {
+          "delta_ndvi_z": 1.353,
+          "ndre_z": 2.267,
+          "swir_soil_z": 0.229,
+          "persistence": 1.0,
+          "ndvi_dry_local": 0.647
+        },
+        "meta_features": {
+          "scale_m": 24.0,
+          "dipole_sign": "positive"
+        }
+      },
+      "registry_vetting": {
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "osm_modern_tags": [],
+        "novelty_status": "UNCHARTED_CANDIDATE"
+      },
+      "redteam_status": "PENDING",
+      "redteam_reason": "",
+      "plate_path": "docs/plates/CHT-UK-013.jpg",
+      "tile_npz_path": "data/processed/patches/CHT-UK-013.npz"
+    },
+    {
+      "candidate_id": "CHT-UK-014",
+      "theater": "UK_ENGLAND_LIDAR",
+      "country": "United Kingdom",
+      "region": "Cumbria - Whinfell Forest / Eden Valley",
+      "zone_id": "UK-04",
+      "corridor": "Stainmore-Brougham Roman Road corridor",
+      "lat": 54.632365,
+      "lon": -2.66612,
+      "morphology": "barrow_mound",
+      "diameter_or_length_m": 14.0,
+      "width_m": 14.0,
+      "relief_amplitude_cm": 236.5,
+      "canopy_occluded": true,
+      "canopy_fraction": 0.957,
+      "data_sources": [
+        "EA_1m_DTM",
+        "Sentinel2_L2A",
+        "Esri_0.3m"
+      ],
+      "scores": {
+        "family_a_lidar_bf": 14.0,
+        "family_b_cropmark_bf": 0.72,
+        "family_c_sar_optical_bf": 1.1,
+        "family_d_context_bf": 0.34,
+        "raw_log_bf": 15.682,
+        "calibrated_log_bf": 1.7316,
+        "posterior_prob": 0.8496,
+        "radial_or_ortho_score": 0.897,
+        "snr_sigma": 16.36
+      },
+      "detector_metrics": {
+        "bank_ditch_contrast_cm": 69.0,
+        "azimuth_coverage": 1.0,
+        "compactness": 0.974,
+        "plow_fft_score": 0.0,
+        "mean_slope_deg": 15.4,
+        "s2_features": {
+          "delta_ndvi_z": 0.318,
+          "ndre_z": 0.625,
+          "swir_soil_z": 0.189,
+          "persistence": 0.75,
+          "ndvi_dry_local": 0.512
+        },
+        "meta_features": {
+          "scale_m": 14.0,
+          "dipole_sign": "positive"
+        }
+      },
+      "registry_vetting": {
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "osm_modern_tags": [],
+        "novelty_status": "UNCHARTED_CANDIDATE"
+      },
+      "redteam_status": "PENDING",
+      "redteam_reason": "",
+      "plate_path": "docs/plates/CHT-UK-014.jpg",
+      "tile_npz_path": "data/processed/patches/CHT-UK-014.npz"
+    },
+    {
+      "candidate_id": "CHT-UK-015",
+      "theater": "UK_ENGLAND_LIDAR",
+      "country": "United Kingdom",
+      "region": "Gloucestershire - Forest of Dean (Highmeadow Woods)",
+      "zone_id": "UK-09",
+      "corridor": "Wye Valley / Forest of Dean Romano-British enclosures",
+      "lat": 51.828628,
+      "lon": -2.631689,
+      "morphology": "annular_ringwork",
+      "diameter_or_length_m": 16.0,
+      "width_m": 16.0,
+      "relief_amplitude_cm": 229.1,
+      "canopy_occluded": true,
+      "canopy_fraction": 0.981,
+      "data_sources": [
+        "EA_1m_DTM",
+        "Sentinel2_L2A",
+        "Esri_0.3m"
+      ],
+      "scores": {
+        "family_a_lidar_bf": 14.0,
+        "family_b_cropmark_bf": 0.0,
+        "family_c_sar_optical_bf": 1.1,
+        "family_d_context_bf": 0.244,
+        "raw_log_bf": 15.112,
+        "calibrated_log_bf": 1.6438,
+        "posterior_prob": 0.8381,
+        "radial_or_ortho_score": 0.908,
+        "snr_sigma": 14.96
+      },
+      "detector_metrics": {
+        "bank_ditch_contrast_cm": 30.1,
+        "azimuth_coverage": 1.0,
+        "compactness": 0.977,
+        "plow_fft_score": 0.0,
+        "mean_slope_deg": 16.56,
+        "s2_features": {
+          "delta_ndvi_z": -0.099,
+          "ndre_z": -0.02,
+          "swir_soil_z": -0.038,
+          "persistence": 0.25,
+          "ndvi_dry_local": 0.569
+        },
+        "meta_features": {
+          "scale_m": 16.0,
+          "dipole_sign": "positive"
+        }
+      },
+      "registry_vetting": {
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "osm_modern_tags": [],
+        "novelty_status": "UNCHARTED_CANDIDATE"
+      },
+      "redteam_status": "PENDING",
+      "redteam_reason": "",
+      "plate_path": "docs/plates/CHT-UK-015.jpg",
+      "tile_npz_path": "data/processed/patches/CHT-UK-015.npz"
+    }
+  ]
+}

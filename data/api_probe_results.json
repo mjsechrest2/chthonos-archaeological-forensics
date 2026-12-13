@@ -1,0 +1,144 @@
+{
+  "USGS_3DEP_1m_ImageServer": {
+    "ok": false,
+    "error": "HTTP Error 502: Bad Gateway",
+    "latency_s": 1.4
+  },
+  "USGS_3DEP_Export_Test_Ohio": {
+    "ok": false,
+    "error": "HTTP Error 502: Bad Gateway",
+    "latency_s": 1.08
+  },
+  "PDOK_AHN4_NL_WCS": {
+    "ok": true,
+    "status": 200,
+    "content_type": "text/xml; charset=UTF-8",
+    "bytes_sample": 4096,
+    "latency_s": 0.54,
+    "preview": "<?xml version=\"1.0\" encoding=\"UTF-8\"?> <wcs:Capabilities xmlns:wcs=\"http://www.opengis.net/wcs/2.0\" xmlns:ows=\"http://ww"
+  },
+  "Swisstopo_STAC_ALTI3D": {
+    "ok": true,
+    "status": 200,
+    "content_type": "application/json",
+    "bytes_sample": 4096,
+    "latency_s": 1.16,
+    "preview": "{\"type\":\"FeatureCollection\",\"timeStamp\":\"2026-12-13T15:37:30.582135Z\",\"features\":[{\"id\":\"swissalti3d_2019_2599-1198\",\"co"
+  },
+  "IGN_France_WMS_ALTI": {
+    "ok": true,
+    "status": 200,
+    "content_type": "application/xml",
+    "bytes_sample": 4096,
+    "latency_s": 0.69,
+    "preview": "<?xml version=\"1.0\" encoding=\"utf-8\"?> <WMS_Capabilities version=\"1.3.0\" xmlns=\"http://www.opengis.net/wms\" xmlns:xlink="
+  },
+  "UK_EA_LiDAR_ArcGIS_DTM": {
+    "ok": true,
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "bytes_sample": 72,
+    "latency_s": 2.01,
+    "preview": "{\"error\":{\"code\":400,\"message\":\"Invalid URL\",\"details\":[\"Invalid URL\"]}}"
+  },
+  "UK_EA_LiDAR_WCS_v2": {
+    "ok": true,
+    "status": 200,
+    "content_type": "application/xml",
+    "bytes_sample": 4096,
+    "latency_s": 0.64,
+    "preview": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><wcs:Capabilities xmlns:wcs=\"http://www.opengis.net/wcs/2.0\" xmlns:ows=\"http://www"
+  },
+  "Historic_England_NHLE": {
+    "ok": true,
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "bytes_sample": 72,
+    "latency_s": 0.42,
+    "preview": "{\"error\":{\"code\":400,\"message\":\"Invalid URL\",\"details\":[\"Invalid URL\"]}}"
+  },
+  "Planetary_Computer_STAC": {
+    "ok": true,
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "bytes_sample": 4096,
+    "latency_s": 0.53,
+    "preview": "{\"id\":\"sentinel-2-l2a\",\"type\":\"Collection\",\"links\":[{\"rel\":\"items\",\"type\":\"application/geo\\u002Bjson\",\"href\":\"https://pl"
+  },
+  "Planetary_Computer_S1_RTC": {
+    "ok": true,
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "bytes_sample": 4096,
+    "latency_s": 0.67,
+    "preview": "{\"id\":\"sentinel-1-rtc\",\"type\":\"Collection\",\"links\":[{\"rel\":\"items\",\"type\":\"application/geo\\u002Bjson\",\"href\":\"https://pl"
+  },
+  "Planetary_Computer_3DEP": {
+    "ok": true,
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "bytes_sample": 3518,
+    "latency_s": 0.26,
+    "preview": "{\"id\":\"3dep-lidar-dtm\",\"type\":\"Collection\",\"links\":[{\"rel\":\"items\",\"type\":\"application/geo\\u002Bjson\",\"href\":\"https://pl"
+  },
+  "Planetary_Computer_COP_DEM": {
+    "ok": true,
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "bytes_sample": 3691,
+    "latency_s": 0.45,
+    "preview": "{\"id\":\"cop-dem-glo-30\",\"type\":\"Collection\",\"links\":[{\"rel\":\"items\",\"type\":\"application/geo\\u002Bjson\",\"href\":\"https://pl"
+  },
+  "Esri_World_Imagery_Tile": {
+    "ok": true,
+    "status": 200,
+    "content_type": "image/jpeg",
+    "bytes_sample": 4096,
+    "latency_s": 0.35,
+    "preview": "\ufffd\ufffd\ufffd\ufffd\u0000\u0010JFIF\u0000\u0001\u0001\u0000\u0000\u0001\u0000\u0001\u0000\u0000\ufffd\ufffd\u0000\u0006Zen\u0000\ufffd\ufffd\u0000C\u0000\u0005\u0003\u0004\u0004\u0004\u0003\u0005\u0004\u0004\u0004\u0005\u0005\u0005\u0006\u0007\f\b\u0007\u0007\u0007\u0007\u000f\u000b\u000b\t\f\u0011\u000f\u0012\u0012\u0011\u000f\u0011\u0011\u0013\u0016\u001c\u0017\u0013\u0014\u001a\u0015\u0011\u0011\u0018!\u0018\u001a\u001d\u001d\u001f\u001f\u001f\u0013\u0017\"$\"\u001e$\u001c\u001e\u001f\u001e\ufffd\ufffd\u0000C\u0001\u0005\u0005\u0005\u0007\u0006\u0007\u000e\b\b\u000e\u001e\u0014\u0011\u0014\u001e\u001e\u001e\u001e"
+  },
+  "OSM_Overpass": {
+    "ok": false,
+    "error": "The read operation timed out",
+    "latency_s": 15.88
+  },
+  "Wikidata_SPARQL": {
+    "ok": true,
+    "status": 200,
+    "content_type": "application/sparql-results+json;charset=utf-8",
+    "bytes_sample": 200,
+    "latency_s": 0.55,
+    "preview": "{   \"head\" : {     \"vars\" : [ \"item\" ]   },   \"results\" : {     \"bindings\" : [ {       \"item\" : {         \"type\" : \"uri\""
+  },
+  "NRHP_NPS_ArcGIS": {
+    "ok": true,
+    "status": 200,
+    "content_type": "application/json; charset=UTF-8",
+    "bytes_sample": 4096,
+    "latency_s": 0.2,
+    "preview": "{\"documentInfo\":{\"Category\":\"\",\"Keywords\":\"NR,NRIS,Cultural Resources Theme,NGDA\",\"Version\":\"3.7.0\",\"Comments\":\"A curren"
+  },
+  "Pleiades_API": {
+    "ok": true,
+    "status": 200,
+    "content_type": "application/json; charset=utf-8",
+    "bytes_sample": 4096,
+    "latency_s": 0.27,
+    "preview": "{     \"features\": [],     \"contributors\": [         {             \"username\": \"bkiesling\",             \"homepage\": null,"
+  },
+  "Denmark_Dataforsyningen_Check": {
+    "ok": false,
+    "error": "HTTP Error 401: Unauthorized",
+    "latency_s": 0.67
+  },
+  "Spain_IGN_MDT_WCS": {
+    "ok": false,
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1006)>",
+    "latency_s": 0.4
+  },
+  "Poland_GUGiK_NMT_WCS": {
+    "ok": false,
+    "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1006)>",
+    "latency_s": 0.49
+  }
+}

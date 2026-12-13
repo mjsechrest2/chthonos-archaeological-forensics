@@ -1,0 +1,215 @@
+{
+  "campaign": "CHTHONOS Global Discovery Campaign (Wave 1 + Wave 2 Combined)",
+  "completed_utc": "2026-12-13T17:12:54.749244+00:00",
+  "frozen_gates_used": {
+    "frozen": true,
+    "platt_a": 0.15391,
+    "platt_b": -0.682045,
+    "min_raw_log_bf": 12.0855,
+    "min_posterior_prob": 0.7646,
+    "min_snr_sigma": 3.5,
+    "covariance_rho": 0.18,
+    "schema_version": "1.0",
+    "locked_at_utc": "2026-12-13T16:32:37Z",
+    "status": "LOCKED",
+    "platt_calibration": {
+      "a": 0.15391,
+      "b": -0.682045,
+      "slope": 0.15391,
+      "intercept": -0.682045
+    },
+    "platt": {
+      "a": 0.15391,
+      "b": -0.682045,
+      "slope": 0.15391,
+      "intercept": -0.682045
+    },
+    "gates": {
+      "ironclad_acceptance": {
+        "min_raw_log_bf": 12.0855,
+        "min_posterior_prob": 0.7646,
+        "min_snr_sigma": 3.5,
+        "min_radial_or_ortho_score": 0.51,
+        "require_no_osm_modern_kill": true,
+        "require_uncharted_novelty": true
+      },
+      "provisional_hold": {
+        "min_raw_log_bf": 8.6925,
+        "min_posterior_prob": 0.6583,
+        "min_snr_sigma": 2.5,
+        "require_no_osm_modern_kill": true
+      }
+    },
+    "min_radial_or_ortho_score": 0.51,
+    "validation_metrics_at_gate": {
+      "n_evaluated": 70,
+      "n_positive": 34,
+      "n_negative": 36,
+      "roc_auc": 0.8856,
+      "roc_auc_ci95": [
+        0.7949,
+        0.9526
+      ],
+      "detector_only_roc_auc": 0.7484,
+      "recall_tpr": 0.5882,
+      "empirical_null_fpr": 0.0556,
+      "modern_infrastructure_fpr": 0.0,
+      "modern_infrastructure_fp": 0,
+      "modern_infrastructure_total": 26,
+      "untagged_natural_fpr": 0.1667,
+      "provisional_screening_recall": 0.7647,
+      "provisional_screening_fpr": 0.1667,
+      "precision": 0.9091,
+      "f1_score": 0.7143,
+      "brier_score": 0.1323,
+      "ece": 0.048
+    }
+  },
+  "zones_attempted": 84,
+  "zones_succeeded": 76,
+  "area_screened_km2": 64.79,
+  "raw_detections_total": 1029,
+  "registry_modern_kills": 33,
+  "registry_known_kills": 0,
+  "saved_candidates_total": 120,
+  "by_theater": {
+    "US_3DEP_LIDAR": {
+      "zones_attempted": 25,
+      "zones_succeeded": 17,
+      "area_screened_km2": 17.0,
+      "raw_detections": 254,
+      "modern_kills": 14,
+      "known_kills": 0,
+      "saved_candidates": 31,
+      "wave2_candidates": 0
+    },
+    "MENA_ARID": {
+      "zones_attempted": 24,
+      "zones_succeeded": 24,
+      "area_screened_km2": 19.44,
+      "raw_detections": 311,
+      "modern_kills": 0,
+      "known_kills": 0,
+      "saved_candidates": 38,
+      "wave2_candidates": 0
+    },
+    "SOUTH_AMERICA_ANDEAN": {
+      "zones_attempted": 35,
+      "zones_succeeded": 35,
+      "area_screened_km2": 28.35,
+      "raw_detections": 464,
+      "modern_kills": 19,
+      "known_kills": 0,
+      "saved_candidates": 51,
+      "wave2_candidates": 18
+    }
+  },
+  "wave2_stats": {
+    "wave": 3,
+    "started_utc": "2026-12-13T17:09:02.516316+00:00",
+    "zones_file": "C:\\Users\\gayai\\.gemini\\antigravity\\scratch\\chthonos-archaeological-forensics\\data\\processed\\global_survey_zones_sa_wave3.json",
+    "frozen_gates_used": {
+      "frozen": true,
+      "platt_a": 0.15391,
+      "platt_b": -0.682045,
+      "min_raw_log_bf": 12.0855,
+      "min_posterior_prob": 0.7646,
+      "min_snr_sigma": 3.5,
+      "covariance_rho": 0.18,
+      "schema_version": "1.0",
+      "locked_at_utc": "2026-12-13T16:32:37Z",
+      "status": "LOCKED",
+      "platt_calibration": {
+        "a": 0.15391,
+        "b": -0.682045,
+        "slope": 0.15391,
+        "intercept": -0.682045
+      },
+      "platt": {
+        "a": 0.15391,
+        "b": -0.682045,
+        "slope": 0.15391,
+        "intercept": -0.682045
+      },
+      "gates": {
+        "ironclad_acceptance": {
+          "min_raw_log_bf": 12.0855,
+          "min_posterior_prob": 0.7646,
+          "min_snr_sigma": 3.5,
+          "min_radial_or_ortho_score": 0.51,
+          "require_no_osm_modern_kill": true,
+          "require_uncharted_novelty": true
+        },
+        "provisional_hold": {
+          "min_raw_log_bf": 8.6925,
+          "min_posterior_prob": 0.6583,
+          "min_snr_sigma": 2.5,
+          "require_no_osm_modern_kill": true
+        }
+      },
+      "min_radial_or_ortho_score": 0.51,
+      "validation_metrics_at_gate": {
+        "n_evaluated": 70,
+        "n_positive": 34,
+        "n_negative": 36,
+        "roc_auc": 0.8856,
+        "roc_auc_ci95": [
+          0.7949,
+          0.9526
+        ],
+        "detector_only_roc_auc": 0.7484,
+        "recall_tpr": 0.5882,
+        "empirical_null_fpr": 0.0556,
+        "modern_infrastructure_fpr": 0.0,
+        "modern_infrastructure_fp": 0,
+        "modern_infrastructure_total": 26,
+        "untagged_natural_fpr": 0.1667,
+        "provisional_screening_recall": 0.7647,
+        "provisional_screening_fpr": 0.1667,
+        "precision": 0.9091,
+        "f1_score": 0.7143,
+        "brier_score": 0.1323,
+        "ece": 0.048
+      }
+    },
+    "zones_attempted": 11,
+    "zones_succeeded": 11,
+    "area_screened_km2": 8.91,
+    "raw_detections_total": 154,
+    "registry_modern_kills": 0,
+    "registry_known_kills": 0,
+    "saved_candidates_wave": 18,
+    "zone_errors": [],
+    "by_theater": {
+      "US_3DEP_LIDAR": {
+        "zones_attempted": 0,
+        "zones_succeeded": 0,
+        "area_screened_km2": 0.0,
+        "raw_detections": 0,
+        "modern_kills": 0,
+        "known_kills": 0,
+        "saved_candidates": 0
+      },
+      "MENA_ARID": {
+        "zones_attempted": 0,
+        "zones_succeeded": 0,
+        "area_screened_km2": 0.0,
+        "raw_detections": 0,
+        "modern_kills": 0,
+        "known_kills": 0,
+        "saved_candidates": 0
+      },
+      "SOUTH_AMERICA_ANDEAN": {
+        "zones_attempted": 11,
+        "zones_succeeded": 11,
+        "area_screened_km2": 8.91,
+        "raw_detections": 154,
+        "modern_kills": 0,
+        "known_kills": 0,
+        "saved_candidates": 18
+      }
+    },
+    "elapsed_s": 232.24,
+    "completed_utc": "2026-12-13T17:12:54.749244+00:00"
+  }
+}

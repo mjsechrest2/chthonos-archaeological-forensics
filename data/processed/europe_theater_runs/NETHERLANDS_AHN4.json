@@ -1,0 +1,1156 @@
+{
+  "stats": {
+    "theater": "NETHERLANDS_AHN4",
+    "tiles_attempted": 14,
+    "tiles_screened": 14,
+    "total_area_km2": 4.674,
+    "raw_detections": 308,
+    "edge_or_quality_filtered": 115,
+    "registry_vetted": 82,
+    "auto_killed_modern": 4,
+    "auto_killed_known": 3,
+    "uncharted_before_gate": 50,
+    "uncharted_above_bf_gate": 50,
+    "forwarded_to_redteam": 14,
+    "min_raw_bf_gate": 5.5,
+    "elapsed_s": 583.9,
+    "zones": [
+      {
+        "zone_id": "NL-01",
+        "theater": "NETHERLANDS_AHN4",
+        "region": "Gelderland - Veluwe (Kroondomein Het Loo / Hoog Soeren)",
+        "lat": 52.238,
+        "lon": 5.851,
+        "ok": true,
+        "area_km2": 0.3598,
+        "valid_frac": 0.9977,
+        "raw_detections": 22,
+        "edge_or_quality_filtered": 4,
+        "vetted_count": 6,
+        "auto_killed_modern": 0,
+        "auto_killed_known": 0,
+        "uncharted_hits": 6,
+        "stage1_s": 19.15,
+        "error": null
+      },
+      {
+        "zone_id": "NL-02",
+        "theater": "NETHERLANDS_AHN4",
+        "region": "Gelderland - Veluwe (Uddel / Kroondomein Forest)",
+        "lat": 52.244,
+        "lon": 5.792,
+        "ok": true,
+        "area_km2": 0.3604,
+        "valid_frac": 0.9994,
+        "raw_detections": 22,
+        "edge_or_quality_filtered": 11,
+        "vetted_count": 6,
+        "auto_killed_modern": 0,
+        "auto_killed_known": 0,
+        "uncharted_hits": 6,
+        "stage1_s": 21.64,
+        "error": null
+      },
+      {
+        "zone_id": "NL-03",
+        "theater": "NETHERLANDS_AHN4",
+        "region": "Gelderland - Veluwe (Speulder- en Sprielderbos)",
+        "lat": 52.248,
+        "lon": 5.691,
+        "ok": true,
+        "area_km2": 0.3405,
+        "valid_frac": 0.9442,
+        "raw_detections": 22,
+        "edge_or_quality_filtered": 6,
+        "vetted_count": 6,
+        "auto_killed_modern": 0,
+        "auto_killed_known": 0,
+        "uncharted_hits": 6,
+        "stage1_s": 23.0,
+        "error": null
+      },
+      {
+        "zone_id": "NL-04",
+        "theater": "NETHERLANDS_AHN4",
+        "region": "Gelderland - Veluwe (Vierhouten / Elspeetsche Bosch)",
+        "lat": 52.316,
+        "lon": 5.815,
+        "ok": true,
+        "area_km2": 0.346,
+        "valid_frac": 0.9595,
+        "raw_detections": 22,
+        "edge_or_quality_filtered": 10,
+        "vetted_count": 6,
+        "auto_killed_modern": 3,
+        "auto_killed_known": 0,
+        "uncharted_hits": 3,
+        "stage1_s": 20.93,
+        "error": null
+      },
+      {
+        "zone_id": "NL-05",
+        "theater": "NETHERLANDS_AHN4",
+        "region": "Gelderland - Veluwe (Nunspeet / Hendriksbos)",
+        "lat": 52.352,
+        "lon": 5.786,
+        "ok": true,
+        "area_km2": 0.3282,
+        "valid_frac": 0.9101,
+        "raw_detections": 22,
+        "edge_or_quality_filtered": 10,
+        "vetted_count": 6,
+        "auto_killed_modern": 0,
+        "auto_killed_known": 0,
+        "uncharted_hits": 6,
+        "stage1_s": 20.34,
+        "error": null
+      },
+      {
+        "zone_id": "NL-06",
+        "theater": "NETHERLANDS_AHN4",
+        "region": "Gelderland - Veluwe (Hoog Buurlo / Radio Kootwijk Woods)",
+        "lat": 52.171,
+        "lon": 5.881,
+        "ok": true,
+        "area_km2": 0.3213,
+        "valid_frac": 0.8909,
+        "raw_detections": 22,
+        "edge_or_quality_filtered": 5,
+        "vetted_count": 6,
+        "auto_killed_modern": 0,
+        "auto_killed_known": 0,
+        "uncharted_hits": 6,
+        "stage1_s": 18.93,
+        "error": null
+      },
+      {
+        "zone_id": "NL-07",
+        "theater": "NETHERLANDS_AHN4",
+        "region": "Gelderland - Veluwe (Ede / Ginkelse Bos)",
+        "lat": 52.049,
+        "lon": 5.748,
+        "ok": true,
+        "area_km2": 0.3403,
+        "valid_frac": 0.9438,
+        "raw_detections": 22,
+        "edge_or_quality_filtered": 9,
+        "vetted_count": 5,
+        "auto_killed_modern": 0,
+        "auto_killed_known": 0,
+        "uncharted_hits": 5,
+        "stage1_s": 23.89,
+        "error": null
+      },
+      {
+        "zone_id": "NL-08",
+        "theater": "NETHERLANDS_AHN4",
+        "region": "Gelderland - Veluwe (Loenermark Woods)",
+        "lat": 52.099,
+        "lon": 6.002,
+        "ok": true,
+        "area_km2": 0.331,
+        "valid_frac": 0.9179,
+        "raw_detections": 22,
+        "edge_or_quality_filtered": 5,
+        "vetted_count": 6,
+        "auto_killed_modern": 0,
+        "auto_killed_known": 0,
+        "uncharted_hits": 6,
+        "stage1_s": 21.94,
+        "error": null
+      },
+      {
+        "zone_id": "NL-09",
+        "theater": "NETHERLANDS_AHN4",
+        "region": "Gelderland - Veluwezoom (Onzalige Bossen)",
+        "lat": 52.046,
+        "lon": 6.042,
+        "ok": true,
+        "area_km2": 0.359,
+        "valid_frac": 0.9954,
+        "raw_detections": 22,
+        "edge_or_quality_filtered": 9,
+        "vetted_count": 6,
+        "auto_killed_modern": 0,
+        "auto_killed_known": 0,
+        "uncharted_hits": 6,
+        "stage1_s": 22.38,
+        "error": null
+      },
+      {
+        "zone_id": "NL-10",
+        "theater": "NETHERLANDS_AHN4",
+        "region": "Utrecht - Utrechtse Heuvelrug (Amerongse Bos)",
+        "lat": 52.012,
+        "lon": 5.483,
+        "ok": true,
+        "area_km2": 0.3027,
+        "valid_frac": 0.8394,
+        "raw_detections": 22,
+        "edge_or_quality_filtered": 12,
+        "vetted_count": 5,
+        "auto_killed_modern": 0,
+        "auto_killed_known": 0,
+        "uncharted_hits": 5,
+        "stage1_s": 11.61,
+        "error": null
+      },
+      {
+        "zone_id": "NL-11",
+        "theater": "NETHERLANDS_AHN4",
+        "region": "Utrecht - Utrechtse Heuvelrug (Austerlitz / Bornia Woods)",
+        "lat": 52.084,
+        "lon": 5.302,
+        "ok": true,
+        "area_km2": 0.3344,
+        "valid_frac": 0.9273,
+        "raw_detections": 22,
+        "edge_or_quality_filtered": 7,
+        "vetted_count": 6,
+        "auto_killed_modern": 0,
+        "auto_killed_known": 0,
+        "uncharted_hits": 6,
+        "stage1_s": 18.69,
+        "error": null
+      },
+      {
+        "zone_id": "NL-12",
+        "theater": "NETHERLANDS_AHN4",
+        "region": "Utrecht - Lage Vuursche / Baarnsche Bos",
+        "lat": 52.177,
+        "lon": 5.239,
+        "ok": true,
+        "area_km2": 0.3365,
+        "valid_frac": 0.9332,
+        "raw_detections": 22,
+        "edge_or_quality_filtered": 9,
+        "vetted_count": 6,
+        "auto_killed_modern": 0,
+        "auto_killed_known": 3,
+        "uncharted_hits": 3,
+        "stage1_s": 18.42,
+        "error": null
+      },
+      {
+        "zone_id": "NL-13",
+        "theater": "NETHERLANDS_AHN4",
+        "region": "Drenthe - Boswachterij Gieten-Borger",
+        "lat": 52.971,
+        "lon": 6.759,
+        "ok": true,
+        "area_km2": 0.3002,
+        "valid_frac": 0.8324,
+        "raw_detections": 22,
+        "edge_or_quality_filtered": 5,
+        "vetted_count": 6,
+        "auto_killed_modern": 1,
+        "auto_killed_known": 0,
+        "uncharted_hits": 5,
+        "stage1_s": 25.02,
+        "error": null
+      },
+      {
+        "zone_id": "NL-14",
+        "theater": "NETHERLANDS_AHN4",
+        "region": "Drenthe - Boswachterij Grolloo / Schoonloo",
+        "lat": 52.912,
+        "lon": 6.682,
+        "ok": true,
+        "area_km2": 0.3141,
+        "valid_frac": 0.871,
+        "raw_detections": 22,
+        "edge_or_quality_filtered": 13,
+        "vetted_count": 6,
+        "auto_killed_modern": 0,
+        "auto_killed_known": 0,
+        "uncharted_hits": 6,
+        "stage1_s": 24.65,
+        "error": null
+      }
+    ]
+  },
+  "candidates": [
+    {
+      "candidate_id": "CHT-NL-001",
+      "theater": "NETHERLANDS_AHN4",
+      "country": "Netherlands",
+      "region": "Drenthe - Boswachterij Grolloo / Schoonloo",
+      "zone_id": "NL-14",
+      "corridor": "Central Drenthe Celtic fields & burial mound woods",
+      "lat": 52.910153,
+      "lon": 6.682273,
+      "morphology": "barrow_mound",
+      "diameter_or_length_m": 22.0,
+      "width_m": 22.0,
+      "relief_amplitude_cm": 188.4,
+      "canopy_occluded": true,
+      "canopy_fraction": 0.772,
+      "data_sources": [
+        "PDOK_AHN4_0.5m_DTM",
+        "Sentinel2_L2A",
+        "Esri_0.3m"
+      ],
+      "scores": {
+        "family_a_lidar_bf": 14.0,
+        "family_b_cropmark_bf": 0.0,
+        "family_c_sar_optical_bf": 1.1,
+        "family_d_context_bf": 1.2,
+        "raw_log_bf": 15.826,
+        "calibrated_log_bf": 1.7537,
+        "posterior_prob": 0.8524,
+        "radial_or_ortho_score": 0.93,
+        "snr_sigma": 16.86
+      },
+      "detector_metrics": {
+        "bank_ditch_contrast_cm": 53.6,
+        "azimuth_coverage": 1.0,
+        "compactness": 0.982,
+        "plow_fft_score": 0.0,
+        "mean_slope_deg": 8.66,
+        "s2_features": {
+          "delta_ndvi_z": 0.357,
+          "ndre_z": -0.478,
+          "swir_soil_z": 0.003,
+          "persistence": 0.25,
+          "ndvi_dry_local": 0.486
+        },
+        "meta_features": {
+          "scale_m": 22.0,
+          "dipole_sign": "positive"
+        }
+      },
+      "registry_vetting": {
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "osm_modern_tags": [],
+        "novelty_status": "UNCHARTED_CANDIDATE"
+      },
+      "redteam_status": "PENDING",
+      "redteam_reason": "",
+      "plate_path": "docs/plates/CHT-NL-001.jpg",
+      "tile_npz_path": "data/processed/patches/CHT-NL-001.npz"
+    },
+    {
+      "candidate_id": "CHT-NL-003",
+      "theater": "NETHERLANDS_AHN4",
+      "country": "Netherlands",
+      "region": "Gelderland - Veluwe (Hoog Buurlo / Radio Kootwijk Woods)",
+      "zone_id": "NL-06",
+      "corridor": "Kootwijk-Hoog Buurlo Roman camp & iron-smelting woods",
+      "lat": 52.16954,
+      "lon": 5.878102,
+      "morphology": "annular_ringwork",
+      "diameter_or_length_m": 36.0,
+      "width_m": 36.0,
+      "relief_amplitude_cm": 153.9,
+      "canopy_occluded": true,
+      "canopy_fraction": 0.4,
+      "data_sources": [
+        "PDOK_AHN4_0.5m_DTM",
+        "Sentinel2_L2A",
+        "Esri_0.3m"
+      ],
+      "scores": {
+        "family_a_lidar_bf": 13.748,
+        "family_b_cropmark_bf": 1.17,
+        "family_c_sar_optical_bf": 1.1,
+        "family_d_context_bf": 1.2,
+        "raw_log_bf": 16.34,
+        "calibrated_log_bf": 1.8328,
+        "posterior_prob": 0.8621,
+        "radial_or_ortho_score": 0.869,
+        "snr_sigma": 12.55
+      },
+      "detector_metrics": {
+        "bank_ditch_contrast_cm": 37.4,
+        "azimuth_coverage": 1.0,
+        "compactness": 0.967,
+        "plow_fft_score": 0.0,
+        "mean_slope_deg": 8.21,
+        "s2_features": {
+          "delta_ndvi_z": 0.78,
+          "ndre_z": 0.207,
+          "swir_soil_z": 0.531,
+          "persistence": 1.0,
+          "ndvi_dry_local": 0.531
+        },
+        "meta_features": {
+          "scale_m": 36.0,
+          "dipole_sign": "positive"
+        }
+      },
+      "registry_vetting": {
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "osm_modern_tags": [],
+        "novelty_status": "UNCHARTED_CANDIDATE"
+      },
+      "redteam_status": "PENDING",
+      "redteam_reason": "",
+      "plate_path": "docs/plates/CHT-NL-003.jpg",
+      "tile_npz_path": "data/processed/patches/CHT-NL-003.npz"
+    },
+    {
+      "candidate_id": "CHT-NL-004",
+      "theater": "NETHERLANDS_AHN4",
+      "country": "Netherlands",
+      "region": "Gelderland - Veluwezoom (Onzalige Bossen)",
+      "zone_id": "NL-09",
+      "corridor": "Veluwezoom moraine plateau north of Rhine Limes",
+      "lat": 52.047154,
+      "lon": 6.038272,
+      "morphology": "barrow_mound",
+      "diameter_or_length_m": 22.0,
+      "width_m": 22.0,
+      "relief_amplitude_cm": 222.2,
+      "canopy_occluded": true,
+      "canopy_fraction": 0.462,
+      "data_sources": [
+        "PDOK_AHN4_0.5m_DTM",
+        "Sentinel2_L2A",
+        "Esri_0.3m"
+      ],
+      "scores": {
+        "family_a_lidar_bf": 14.0,
+        "family_b_cropmark_bf": 0.0,
+        "family_c_sar_optical_bf": 1.1,
+        "family_d_context_bf": 1.2,
+        "raw_log_bf": 15.826,
+        "calibrated_log_bf": 1.7537,
+        "posterior_prob": 0.8524,
+        "radial_or_ortho_score": 0.934,
+        "snr_sigma": 18.89
+      },
+      "detector_metrics": {
+        "bank_ditch_contrast_cm": 75.5,
+        "azimuth_coverage": 1.0,
+        "compactness": 0.983,
+        "plow_fft_score": 0.0,
+        "mean_slope_deg": 14.49,
+        "s2_features": {
+          "delta_ndvi_z": -0.263,
+          "ndre_z": -0.377,
+          "swir_soil_z": -0.163,
+          "persistence": 0.0,
+          "ndvi_dry_local": 0.516
+        },
+        "meta_features": {
+          "scale_m": 22.0,
+          "dipole_sign": "positive"
+        }
+      },
+      "registry_vetting": {
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "osm_modern_tags": [],
+        "novelty_status": "UNCHARTED_CANDIDATE"
+      },
+      "redteam_status": "PENDING",
+      "redteam_reason": "",
+      "plate_path": "docs/plates/CHT-NL-004.jpg",
+      "tile_npz_path": "data/processed/patches/CHT-NL-004.npz"
+    },
+    {
+      "candidate_id": "CHT-NL-005",
+      "theater": "NETHERLANDS_AHN4",
+      "country": "Netherlands",
+      "region": "Gelderland - Veluwe (Hoog Buurlo / Radio Kootwijk Woods)",
+      "zone_id": "NL-06",
+      "corridor": "Kootwijk-Hoog Buurlo Roman camp & iron-smelting woods",
+      "lat": 52.170583,
+      "lon": 5.884341,
+      "morphology": "barrow_mound",
+      "diameter_or_length_m": 22.0,
+      "width_m": 22.0,
+      "relief_amplitude_cm": 210.7,
+      "canopy_occluded": true,
+      "canopy_fraction": 0.564,
+      "data_sources": [
+        "PDOK_AHN4_0.5m_DTM",
+        "Sentinel2_L2A",
+        "Esri_0.3m"
+      ],
+      "scores": {
+        "family_a_lidar_bf": 13.691,
+        "family_b_cropmark_bf": 0.0,
+        "family_c_sar_optical_bf": 1.1,
+        "family_d_context_bf": 1.2,
+        "raw_log_bf": 15.516,
+        "calibrated_log_bf": 1.706,
+        "posterior_prob": 0.8463,
+        "radial_or_ortho_score": 0.934,
+        "snr_sigma": 11.24
+      },
+      "detector_metrics": {
+        "bank_ditch_contrast_cm": 53.5,
+        "azimuth_coverage": 1.0,
+        "compactness": 0.983,
+        "plow_fft_score": 0.0,
+        "mean_slope_deg": 12.32,
+        "s2_features": {
+          "delta_ndvi_z": -0.104,
+          "ndre_z": -0.279,
+          "swir_soil_z": -0.315,
+          "persistence": 0.25,
+          "ndvi_dry_local": 0.44
+        },
+        "meta_features": {
+          "scale_m": 22.0,
+          "dipole_sign": "positive"
+        }
+      },
+      "registry_vetting": {
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "osm_modern_tags": [],
+        "novelty_status": "UNCHARTED_CANDIDATE"
+      },
+      "redteam_status": "PENDING",
+      "redteam_reason": "",
+      "plate_path": "docs/plates/CHT-NL-005.jpg",
+      "tile_npz_path": "data/processed/patches/CHT-NL-005.npz"
+    },
+    {
+      "candidate_id": "CHT-NL-006",
+      "theater": "NETHERLANDS_AHN4",
+      "country": "Netherlands",
+      "region": "Gelderland - Veluwezoom (Onzalige Bossen)",
+      "zone_id": "NL-09",
+      "corridor": "Veluwezoom moraine plateau north of Rhine Limes",
+      "lat": 52.047073,
+      "lon": 6.043081,
+      "morphology": "annular_ringwork",
+      "diameter_or_length_m": 24.0,
+      "width_m": 24.0,
+      "relief_amplitude_cm": 234.8,
+      "canopy_occluded": true,
+      "canopy_fraction": 0.409,
+      "data_sources": [
+        "PDOK_AHN4_0.5m_DTM",
+        "Sentinel2_L2A",
+        "Esri_0.3m"
+      ],
+      "scores": {
+        "family_a_lidar_bf": 13.153,
+        "family_b_cropmark_bf": 1.17,
+        "family_c_sar_optical_bf": 1.1,
+        "family_d_context_bf": 1.2,
+        "raw_log_bf": 15.744,
+        "calibrated_log_bf": 1.7411,
+        "posterior_prob": 0.8508,
+        "radial_or_ortho_score": 0.82,
+        "snr_sigma": 13.68
+      },
+      "detector_metrics": {
+        "bank_ditch_contrast_cm": 19.5,
+        "azimuth_coverage": 1.0,
+        "compactness": 0.955,
+        "plow_fft_score": 0.0,
+        "mean_slope_deg": 8.96,
+        "s2_features": {
+          "delta_ndvi_z": 0.064,
+          "ndre_z": 0.26,
+          "swir_soil_z": 0.248,
+          "persistence": 1.0,
+          "ndvi_dry_local": 0.574
+        },
+        "meta_features": {
+          "scale_m": 24.0,
+          "dipole_sign": "positive"
+        }
+      },
+      "registry_vetting": {
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "osm_modern_tags": [],
+        "novelty_status": "UNCHARTED_CANDIDATE"
+      },
+      "redteam_status": "PENDING",
+      "redteam_reason": "",
+      "plate_path": "docs/plates/CHT-NL-006.jpg",
+      "tile_npz_path": "data/processed/patches/CHT-NL-006.npz"
+    },
+    {
+      "candidate_id": "CHT-NL-007",
+      "theater": "NETHERLANDS_AHN4",
+      "country": "Netherlands",
+      "region": "Gelderland - Veluwe (Kroondomein Het Loo / Hoog Soeren)",
+      "zone_id": "NL-01",
+      "corridor": "Central Veluwe moraine ridge & Roman marching corridor",
+      "lat": 52.23964,
+      "lon": 5.851864,
+      "morphology": "barrow_mound",
+      "diameter_or_length_m": 52.0,
+      "width_m": 52.0,
+      "relief_amplitude_cm": 167.0,
+      "canopy_occluded": true,
+      "canopy_fraction": 0.4,
+      "data_sources": [
+        "PDOK_AHN4_0.5m_DTM",
+        "Sentinel2_L2A",
+        "Esri_0.3m"
+      ],
+      "scores": {
+        "family_a_lidar_bf": 13.416,
+        "family_b_cropmark_bf": 0.72,
+        "family_c_sar_optical_bf": 1.1,
+        "family_d_context_bf": 1.2,
+        "raw_log_bf": 15.709,
+        "calibrated_log_bf": 1.7357,
+        "posterior_prob": 0.8501,
+        "radial_or_ortho_score": 0.917,
+        "snr_sigma": 8.68
+      },
+      "detector_metrics": {
+        "bank_ditch_contrast_cm": 92.7,
+        "azimuth_coverage": 1.0,
+        "compactness": 0.979,
+        "plow_fft_score": 0.0,
+        "mean_slope_deg": 8.16,
+        "s2_features": {
+          "delta_ndvi_z": 0.025,
+          "ndre_z": -0.134,
+          "swir_soil_z": 0.089,
+          "persistence": 0.75,
+          "ndvi_dry_local": 0.438
+        },
+        "meta_features": {
+          "scale_m": 52.0,
+          "dipole_sign": "positive"
+        }
+      },
+      "registry_vetting": {
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "osm_modern_tags": [],
+        "novelty_status": "UNCHARTED_CANDIDATE"
+      },
+      "redteam_status": "PENDING",
+      "redteam_reason": "",
+      "plate_path": "docs/plates/CHT-NL-007.jpg",
+      "tile_npz_path": "data/processed/patches/CHT-NL-007.npz"
+    },
+    {
+      "candidate_id": "CHT-NL-008",
+      "theater": "NETHERLANDS_AHN4",
+      "country": "Netherlands",
+      "region": "Gelderland - Veluwe (Nunspeet / Hendriksbos)",
+      "zone_id": "NL-05",
+      "corridor": "Northern Veluwe sandy ridge & prehistoric tracks",
+      "lat": 52.352547,
+      "lon": 5.783422,
+      "morphology": "barrow_mound",
+      "diameter_or_length_m": 22.0,
+      "width_m": 22.0,
+      "relief_amplitude_cm": 113.8,
+      "canopy_occluded": true,
+      "canopy_fraction": 0.4,
+      "data_sources": [
+        "PDOK_AHN4_0.5m_DTM",
+        "Sentinel2_L2A",
+        "Esri_0.3m"
+      ],
+      "scores": {
+        "family_a_lidar_bf": 13.13,
+        "family_b_cropmark_bf": 1.17,
+        "family_c_sar_optical_bf": 1.1,
+        "family_d_context_bf": 1.2,
+        "raw_log_bf": 15.722,
+        "calibrated_log_bf": 1.7377,
+        "posterior_prob": 0.8504,
+        "radial_or_ortho_score": 0.933,
+        "snr_sigma": 11.48
+      },
+      "detector_metrics": {
+        "bank_ditch_contrast_cm": 31.2,
+        "azimuth_coverage": 1.0,
+        "compactness": 0.983,
+        "plow_fft_score": 0.0,
+        "mean_slope_deg": 7.92,
+        "s2_features": {
+          "delta_ndvi_z": -0.703,
+          "ndre_z": -1.33,
+          "swir_soil_z": -1.072,
+          "persistence": 1.0,
+          "ndvi_dry_local": 0.48
+        },
+        "meta_features": {
+          "scale_m": 22.0,
+          "dipole_sign": "positive"
+        }
+      },
+      "registry_vetting": {
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "osm_modern_tags": [],
+        "novelty_status": "UNCHARTED_CANDIDATE"
+      },
+      "redteam_status": "PENDING",
+      "redteam_reason": "",
+      "plate_path": "docs/plates/CHT-NL-008.jpg",
+      "tile_npz_path": "data/processed/patches/CHT-NL-008.npz"
+    },
+    {
+      "candidate_id": "CHT-NL-009",
+      "theater": "NETHERLANDS_AHN4",
+      "country": "Netherlands",
+      "region": "Utrecht - Utrechtse Heuvelrug (Amerongse Bos)",
+      "zone_id": "NL-10",
+      "corridor": "Utrechtse Heuvelrug ridge overlooking Roman Limes",
+      "lat": 52.010121,
+      "lon": 5.485311,
+      "morphology": "annular_ringwork",
+      "diameter_or_length_m": 52.0,
+      "width_m": 52.0,
+      "relief_amplitude_cm": 272.6,
+      "canopy_occluded": true,
+      "canopy_fraction": 0.604,
+      "data_sources": [
+        "PDOK_AHN4_0.5m_DTM",
+        "Sentinel2_L2A",
+        "Esri_0.3m"
+      ],
+      "scores": {
+        "family_a_lidar_bf": 14.0,
+        "family_b_cropmark_bf": 1.17,
+        "family_c_sar_optical_bf": 1.1,
+        "family_d_context_bf": 1.2,
+        "raw_log_bf": 16.592,
+        "calibrated_log_bf": 1.8716,
+        "posterior_prob": 0.8666,
+        "radial_or_ortho_score": 0.826,
+        "snr_sigma": 26.33
+      },
+      "detector_metrics": {
+        "bank_ditch_contrast_cm": 35.2,
+        "azimuth_coverage": 1.0,
+        "compactness": 0.957,
+        "plow_fft_score": 0.0,
+        "mean_slope_deg": 16.31,
+        "s2_features": {
+          "delta_ndvi_z": 0.828,
+          "ndre_z": -0.199,
+          "swir_soil_z": 0.523,
+          "persistence": 1.0,
+          "ndvi_dry_local": 0.539
+        },
+        "meta_features": {
+          "scale_m": 52.0,
+          "dipole_sign": "positive"
+        }
+      },
+      "registry_vetting": {
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "osm_modern_tags": [],
+        "novelty_status": "UNCHARTED_CANDIDATE"
+      },
+      "redteam_status": "PENDING",
+      "redteam_reason": "",
+      "plate_path": "docs/plates/CHT-NL-009.jpg",
+      "tile_npz_path": "data/processed/patches/CHT-NL-009.npz"
+    },
+    {
+      "candidate_id": "CHT-NL-010",
+      "theater": "NETHERLANDS_AHN4",
+      "country": "Netherlands",
+      "region": "Utrecht - Utrechtse Heuvelrug (Amerongse Bos)",
+      "zone_id": "NL-10",
+      "corridor": "Utrechtse Heuvelrug ridge overlooking Roman Limes",
+      "lat": 52.013916,
+      "lon": 5.482391,
+      "morphology": "barrow_mound",
+      "diameter_or_length_m": 34.0,
+      "width_m": 34.0,
+      "relief_amplitude_cm": 248.9,
+      "canopy_occluded": true,
+      "canopy_fraction": 0.386,
+      "data_sources": [
+        "PDOK_AHN4_0.5m_DTM",
+        "Sentinel2_L2A",
+        "Esri_0.3m"
+      ],
+      "scores": {
+        "family_a_lidar_bf": 13.261,
+        "family_b_cropmark_bf": 1.17,
+        "family_c_sar_optical_bf": 1.1,
+        "family_d_context_bf": 1.2,
+        "raw_log_bf": 15.852,
+        "calibrated_log_bf": 1.7577,
+        "posterior_prob": 0.8529,
+        "radial_or_ortho_score": 0.564,
+        "snr_sigma": 15.18
+      },
+      "detector_metrics": {
+        "bank_ditch_contrast_cm": 64.1,
+        "azimuth_coverage": 1.0,
+        "compactness": 0.891,
+        "plow_fft_score": 0.007,
+        "mean_slope_deg": 10.05,
+        "s2_features": {
+          "delta_ndvi_z": 0.918,
+          "ndre_z": 0.851,
+          "swir_soil_z": 0.387,
+          "persistence": 1.0,
+          "ndvi_dry_local": 0.596
+        },
+        "meta_features": {
+          "scale_m": 34.0,
+          "dipole_sign": "positive"
+        }
+      },
+      "registry_vetting": {
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "osm_modern_tags": [],
+        "novelty_status": "UNCHARTED_CANDIDATE"
+      },
+      "redteam_status": "PENDING",
+      "redteam_reason": "",
+      "plate_path": "docs/plates/CHT-NL-010.jpg",
+      "tile_npz_path": "data/processed/patches/CHT-NL-010.npz"
+    },
+    {
+      "candidate_id": "CHT-NL-011",
+      "theater": "NETHERLANDS_AHN4",
+      "country": "Netherlands",
+      "region": "Drenthe - Boswachterij Grolloo / Schoonloo",
+      "zone_id": "NL-14",
+      "corridor": "Central Drenthe Celtic fields & burial mound woods",
+      "lat": 52.90987,
+      "lon": 6.683484,
+      "morphology": "barrow_mound",
+      "diameter_or_length_m": 22.0,
+      "width_m": 22.0,
+      "relief_amplitude_cm": 111.3,
+      "canopy_occluded": true,
+      "canopy_fraction": 0.819,
+      "data_sources": [
+        "PDOK_AHN4_0.5m_DTM",
+        "Sentinel2_L2A",
+        "Esri_0.3m"
+      ],
+      "scores": {
+        "family_a_lidar_bf": 12.882,
+        "family_b_cropmark_bf": 1.17,
+        "family_c_sar_optical_bf": 1.1,
+        "family_d_context_bf": 1.2,
+        "raw_log_bf": 15.474,
+        "calibrated_log_bf": 1.6996,
+        "posterior_prob": 0.8455,
+        "radial_or_ortho_score": 0.933,
+        "snr_sigma": 12.24
+      },
+      "detector_metrics": {
+        "bank_ditch_contrast_cm": 19.4,
+        "azimuth_coverage": 1.0,
+        "compactness": 0.983,
+        "plow_fft_score": 0.0,
+        "mean_slope_deg": 6.22,
+        "s2_features": {
+          "delta_ndvi_z": 0.789,
+          "ndre_z": 0.742,
+          "swir_soil_z": 0.477,
+          "persistence": 1.0,
+          "ndvi_dry_local": 0.54
+        },
+        "meta_features": {
+          "scale_m": 22.0,
+          "dipole_sign": "positive"
+        }
+      },
+      "registry_vetting": {
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "osm_modern_tags": [],
+        "novelty_status": "UNCHARTED_CANDIDATE"
+      },
+      "redteam_status": "PENDING",
+      "redteam_reason": "",
+      "plate_path": "docs/plates/CHT-NL-011.jpg",
+      "tile_npz_path": "data/processed/patches/CHT-NL-011.npz"
+    },
+    {
+      "candidate_id": "CHT-NL-012",
+      "theater": "NETHERLANDS_AHN4",
+      "country": "Netherlands",
+      "region": "Gelderland - Veluwe (Vierhouten / Elspeetsche Bosch)",
+      "zone_id": "NL-04",
+      "corridor": "North-Central Veluwe forested upland & barrow cluster",
+      "lat": 52.315294,
+      "lon": 5.81168,
+      "morphology": "barrow_mound",
+      "diameter_or_length_m": 34.0,
+      "width_m": 34.0,
+      "relief_amplitude_cm": 72.4,
+      "canopy_occluded": false,
+      "canopy_fraction": 0.024,
+      "data_sources": [
+        "PDOK_AHN4_0.5m_DTM",
+        "Sentinel2_L2A",
+        "Esri_0.3m"
+      ],
+      "scores": {
+        "family_a_lidar_bf": 12.902,
+        "family_b_cropmark_bf": 0.27,
+        "family_c_sar_optical_bf": 0.0,
+        "family_d_context_bf": 1.2,
+        "raw_log_bf": 14.117,
+        "calibrated_log_bf": 1.4907,
+        "posterior_prob": 0.8162,
+        "radial_or_ortho_score": 0.858,
+        "snr_sigma": 11.12
+      },
+      "detector_metrics": {
+        "bank_ditch_contrast_cm": 38.3,
+        "azimuth_coverage": 1.0,
+        "compactness": 0.964,
+        "plow_fft_score": 0.194,
+        "mean_slope_deg": 4.53,
+        "s2_features": {
+          "delta_ndvi_z": 0.704,
+          "ndre_z": 1.007,
+          "swir_soil_z": 0.822,
+          "persistence": 0.5,
+          "ndvi_dry_local": 0.582
+        },
+        "meta_features": {
+          "scale_m": 34.0,
+          "dipole_sign": "positive"
+        }
+      },
+      "registry_vetting": {
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": 363.0,
+        "osm_historic_nearest_m": 338.5,
+        "osm_modern_kill": false,
+        "osm_modern_tags": [],
+        "novelty_status": "UNCHARTED_CANDIDATE"
+      },
+      "redteam_status": "PENDING",
+      "redteam_reason": "",
+      "plate_path": "docs/plates/CHT-NL-012.jpg",
+      "tile_npz_path": "data/processed/patches/CHT-NL-012.npz"
+    },
+    {
+      "candidate_id": "CHT-NL-013",
+      "theater": "NETHERLANDS_AHN4",
+      "country": "Netherlands",
+      "region": "Gelderland - Veluwe (Nunspeet / Hendriksbos)",
+      "zone_id": "NL-05",
+      "corridor": "Northern Veluwe sandy ridge & prehistoric tracks",
+      "lat": 52.353727,
+      "lon": 5.788056,
+      "morphology": "barrow_mound",
+      "diameter_or_length_m": 22.0,
+      "width_m": 22.0,
+      "relief_amplitude_cm": 119.9,
+      "canopy_occluded": true,
+      "canopy_fraction": 0.65,
+      "data_sources": [
+        "PDOK_AHN4_0.5m_DTM",
+        "Sentinel2_L2A",
+        "Esri_0.3m"
+      ],
+      "scores": {
+        "family_a_lidar_bf": 13.026,
+        "family_b_cropmark_bf": 0.0,
+        "family_c_sar_optical_bf": 1.1,
+        "family_d_context_bf": 0.95,
+        "raw_log_bf": 14.657,
+        "calibrated_log_bf": 1.5738,
+        "posterior_prob": 0.8283,
+        "radial_or_ortho_score": 0.836,
+        "snr_sigma": 12.65
+      },
+      "detector_metrics": {
+        "bank_ditch_contrast_cm": 31.3,
+        "azimuth_coverage": 1.0,
+        "compactness": 0.959,
+        "plow_fft_score": 0.0,
+        "mean_slope_deg": 6.93,
+        "s2_features": {
+          "delta_ndvi_z": 0.397,
+          "ndre_z": -0.085,
+          "swir_soil_z": 0.561,
+          "persistence": 0.333,
+          "ndvi_dry_local": 0.491
+        },
+        "meta_features": {
+          "scale_m": 22.0,
+          "dipole_sign": "positive"
+        }
+      },
+      "registry_vetting": {
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "osm_modern_tags": [],
+        "novelty_status": "UNCHARTED_CANDIDATE"
+      },
+      "redteam_status": "PENDING",
+      "redteam_reason": "",
+      "plate_path": "docs/plates/CHT-NL-013.jpg",
+      "tile_npz_path": "data/processed/patches/CHT-NL-013.npz"
+    },
+    {
+      "candidate_id": "CHT-NL-014",
+      "theater": "NETHERLANDS_AHN4",
+      "country": "Netherlands",
+      "region": "Gelderland - Veluwe (Loenermark Woods)",
+      "zone_id": "NL-08",
+      "corridor": "Eastern Veluwe ice-pushed ridge & prehistoric earthworks",
+      "lat": 52.100082,
+      "lon": 6.002935,
+      "morphology": "barrow_mound",
+      "diameter_or_length_m": 52.0,
+      "width_m": 52.0,
+      "relief_amplitude_cm": 59.5,
+      "canopy_occluded": true,
+      "canopy_fraction": 0.543,
+      "data_sources": [
+        "PDOK_AHN4_0.5m_DTM",
+        "Sentinel2_L2A",
+        "Esri_0.3m"
+      ],
+      "scores": {
+        "family_a_lidar_bf": 12.819,
+        "family_b_cropmark_bf": 0.0,
+        "family_c_sar_optical_bf": 1.1,
+        "family_d_context_bf": 1.2,
+        "raw_log_bf": 14.645,
+        "calibrated_log_bf": 1.572,
+        "posterior_prob": 0.8281,
+        "radial_or_ortho_score": 0.907,
+        "snr_sigma": 10.84
+      },
+      "detector_metrics": {
+        "bank_ditch_contrast_cm": 31.5,
+        "azimuth_coverage": 1.0,
+        "compactness": 0.977,
+        "plow_fft_score": 0.0,
+        "mean_slope_deg": 5.64,
+        "s2_features": {
+          "delta_ndvi_z": -0.06,
+          "ndre_z": 0.067,
+          "swir_soil_z": -0.1,
+          "persistence": 0.0,
+          "ndvi_dry_local": 0.525
+        },
+        "meta_features": {
+          "scale_m": 52.0,
+          "dipole_sign": "positive"
+        }
+      },
+      "registry_vetting": {
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "osm_modern_tags": [],
+        "novelty_status": "UNCHARTED_CANDIDATE"
+      },
+      "redteam_status": "PENDING",
+      "redteam_reason": "",
+      "plate_path": "docs/plates/CHT-NL-014.jpg",
+      "tile_npz_path": "data/processed/patches/CHT-NL-014.npz"
+    },
+    {
+      "candidate_id": "CHT-NL-015",
+      "theater": "NETHERLANDS_AHN4",
+      "country": "Netherlands",
+      "region": "Gelderland - Veluwe (Ede / Ginkelse Bos)",
+      "zone_id": "NL-07",
+      "corridor": "Southern Veluwe barrow alignment & Roman frontier approach",
+      "lat": 52.050026,
+      "lon": 5.74732,
+      "morphology": "barrow_mound",
+      "diameter_or_length_m": 34.0,
+      "width_m": 34.0,
+      "relief_amplitude_cm": 76.8,
+      "canopy_occluded": true,
+      "canopy_fraction": 0.566,
+      "data_sources": [
+        "PDOK_AHN4_0.5m_DTM",
+        "Sentinel2_L2A",
+        "Esri_0.3m"
+      ],
+      "scores": {
+        "family_a_lidar_bf": 12.81,
+        "family_b_cropmark_bf": 0.72,
+        "family_c_sar_optical_bf": 1.1,
+        "family_d_context_bf": 1.2,
+        "raw_log_bf": 15.103,
+        "calibrated_log_bf": 1.6425,
+        "posterior_prob": 0.8379,
+        "radial_or_ortho_score": 0.966,
+        "snr_sigma": 8.85
+      },
+      "detector_metrics": {
+        "bank_ditch_contrast_cm": 46.3,
+        "azimuth_coverage": 1.0,
+        "compactness": 0.992,
+        "plow_fft_score": 0.0,
+        "mean_slope_deg": 6.38,
+        "s2_features": {
+          "delta_ndvi_z": -0.018,
+          "ndre_z": -0.158,
+          "swir_soil_z": 0.021,
+          "persistence": 0.75,
+          "ndvi_dry_local": 0.443
+        },
+        "meta_features": {
+          "scale_m": 34.0,
+          "dipole_sign": "positive"
+        }
+      },
+      "registry_vetting": {
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "osm_modern_tags": [],
+        "novelty_status": "UNCHARTED_CANDIDATE"
+      },
+      "redteam_status": "PENDING",
+      "redteam_reason": "",
+      "plate_path": "docs/plates/CHT-NL-015.jpg",
+      "tile_npz_path": "data/processed/patches/CHT-NL-015.npz"
+    }
+  ]
+}

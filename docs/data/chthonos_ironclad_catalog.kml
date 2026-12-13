@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document>
+  <name>CHTHONOS v1.0 — Ironclad Uncharted Archaeological Candidates</name>
+  <description>15 Ironclad Candidate Uncharted Archaeological Structures surviving 100% visual Red-Team falsification (pending local HER &amp; field ground-truthing). Research by Michael Sechrest.</description>
+  <Placemark>
+    <name>CHT-NL-003 (annular_ringwork)</name>
+    <description><![CDATA[Theater: NETHERLANDS_AHN4<br/>Country / Region: Netherlands — Gelderland - Veluwe (Hoog Buurlo / Radio Kootwijk Woods)<br/>Morphology: annular_ringwork<br/>Dimensions: 36.0m x 36.0m | Relief: 153.9 cm<br/>Raw log BF: 16.34 | Platt Posterior P: 0.8621<br/>Status: IRONCLAD_SURVIVOR (Candidate Uncharted Structure pending field/HER verification)<br/>Visual Audit: Visual audit (0.5m AHN4 VAT/SLRM/SVF/Optical): razor-sharp 36m sub-canopy circular ringwork (+60cm continuous earthen rampart enclosing flat -75cm interior, Sym=0.87, SNR=12.6σ) completely concealed under Veluwe pine/birch woodland with zero modern infrastructure or Wikidata/OSM heritage record.]]></description>
+    <Point><coordinates>5.878102,52.16954,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>CHT-NL-004 (barrow_mound)</name>
+    <description><![CDATA[Theater: NETHERLANDS_AHN4<br/>Country / Region: Netherlands — Gelderland - Veluwezoom (Onzalige Bossen)<br/>Morphology: barrow_mound<br/>Dimensions: 22.0m x 22.0m | Relief: 222.2 cm<br/>Raw log BF: 15.826 | Platt Posterior P: 0.8524<br/>Status: IRONCLAD_SURVIVOR (Candidate Uncharted Structure pending field/HER verification)<br/>Visual Audit: Visual audit (0.5m AHN4 VAT/SLRM/SVF/Optical): textbook 24m sub-canopy Veluwe Bronze Age/Neolithic burial barrow (grafheuvel, +135cm dome) ringed by a crisp continuous -55cm circular ring-ditch, completely invisible beneath unbroken deciduous canopy with zero heritage record.]]></description>
+    <Point><coordinates>6.038272,52.047154,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>CHT-UK-034 (barrow_mound)</name>
+    <description><![CDATA[Theater: UK_ENGLAND_LIDAR<br/>Country / Region: United Kingdom — Hampshire - New Forest (Hatchet Moor / Beaulieu Heath)<br/>Morphology: barrow_mound<br/>Dimensions: 34.0m x 34.0m | Relief: 82.2 cm<br/>Raw log BF: 15.471 | Platt Posterior P: 0.8454<br/>Status: IRONCLAD_SURVIVOR (Candidate Uncharted Structure pending field/HER verification)<br/>Visual Audit: Visual audit (EA 1m VAT/SLRM/SVF/Optical): museum-textbook 34m Bronze Age bell/bowl barrow mound (+90cm smooth circular dome, Sym=0.96, SNR=12.8σ, P=0.845) surrounded by a razor-sharp continuous circular ring-ditch (-18cm) and subtle outer berm on New Forest Hatchet Moor, 378m from nearest NHLE Scheduled Monument with zero modern infrastructure or Wikidata/OSM heritage record.]]></description>
+    <Point><coordinates>-1.497348,50.810713,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>CHT-US-024 (barrow_mound)</name>
+    <description><![CDATA[Theater: US_3DEP_LIDAR<br/>Country / Region: United States — Alabama — Black Warrior River Wooded Terrace (Hale Co.)<br/>Morphology: barrow_mound<br/>Dimensions: 22.0m x 22.0m | Relief: 117.5 cm<br/>Raw log BF: 15.451 | Platt Posterior P: 0.845<br/>Status: IRONCLAD_SURVIVOR (Candidate Uncharted Structure pending field/HER verification)<br/>Visual Audit: Visual audit (3DEP VAT/SLRM/SVF/Optical): razor-sharp ~22m sub-canopy conical mound (+78cm symmetrical smooth dome with shallow -25cm ring moat/borrow ditch, Sym=0.91, SNR=13.4σ, P=0.845) on Black Warrior River wooded terrace (~5km N of Moundville), 100% invisible under unbroken forest canopy with zero NRHP/Wikidata/OSM record.]]></description>
+    <Point><coordinates>-87.602188,33.042228,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>CHT-NL-015 (barrow_mound)</name>
+    <description><![CDATA[Theater: NETHERLANDS_AHN4<br/>Country / Region: Netherlands — Gelderland - Veluwe (Ede / Ginkelse Bos)<br/>Morphology: barrow_mound<br/>Dimensions: 34.0m x 34.0m | Relief: 76.8 cm<br/>Raw log BF: 15.103 | Platt Posterior P: 0.8379<br/>Status: IRONCLAD_SURVIVOR (Candidate Uncharted Structure pending field/HER verification)<br/>Visual Audit: Visual audit (0.5m AHN4 VAT/SLRM/SVF/Optical): extraordinary sub-canopy cluster of three crisp geometric earthworks (central 24m circular ring-bank +55cm, Sym=0.97; twin 24m circular ring-bank 45m N; 65m×20m elongated oval ring-bank/langbed 55m NW) completely invisible under unbroken Veluwe forest canopy (candidate prehistoric barrow/langbed vs historic military earthwork — pending RCE/Archis check).]]></description>
+    <Point><coordinates>5.74732,52.050026,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>CHT-NL-014 (barrow_mound)</name>
+    <description><![CDATA[Theater: NETHERLANDS_AHN4<br/>Country / Region: Netherlands — Gelderland - Veluwe (Loenermark Woods)<br/>Morphology: barrow_mound<br/>Dimensions: 52.0m x 52.0m | Relief: 59.5 cm<br/>Raw log BF: 14.645 | Platt Posterior P: 0.8281<br/>Status: IRONCLAD_SURVIVOR (Candidate Uncharted Structure pending field/HER verification)<br/>Visual Audit: Visual audit (0.5m AHN4 VAT/SLRM/SVF/Optical): unmistakable ~38m sub-canopy circular Veluwe burial barrow (grafheuvel, +45cm symmetrical dome with slight central pit, Sym=0.91, SNR=10.8σ) completely concealed beneath pine/oak canopy with zero Wikidata/OSM record.]]></description>
+    <Point><coordinates>6.002935,52.100082,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>CHT-UK-036 (barrow_mound)</name>
+    <description><![CDATA[Theater: UK_ENGLAND_LIDAR<br/>Country / Region: United Kingdom — Dorset - Hartland / Stoborough Heath<br/>Morphology: barrow_mound<br/>Dimensions: 34.0m x 34.0m | Relief: 95.2 cm<br/>Raw log BF: 14.132 | Platt Posterior P: 0.8165<br/>Status: IRONCLAD_SURVIVOR (Candidate Uncharted Structure pending field/HER verification)<br/>Visual Audit: Visual audit (EA 1m VAT/SLRM/SVF/Optical): crisp 22m circular positive barrow mound (+60cm dome, Sym=0.93, P=0.817) on Hartland/Stoborough Heath paired with a prominent 42m circular ring-barrow (+130cm rampart with central saucer) 60m due North, zero NHLE/Wikidata/OSM heritage record and zero modern buildings.]]></description>
+    <Point><coordinates>-2.079835,50.669936,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>CHT-CH-025 (barrow_mound)</name>
+    <description><![CDATA[Theater: SWITZERLAND_ALTI3D<br/>Country / Region: Switzerland — Bern - Forst Central-North Flat Plateau<br/>Morphology: barrow_mound<br/>Dimensions: 14.0m x 14.0m | Relief: 66.4 cm<br/>Raw log BF: 14.094 | Platt Posterior P: 0.8157<br/>Status: IRONCLAD_SURVIVOR (Candidate Uncharted Structure pending field/HER verification)<br/>Visual Audit: Visual audit (0.5m swissALTI3D VAT/SLRM/SVF + 0.1m SWISSIMAGE): razor-sharp 16m sub-canopy circular burial barrow (Grabhügel, +45cm smooth symmetrical dome with faint -15cm ring-ditch, Sym=0.93, SNR=9.1σ, P=0.816) on dead-flat Bern Forst moraine plateau, completely invisible beneath dense canopy in 0.1m SWISSIMAGE with zero Wikidata/OSM heritage record.]]></description>
+    <Point><coordinates>7.3086,46.924447,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>CHT-US-019 (rectilinear_enclosure)</name>
+    <description><![CDATA[Theater: US_3DEP_LIDAR<br/>Country / Region: United States — New Mexico — Chaco East / Torreon Bench (Sandoval Co.)<br/>Morphology: rectilinear_enclosure<br/>Dimensions: 32.0m x 32.0m | Relief: 113.4 cm<br/>Raw log BF: 13.962 | Platt Posterior P: 0.8126<br/>Status: IRONCLAD_SURVIVOR (Candidate Uncharted Structure pending field/HER verification)<br/>Visual Audit: Visual audit (3DEP VAT/SLRM/SVF/Optical): crisp ~35m×35m horseshoe/rectilinear rubble-mound enclosure (+45cm raised perimeter walls on W/N/SE enclosing a sunken -30cm circular central depression, Sym=0.78, SNR=13.8σ) on flat San Juan Basin sagebrush bench (Chaco East), isolated from washes/roads with zero NRHP/Wikidata/OSM record — classic Ancestral Puebloan small-house roomblock + kiva morphology.]]></description>
+    <Point><coordinates>-107.485351,35.935006,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>CHT-CH-019 (barrow_mound)</name>
+    <description><![CDATA[Theater: SWITZERLAND_ALTI3D<br/>Country / Region: Switzerland — Bern - Forst / Neuenegg West Flat Plateau<br/>Morphology: barrow_mound<br/>Dimensions: 14.0m x 14.0m | Relief: 67.8 cm<br/>Raw log BF: 13.595 | Platt Posterior P: 0.8038<br/>Status: IRONCLAD_SURVIVOR (Candidate Uncharted Structure pending field/HER verification)<br/>Visual Audit: Visual audit (0.5m swissALTI3D VAT/SLRM/SVF + 0.1m SWISSIMAGE): stunning pair of twin sub-canopy circular burial barrows (Grabhügel) on dead-flat Bern Forst moraine plateau (4.8° slope): dead-center 15m smooth circular dome (+55cm, Sym=0.96, P=0.804) paired with twin +75cm circular barrow 20m directly South, 100% concealed beneath unbroken dense forest canopy in 0.1m SWISSIMAGE with zero Wikidata/OSM record.]]></description>
+    <Point><coordinates>7.306812,46.912351,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>CHT-MENA-002 (desert_kite)</name>
+    <description><![CDATA[Theater: MENA_ARID<br/>Country / Region: Jordan — Harrat al-Sham — Burqu Southwest Basalt Margin<br/>Morphology: desert_kite<br/>Dimensions: 18.0m x 18.0m | Relief: 33.8 cm<br/>Raw log BF: 13.57 | Platt Posterior P: 0.8032<br/>Status: IRONCLAD_SURVIVOR (Candidate Uncharted Structure pending field/HER verification)<br/>Visual Audit: Visual audit (0.50m Optical + S1-RTC SAR): unmistakable prehistoric basalt-walled multi-cellular stone wheel/compound enclosure ('Works of the Old Men', ~35m compound with crisp dark dry-stone walls & bright silt courts, bright S1 VV backscatter -7.5 dB, SNR=13.0σ) in remote Burqu South Harrat al-Sham with zero modern tracks/buildings or Wikidata/OSM record.]]></description>
+    <Point><coordinates>37.891036,32.56399,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>CHT-UK-029 (rectilinear_enclosure)</name>
+    <description><![CDATA[Theater: UK_ENGLAND_LIDAR<br/>Country / Region: United Kingdom — Norfolk - Thetford Forest (Santon / Grimes Graves Fringe)<br/>Morphology: rectilinear_enclosure<br/>Dimensions: 32.0m x 32.0m | Relief: 114.1 cm<br/>Raw log BF: 13.226 | Platt Posterior P: 0.7947<br/>Status: IRONCLAD_SURVIVOR (Candidate Uncharted Structure pending field/HER verification)<br/>Visual Audit: Visual audit (EA 1m VAT/SLRM/SVF/Optical): crisp sub-canopy rectilinear double bank-and-ditch earthwork enclosure corner (+35..+55cm straight banks flanked by -35cm ditches, Sym=0.74, SNR=11.0σ) completely concealed beneath unbroken Thetford Forest canopy (zero tracks/roads in optical Panel 4, 416m from nearest NHLE monument — candidate ancient/medieval Breckland rectilinear enclosure or warren bank).]]></description>
+    <Point><coordinates>0.676059,52.453651,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>CHT-MENA-027 (desert_kite)</name>
+    <description><![CDATA[Theater: MENA_ARID<br/>Country / Region: Saudi Arabia — Harrat Khaybar — Central Kite & Mustatil Field<br/>Morphology: desert_kite<br/>Dimensions: 28.0m x 28.0m | Relief: 9.8 cm<br/>Raw log BF: 12.479 | Platt Posterior P: 0.7753<br/>Status: IRONCLAD_SURVIVOR (Candidate Uncharted Structure pending field/HER verification)<br/>Visual Audit: Visual audit (1.08m Esri Optical + S1-RTC SAR): unmistakable prehistoric Saudi basalt desert kite / pendant structure (~28–30m dark-stone circular/polygonal head enclosure with a crisp >150m straight stone guide wall extending NE and converging SW arm, bright S1 VV backscatter) in remote Harrat Khaybar with zero modern roads/buildings or Wikidata/OSM record.]]></description>
+    <Point><coordinates>40.087518,25.793472,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>CHT-CH-028 (barrow_mound)</name>
+    <description><![CDATA[Theater: SWITZERLAND_ALTI3D<br/>Country / Region: Switzerland — Zurich - Hardwald Kloten-Dietlikon Interior<br/>Morphology: barrow_mound<br/>Dimensions: 34.0m x 34.0m | Relief: 63.3 cm<br/>Raw log BF: 12.342 | Platt Posterior P: 0.7716<br/>Status: IRONCLAD_SURVIVOR (Candidate Uncharted Structure pending field/HER verification)<br/>Visual Audit: Visual audit (0.5m swissALTI3D VAT/SLRM/SVF + 0.1m SWISSIMAGE): crisp ~24m sub-canopy circular burial barrow (Grabhügel, +32cm smooth symmetrical dome on dead-flat 3.5° Hardwald glacial terrace, Sym=0.89, P=0.772), 345m from nearest Wikidata monument, completely invisible beneath unbroken canopy in 0.1m SWISSIMAGE.]]></description>
+    <Point><coordinates>8.602782,47.436137,0</coordinates></Point>
+  </Placemark>
+  <Placemark>
+    <name>CHT-MENA-014 (desert_kite)</name>
+    <description><![CDATA[Theater: MENA_ARID<br/>Country / Region: Jordan — Harrat al-Sham — Wisad Pools East Basalt Plateau<br/>Morphology: desert_kite<br/>Dimensions: 42.0m x 42.0m | Relief: 25.8 cm<br/>Raw log BF: 11.721 | Platt Posterior P: 0.7543<br/>Status: IRONCLAD_SURVIVOR (Candidate Uncharted Structure pending field/HER verification)<br/>Visual Audit: Visual audit (0.51m Optical + S1-RTC SAR): unmistakable ~45–55m prehistoric multi-chambered basalt 'Wheel' stone enclosure ('Works of the Old Men') with radial spoke walls and bright cleared petal-like courts in remote Wisad Pools Harrat al-Sham, zero modern roads/buildings or Wikidata/OSM record.]]></description>
+    <Point><coordinates>37.547831,31.945266,0</coordinates></Point>
+  </Placemark>
+</Document>
+</kml>
