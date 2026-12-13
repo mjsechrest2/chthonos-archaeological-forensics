@@ -1,0 +1,742 @@
+[
+  {
+    "candidate_id": "CHT-BE-202",
+    "theater": "BELGIUM_FLANDERS_DHMV",
+    "country": "Belgium",
+    "region": "Limburg - Bosland (Pijnven Pine Forest Interior)",
+    "zone_id": "BE205",
+    "corridor": "Bosland",
+    "wave": "v2.1_wave5_deep_eu",
+    "lat": 51.171922,
+    "lon": 5.334782,
+    "morphology": "barrow_mound",
+    "diameter_or_length_m": 14.0,
+    "width_m": 14.0,
+    "relief_amplitude_cm": 172.7,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.996,
+    "data_sources": [
+      "Flanders_DHMV_II_1m_DTM",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 14.656,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 16.482,
+      "calibrated_log_bf": 1.8546,
+      "posterior_prob": 0.8647,
+      "radial_or_ortho_score": 0.913,
+      "snr_sigma": 14.06
+    },
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 80.3,
+      "azimuth_coverage": 1.0,
+      "compactness": 0.978,
+      "plow_fft_score": 0.0,
+      "mean_slope_deg": 13.07,
+      "from_rect_v2": false,
+      "full_window_canopy_fraction": 0.994,
+      "s2_features": {
+        "delta_ndvi_z": -0.451,
+        "ndre_z": 0.047,
+        "swir_soil_z": -0.108,
+        "persistence": 0.25,
+        "ndvi_dry_local": 0.406,
+        "ndvi_dry_tile_p90": 0.493
+      },
+      "meta_features": {
+        "scale_m": 14.0,
+        "dipole_sign": "positive",
+        "center_slrm_cm": 68.7,
+        "tile_mad_cm": 9.41
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "plate_path": "docs/plates/CHT-BE-202.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-BE-202.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.962,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 2.36,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 1.55,
+          "core_max_neg_m": 0.42,
+          "core_max_pos_m": 0.9,
+          "snr_sigma": 14.06,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.962,
+    "dedup_hit": null
+  },
+  {
+    "candidate_id": "CHT-BE-203",
+    "theater": "BELGIUM_FLANDERS_DHMV",
+    "country": "Belgium",
+    "region": "Limburg - Bosland (Pijnven Pine Forest Interior)",
+    "zone_id": "BE205",
+    "corridor": "Bosland",
+    "wave": "v2.1_wave5_deep_eu",
+    "lat": 51.171675,
+    "lon": 5.33645,
+    "morphology": "barrow_mound",
+    "diameter_or_length_m": 22.0,
+    "width_m": 22.0,
+    "relief_amplitude_cm": 185.8,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.995,
+    "data_sources": [
+      "Flanders_DHMV_II_1m_DTM",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 13.537,
+      "family_b_cropmark_bf": 0.27,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 15.538,
+      "calibrated_log_bf": 1.7094,
+      "posterior_prob": 0.8468,
+      "radial_or_ortho_score": 0.896,
+      "snr_sigma": 12.87
+    },
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 42.3,
+      "azimuth_coverage": 1.0,
+      "compactness": 0.974,
+      "plow_fft_score": 0.006,
+      "mean_slope_deg": 9.05,
+      "from_rect_v2": false,
+      "full_window_canopy_fraction": 0.998,
+      "s2_features": {
+        "delta_ndvi_z": 0.706,
+        "ndre_z": 0.174,
+        "swir_soil_z": -0.267,
+        "persistence": 0.5,
+        "ndvi_dry_local": 0.379,
+        "ndvi_dry_tile_p90": 0.493
+      },
+      "meta_features": {
+        "scale_m": 22.0,
+        "dipole_sign": "positive",
+        "center_slrm_cm": 33.8,
+        "tile_mad_cm": 9.41
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "plate_path": "docs/plates/CHT-BE-203.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-BE-203.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.974,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 3.01,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 2.39,
+          "core_max_neg_m": 0.74,
+          "core_max_pos_m": 0.91,
+          "snr_sigma": 12.87,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.974,
+    "dedup_hit": null
+  },
+  {
+    "candidate_id": "CHT-BE-204",
+    "theater": "BELGIUM_FLANDERS_DHMV",
+    "country": "Belgium",
+    "region": "Antwerp - Campine (Postel Abbey Woods North)",
+    "zone_id": "BE203",
+    "corridor": "Campine",
+    "wave": "v2.1_wave5_deep_eu",
+    "lat": 51.298483,
+    "lon": 5.208238,
+    "morphology": "rectilinear_enclosure",
+    "diameter_or_length_m": 44.0,
+    "width_m": 31.0,
+    "relief_amplitude_cm": 93.3,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.694,
+    "data_sources": [
+      "Flanders_DHMV_II_1m_DTM",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 12.89,
+      "family_b_cropmark_bf": 1.17,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 15.481,
+      "calibrated_log_bf": 1.7007,
+      "posterior_prob": 0.8456,
+      "radial_or_ortho_score": 0.82,
+      "snr_sigma": 16.05
+    },
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 16.1,
+      "azimuth_coverage": 1.0,
+      "compactness": 0.705,
+      "plow_fft_score": 0.0,
+      "mean_slope_deg": 4.37,
+      "from_rect_v2": true,
+      "full_window_canopy_fraction": 0.744,
+      "s2_features": {
+        "delta_ndvi_z": 0.553,
+        "ndre_z": 0.451,
+        "swir_soil_z": 0.232,
+        "persistence": 1.0,
+        "ndvi_dry_local": 0.554,
+        "ndvi_dry_tile_p90": 0.621
+      },
+      "meta_features": {
+        "detector_version": "rectilinear_v2",
+        "orientation_deg": 165.0,
+        "aspect_ratio": 1.4,
+        "sides_verified": 4,
+        "corner_coherence": 1.0,
+        "isolation_score": 0.871,
+        "interior_flatness": 0.488,
+        "svf_contrast": 0.0249,
+        "interior_elevation_cm": 23.5,
+        "dipole_sign": "negative_moat",
+        "center_slrm_cm": 19.0,
+        "tile_mad_cm": 8.35
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "plate_path": "docs/plates/CHT-BE-204.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-BE-204.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.176,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 3.3,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 1.59,
+          "core_max_neg_m": 0.42,
+          "core_max_pos_m": 0.57,
+          "snr_sigma": 16.05,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.176,
+    "dedup_hit": null
+  },
+  {
+    "candidate_id": "CHT-BE-205",
+    "theater": "BELGIUM_FLANDERS_DHMV",
+    "country": "Belgium",
+    "region": "Antwerp - Campine (Postel / Retie Staatsbos)",
+    "zone_id": "BE204",
+    "corridor": "Campine",
+    "wave": "v2.1_wave5_deep_eu",
+    "lat": 51.274594,
+    "lon": 5.159627,
+    "morphology": "rectilinear_enclosure",
+    "diameter_or_length_m": 94.0,
+    "width_m": 67.0,
+    "relief_amplitude_cm": 121.8,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.982,
+    "data_sources": [
+      "Flanders_DHMV_II_1m_DTM",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 12.756,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 14.582,
+      "calibrated_log_bf": 1.5622,
+      "posterior_prob": 0.8267,
+      "radial_or_ortho_score": 0.872,
+      "snr_sigma": 13.1
+    },
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 20.7,
+      "azimuth_coverage": 1.0,
+      "compactness": 0.713,
+      "plow_fft_score": 0.0,
+      "mean_slope_deg": 3.32,
+      "from_rect_v2": true,
+      "full_window_canopy_fraction": 0.934,
+      "s2_features": {
+        "delta_ndvi_z": 0.146,
+        "ndre_z": 0.129,
+        "swir_soil_z": 0.572,
+        "persistence": 0.0,
+        "ndvi_dry_local": 0.507,
+        "ndvi_dry_tile_p90": 0.595
+      },
+      "meta_features": {
+        "detector_version": "rectilinear_v2",
+        "orientation_deg": 30.0,
+        "aspect_ratio": 1.4,
+        "sides_verified": 4,
+        "corner_coherence": 0.5,
+        "isolation_score": 0.959,
+        "interior_flatness": 0.46,
+        "svf_contrast": 0.0065,
+        "interior_elevation_cm": -20.7,
+        "dipole_sign": "negative_moat",
+        "center_slrm_cm": 10.3,
+        "tile_mad_cm": 10.62
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "plate_path": "docs/plates/CHT-BE-205.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-BE-205.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 129.6,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.952,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 2.54,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 1.87,
+          "core_max_neg_m": 0.39,
+          "core_max_pos_m": 0.34,
+          "snr_sigma": 13.1,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.952,
+    "dedup_hit": null
+  },
+  {
+    "candidate_id": "CHT-BE-206",
+    "theater": "BELGIUM_FLANDERS_DHMV",
+    "country": "Belgium",
+    "region": "Antwerp - Campine (Postel / Retie Staatsbos)",
+    "zone_id": "BE204",
+    "corridor": "Campine",
+    "wave": "v2.1_wave5_deep_eu",
+    "lat": 51.274214,
+    "lon": 5.15727,
+    "morphology": "rectilinear_enclosure",
+    "diameter_or_length_m": 94.0,
+    "width_m": 67.0,
+    "relief_amplitude_cm": 134.9,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.954,
+    "data_sources": [
+      "Flanders_DHMV_II_1m_DTM",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 12.811,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 0.394,
+      "raw_log_bf": 14.033,
+      "calibrated_log_bf": 1.4778,
+      "posterior_prob": 0.8142,
+      "radial_or_ortho_score": 0.954,
+      "snr_sigma": 11.22
+    },
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 23.2,
+      "azimuth_coverage": 1.0,
+      "compactness": 0.713,
+      "plow_fft_score": 0.0,
+      "mean_slope_deg": 3.2,
+      "from_rect_v2": true,
+      "full_window_canopy_fraction": 0.942,
+      "s2_features": {
+        "delta_ndvi_z": -0.491,
+        "ndre_z": -0.334,
+        "swir_soil_z": -0.105,
+        "persistence": 0.0,
+        "ndvi_dry_local": 0.482,
+        "ndvi_dry_tile_p90": 0.595
+      },
+      "meta_features": {
+        "detector_version": "rectilinear_v2",
+        "orientation_deg": 15.0,
+        "aspect_ratio": 1.4,
+        "sides_verified": 4,
+        "corner_coherence": 0.75,
+        "isolation_score": 0.765,
+        "interior_flatness": 0.601,
+        "svf_contrast": 0.0051,
+        "interior_elevation_cm": 31.2,
+        "dipole_sign": "positive_bank",
+        "center_slrm_cm": 14.3,
+        "tile_mad_cm": 10.62
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "plate_path": "docs/plates/CHT-BE-206.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-BE-206.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 129.6,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.976,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 2.45,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 2.14,
+          "core_max_neg_m": 0.47,
+          "core_max_pos_m": 0.64,
+          "snr_sigma": 11.22,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.976,
+    "dedup_hit": null
+  },
+  {
+    "candidate_id": "CHT-BE-207",
+    "theater": "BELGIUM_FLANDERS_DHMV",
+    "country": "Belgium",
+    "region": "Flemish Brabant - Meerdaalwoud (Bierbeek / Haasrode Interior)",
+    "zone_id": "BE210",
+    "corridor": "Brabant Woods",
+    "wave": "v2.1_wave5_deep_eu",
+    "lat": 50.805414,
+    "lon": 4.716338,
+    "morphology": "rectilinear_enclosure",
+    "diameter_or_length_m": 68.0,
+    "width_m": 68.0,
+    "relief_amplitude_cm": 114.3,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.998,
+    "data_sources": [
+      "Flanders_DHMV_II_1m_DTM",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 9.588,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 11.414,
+      "calibrated_log_bf": 1.0747,
+      "posterior_prob": 0.7455,
+      "radial_or_ortho_score": 0.632,
+      "snr_sigma": 7.97
+    },
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 23.8,
+      "azimuth_coverage": 0.75,
+      "compactness": 1.0,
+      "plow_fft_score": 0.0,
+      "mean_slope_deg": 5.32,
+      "from_rect_v2": true,
+      "full_window_canopy_fraction": 0.992,
+      "s2_features": {
+        "delta_ndvi_z": 0.416,
+        "ndre_z": 0.056,
+        "swir_soil_z": -0.289,
+        "persistence": 0.25,
+        "ndvi_dry_local": 0.57,
+        "ndvi_dry_tile_p90": 0.631
+      },
+      "meta_features": {
+        "detector_version": "rectilinear_v2",
+        "orientation_deg": 45.0,
+        "aspect_ratio": 1.0,
+        "sides_verified": 3,
+        "corner_coherence": 0.75,
+        "isolation_score": 0.882,
+        "interior_flatness": 0.81,
+        "svf_contrast": 0.0129,
+        "interior_elevation_cm": 1.0,
+        "dipole_sign": "negative_moat",
+        "center_slrm_cm": 5.6,
+        "tile_mad_cm": 14.57
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "plate_path": "docs/plates/CHT-BE-207.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-BE-207.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 106.2,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.981,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 4.58,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 4.57,
+          "core_max_neg_m": 0.66,
+          "core_max_pos_m": 0.29,
+          "snr_sigma": 7.97,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.981,
+    "dedup_hit": null
+  }
+]

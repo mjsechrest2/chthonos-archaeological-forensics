@@ -65,7 +65,7 @@ PAPER = colors.HexColor("#FAF9F6")
 SURFACE_ALT = colors.HexColor("#F3F1EC")
 BORDER = colors.HexColor("#E2DFD7")
 
-# v1.0 baseline snapshot for Progress Scorecard comparison
+# v1.0 & v2.0 baseline snapshots for Progress Scorecard comparison
 V1_BASELINE = {
     "area_km2": 112.76,
     "tiles": 175,
@@ -79,6 +79,21 @@ V1_BASELINE = {
     "survivors": 15,
     "canopy_occluded": 10,
     "contacts": 42,
+}
+
+V20_BASELINE = {
+    "area_km2": 206.51,
+    "tiles": 328,
+    "theaters": 10,
+    "active_theaters": 9,
+    "raw_detections": 8435,
+    "audited": 314,
+    "kills": 282,
+    "holds": 11,
+    "kill_rate_pct": 89.8,
+    "survivors": 21,
+    "canopy_occluded": 13,
+    "contacts": 58,
 }
 
 THEATER_DISPLAY = {
@@ -96,6 +111,7 @@ THEATER_DISPLAY = {
     "BELGIUM_FLANDERS_DHMV": ("Belgium (Flanders)", "DHMV II 1m LiDAR DTM"),
     "WALES_LIDAR_1M": ("Wales", "NRW 1m LiDAR DTM"),
     "ESTONIA_MAAAMET_1M": ("Estonia", "Maa-amet 1m LiDAR DTM"),
+    "FRANCE_LIDAR_HD": ("France (IGN LiDAR HD)", "IGN LiDAR HD 0.5m DTM"),
 }
 
 MORPH_LABELS = {
@@ -237,10 +253,11 @@ def select_flagships(survivors: List[Dict[str, Any]], max_count: int = 10) -> Li
 class NumberedCanvas(canvas.Canvas):
     """Canvas with subtle editorial header/footer and Page X of Y numbering."""
 
-    def __init__(self, *args, version_label: str = "v2.0", **kwargs):
+    def __init__(self, *args, version_label: str = "v2.1", codename: str = "Operation Deep Field", **kwargs):
         super().__init__(*args, **kwargs)
         self._saved_page_states: List[dict] = []
         self._version_label = version_label
+        self._codename = codename
 
     def showPage(self):
         self._saved_page_states.append(dict(self.__dict__))
@@ -285,7 +302,7 @@ class NumberedCanvas(canvas.Canvas):
         self.drawString(
             0.65 * inch,
             h - 0.50 * inch,
-            f"CHTHONOS {self._version_label} · Operation Stratigraphy — Illustrated Discovery Dossier",
+            f"CHTHONOS {self._version_label} · {self._codename} — Illustrated Discovery Dossier",
         )
         self.setFont("Helvetica", 8)
         self.setFillColor(MUTED)
@@ -542,8 +559,9 @@ def build_pdf(
         with open(directory_path, "r", encoding="utf-8") as f:
             directory = json.load(f)
 
-    version_str = str(pdata.get("version") or "2.0")
+    version_str = str(pdata.get("version") or "2.1")
     version_label = f"v{version_str}" if not version_str.startswith("v") else version_str
+    codename_str = str(pdata.get("codename") or ("Operation Deep Field" if "2.1" in version_label else "Operation Stratigraphy"))
     summary = pdata.get("summary") or {}
     val = pdata.get("validation") or {}
     survivors: List[Dict[str, Any]] = pdata.get("survivors") or []
@@ -586,7 +604,7 @@ def build_pdf(
             [Paragraph(f"CHTHONOS {esc(version_label)}", styles["cover_title"])],
             [
                 Paragraph(
-                    "<b>Operation Stratigraphy</b> — Multi-Modal Bare-Earth LiDAR &amp; Orbital Archaeological Forensics<br/>"
+                    f"<b>{esc(codename_str)}</b> — Multi-Modal Bare-Earth LiDAR &amp; Orbital Archaeological Forensics<br/>"
                     f"Illustrated Discovery Dossier &amp; Field-Verification Package · Compiled {esc(gen_date)} · Research by <b>Michael Sechrest</b>",
                     styles["cover_sub"],
                 )
@@ -726,13 +744,12 @@ def build_pdf(
     # PAGE 2: CAMPAIGN PROGRESS SCORECARD (v1.0 -> v2.0) & THEATER BREAKDOWN
     # =========================================================================
     story.append(Paragraph("SECTION 01 · CAMPAIGN PROGRESS SCORECARD", styles["kicker"]))
-    story.append(Paragraph("Progress So Far: CHTHONOS v1.0 Baseline → v2.0 Operation Stratigraphy", styles["h1"]))
+    story.append(Paragraph(f"Progress So Far: v1.0 Baseline → v2.0 Stratigraphy → {esc(version_label)} {esc(codename_str)}", styles["h1"]))
     story.append(
         Paragraph(
-            "CHTHONOS v2.0 expands the locked v1.0 scientific architecture (identical frozen Platt calibration gates and "
-            "100% manual visual Red-Team falsification) into four brand-new European 1m bare-earth LiDAR nations "
-            "(Germany NRW, Belgium Flanders, Wales, and Estonia) alongside a focused Wave 4 flat-terrace expansion across "
-            "the original six global theaters.",
+            f"CHTHONOS {esc(version_label)} ({esc(codename_str)}) extends the locked v1.0/v2.0 scientific architecture "
+            "(identical frozen Platt calibration gates and 100% manual visual Red-Team falsification) into Theater 11 "
+            "<b>France IGN LiDAR HD (0.5m)</b> alongside a deep Wave 5 expansion across Europe, Arid MENA, and USGS 3DEP.",
             styles["body"],
         )
     )
@@ -750,66 +767,76 @@ def build_pdf(
     prog_rows = [
         [
             Paragraph("Campaign Metric", styles["cell_hdr"]),
-            Paragraph("CHTHONOS v1.0", styles["cell_hdr"]),
-            Paragraph(f"CHTHONOS {esc(version_label)}", styles["cell_hdr"]),
-            Paragraph("Growth / Delta", styles["cell_hdr"]),
+            Paragraph("v1.0", styles["cell_hdr"]),
+            Paragraph("v2.0", styles["cell_hdr"]),
+            Paragraph(f"{esc(version_label)} (Now)", styles["cell_hdr"]),
+            Paragraph("Total Growth", styles["cell_hdr"]),
         ],
         [
             Paragraph("Total Area Screened (Live Rasters)", styles["cell_bold"]),
-            Paragraph(f"{V1_BASELINE['area_km2']:,.2f} km<super>2</super>", styles["cell"]),
+            Paragraph(f"{V1_BASELINE['area_km2']:,.1f} km<super>2</super>", styles["cell"]),
+            Paragraph(f"{V20_BASELINE['area_km2']:,.1f} km<super>2</super>", styles["cell"]),
             Paragraph(f"<b>{area_km2:,.2f} km<super>2</super></b>", styles["cell"]),
             Paragraph(fmt_delta(area_km2, V1_BASELINE["area_km2"], True, " km²"), styles["cell_bold"]),
         ],
         [
             Paragraph("Geospatial Tiles Analyzed", styles["cell_bold"]),
             Paragraph(f"{V1_BASELINE['tiles']:,}", styles["cell"]),
+            Paragraph(f"{V20_BASELINE['tiles']:,}", styles["cell"]),
             Paragraph(f"<b>{tiles_n:,}</b>", styles["cell"]),
             Paragraph(fmt_delta(tiles_n, V1_BASELINE["tiles"]), styles["cell_bold"]),
         ],
         [
-            Paragraph("Global Theaters Screened (Active Discovery)", styles["cell_bold"]),
-            Paragraph(f"{V1_BASELINE['theaters']} ({V1_BASELINE['active_theaters']} active)", styles["cell"]),
+            Paragraph("Global Theaters (Active Discovery)", styles["cell_bold"]),
+            Paragraph(f"{V1_BASELINE['theaters']} ({V1_BASELINE['active_theaters']} act.)", styles["cell"]),
+            Paragraph(f"{V20_BASELINE['theaters']} ({V20_BASELINE['active_theaters']} act.)", styles["cell"]),
             Paragraph(f"<b>{theaters_n} ({active_th} active)</b>", styles["cell"]),
             Paragraph(fmt_delta(theaters_n, V1_BASELINE["theaters"], False, " theaters"), styles["cell_bold"]),
         ],
         [
-            Paragraph("Raw Automated Multi-Physics Detections", styles["cell_bold"]),
+            Paragraph("Raw Multi-Physics Detections", styles["cell_bold"]),
             Paragraph(f"{V1_BASELINE['raw_detections']:,}", styles["cell"]),
+            Paragraph(f"{V20_BASELINE['raw_detections']:,}", styles["cell"]),
             Paragraph(f"<b>{raw_n:,}</b>", styles["cell"]),
             Paragraph(fmt_delta(raw_n, V1_BASELINE["raw_detections"]), styles["cell_bold"]),
         ],
         [
-            Paragraph("Candidates Visually Audited (100% Manual Plate Review)", styles["cell_bold"]),
+            Paragraph("Candidates Visually Audited (100%)", styles["cell_bold"]),
             Paragraph(f"{V1_BASELINE['audited']:,}", styles["cell"]),
+            Paragraph(f"{V20_BASELINE['audited']:,}", styles["cell"]),
             Paragraph(f"<b>{audited_n:,}</b>", styles["cell"]),
             Paragraph(fmt_delta(audited_n, V1_BASELINE["audited"]), styles["cell_bold"]),
         ],
         [
-            Paragraph("False Alarms Killed by Red-Team (Kill Rate)", styles["cell_bold"]),
+            Paragraph("False Alarms Killed (Kill Rate)", styles["cell_bold"]),
             Paragraph(f"{V1_BASELINE['kills']:,} ({V1_BASELINE['kill_rate_pct']:.1f}%)", styles["cell"]),
+            Paragraph(f"{V20_BASELINE['kills']:,} ({V20_BASELINE['kill_rate_pct']:.1f}%)", styles["cell"]),
             Paragraph(f"<b>{kills_n:,} ({kill_rate_cur:.1f}%)</b>", styles["cell"]),
-            Paragraph(fmt_delta(kills_n, V1_BASELINE["kills"], False, " traps caught"), styles["cell_bold"]),
+            Paragraph(fmt_delta(kills_n, V1_BASELINE["kills"], False, " traps"), styles["cell_bold"]),
         ],
         [
-            Paragraph("Provisional Holds (Ambiguous / Follow-Up)", styles["cell_bold"]),
+            Paragraph("Provisional Holds (Follow-Up)", styles["cell_bold"]),
             Paragraph(f"{V1_BASELINE['holds']:,}", styles["cell"]),
+            Paragraph(f"{V20_BASELINE['holds']:,}", styles["cell"]),
             Paragraph(f"<b>{holds_n:,}</b>", styles["cell"]),
             Paragraph(fmt_delta(holds_n, V1_BASELINE["holds"]), styles["cell_bold"]),
         ],
         [
-            Paragraph("Ironclad Uncharted Candidates (Canopy-Occluded)", styles["cell_bold"]),
-            Paragraph(f"{V1_BASELINE['survivors']:,} ({V1_BASELINE['canopy_occluded']} canopy)", styles["cell"]),
+            Paragraph("Ironclad Candidates (Canopy-Occl.)", styles["cell_bold"]),
+            Paragraph(f"{V1_BASELINE['survivors']:,} ({V1_BASELINE['canopy_occluded']})", styles["cell"]),
+            Paragraph(f"{V20_BASELINE['survivors']:,} ({V20_BASELINE['canopy_occluded']})", styles["cell"]),
             Paragraph(f"<b>{surv_n:,} ({canopy_n} canopy)</b>", styles["cell"]),
             Paragraph(fmt_delta(surv_n, V1_BASELINE["survivors"], False, " verified"), styles["cell_bold"]),
         ],
         [
-            Paragraph("Verified Heritage &amp; Academic Outreach Contacts", styles["cell_bold"]),
-            Paragraph(f"{V1_BASELINE['contacts']:,} (6 theaters)", styles["cell"]),
-            Paragraph(f"<b>{total_contacts:,} ({len(directory.get('theaters') or [])} theaters)</b>", styles["cell"]),
+            Paragraph("Verified Heritage/Academic Contacts", styles["cell_bold"]),
+            Paragraph(f"{V1_BASELINE['contacts']:,} (6 th.)", styles["cell"]),
+            Paragraph(f"{V20_BASELINE['contacts']:,} (10 th.)", styles["cell"]),
+            Paragraph(f"<b>{total_contacts:,} ({len(directory.get('theaters') or [])} th.)</b>", styles["cell"]),
             Paragraph(fmt_delta(total_contacts, V1_BASELINE["contacts"], False, " contacts"), styles["cell_bold"]),
         ],
     ]
-    prog_tbl = Table(prog_rows, colWidths=[2.75 * inch, 1.45 * inch, 1.55 * inch, 1.45 * inch])
+    prog_tbl = Table(prog_rows, colWidths=[2.35 * inch, 1.05 * inch, 1.05 * inch, 1.45 * inch, 1.30 * inch])
     prog_tbl.setStyle(
         TableStyle(
             [
@@ -839,6 +866,7 @@ def build_pdf(
         "BELGIUM_FLANDERS_DHMV",
         "WALES_LIDAR_1M",
         "ESTONIA_MAAAMET_1M",
+        "FRANCE_LIDAR_HD",
         "US_3DEP_LIDAR",
         "MENA_ARID",
         "SOUTH_AMERICA_ANDEAN",
@@ -1190,7 +1218,7 @@ def build_pdf(
 
     caveat_bullets = [
         "<b>1. Candidate Status Only:</b> No remote-sensing pipeline can confirm archaeological stratigraphy without ground-truthing. Every Ironclad Survivor is presented strictly as a high-priority candidate for archival lookup, non-invasive geophysics (magnetometry/GPR), or pedestrian verification.",
-        "<b>2. Restricted Local Heritage Archives:</b> Automated novelty filtering queries open APIs (Historic England NHLE, NPS NRHP, Wikidata, Pleiades, OpenStreetMap). Restricted county HERs, Dutch Archis, Flemish CAI, Welsh Coflein/Heneb HER, German LVR/LWL records, Estonian National Register, Swiss cantonal archives, and US SHPO site files may already document some subtle earthworks.",
+        "<b>2. Restricted Local Heritage Archives:</b> Automated novelty filtering queries open APIs (Historic England NHLE, NPS NRHP, Wikidata, Pleiades, OpenStreetMap). Restricted county HERs, Dutch Archis, Flemish CAI, Welsh Coflein/Heneb HER, German LVR/LWL records, Estonian National Register, French SRA / Patriarche / INRAP archives, Swiss cantonal archives, and US SHPO site files may already document some subtle earthworks.",
         "<b>3. Resolution-Ceiling Honesty:</b> Where bare-earth LiDAR is unavailable (e.g., high-Andean optical corridors without crisp z=18 imagery), CHTHONOS explicitly reports null or low-yield findings rather than inflating uncertain noise.",
         "<b>4. Responsible Heritage Protection &amp; Redaction:</b> Coordinates are published openly to accelerate conservation and academic verification. Any statutory heritage authority may request immediate coordinate coarsening or removal via GitHub Issues.",
     ]
@@ -1256,7 +1284,7 @@ def build_pdf(
 
     doc.build(
         story,
-        canvasmaker=lambda *a, **kw: NumberedCanvas(*a, version_label=version_label, **kw),
+        canvasmaker=lambda *a, **kw: NumberedCanvas(*a, version_label=version_label, codename=codename_str, **kw),
     )
     return output_pdf_path
 

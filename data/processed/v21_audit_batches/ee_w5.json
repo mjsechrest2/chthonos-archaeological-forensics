@@ -1,0 +1,1808 @@
+[
+  {
+    "candidate_id": "CHT-EE-201",
+    "theater": "ESTONIA_MAAAMET_1M",
+    "country": "Estonia",
+    "region": "L\u00e4\u00e4nemaa - Hanila / Salevere Alvar Ridge",
+    "zone_id": "EE209",
+    "corridor": "L\u00e4\u00e4nemaa",
+    "wave": "v2.1_wave5_deep_eu",
+    "lat": 58.680076,
+    "lon": 23.587032,
+    "morphology": "barrow_mound",
+    "diameter_or_length_m": 34.0,
+    "width_m": 34.0,
+    "relief_amplitude_cm": 149.7,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.705,
+    "data_sources": [
+      "Estonia_MaaAmet_1m_DTM",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 16.22,
+      "family_b_cropmark_bf": 0.72,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 18.513,
+      "calibrated_log_bf": 2.1674,
+      "posterior_prob": 0.8973,
+      "radial_or_ortho_score": 0.986,
+      "snr_sigma": 19.08
+    },
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 99.4,
+      "azimuth_coverage": 1.0,
+      "compactness": 0.997,
+      "plow_fft_score": 0.058,
+      "mean_slope_deg": 7.74,
+      "from_rect_v2": false,
+      "full_window_canopy_fraction": 0.622,
+      "s2_features": {
+        "delta_ndvi_z": 0.424,
+        "ndre_z": 0.685,
+        "swir_soil_z": 0.254,
+        "persistence": 0.75,
+        "ndvi_dry_local": 0.555,
+        "ndvi_dry_tile_p90": 0.601
+      },
+      "meta_features": {
+        "scale_m": 34.0,
+        "dipole_sign": "positive",
+        "center_slrm_cm": 99.8,
+        "tile_mad_cm": 4.91
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "plate_path": "docs/plates/CHT-EE-201.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-EE-201.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0001,
+          "optical_canopy_frac": 0.092,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 2.89,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 1.26,
+          "core_max_neg_m": 0.38,
+          "core_max_pos_m": 0.92,
+          "snr_sigma": 19.08,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.092,
+    "dedup_hit": null
+  },
+  {
+    "candidate_id": "CHT-EE-202",
+    "theater": "ESTONIA_MAAAMET_1M",
+    "country": "Estonia",
+    "region": "L\u00e4\u00e4nemaa - Hanila / Salevere Alvar Ridge",
+    "zone_id": "EE209",
+    "corridor": "L\u00e4\u00e4nemaa",
+    "wave": "v2.1_wave5_deep_eu",
+    "lat": 58.68093,
+    "lon": 23.596022,
+    "morphology": "barrow_mound",
+    "diameter_or_length_m": 14.0,
+    "width_m": 14.0,
+    "relief_amplitude_cm": 125.0,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.4,
+    "data_sources": [
+      "Estonia_MaaAmet_1m_DTM",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 15.379,
+      "family_b_cropmark_bf": 1.17,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 0.288,
+      "raw_log_bf": 17.366,
+      "calibrated_log_bf": 1.9908,
+      "posterior_prob": 0.8798,
+      "radial_or_ortho_score": 0.988,
+      "snr_sigma": 16.6
+    },
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 70.4,
+      "azimuth_coverage": 1.0,
+      "compactness": 0.997,
+      "plow_fft_score": 0.0,
+      "mean_slope_deg": 9.85,
+      "from_rect_v2": false,
+      "full_window_canopy_fraction": 0.379,
+      "s2_features": {
+        "delta_ndvi_z": -0.249,
+        "ndre_z": 0.111,
+        "swir_soil_z": 0.302,
+        "persistence": 1.0,
+        "ndvi_dry_local": 0.54,
+        "ndvi_dry_tile_p90": 0.601
+      },
+      "meta_features": {
+        "scale_m": 14.0,
+        "dipole_sign": "positive",
+        "center_slrm_cm": 55.5,
+        "tile_mad_cm": 4.91
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "plate_path": "docs/plates/CHT-EE-202.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-EE-202.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0007,
+          "optical_canopy_frac": 0.006,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 6.33,
+          "dominant_wavelength_m": 12.93,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 1.19,
+          "core_max_neg_m": 0.55,
+          "core_max_pos_m": 0.91,
+          "snr_sigma": 16.6,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.006,
+    "dedup_hit": null
+  },
+  {
+    "candidate_id": "CHT-EE-203",
+    "theater": "ESTONIA_MAAAMET_1M",
+    "country": "Estonia",
+    "region": "Saaremaa - Kihelkonna / Tagam\u00f5isa Alvar Forest",
+    "zone_id": "EE201",
+    "corridor": "Saaremaa",
+    "wave": "v2.1_wave5_deep_eu",
+    "lat": 58.421712,
+    "lon": 21.990163,
+    "morphology": "barrow_mound",
+    "diameter_or_length_m": 14.0,
+    "width_m": 14.0,
+    "relief_amplitude_cm": 102.8,
+    "canopy_occluded": false,
+    "canopy_fraction": 0.087,
+    "data_sources": [
+      "Estonia_MaaAmet_1m_DTM",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 14.747,
+      "family_b_cropmark_bf": 1.17,
+      "family_c_sar_optical_bf": 0.0,
+      "family_d_context_bf": 0.786,
+      "raw_log_bf": 16.316,
+      "calibrated_log_bf": 1.8292,
+      "posterior_prob": 0.8617,
+      "radial_or_ortho_score": 0.957,
+      "snr_sigma": 15.85
+    },
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 53.4,
+      "azimuth_coverage": 1.0,
+      "compactness": 0.989,
+      "plow_fft_score": 0.0,
+      "mean_slope_deg": 8.99,
+      "from_rect_v2": false,
+      "full_window_canopy_fraction": 0.161,
+      "s2_features": {
+        "delta_ndvi_z": 0.203,
+        "ndre_z": 0.083,
+        "swir_soil_z": -0.517,
+        "persistence": 1.0,
+        "ndvi_dry_local": 0.329,
+        "ndvi_dry_tile_p90": 0.437
+      },
+      "meta_features": {
+        "scale_m": 14.0,
+        "dipole_sign": "positive",
+        "center_slrm_cm": 38.1,
+        "tile_mad_cm": 5.59
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "plate_path": "docs/plates/CHT-EE-203.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-EE-203.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.005,
+          "optical_canopy_frac": 0.003,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 2.64,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 0.83,
+          "core_max_neg_m": 0.21,
+          "core_max_pos_m": 0.55,
+          "snr_sigma": 15.85,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.003,
+    "dedup_hit": null
+  },
+  {
+    "candidate_id": "CHT-EE-204",
+    "theater": "ESTONIA_MAAAMET_1M",
+    "country": "Estonia",
+    "region": "Lahemaa - Kolga / Tsitre Pine Forest",
+    "zone_id": "EE211",
+    "corridor": "Lahemaa",
+    "wave": "v2.1_wave5_deep_eu",
+    "lat": 59.510515,
+    "lon": 25.64015,
+    "morphology": "rectilinear_enclosure",
+    "diameter_or_length_m": 66.0,
+    "width_m": 47.0,
+    "relief_amplitude_cm": 155.3,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.652,
+    "data_sources": [
+      "Estonia_MaaAmet_1m_DTM",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 13.458,
+      "family_b_cropmark_bf": 1.17,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 0.886,
+      "raw_log_bf": 15.833,
+      "calibrated_log_bf": 1.7549,
+      "posterior_prob": 0.8526,
+      "radial_or_ortho_score": 0.957,
+      "snr_sigma": 12.59
+    },
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 31.0,
+      "azimuth_coverage": 1.0,
+      "compactness": 0.712,
+      "plow_fft_score": 0.0,
+      "mean_slope_deg": 4.49,
+      "from_rect_v2": true,
+      "full_window_canopy_fraction": 0.719,
+      "s2_features": {
+        "delta_ndvi_z": 0.592,
+        "ndre_z": 0.95,
+        "swir_soil_z": 0.185,
+        "persistence": 1.0,
+        "ndvi_dry_local": 0.508,
+        "ndvi_dry_tile_p90": 0.59
+      },
+      "meta_features": {
+        "detector_version": "rectilinear_v2",
+        "orientation_deg": 60.0,
+        "aspect_ratio": 1.4,
+        "sides_verified": 4,
+        "corner_coherence": 0.75,
+        "isolation_score": 0.978,
+        "interior_flatness": 0.602,
+        "svf_contrast": 0.0345,
+        "interior_elevation_cm": -24.2,
+        "dipole_sign": "negative_moat",
+        "center_slrm_cm": -4.9,
+        "tile_mad_cm": 12.35
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "plate_path": "docs/plates/CHT-EE-204.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-EE-204.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 104.4,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0001,
+          "optical_canopy_frac": 0.785,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 1.98,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 2.87,
+          "core_max_neg_m": 0.81,
+          "core_max_pos_m": 0.88,
+          "snr_sigma": 12.59,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.785,
+    "dedup_hit": null
+  },
+  {
+    "candidate_id": "CHT-EE-205",
+    "theater": "ESTONIA_MAAAMET_1M",
+    "country": "Estonia",
+    "region": "Saaremaa - Valjala / K\u00f5ljala Alvar Terrace",
+    "zone_id": "EE203",
+    "corridor": "Saaremaa",
+    "wave": "v2.1_wave5_deep_eu",
+    "lat": 58.382247,
+    "lon": 22.746751,
+    "morphology": "barrow_mound",
+    "diameter_or_length_m": 14.0,
+    "width_m": 14.0,
+    "relief_amplitude_cm": 166.7,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.597,
+    "data_sources": [
+      "Estonia_MaaAmet_1m_DTM",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 13.978,
+      "family_b_cropmark_bf": 1.17,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 16.569,
+      "calibrated_log_bf": 1.8681,
+      "posterior_prob": 0.8662,
+      "radial_or_ortho_score": 0.966,
+      "snr_sigma": 10.54
+    },
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 75.7,
+      "azimuth_coverage": 1.0,
+      "compactness": 0.992,
+      "plow_fft_score": 0.0,
+      "mean_slope_deg": 9.68,
+      "from_rect_v2": false,
+      "full_window_canopy_fraction": 0.521,
+      "s2_features": {
+        "delta_ndvi_z": 0.266,
+        "ndre_z": 0.841,
+        "swir_soil_z": -0.113,
+        "persistence": 1.0,
+        "ndvi_dry_local": 0.548,
+        "ndvi_dry_tile_p90": 0.552
+      },
+      "meta_features": {
+        "scale_m": 14.0,
+        "dipole_sign": "positive",
+        "center_slrm_cm": 64.9,
+        "tile_mad_cm": 4.63
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": 355.0,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "plate_path": "docs/plates/CHT-EE-205.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-EE-205.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": "wikidata_nearest_m",
+          "nearest_m": 355.0,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.136,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 1.34,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 0.88,
+          "core_max_neg_m": 0.17,
+          "core_max_pos_m": 0.43,
+          "snr_sigma": 10.54,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.136,
+    "dedup_hit": null
+  },
+  {
+    "candidate_id": "CHT-EE-206",
+    "theater": "ESTONIA_MAAAMET_1M",
+    "country": "Estonia",
+    "region": "Muhu - Hellamaa / L\u00f5etsa Pine Alvar",
+    "zone_id": "EE205",
+    "corridor": "Muhu",
+    "wave": "v2.1_wave5_deep_eu",
+    "lat": 58.62206,
+    "lon": 23.304281,
+    "morphology": "barrow_mound",
+    "diameter_or_length_m": 22.0,
+    "width_m": 22.0,
+    "relief_amplitude_cm": 132.0,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.4,
+    "data_sources": [
+      "Estonia_MaaAmet_1m_DTM",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 14.264,
+      "family_b_cropmark_bf": 1.17,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 0.096,
+      "raw_log_bf": 16.127,
+      "calibrated_log_bf": 1.8,
+      "posterior_prob": 0.8582,
+      "radial_or_ortho_score": 0.977,
+      "snr_sigma": 13.1
+    },
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 52.8,
+      "azimuth_coverage": 1.0,
+      "compactness": 0.994,
+      "plow_fft_score": 0.0,
+      "mean_slope_deg": 8.52,
+      "from_rect_v2": false,
+      "full_window_canopy_fraction": 0.343,
+      "s2_features": {
+        "delta_ndvi_z": 0.638,
+        "ndre_z": 0.73,
+        "swir_soil_z": 0.539,
+        "persistence": 1.0,
+        "ndvi_dry_local": 0.557,
+        "ndvi_dry_tile_p90": 0.581
+      },
+      "meta_features": {
+        "scale_m": 22.0,
+        "dipole_sign": "positive",
+        "center_slrm_cm": 41.0,
+        "tile_mad_cm": 8.05
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": 222.0,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "plate_path": "docs/plates/CHT-EE-206.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-EE-206.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": "wikidata_nearest_m",
+          "nearest_m": 222.0,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0012,
+          "optical_canopy_frac": 0.001,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 3.89,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 1.34,
+          "core_max_neg_m": 0.29,
+          "core_max_pos_m": 0.85,
+          "snr_sigma": 13.1,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.001,
+    "dedup_hit": null
+  },
+  {
+    "candidate_id": "CHT-EE-207",
+    "theater": "ESTONIA_MAAAMET_1M",
+    "country": "Estonia",
+    "region": "Muhu - Koguva / Rootsivere Coastal Alvar",
+    "zone_id": "EE204",
+    "corridor": "Muhu",
+    "wave": "v2.1_wave5_deep_eu",
+    "lat": 58.610087,
+    "lon": 23.137526,
+    "morphology": "barrow_mound",
+    "diameter_or_length_m": 14.0,
+    "width_m": 14.0,
+    "relief_amplitude_cm": 91.8,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.713,
+    "data_sources": [
+      "Estonia_MaaAmet_1m_DTM",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 12.79,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 14.616,
+      "calibrated_log_bf": 1.5674,
+      "posterior_prob": 0.8274,
+      "radial_or_ortho_score": 0.95,
+      "snr_sigma": 9.68
+    },
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 36.8,
+      "azimuth_coverage": 1.0,
+      "compactness": 0.987,
+      "plow_fft_score": 0.0,
+      "mean_slope_deg": 8.0,
+      "from_rect_v2": false,
+      "full_window_canopy_fraction": 0.721,
+      "s2_features": {
+        "delta_ndvi_z": 0.921,
+        "ndre_z": 0.427,
+        "swir_soil_z": 0.243,
+        "persistence": 0.0,
+        "ndvi_dry_local": 0.471,
+        "ndvi_dry_tile_p90": 0.569
+      },
+      "meta_features": {
+        "scale_m": 14.0,
+        "dipole_sign": "positive",
+        "center_slrm_cm": 28.2,
+        "tile_mad_cm": 9.3
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "plate_path": "docs/plates/CHT-EE-207.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-EE-207.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.13,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 1.84,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 1.3,
+          "core_max_neg_m": 0.42,
+          "core_max_pos_m": 0.37,
+          "snr_sigma": 9.68,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.13,
+    "dedup_hit": null
+  },
+  {
+    "candidate_id": "CHT-EE-208",
+    "theater": "ESTONIA_MAAAMET_1M",
+    "country": "Estonia",
+    "region": "L\u00e4\u00e4nemaa - N\u00f5va / Perak\u00fcla Coastal Pine Forest",
+    "zone_id": "EE208",
+    "corridor": "L\u00e4\u00e4nemaa",
+    "wave": "v2.1_wave5_deep_eu",
+    "lat": 59.206037,
+    "lon": 23.628172,
+    "morphology": "barrow_mound",
+    "diameter_or_length_m": 14.0,
+    "width_m": 14.0,
+    "relief_amplitude_cm": 84.0,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.997,
+    "data_sources": [
+      "Estonia_MaaAmet_1m_DTM",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 12.605,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.098,
+      "raw_log_bf": 14.344,
+      "calibrated_log_bf": 1.5257,
+      "posterior_prob": 0.8214,
+      "radial_or_ortho_score": 0.953,
+      "snr_sigma": 8.64
+    },
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 42.5,
+      "azimuth_coverage": 1.0,
+      "compactness": 0.988,
+      "plow_fft_score": 0.0,
+      "mean_slope_deg": 6.26,
+      "from_rect_v2": false,
+      "full_window_canopy_fraction": 0.987,
+      "s2_features": {
+        "delta_ndvi_z": 0.078,
+        "ndre_z": 0.103,
+        "swir_soil_z": 0.023,
+        "persistence": 0.0,
+        "ndvi_dry_local": 0.556,
+        "ndvi_dry_tile_p90": 0.585
+      },
+      "meta_features": {
+        "scale_m": 14.0,
+        "dipole_sign": "positive",
+        "center_slrm_cm": 33.6,
+        "tile_mad_cm": 7.21
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": 173.0,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "plate_path": "docs/plates/CHT-EE-208.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-EE-208.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [
+        "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=23.4x, \u03bb\u224814.57m) \u2014 inspect for plowing/drains"
+      ],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": "osm_historic_nearest_m",
+          "nearest_m": 173.0,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 1.0,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "WARN",
+          "fft_stripe_ratio": 23.4,
+          "dominant_wavelength_m": 14.57,
+          "center_pivot_flag": false,
+          "reason": "Strong directional FFT stripe periodicity (anisotropy=23.4x, \u03bb\u224814.57m) \u2014 inspect for plowing/drains"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 0.56,
+          "core_max_neg_m": 0.6,
+          "core_max_pos_m": 0.42,
+          "snr_sigma": 8.64,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 1.0,
+    "dedup_hit": null
+  },
+  {
+    "candidate_id": "CHT-EE-209",
+    "theater": "ESTONIA_MAAAMET_1M",
+    "country": "Estonia",
+    "region": "Saaremaa - Kihelkonna / Tagam\u00f5isa Alvar Forest",
+    "zone_id": "EE201",
+    "corridor": "Saaremaa",
+    "wave": "v2.1_wave5_deep_eu",
+    "lat": 58.42047,
+    "lon": 21.987101,
+    "morphology": "barrow_mound",
+    "diameter_or_length_m": 22.0,
+    "width_m": 22.0,
+    "relief_amplitude_cm": 64.2,
+    "canopy_occluded": false,
+    "canopy_fraction": 0.173,
+    "data_sources": [
+      "Estonia_MaaAmet_1m_DTM",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 12.027,
+      "family_b_cropmark_bf": 0.571,
+      "family_c_sar_optical_bf": 0.0,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 13.463,
+      "calibrated_log_bf": 1.3901,
+      "posterior_prob": 0.8006,
+      "radial_or_ortho_score": 0.94,
+      "snr_sigma": 9.49
+    },
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 18.6,
+      "azimuth_coverage": 1.0,
+      "compactness": 0.985,
+      "plow_fft_score": 0.0,
+      "mean_slope_deg": 3.67,
+      "from_rect_v2": false,
+      "full_window_canopy_fraction": 0.291,
+      "s2_features": {
+        "delta_ndvi_z": 0.745,
+        "ndre_z": 0.065,
+        "swir_soil_z": 0.481,
+        "persistence": 0.667,
+        "ndvi_dry_local": 0.397,
+        "ndvi_dry_tile_p90": 0.437
+      },
+      "meta_features": {
+        "scale_m": 22.0,
+        "dipole_sign": "positive",
+        "center_slrm_cm": 17.5,
+        "tile_mad_cm": 5.59
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "plate_path": "docs/plates/CHT-EE-209.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-EE-209.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.047,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 3.41,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 0.95,
+          "core_max_neg_m": 0.16,
+          "core_max_pos_m": 0.37,
+          "snr_sigma": 9.49,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.047,
+    "dedup_hit": null
+  },
+  {
+    "candidate_id": "CHT-EE-210",
+    "theater": "ESTONIA_MAAAMET_1M",
+    "country": "Estonia",
+    "region": "Muhu - Koguva / Rootsivere Coastal Alvar",
+    "zone_id": "EE204",
+    "corridor": "Muhu",
+    "wave": "v2.1_wave5_deep_eu",
+    "lat": 58.611287,
+    "lon": 23.145188,
+    "morphology": "barrow_mound",
+    "diameter_or_length_m": 22.0,
+    "width_m": 22.0,
+    "relief_amplitude_cm": 84.7,
+    "canopy_occluded": false,
+    "canopy_fraction": 0.212,
+    "data_sources": [
+      "Estonia_MaaAmet_1m_DTM",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 11.689,
+      "family_b_cropmark_bf": 0.72,
+      "family_c_sar_optical_bf": 0.0,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 13.235,
+      "calibrated_log_bf": 1.355,
+      "posterior_prob": 0.7949,
+      "radial_or_ortho_score": 0.931,
+      "snr_sigma": 7.86
+    },
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 26.2,
+      "azimuth_coverage": 1.0,
+      "compactness": 0.983,
+      "plow_fft_score": 0.0,
+      "mean_slope_deg": 5.51,
+      "from_rect_v2": false,
+      "full_window_canopy_fraction": 0.366,
+      "s2_features": {
+        "delta_ndvi_z": 0.002,
+        "ndre_z": -0.818,
+        "swir_soil_z": 0.289,
+        "persistence": 0.75,
+        "ndvi_dry_local": 0.396,
+        "ndvi_dry_tile_p90": 0.569
+      },
+      "meta_features": {
+        "scale_m": 22.0,
+        "dipole_sign": "positive",
+        "center_slrm_cm": 23.0,
+        "tile_mad_cm": 9.3
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "plate_path": "docs/plates/CHT-EE-210.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-EE-210.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.003,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 1.77,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 1.51,
+          "core_max_neg_m": 0.22,
+          "core_max_pos_m": 0.42,
+          "snr_sigma": 7.86,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.003,
+    "dedup_hit": null
+  },
+  {
+    "candidate_id": "CHT-EE-211",
+    "theater": "ESTONIA_MAAAMET_1M",
+    "country": "Estonia",
+    "region": "L\u00e4\u00e4nemaa - N\u00f5va / Perak\u00fcla Coastal Pine Forest",
+    "zone_id": "EE208",
+    "corridor": "L\u00e4\u00e4nemaa",
+    "wave": "v2.1_wave5_deep_eu",
+    "lat": 59.21031,
+    "lon": 23.63126,
+    "morphology": "rectilinear_enclosure",
+    "diameter_or_length_m": 94.0,
+    "width_m": 67.0,
+    "relief_amplitude_cm": 96.9,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.953,
+    "data_sources": [
+      "Estonia_MaaAmet_1m_DTM",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 11.788,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 0.588,
+      "raw_log_bf": 13.153,
+      "calibrated_log_bf": 1.3423,
+      "posterior_prob": 0.7929,
+      "radial_or_ortho_score": 0.934,
+      "snr_sigma": 8.24
+    },
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 24.4,
+      "azimuth_coverage": 1.0,
+      "compactness": 0.713,
+      "plow_fft_score": 0.0,
+      "mean_slope_deg": 2.33,
+      "from_rect_v2": true,
+      "full_window_canopy_fraction": 0.969,
+      "s2_features": {
+        "delta_ndvi_z": 0.062,
+        "ndre_z": -0.081,
+        "swir_soil_z": 0.135,
+        "persistence": 0.25,
+        "ndvi_dry_local": 0.446,
+        "ndvi_dry_tile_p90": 0.585
+      },
+      "meta_features": {
+        "detector_version": "rectilinear_v2",
+        "orientation_deg": 30.0,
+        "aspect_ratio": 1.4,
+        "sides_verified": 4,
+        "corner_coherence": 0.75,
+        "isolation_score": 0.977,
+        "interior_flatness": 0.34,
+        "svf_contrast": 0.0098,
+        "interior_elevation_cm": 6.2,
+        "dipole_sign": "negative_moat",
+        "center_slrm_cm": -1.2,
+        "tile_mad_cm": 7.9
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": 389.4,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "plate_path": "docs/plates/CHT-EE-211.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-EE-211.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": "osm_historic_nearest_m",
+          "nearest_m": 389.4,
+          "exclusion_radius_m": 129.6,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.996,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 2.48,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 1.31,
+          "core_max_neg_m": 0.32,
+          "core_max_pos_m": 0.31,
+          "snr_sigma": 8.24,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.996,
+    "dedup_hit": null
+  },
+  {
+    "candidate_id": "CHT-EE-212",
+    "theater": "ESTONIA_MAAAMET_1M",
+    "country": "Estonia",
+    "region": "Harjumaa - Kuusalu / Kahala Limestone Alvar",
+    "zone_id": "EE210",
+    "corridor": "Harjumaa",
+    "wave": "v2.1_wave5_deep_eu",
+    "lat": 59.467763,
+    "lon": 25.488449,
+    "morphology": "barrow_mound",
+    "diameter_or_length_m": 22.0,
+    "width_m": 22.0,
+    "relief_amplitude_cm": 108.1,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.771,
+    "data_sources": [
+      "Estonia_MaaAmet_1m_DTM",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 11.821,
+      "family_b_cropmark_bf": 0.571,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 0.87,
+      "raw_log_bf": 13.764,
+      "calibrated_log_bf": 1.4363,
+      "posterior_prob": 0.8079,
+      "radial_or_ortho_score": 0.867,
+      "snr_sigma": 9.24
+    },
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 24.9,
+      "azimuth_coverage": 1.0,
+      "compactness": 0.967,
+      "plow_fft_score": 0.0,
+      "mean_slope_deg": 5.44,
+      "from_rect_v2": false,
+      "full_window_canopy_fraction": 0.754,
+      "s2_features": {
+        "delta_ndvi_z": -0.003,
+        "ndre_z": -0.027,
+        "swir_soil_z": -0.063,
+        "persistence": 0.667,
+        "ndvi_dry_local": 0.542,
+        "ndvi_dry_tile_p90": 0.603
+      },
+      "meta_features": {
+        "scale_m": 22.0,
+        "dipole_sign": "positive",
+        "center_slrm_cm": 20.3,
+        "tile_mad_cm": 8.32
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "plate_path": "docs/plates/CHT-EE-212.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-EE-212.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.962,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 3.12,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 1.35,
+          "core_max_neg_m": 0.43,
+          "core_max_pos_m": 0.48,
+          "snr_sigma": 9.24,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.962,
+    "dedup_hit": null
+  },
+  {
+    "candidate_id": "CHT-EE-213",
+    "theater": "ESTONIA_MAAAMET_1M",
+    "country": "Estonia",
+    "region": "Muhu - Hellamaa / L\u00f5etsa Pine Alvar",
+    "zone_id": "EE205",
+    "corridor": "Muhu",
+    "wave": "v2.1_wave5_deep_eu",
+    "lat": 58.62101,
+    "lon": 23.310981,
+    "morphology": "barrow_mound",
+    "diameter_or_length_m": 22.0,
+    "width_m": 22.0,
+    "relief_amplitude_cm": 82.3,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.759,
+    "data_sources": [
+      "Estonia_MaaAmet_1m_DTM",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 11.149,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 12.975,
+      "calibrated_log_bf": 1.315,
+      "posterior_prob": 0.7883,
+      "radial_or_ortho_score": 0.844,
+      "snr_sigma": 8.49
+    },
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 18.0,
+      "azimuth_coverage": 1.0,
+      "compactness": 0.961,
+      "plow_fft_score": 0.0,
+      "mean_slope_deg": 5.58,
+      "from_rect_v2": false,
+      "full_window_canopy_fraction": 0.727,
+      "s2_features": {
+        "delta_ndvi_z": 0.289,
+        "ndre_z": -0.443,
+        "swir_soil_z": 0.211,
+        "persistence": 0.25,
+        "ndvi_dry_local": 0.425,
+        "ndvi_dry_tile_p90": 0.581
+      },
+      "meta_features": {
+        "scale_m": 22.0,
+        "dipole_sign": "positive",
+        "center_slrm_cm": 14.2,
+        "tile_mad_cm": 8.05
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "plate_path": "docs/plates/CHT-EE-213.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-EE-213.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.363,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 4.75,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 2.86,
+          "core_max_neg_m": 0.72,
+          "core_max_pos_m": 0.85,
+          "snr_sigma": 8.49,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.363,
+    "dedup_hit": null
+  },
+  {
+    "candidate_id": "CHT-EE-214",
+    "theater": "ESTONIA_MAAAMET_1M",
+    "country": "Estonia",
+    "region": "Hiiumaa - Tahkuna / Malvaste Pine Forest",
+    "zone_id": "EE207",
+    "corridor": "Hiiumaa",
+    "wave": "v2.1_wave5_deep_eu",
+    "lat": 59.047784,
+    "lon": 22.612041,
+    "morphology": "rectilinear_enclosure",
+    "diameter_or_length_m": 44.0,
+    "width_m": 31.0,
+    "relief_amplitude_cm": 66.2,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.999,
+    "data_sources": [
+      "Estonia_MaaAmet_1m_DTM",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 10.635,
+      "family_b_cropmark_bf": 1.17,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 13.226,
+      "calibrated_log_bf": 1.3536,
+      "posterior_prob": 0.7947,
+      "radial_or_ortho_score": 0.723,
+      "snr_sigma": 10.68
+    },
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 15.8,
+      "azimuth_coverage": 0.75,
+      "compactness": 0.705,
+      "plow_fft_score": 0.319,
+      "mean_slope_deg": 3.0,
+      "from_rect_v2": true,
+      "full_window_canopy_fraction": 0.979,
+      "s2_features": {
+        "delta_ndvi_z": -0.942,
+        "ndre_z": -0.146,
+        "swir_soil_z": -0.161,
+        "persistence": 1.0,
+        "ndvi_dry_local": 0.526,
+        "ndvi_dry_tile_p90": 0.595
+      },
+      "meta_features": {
+        "detector_version": "rectilinear_v2",
+        "orientation_deg": 15.0,
+        "aspect_ratio": 1.4,
+        "sides_verified": 3,
+        "corner_coherence": 1.0,
+        "isolation_score": 0.958,
+        "interior_flatness": 0.793,
+        "svf_contrast": 0.0417,
+        "interior_elevation_cm": -2.2,
+        "dipole_sign": "negative_moat",
+        "center_slrm_cm": 0.2,
+        "tile_mad_cm": 8.08
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "plate_path": "docs/plates/CHT-EE-214.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-EE-214.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.999,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 3.11,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 0.37,
+          "core_max_neg_m": 0.46,
+          "core_max_pos_m": 0.29,
+          "snr_sigma": 10.68,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.999,
+    "dedup_hit": null
+  },
+  {
+    "candidate_id": "CHT-EE-215",
+    "theater": "ESTONIA_MAAAMET_1M",
+    "country": "Estonia",
+    "region": "Hiiumaa - Tahkuna / Malvaste Pine Forest",
+    "zone_id": "EE207",
+    "corridor": "Hiiumaa",
+    "wave": "v2.1_wave5_deep_eu",
+    "lat": 59.046245,
+    "lon": 22.609105,
+    "morphology": "rectilinear_enclosure",
+    "diameter_or_length_m": 68.0,
+    "width_m": 68.0,
+    "relief_amplitude_cm": 91.2,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.984,
+    "data_sources": [
+      "Estonia_MaaAmet_1m_DTM",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 9.217,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 11.043,
+      "calibrated_log_bf": 1.0176,
+      "posterior_prob": 0.7345,
+      "radial_or_ortho_score": 0.745,
+      "snr_sigma": 6.94
+    },
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 12.6,
+      "azimuth_coverage": 0.75,
+      "compactness": 1.0,
+      "plow_fft_score": 0.0,
+      "mean_slope_deg": 2.15,
+      "from_rect_v2": true,
+      "full_window_canopy_fraction": 0.976,
+      "s2_features": {
+        "delta_ndvi_z": -1.101,
+        "ndre_z": -0.755,
+        "swir_soil_z": -0.376,
+        "persistence": 0.333,
+        "ndvi_dry_local": 0.486,
+        "ndvi_dry_tile_p90": 0.595
+      },
+      "meta_features": {
+        "detector_version": "rectilinear_v2",
+        "orientation_deg": 75.0,
+        "aspect_ratio": 1.0,
+        "sides_verified": 3,
+        "corner_coherence": 0.5,
+        "isolation_score": 0.915,
+        "interior_flatness": 0.784,
+        "svf_contrast": 0.0156,
+        "interior_elevation_cm": 4.2,
+        "dipole_sign": "negative_moat",
+        "center_slrm_cm": 1.4,
+        "tile_mad_cm": 8.08
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "plate_path": "docs/plates/CHT-EE-215.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-EE-215.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [
+        "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=24.6x, \u03bb\u224814.36m) \u2014 inspect for plowing/drains"
+      ],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 106.2,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.996,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "WARN",
+          "fft_stripe_ratio": 24.57,
+          "dominant_wavelength_m": 14.36,
+          "center_pivot_flag": false,
+          "reason": "Strong directional FFT stripe periodicity (anisotropy=24.6x, \u03bb\u224814.36m) \u2014 inspect for plowing/drains"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 0.75,
+          "core_max_neg_m": 0.76,
+          "core_max_pos_m": 0.31,
+          "snr_sigma": 6.94,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.996,
+    "dedup_hit": null
+  }
+]

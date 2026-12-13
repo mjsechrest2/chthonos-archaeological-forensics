@@ -1,0 +1,2395 @@
+[
+  {
+    "candidate_id": "CHT-FR-001",
+    "theater": "FRANCE_LIDAR_HD",
+    "country": "France",
+    "region": "Alsace \u2014 For\u00eat de Haguenau (Gros-Ch\u00eane)",
+    "zone_id": "FR03",
+    "corridor": "Rhine Plain Bronze/Iron Age Tumulus Forest",
+    "lat": 48.841732,
+    "lon": 7.802767,
+    "morphology": "rectilinear_enclosure",
+    "diameter_or_length_m": 48.0,
+    "width_m": 48.0,
+    "relief_amplitude_cm": 119.1,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.986,
+    "data_sources": [
+      "FR_IGN_LIDAR_HD_05m",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 13.924,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 15.75,
+      "calibrated_log_bf": 1.742,
+      "posterior_prob": 0.8509,
+      "radial_or_ortho_score": 0.951,
+      "snr_sigma": 16.37
+    },
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 27.1,
+      "azimuth_coverage": 1.0,
+      "compactness": 1.0,
+      "plow_fft_score": 0.0,
+      "mean_slope_deg": 5.86,
+      "from_rect_v2": true,
+      "s2_features": {
+        "delta_ndvi_z": -0.027,
+        "ndre_z": 0.443,
+        "swir_soil_z": -0.022,
+        "persistence": 0.25,
+        "ndvi_dry_local": 0.541,
+        "ndvi_dry_tile_p90": 0.571
+      },
+      "meta_features": {
+        "detector_version": "rectilinear_v2",
+        "orientation_deg": 45.0,
+        "aspect_ratio": 1.0,
+        "sides_verified": 4,
+        "corner_coherence": 1.0,
+        "isolation_score": 0.922,
+        "interior_flatness": 0.472,
+        "svf_contrast": 0.0193,
+        "interior_elevation_cm": -44.6,
+        "dipole_sign": "positive_bank",
+        "center_slrm_cm": -42.0,
+        "tile_mad_cm": 8.34
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "plate_path": "docs/plates/CHT-FR-001.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-FR-001.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 88.2,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.959,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 2.18,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 2.75,
+          "core_max_neg_m": 0.58,
+          "core_max_pos_m": 0.49,
+          "snr_sigma": 16.37,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.959,
+    "dedup_hit": null
+  },
+  {
+    "candidate_id": "CHT-FR-002",
+    "theater": "FRANCE_LIDAR_HD",
+    "country": "France",
+    "region": "\u00cele-de-France \u2014 For\u00eat de Fontainebleau (North)",
+    "zone_id": "FR15",
+    "corridor": "Paris Basin Ancient Royal Forests",
+    "lat": 48.44466,
+    "lon": 2.722417,
+    "morphology": "rectilinear_enclosure",
+    "diameter_or_length_m": 44.0,
+    "width_m": 31.0,
+    "relief_amplitude_cm": 151.4,
+    "canopy_occluded": true,
+    "canopy_fraction": 1.0,
+    "data_sources": [
+      "FR_IGN_LIDAR_HD_05m",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 13.104,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 14.93,
+      "calibrated_log_bf": 1.6158,
+      "posterior_prob": 0.8342,
+      "radial_or_ortho_score": 0.933,
+      "snr_sigma": 12.36
+    },
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 26.0,
+      "azimuth_coverage": 1.0,
+      "compactness": 0.705,
+      "plow_fft_score": 0.0,
+      "mean_slope_deg": 4.2,
+      "from_rect_v2": true,
+      "s2_features": {
+        "delta_ndvi_z": 0.542,
+        "ndre_z": 0.248,
+        "swir_soil_z": 0.325,
+        "persistence": 0.25,
+        "ndvi_dry_local": 0.593,
+        "ndvi_dry_tile_p90": 0.612
+      },
+      "meta_features": {
+        "detector_version": "rectilinear_v2",
+        "orientation_deg": 45.0,
+        "aspect_ratio": 1.4,
+        "sides_verified": 4,
+        "corner_coherence": 1.0,
+        "isolation_score": 0.841,
+        "interior_flatness": 0.65,
+        "svf_contrast": 0.0201,
+        "interior_elevation_cm": -40.5,
+        "dipole_sign": "positive_bank",
+        "center_slrm_cm": -31.8,
+        "tile_mad_cm": 11.54
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "plate_path": "docs/plates/CHT-FR-002.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-FR-002.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 1.0,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 7.72,
+          "dominant_wavelength_m": 14.16,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 3.13,
+          "core_max_neg_m": 0.59,
+          "core_max_pos_m": 0.85,
+          "snr_sigma": 12.36,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 1.0,
+    "dedup_hit": null
+  },
+  {
+    "candidate_id": "CHT-FR-003",
+    "theater": "FRANCE_LIDAR_HD",
+    "country": "France",
+    "region": "\u00cele-de-France \u2014 For\u00eat de Fontainebleau (West)",
+    "zone_id": "FR14",
+    "corridor": "Paris Basin Ancient Royal Forests",
+    "lat": 48.426892,
+    "lon": 2.666772,
+    "morphology": "rectilinear_enclosure",
+    "diameter_or_length_m": 68.0,
+    "width_m": 68.0,
+    "relief_amplitude_cm": 129.2,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.997,
+    "data_sources": [
+      "FR_IGN_LIDAR_HD_05m",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 13.092,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 14.918,
+      "calibrated_log_bf": 1.614,
+      "posterior_prob": 0.834,
+      "radial_or_ortho_score": 0.837,
+      "snr_sigma": 13.17
+    },
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 34.9,
+      "azimuth_coverage": 1.0,
+      "compactness": 1.0,
+      "plow_fft_score": 0.0,
+      "mean_slope_deg": 4.32,
+      "from_rect_v2": true,
+      "s2_features": {
+        "delta_ndvi_z": 0.311,
+        "ndre_z": 0.028,
+        "swir_soil_z": 0.197,
+        "persistence": 0.333,
+        "ndvi_dry_local": 0.583,
+        "ndvi_dry_tile_p90": 0.642
+      },
+      "meta_features": {
+        "detector_version": "rectilinear_v2",
+        "orientation_deg": 60.0,
+        "aspect_ratio": 1.0,
+        "sides_verified": 4,
+        "corner_coherence": 0.75,
+        "isolation_score": 0.88,
+        "interior_flatness": 0.425,
+        "svf_contrast": 0.0132,
+        "interior_elevation_cm": -5.2,
+        "dipole_sign": "negative_moat",
+        "center_slrm_cm": -4.4,
+        "tile_mad_cm": 10.02
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": 247.0,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "plate_path": "docs/plates/CHT-FR-003.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-FR-003.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": "wikidata_nearest_m",
+          "nearest_m": 247.0,
+          "exclusion_radius_m": 106.2,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.992,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 3.82,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 2.42,
+          "core_max_neg_m": 0.56,
+          "core_max_pos_m": 0.62,
+          "snr_sigma": 13.17,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.992,
+    "dedup_hit": null
+  },
+  {
+    "candidate_id": "CHT-FR-004",
+    "theater": "FRANCE_LIDAR_HD",
+    "country": "France",
+    "region": "Hauts-de-France \u2014 For\u00eat de Compi\u00e8gne (Central)",
+    "zone_id": "FR19",
+    "corridor": "Oise Gallo-Roman & Celtic Royal Forest",
+    "lat": 49.385314,
+    "lon": 2.916373,
+    "morphology": "annular_ringwork",
+    "diameter_or_length_m": 52.0,
+    "width_m": 52.0,
+    "relief_amplitude_cm": 95.8,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.998,
+    "data_sources": [
+      "FR_IGN_LIDAR_HD_05m",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 12.927,
+      "family_b_cropmark_bf": 0.72,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 15.22,
+      "calibrated_log_bf": 1.6604,
+      "posterior_prob": 0.8403,
+      "radial_or_ortho_score": 0.889,
+      "snr_sigma": 14.37
+    },
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 16.3,
+      "azimuth_coverage": 1.0,
+      "compactness": 0.972,
+      "plow_fft_score": 0.0,
+      "mean_slope_deg": 5.55,
+      "from_rect_v2": false,
+      "s2_features": {
+        "delta_ndvi_z": 0.855,
+        "ndre_z": 0.728,
+        "swir_soil_z": 0.041,
+        "persistence": 0.75,
+        "ndvi_dry_local": 0.654,
+        "ndvi_dry_tile_p90": 0.647
+      },
+      "meta_features": {
+        "scale_m": 52.0,
+        "dipole_sign": "positive",
+        "center_slrm_cm": -14.9,
+        "tile_mad_cm": 6.43
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "plate_path": "docs/plates/CHT-FR-004.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-FR-004.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 91.8,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.773,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 2.14,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 2.44,
+          "core_max_neg_m": 0.59,
+          "core_max_pos_m": 0.44,
+          "snr_sigma": 14.37,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.773,
+    "dedup_hit": null
+  },
+  {
+    "candidate_id": "CHT-FR-005",
+    "theater": "FRANCE_LIDAR_HD",
+    "country": "France",
+    "region": "Alsace \u2014 For\u00eat de Haguenau (Soufflenheim)",
+    "zone_id": "FR05",
+    "corridor": "Rhine Plain Bronze/Iron Age Tumulus Forest",
+    "lat": 48.869044,
+    "lon": 7.912012,
+    "morphology": "barrow_mound",
+    "diameter_or_length_m": 34.0,
+    "width_m": 34.0,
+    "relief_amplitude_cm": 110.6,
+    "canopy_occluded": true,
+    "canopy_fraction": 1.0,
+    "data_sources": [
+      "FR_IGN_LIDAR_HD_05m",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 12.883,
+      "family_b_cropmark_bf": 1.17,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 15.474,
+      "calibrated_log_bf": 1.6996,
+      "posterior_prob": 0.8455,
+      "radial_or_ortho_score": 0.778,
+      "snr_sigma": 11.55
+    },
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 54.5,
+      "azimuth_coverage": 1.0,
+      "compactness": 0.944,
+      "plow_fft_score": 0.0,
+      "mean_slope_deg": 5.92,
+      "from_rect_v2": false,
+      "s2_features": {
+        "delta_ndvi_z": -0.123,
+        "ndre_z": -0.332,
+        "swir_soil_z": -0.141,
+        "persistence": 1.0,
+        "ndvi_dry_local": 0.529,
+        "ndvi_dry_tile_p90": 0.574
+      },
+      "meta_features": {
+        "scale_m": 34.0,
+        "dipole_sign": "positive",
+        "center_slrm_cm": 46.3,
+        "tile_mad_cm": 10.35
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "plate_path": "docs/plates/CHT-FR-005.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-FR-005.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 1.0,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 1.65,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 2.44,
+          "core_max_neg_m": 0.53,
+          "core_max_pos_m": 0.43,
+          "snr_sigma": 11.55,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 1.0,
+    "dedup_hit": null
+  },
+  {
+    "candidate_id": "CHT-FR-006",
+    "theater": "FRANCE_LIDAR_HD",
+    "country": "France",
+    "region": "Alsace \u2014 For\u00eat de Haguenau (Oberhoffen)",
+    "zone_id": "FR06",
+    "corridor": "Rhine Plain Bronze/Iron Age Tumulus Forest",
+    "lat": 48.828186,
+    "lon": 7.852004,
+    "morphology": "barrow_mound",
+    "diameter_or_length_m": 34.0,
+    "width_m": 34.0,
+    "relief_amplitude_cm": 61.0,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.993,
+    "data_sources": [
+      "FR_IGN_LIDAR_HD_05m",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 12.32,
+      "family_b_cropmark_bf": 1.17,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 14.911,
+      "calibrated_log_bf": 1.613,
+      "posterior_prob": 0.8338,
+      "radial_or_ortho_score": 0.902,
+      "snr_sigma": 9.59
+    },
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 30.6,
+      "azimuth_coverage": 1.0,
+      "compactness": 0.976,
+      "plow_fft_score": 0.0,
+      "mean_slope_deg": 3.72,
+      "from_rect_v2": false,
+      "s2_features": {
+        "delta_ndvi_z": -0.571,
+        "ndre_z": -0.713,
+        "swir_soil_z": -0.226,
+        "persistence": 1.0,
+        "ndvi_dry_local": 0.446,
+        "ndvi_dry_tile_p90": 0.557
+      },
+      "meta_features": {
+        "scale_m": 34.0,
+        "dipole_sign": "positive",
+        "center_slrm_cm": 32.4,
+        "tile_mad_cm": 7.84
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "plate_path": "docs/plates/CHT-FR-006.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-FR-006.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.94,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 2.3,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 2.01,
+          "core_max_neg_m": 0.23,
+          "core_max_pos_m": 0.3,
+          "snr_sigma": 9.59,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.94,
+    "dedup_hit": null
+  },
+  {
+    "candidate_id": "CHT-FR-007",
+    "theater": "FRANCE_LIDAR_HD",
+    "country": "France",
+    "region": "\u00cele-de-France \u2014 For\u00eat de Fontainebleau (North)",
+    "zone_id": "FR15",
+    "corridor": "Paris Basin Ancient Royal Forests",
+    "lat": 48.444696,
+    "lon": 2.726555,
+    "morphology": "rectilinear_enclosure",
+    "diameter_or_length_m": 44.0,
+    "width_m": 31.0,
+    "relief_amplitude_cm": 145.6,
+    "canopy_occluded": true,
+    "canopy_fraction": 1.0,
+    "data_sources": [
+      "FR_IGN_LIDAR_HD_05m",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 12.081,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 13.906,
+      "calibrated_log_bf": 1.4583,
+      "posterior_prob": 0.8113,
+      "radial_or_ortho_score": 0.864,
+      "snr_sigma": 11.13
+    },
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 17.6,
+      "azimuth_coverage": 1.0,
+      "compactness": 0.705,
+      "plow_fft_score": 0.0,
+      "mean_slope_deg": 4.33,
+      "from_rect_v2": true,
+      "s2_features": {
+        "delta_ndvi_z": 0.171,
+        "ndre_z": 0.0,
+        "swir_soil_z": 0.117,
+        "persistence": 0.0,
+        "ndvi_dry_local": 0.571,
+        "ndvi_dry_tile_p90": 0.612
+      },
+      "meta_features": {
+        "detector_version": "rectilinear_v2",
+        "orientation_deg": 75.0,
+        "aspect_ratio": 1.4,
+        "sides_verified": 4,
+        "corner_coherence": 1.0,
+        "isolation_score": 0.833,
+        "interior_flatness": 0.534,
+        "svf_contrast": 0.0123,
+        "interior_elevation_cm": -18.6,
+        "dipole_sign": "positive_bank",
+        "center_slrm_cm": -19.7,
+        "tile_mad_cm": 11.54
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "plate_path": "docs/plates/CHT-FR-007.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-FR-007.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 1.0,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 2.13,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 2.38,
+          "core_max_neg_m": 0.51,
+          "core_max_pos_m": 0.63,
+          "snr_sigma": 11.13,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 1.0,
+    "dedup_hit": null
+  },
+  {
+    "candidate_id": "CHT-FR-008",
+    "theater": "FRANCE_LIDAR_HD",
+    "country": "France",
+    "region": "Lorraine \u2014 For\u00eat de la Reine (East Sanzey)",
+    "zone_id": "FR13",
+    "corridor": "Lorraine Limestone Plateau Ancient Woods",
+    "lat": 48.77389,
+    "lon": 5.847442,
+    "morphology": "barrow_mound",
+    "diameter_or_length_m": 14.0,
+    "width_m": 14.0,
+    "relief_amplitude_cm": 116.9,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.871,
+    "data_sources": [
+      "FR_IGN_LIDAR_HD_05m",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 12.456,
+      "family_b_cropmark_bf": 0.27,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 14.457,
+      "calibrated_log_bf": 1.543,
+      "posterior_prob": 0.8239,
+      "radial_or_ortho_score": 0.959,
+      "snr_sigma": 8.33
+    },
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 40.1,
+      "azimuth_coverage": 1.0,
+      "compactness": 0.99,
+      "plow_fft_score": 0.0,
+      "mean_slope_deg": 7.13,
+      "from_rect_v2": false,
+      "s2_features": {
+        "delta_ndvi_z": 1.001,
+        "ndre_z": 1.041,
+        "swir_soil_z": 0.32,
+        "persistence": 0.5,
+        "ndvi_dry_local": 0.527,
+        "ndvi_dry_tile_p90": 0.519
+      },
+      "meta_features": {
+        "scale_m": 14.0,
+        "dipole_sign": "positive",
+        "center_slrm_cm": 28.5,
+        "tile_mad_cm": 4.69
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "plate_path": "docs/plates/CHT-FR-008.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-FR-008.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.892,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 2.15,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 1.21,
+          "core_max_neg_m": 0.27,
+          "core_max_pos_m": 0.23,
+          "snr_sigma": 8.33,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.892,
+    "dedup_hit": null
+  },
+  {
+    "candidate_id": "CHT-FR-009",
+    "theater": "FRANCE_LIDAR_HD",
+    "country": "France",
+    "region": "Auvergne \u2014 For\u00eat de Tron\u00e7ais (Vitray North)",
+    "zone_id": "FR23",
+    "corridor": "Bourbonnais Ancient Oak Forest",
+    "lat": 46.663561,
+    "lon": 2.686576,
+    "morphology": "barrow_mound",
+    "diameter_or_length_m": 14.0,
+    "width_m": 14.0,
+    "relief_amplitude_cm": 97.3,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.998,
+    "data_sources": [
+      "FR_IGN_LIDAR_HD_05m",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 12.261,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 14.086,
+      "calibrated_log_bf": 1.486,
+      "posterior_prob": 0.8155,
+      "radial_or_ortho_score": 0.898,
+      "snr_sigma": 8.77
+    },
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 38.6,
+      "azimuth_coverage": 1.0,
+      "compactness": 0.974,
+      "plow_fft_score": 0.0,
+      "mean_slope_deg": 7.71,
+      "from_rect_v2": false,
+      "s2_features": {
+        "delta_ndvi_z": 0.392,
+        "ndre_z": 0.892,
+        "swir_soil_z": 0.561,
+        "persistence": 0.25,
+        "ndvi_dry_local": 0.577,
+        "ndvi_dry_tile_p90": 0.531
+      },
+      "meta_features": {
+        "scale_m": 14.0,
+        "dipole_sign": "positive",
+        "center_slrm_cm": 29.5,
+        "tile_mad_cm": 6.48
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "plate_path": "docs/plates/CHT-FR-009.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-FR-009.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.997,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 2.06,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 3.06,
+          "core_max_neg_m": 0.23,
+          "core_max_pos_m": 0.69,
+          "snr_sigma": 8.77,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.997,
+    "dedup_hit": null
+  },
+  {
+    "candidate_id": "CHT-FR-010",
+    "theater": "FRANCE_LIDAR_HD",
+    "country": "France",
+    "region": "Alsace \u2014 For\u00eat de Haguenau (Oberhoffen)",
+    "zone_id": "FR06",
+    "corridor": "Rhine Plain Bronze/Iron Age Tumulus Forest",
+    "lat": 48.827926,
+    "lon": 7.855296,
+    "morphology": "barrow_mound",
+    "diameter_or_length_m": 22.0,
+    "width_m": 22.0,
+    "relief_amplitude_cm": 122.4,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.941,
+    "data_sources": [
+      "FR_IGN_LIDAR_HD_05m",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 11.827,
+      "family_b_cropmark_bf": 1.17,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 14.419,
+      "calibrated_log_bf": 1.5372,
+      "posterior_prob": 0.8231,
+      "radial_or_ortho_score": 0.759,
+      "snr_sigma": 11.68
+    },
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 20.9,
+      "azimuth_coverage": 1.0,
+      "compactness": 0.94,
+      "plow_fft_score": 0.12,
+      "mean_slope_deg": 6.38,
+      "from_rect_v2": false,
+      "s2_features": {
+        "delta_ndvi_z": 0.89,
+        "ndre_z": 0.708,
+        "swir_soil_z": 0.644,
+        "persistence": 1.0,
+        "ndvi_dry_local": 0.553,
+        "ndvi_dry_tile_p90": 0.557
+      },
+      "meta_features": {
+        "scale_m": 22.0,
+        "dipole_sign": "positive",
+        "center_slrm_cm": 10.8,
+        "tile_mad_cm": 7.84
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "plate_path": "docs/plates/CHT-FR-010.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-FR-010.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [
+        "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=10.8x, \u03bb\u224811.78m) \u2014 inspect for plowing/drains"
+      ],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.923,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "WARN",
+          "fft_stripe_ratio": 10.84,
+          "dominant_wavelength_m": 11.78,
+          "center_pivot_flag": false,
+          "reason": "Strong directional FFT stripe periodicity (anisotropy=10.8x, \u03bb\u224811.78m) \u2014 inspect for plowing/drains"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 2.35,
+          "core_max_neg_m": 0.47,
+          "core_max_pos_m": 0.46,
+          "snr_sigma": 11.68,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.923,
+    "dedup_hit": null
+  },
+  {
+    "candidate_id": "CHT-FR-011",
+    "theater": "FRANCE_LIDAR_HD",
+    "country": "France",
+    "region": "Auvergne \u2014 For\u00eat de Tron\u00e7ais (Vitray North)",
+    "zone_id": "FR23",
+    "corridor": "Bourbonnais Ancient Oak Forest",
+    "lat": 46.665523,
+    "lon": 2.682876,
+    "morphology": "rectilinear_enclosure",
+    "diameter_or_length_m": 32.0,
+    "width_m": 32.0,
+    "relief_amplitude_cm": 77.2,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.986,
+    "data_sources": [
+      "FR_IGN_LIDAR_HD_05m",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 11.642,
+      "family_b_cropmark_bf": 0.27,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 13.643,
+      "calibrated_log_bf": 1.4177,
+      "posterior_prob": 0.805,
+      "radial_or_ortho_score": 0.754,
+      "snr_sigma": 11.99
+    },
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 15.6,
+      "azimuth_coverage": 1.0,
+      "compactness": 1.0,
+      "plow_fft_score": 0.0,
+      "mean_slope_deg": 4.54,
+      "from_rect_v2": true,
+      "s2_features": {
+        "delta_ndvi_z": 0.754,
+        "ndre_z": 1.297,
+        "swir_soil_z": 0.669,
+        "persistence": 0.5,
+        "ndvi_dry_local": 0.532,
+        "ndvi_dry_tile_p90": 0.531
+      },
+      "meta_features": {
+        "detector_version": "rectilinear_v2",
+        "orientation_deg": 15.0,
+        "aspect_ratio": 1.0,
+        "sides_verified": 4,
+        "corner_coherence": 0.75,
+        "isolation_score": 0.6,
+        "interior_flatness": 0.422,
+        "svf_contrast": 0.0098,
+        "interior_elevation_cm": -5.1,
+        "dipole_sign": "negative_moat",
+        "center_slrm_cm": 8.9,
+        "tile_mad_cm": 7.57
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "plate_path": "docs/plates/CHT-FR-011.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-FR-011.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [
+        "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=10.4x, \u03bb\u224815.62m) \u2014 inspect for plowing/drains"
+      ],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 1.0,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "WARN",
+          "fft_stripe_ratio": 10.4,
+          "dominant_wavelength_m": 15.62,
+          "center_pivot_flag": false,
+          "reason": "Strong directional FFT stripe periodicity (anisotropy=10.4x, \u03bb\u224815.62m) \u2014 inspect for plowing/drains"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 1.06,
+          "core_max_neg_m": 0.4,
+          "core_max_pos_m": 0.37,
+          "snr_sigma": 11.99,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 1.0,
+    "dedup_hit": null
+  },
+  {
+    "candidate_id": "CHT-FR-012",
+    "theater": "FRANCE_LIDAR_HD",
+    "country": "France",
+    "region": "Lorraine \u2014 For\u00eat de la Reine (West Wo\u00ebvre)",
+    "zone_id": "FR12",
+    "corridor": "Lorraine Limestone Plateau Ancient Woods",
+    "lat": 48.782804,
+    "lon": 5.793496,
+    "morphology": "rectilinear_enclosure",
+    "diameter_or_length_m": 44.0,
+    "width_m": 31.0,
+    "relief_amplitude_cm": 100.8,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.971,
+    "data_sources": [
+      "FR_IGN_LIDAR_HD_05m",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 11.611,
+      "family_b_cropmark_bf": 1.688,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 14.639,
+      "calibrated_log_bf": 1.571,
+      "posterior_prob": 0.8279,
+      "radial_or_ortho_score": 0.704,
+      "snr_sigma": 14.65
+    },
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 18.2,
+      "azimuth_coverage": 0.75,
+      "compactness": 0.705,
+      "plow_fft_score": 0.097,
+      "mean_slope_deg": 3.85,
+      "from_rect_v2": true,
+      "s2_features": {
+        "delta_ndvi_z": -0.26,
+        "ndre_z": -1.939,
+        "swir_soil_z": -0.989,
+        "persistence": 1.0,
+        "ndvi_dry_local": 0.511,
+        "ndvi_dry_tile_p90": 0.578
+      },
+      "meta_features": {
+        "detector_version": "rectilinear_v2",
+        "orientation_deg": 0.0,
+        "aspect_ratio": 1.4,
+        "sides_verified": 3,
+        "corner_coherence": 0.75,
+        "isolation_score": 0.652,
+        "interior_flatness": 0.458,
+        "svf_contrast": 0.0424,
+        "interior_elevation_cm": 0.6,
+        "dipole_sign": "negative_moat",
+        "center_slrm_cm": 7.2,
+        "tile_mad_cm": 5.64
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "plate_path": "docs/plates/CHT-FR-012.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-FR-012.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [
+        "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=69.4x, \u03bb\u224814.71m) \u2014 inspect for plowing/drains",
+        "H_forestry_track: Connected relief component spans 100% of tile edge-to-edge \u2014 inspect for forestry road/stream"
+      ],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.952,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "WARN",
+          "fft_stripe_ratio": 69.39,
+          "dominant_wavelength_m": 14.71,
+          "center_pivot_flag": false,
+          "reason": "Strong directional FFT stripe periodicity (anisotropy=69.4x, \u03bb\u224814.71m) \u2014 inspect for plowing/drains"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 1.71,
+          "core_max_neg_m": 0.43,
+          "core_max_pos_m": 0.44,
+          "snr_sigma": 14.65,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "WARN",
+          "edge_continuity_frac": 0.997,
+          "reason": "Connected relief component spans 100% of tile edge-to-edge \u2014 inspect for forestry road/stream"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.952,
+    "dedup_hit": null
+  },
+  {
+    "candidate_id": "CHT-FR-013",
+    "theater": "FRANCE_LIDAR_HD",
+    "country": "France",
+    "region": "Lorraine \u2014 For\u00eat de la Reine (East Sanzey)",
+    "zone_id": "FR13",
+    "corridor": "Lorraine Limestone Plateau Ancient Woods",
+    "lat": 48.776152,
+    "lon": 5.848069,
+    "morphology": "barrow_mound",
+    "diameter_or_length_m": 14.0,
+    "width_m": 14.0,
+    "relief_amplitude_cm": 96.9,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.954,
+    "data_sources": [
+      "FR_IGN_LIDAR_HD_05m",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 11.969,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 13.795,
+      "calibrated_log_bf": 1.4412,
+      "posterior_prob": 0.8086,
+      "radial_or_ortho_score": 0.843,
+      "snr_sigma": 10.0
+    },
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 25.6,
+      "azimuth_coverage": 1.0,
+      "compactness": 0.961,
+      "plow_fft_score": 0.0,
+      "mean_slope_deg": 7.01,
+      "from_rect_v2": false,
+      "s2_features": {
+        "delta_ndvi_z": 0.753,
+        "ndre_z": 0.094,
+        "swir_soil_z": -0.016,
+        "persistence": 0.25,
+        "ndvi_dry_local": 0.457,
+        "ndvi_dry_tile_p90": 0.519
+      },
+      "meta_features": {
+        "scale_m": 14.0,
+        "dipole_sign": "positive",
+        "center_slrm_cm": 16.5,
+        "tile_mad_cm": 4.69
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "plate_path": "docs/plates/CHT-FR-013.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-FR-013.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [
+        "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=8.7x, \u03bb\u224812.03m) \u2014 inspect for plowing/drains"
+      ],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.962,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "WARN",
+          "fft_stripe_ratio": 8.7,
+          "dominant_wavelength_m": 12.03,
+          "center_pivot_flag": false,
+          "reason": "Strong directional FFT stripe periodicity (anisotropy=8.7x, \u03bb\u224812.03m) \u2014 inspect for plowing/drains"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 0.52,
+          "core_max_neg_m": 0.39,
+          "core_max_pos_m": 0.22,
+          "snr_sigma": 10.0,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.962,
+    "dedup_hit": null
+  },
+  {
+    "candidate_id": "CHT-FR-014",
+    "theater": "FRANCE_LIDAR_HD",
+    "country": "France",
+    "region": "\u00cele-de-France \u2014 For\u00eat de Rambouillet (Poigny)",
+    "zone_id": "FR18",
+    "corridor": "Paris Basin Ancient Royal Forests",
+    "lat": 48.643111,
+    "lon": 1.74169,
+    "morphology": "barrow_mound",
+    "diameter_or_length_m": 14.0,
+    "width_m": 14.0,
+    "relief_amplitude_cm": 77.6,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.956,
+    "data_sources": [
+      "FR_IGN_LIDAR_HD_05m",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 11.938,
+      "family_b_cropmark_bf": 1.17,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.184,
+      "raw_log_bf": 14.516,
+      "calibrated_log_bf": 1.5522,
+      "posterior_prob": 0.8252,
+      "radial_or_ortho_score": 0.815,
+      "snr_sigma": 11.03
+    },
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 20.8,
+      "azimuth_coverage": 1.0,
+      "compactness": 0.954,
+      "plow_fft_score": 0.111,
+      "mean_slope_deg": 5.37,
+      "from_rect_v2": false,
+      "s2_features": {
+        "delta_ndvi_z": 0.104,
+        "ndre_z": 0.747,
+        "swir_soil_z": 0.483,
+        "persistence": 1.0,
+        "ndvi_dry_local": 0.506,
+        "ndvi_dry_tile_p90": 0.588
+      },
+      "meta_features": {
+        "scale_m": 14.0,
+        "dipole_sign": "positive",
+        "center_slrm_cm": 15.0,
+        "tile_mad_cm": 4.52
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": 271.0,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "plate_path": "docs/plates/CHT-FR-014.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-FR-014.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [
+        "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=13.6x, \u03bb\u224814.58m) \u2014 inspect for plowing/drains"
+      ],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": "wikidata_nearest_m",
+          "nearest_m": 271.0,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.987,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "WARN",
+          "fft_stripe_ratio": 13.6,
+          "dominant_wavelength_m": 14.58,
+          "center_pivot_flag": false,
+          "reason": "Strong directional FFT stripe periodicity (anisotropy=13.6x, \u03bb\u224814.58m) \u2014 inspect for plowing/drains"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 1.46,
+          "core_max_neg_m": 0.35,
+          "core_max_pos_m": 0.27,
+          "snr_sigma": 11.03,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.987,
+    "dedup_hit": null
+  },
+  {
+    "candidate_id": "CHT-FR-015",
+    "theater": "FRANCE_LIDAR_HD",
+    "country": "France",
+    "region": "Lorraine \u2014 For\u00eat de la Reine (West Wo\u00ebvre)",
+    "zone_id": "FR12",
+    "corridor": "Lorraine Limestone Plateau Ancient Woods",
+    "lat": 48.783027,
+    "lon": 5.795115,
+    "morphology": "rectilinear_enclosure",
+    "diameter_or_length_m": 32.0,
+    "width_m": 32.0,
+    "relief_amplitude_cm": 78.4,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.975,
+    "data_sources": [
+      "FR_IGN_LIDAR_HD_05m",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 11.321,
+      "family_b_cropmark_bf": 0.555,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 13.507,
+      "calibrated_log_bf": 1.3969,
+      "posterior_prob": 0.8017,
+      "radial_or_ortho_score": 0.734,
+      "snr_sigma": 11.12
+    },
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 15.9,
+      "azimuth_coverage": 1.0,
+      "compactness": 1.0,
+      "plow_fft_score": 0.0,
+      "mean_slope_deg": 3.5,
+      "from_rect_v2": true,
+      "s2_features": {
+        "delta_ndvi_z": 1.686,
+        "ndre_z": 0.192,
+        "swir_soil_z": -0.162,
+        "persistence": 0.25,
+        "ndvi_dry_local": 0.546,
+        "ndvi_dry_tile_p90": 0.578
+      },
+      "meta_features": {
+        "detector_version": "rectilinear_v2",
+        "orientation_deg": 0.0,
+        "aspect_ratio": 1.0,
+        "sides_verified": 4,
+        "corner_coherence": 0.5,
+        "isolation_score": 0.438,
+        "interior_flatness": 0.64,
+        "svf_contrast": 0.021,
+        "interior_elevation_cm": -16.3,
+        "dipole_sign": "positive_bank",
+        "center_slrm_cm": -10.1,
+        "tile_mad_cm": 5.64
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "plate_path": "docs/plates/CHT-FR-015.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-FR-015.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [
+        "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=28.4x, \u03bb\u224815.99m) \u2014 inspect for plowing/drains"
+      ],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.968,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "WARN",
+          "fft_stripe_ratio": 28.44,
+          "dominant_wavelength_m": 15.99,
+          "center_pivot_flag": false,
+          "reason": "Strong directional FFT stripe periodicity (anisotropy=28.4x, \u03bb\u224815.99m) \u2014 inspect for plowing/drains"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 1.17,
+          "core_max_neg_m": 0.23,
+          "core_max_pos_m": 0.41,
+          "snr_sigma": 11.12,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.968,
+    "dedup_hit": null
+  },
+  {
+    "candidate_id": "CHT-FR-016",
+    "theater": "FRANCE_LIDAR_HD",
+    "country": "France",
+    "region": "Hauts-de-France \u2014 For\u00eat de Compi\u00e8gne (Central)",
+    "zone_id": "FR19",
+    "corridor": "Oise Gallo-Roman & Celtic Royal Forest",
+    "lat": 49.3841,
+    "lon": 2.915039,
+    "morphology": "barrow_mound",
+    "diameter_or_length_m": 14.0,
+    "width_m": 14.0,
+    "relief_amplitude_cm": 41.7,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.99,
+    "data_sources": [
+      "FR_IGN_LIDAR_HD_05m",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 11.743,
+      "family_b_cropmark_bf": 0.27,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 13.744,
+      "calibrated_log_bf": 1.4333,
+      "posterior_prob": 0.8074,
+      "radial_or_ortho_score": 0.926,
+      "snr_sigma": 8.85
+    },
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 18.8,
+      "azimuth_coverage": 1.0,
+      "compactness": 0.982,
+      "plow_fft_score": 0.0,
+      "mean_slope_deg": 3.79,
+      "from_rect_v2": false,
+      "s2_features": {
+        "delta_ndvi_z": -0.537,
+        "ndre_z": -0.337,
+        "swir_soil_z": -0.183,
+        "persistence": 0.5,
+        "ndvi_dry_local": 0.611,
+        "ndvi_dry_tile_p90": 0.647
+      },
+      "meta_features": {
+        "scale_m": 14.0,
+        "dipole_sign": "positive",
+        "center_slrm_cm": 12.9,
+        "tile_mad_cm": 6.43
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "plate_path": "docs/plates/CHT-FR-016.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-FR-016.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.951,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 2.92,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 0.98,
+          "core_max_neg_m": 0.16,
+          "core_max_pos_m": 0.21,
+          "snr_sigma": 8.85,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.951,
+    "dedup_hit": null
+  },
+  {
+    "candidate_id": "CHT-FR-017",
+    "theater": "FRANCE_LIDAR_HD",
+    "country": "France",
+    "region": "Burgundy \u2014 For\u00eat de Ch\u00e2tillon (Saint-Broing)",
+    "zone_id": "FR09",
+    "corridor": "Ch\u00e2tillonnais Hallstatt & Gallo-Roman Plateau",
+    "lat": 47.774421,
+    "lon": 4.682614,
+    "morphology": "barrow_mound",
+    "diameter_or_length_m": 14.0,
+    "width_m": 14.0,
+    "relief_amplitude_cm": 61.3,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.967,
+    "data_sources": [
+      "FR_IGN_LIDAR_HD_05m",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 11.757,
+      "family_b_cropmark_bf": 1.17,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 14.349,
+      "calibrated_log_bf": 1.5264,
+      "posterior_prob": 0.8215,
+      "radial_or_ortho_score": 0.936,
+      "snr_sigma": 7.79
+    },
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 28.2,
+      "azimuth_coverage": 1.0,
+      "compactness": 0.984,
+      "plow_fft_score": 0.0,
+      "mean_slope_deg": 5.65,
+      "from_rect_v2": false,
+      "s2_features": {
+        "delta_ndvi_z": -0.28,
+        "ndre_z": -1.348,
+        "swir_soil_z": -0.816,
+        "persistence": 1.0,
+        "ndvi_dry_local": 0.522,
+        "ndvi_dry_tile_p90": 0.614
+      },
+      "meta_features": {
+        "scale_m": 14.0,
+        "dipole_sign": "positive",
+        "center_slrm_cm": 21.7,
+        "tile_mad_cm": 6.68
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "plate_path": "docs/plates/CHT-FR-017.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-FR-017.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.981,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 4.08,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 2.93,
+          "core_max_neg_m": 0.19,
+          "core_max_pos_m": 0.29,
+          "snr_sigma": 7.79,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.981,
+    "dedup_hit": null
+  },
+  {
+    "candidate_id": "CHT-FR-018",
+    "theater": "FRANCE_LIDAR_HD",
+    "country": "France",
+    "region": "Hauts-de-France \u2014 For\u00eat de Compi\u00e8gne (Pierrefonds)",
+    "zone_id": "FR21",
+    "corridor": "Oise Gallo-Roman & Celtic Royal Forest",
+    "lat": 49.364575,
+    "lon": 2.954833,
+    "morphology": "barrow_mound",
+    "diameter_or_length_m": 22.0,
+    "width_m": 22.0,
+    "relief_amplitude_cm": 110.5,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.991,
+    "data_sources": [
+      "FR_IGN_LIDAR_HD_05m",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 12.258,
+      "family_b_cropmark_bf": 1.17,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 0.046,
+      "raw_log_bf": 14.088,
+      "calibrated_log_bf": 1.4862,
+      "posterior_prob": 0.8155,
+      "radial_or_ortho_score": 0.898,
+      "snr_sigma": 8.98
+    },
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 35.9,
+      "azimuth_coverage": 1.0,
+      "compactness": 0.975,
+      "plow_fft_score": 0.0,
+      "mean_slope_deg": 5.79,
+      "from_rect_v2": false,
+      "s2_features": {
+        "delta_ndvi_z": 0.595,
+        "ndre_z": 0.646,
+        "swir_soil_z": 0.488,
+        "persistence": 1.0,
+        "ndvi_dry_local": 0.61,
+        "ndvi_dry_tile_p90": 0.604
+      },
+      "meta_features": {
+        "scale_m": 22.0,
+        "dipole_sign": "positive",
+        "center_slrm_cm": 25.7,
+        "tile_mad_cm": 10.49
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "plate_path": "docs/plates/CHT-FR-018.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-FR-018.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [
+        "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=8.7x, \u03bb\u224813.17m) \u2014 inspect for plowing/drains"
+      ],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.971,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "WARN",
+          "fft_stripe_ratio": 8.74,
+          "dominant_wavelength_m": 13.17,
+          "center_pivot_flag": false,
+          "reason": "Strong directional FFT stripe periodicity (anisotropy=8.7x, \u03bb\u224813.17m) \u2014 inspect for plowing/drains"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 1.89,
+          "core_max_neg_m": 0.45,
+          "core_max_pos_m": 0.49,
+          "snr_sigma": 8.98,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.971,
+    "dedup_hit": null
+  },
+  {
+    "candidate_id": "CHT-FR-019",
+    "theater": "FRANCE_LIDAR_HD",
+    "country": "France",
+    "region": "Auvergne \u2014 For\u00eat de Tron\u00e7ais (Central)",
+    "zone_id": "FR22",
+    "corridor": "Bourbonnais Ancient Oak Forest",
+    "lat": 46.634205,
+    "lon": 2.716706,
+    "morphology": "barrow_mound",
+    "diameter_or_length_m": 34.0,
+    "width_m": 34.0,
+    "relief_amplitude_cm": 78.7,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.999,
+    "data_sources": [
+      "FR_IGN_LIDAR_HD_05m",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 11.4,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 13.226,
+      "calibrated_log_bf": 1.3536,
+      "posterior_prob": 0.7947,
+      "radial_or_ortho_score": 0.785,
+      "snr_sigma": 8.66
+    },
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 30.9,
+      "azimuth_coverage": 1.0,
+      "compactness": 0.946,
+      "plow_fft_score": 0.0,
+      "mean_slope_deg": 6.12,
+      "from_rect_v2": false,
+      "s2_features": {
+        "delta_ndvi_z": -0.179,
+        "ndre_z": 0.311,
+        "swir_soil_z": -0.004,
+        "persistence": 0.0,
+        "ndvi_dry_local": 0.559,
+        "ndvi_dry_tile_p90": 0.607
+      },
+      "meta_features": {
+        "scale_m": 34.0,
+        "dipole_sign": "positive",
+        "center_slrm_cm": 22.8,
+        "tile_mad_cm": 8.89
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "plate_path": "docs/plates/CHT-FR-019.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-FR-019.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [
+        "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=13.6x, \u03bb\u224813.54m) \u2014 inspect for plowing/drains"
+      ],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 1.0,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "WARN",
+          "fft_stripe_ratio": 13.6,
+          "dominant_wavelength_m": 13.54,
+          "center_pivot_flag": false,
+          "reason": "Strong directional FFT stripe periodicity (anisotropy=13.6x, \u03bb\u224813.54m) \u2014 inspect for plowing/drains"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 4.58,
+          "core_max_neg_m": 0.37,
+          "core_max_pos_m": 0.46,
+          "snr_sigma": 8.66,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 1.0,
+    "dedup_hit": null
+  },
+  {
+    "candidate_id": "CHT-FR-020",
+    "theater": "FRANCE_LIDAR_HD",
+    "country": "France",
+    "region": "Lorraine \u2014 For\u00eat de Haye (Central Plateau)",
+    "zone_id": "FR10",
+    "corridor": "Lorraine Limestone Plateau Ancient Woods",
+    "lat": 48.683675,
+    "lon": 6.061603,
+    "morphology": "barrow_mound",
+    "diameter_or_length_m": 14.0,
+    "width_m": 14.0,
+    "relief_amplitude_cm": 60.7,
+    "canopy_occluded": false,
+    "canopy_fraction": 1.0,
+    "data_sources": [
+      "FR_IGN_LIDAR_HD_05m",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 11.607,
+      "family_b_cropmark_bf": 0.27,
+      "family_c_sar_optical_bf": 0.0,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 12.822,
+      "calibrated_log_bf": 1.2914,
+      "posterior_prob": 0.7844,
+      "radial_or_ortho_score": 0.927,
+      "snr_sigma": 8.13
+    },
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 21.8,
+      "azimuth_coverage": 1.0,
+      "compactness": 0.982,
+      "plow_fft_score": 0.0,
+      "mean_slope_deg": 4.27,
+      "from_rect_v2": false,
+      "s2_features": {
+        "delta_ndvi_z": 0.288,
+        "ndre_z": 0.855,
+        "swir_soil_z": 0.313,
+        "persistence": 0.5,
+        "ndvi_dry_local": 0.616,
+        "ndvi_dry_tile_p90": 0.611
+      },
+      "meta_features": {
+        "scale_m": 14.0,
+        "dipole_sign": "positive",
+        "center_slrm_cm": 18.7,
+        "tile_mad_cm": 6.97
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "plate_path": "docs/plates/CHT-FR-020.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-FR-020.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 1.0,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 1.72,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 0.77,
+          "core_max_neg_m": 0.18,
+          "core_max_pos_m": 0.32,
+          "snr_sigma": 8.13,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 1.0,
+    "dedup_hit": null
+  }
+]

@@ -36,6 +36,35 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -4.084479,
+          51.607355
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-WA-202",
+        "theater": "WALES_LIDAR_1M",
+        "country": "United Kingdom (Wales)",
+        "region": "Swansea - Gower (Fairwood Common / Clyne Ridge)",
+        "morphology": "barrow_mound",
+        "diameter_or_length_m": 14.0,
+        "width_m": 14.0,
+        "relief_amplitude_cm": 165.1,
+        "canopy_occluded": false,
+        "raw_log_bf": 16.297,
+        "calibrated_log_bf": 1.8262,
+        "posterior_prob": 0.8613,
+        "snr_sigma": 13.63,
+        "novelty_status": "UNCHARTED_CANDIDATE",
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "redteam_reason": "Visual inspection: razor-sharp, perfectly symmetric +150cm conical circular barrow mound (~14m diameter) encircled by a continuous -20cm ring-ditch (SYM=0.98, SNR=13.63 sigma, P=0.861) on open heathland of Fairwood Common, Gower; uncharted in Wikidata/OSM (nearest Wiki 406m; Coflein/Heneb HER check recommended).",
+        "plate_path": "docs/plates/CHT-WA-202.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           8.714343,
           51.917568
         ]
@@ -181,6 +210,64 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          7.852004,
+          48.828186
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-FR-006",
+        "theater": "FRANCE_LIDAR_HD",
+        "country": "France",
+        "region": "Alsace — Forêt de Haguenau (Oberhoffen)",
+        "morphology": "barrow_mound",
+        "diameter_or_length_m": 34.0,
+        "width_m": 34.0,
+        "relief_amplitude_cm": 61.0,
+        "canopy_occluded": true,
+        "raw_log_bf": 14.911,
+        "calibrated_log_bf": 1.613,
+        "posterior_prob": 0.8338,
+        "snr_sigma": 9.59,
+        "novelty_status": "UNCHARTED_CANDIDATE",
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "redteam_reason": "Visual inspection: textbook sub-canopy circular Hallstatt/Bronze Age tumulus (tertre funéraire, ~28-34m diameter, +40-61cm smooth convex dome, SYM=0.90, SNR=9.59 sigma, P=0.834) isolated on dead-flat Rhine plain floor in Forêt de Haguenau beneath unbroken canopy; uncharted in Wikidata/OSM.",
+        "plate_path": "docs/plates/CHT-FR-006.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.172408,
+          50.8244
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-DE-204",
+        "theater": "GERMANY_NRW_DGM",
+        "country": "Germany",
+        "region": "NRW - Wahner Heide (Telegraphenberg / Troisdorf Woods)",
+        "morphology": "barrow_mound",
+        "diameter_or_length_m": 34.0,
+        "width_m": 34.0,
+        "relief_amplitude_cm": 104.5,
+        "canopy_occluded": true,
+        "raw_log_bf": 14.77,
+        "calibrated_log_bf": 1.5913,
+        "posterior_prob": 0.8308,
+        "snr_sigma": 7.87,
+        "novelty_status": "UNCHARTED_CANDIDATE",
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "redteam_reason": "Visual inspection: twin pair of smooth, symmetric circular positive domes (~24m primary mound +55-104cm Gaussian profile in E-W/N-S cross-sections paired with ~36m circular tumulus 35m NE, SYM=0.93, SNR=7.87 sigma, P=0.831) typical of Rhineland Hallstatt/Bronze Age Hugelgraber in Wahner Heide; uncharted in Wikidata/OSM (nearest Wiki 459m; LVR Bodendenkmalpflege check recommended).",
+        "plate_path": "docs/plates/CHT-DE-204.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           6.002935,
           52.100082
         ]
@@ -203,6 +290,64 @@
         "redteam_status": "IRONCLAD_SURVIVOR",
         "redteam_reason": "Visual audit (0.5m AHN4 VAT/SLRM/SVF/Optical): unmistakable ~38m sub-canopy circular Veluwe burial barrow (grafheuvel, +45cm symmetrical dome with slight central pit, Sym=0.91, SNR=10.8σ) completely concealed beneath pine/oak canopy with zero Wikidata/OSM record.",
         "plate_path": "docs/plates/CHT-NL-014.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.468167,
+          31.990104
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-MENA-202",
+        "theater": "MENA_ARID",
+        "country": "Jordan",
+        "region": "Harrat al-Sham - Wisad Pools Northwest Wheel Plain",
+        "morphology": "arid_stone_enclosure",
+        "diameter_or_length_m": 18.0,
+        "width_m": 18.0,
+        "relief_amplitude_cm": 36.0,
+        "canopy_occluded": false,
+        "raw_log_bf": 14.637,
+        "calibrated_log_bf": 1.5707,
+        "posterior_prob": 0.8279,
+        "snr_sigma": 13.68,
+        "novelty_status": "UNCHARTED_CANDIDATE",
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "redteam_reason": "Visual inspection: razor-sharp prehistoric basalt multi-cellular stone enclosure/wheel compound (~48m x 34m) with 6 distinct internal dry-stone chambers, flanking cairns along western rim, and adjacent NE annex on Wisad Pools mudflat; SNR=13.68 sigma, P=0.828, uncharted in Wikidata/OSM.",
+        "plate_path": "docs/plates/CHT-MENA-202.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.874354,
+          52.310742
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-NL-203",
+        "theater": "NETHERLANDS_AHN4",
+        "country": "Netherlands",
+        "region": "Gelderland - Veluwe (Vierhouten East / Gortelse Bos)",
+        "morphology": "barrow_mound",
+        "diameter_or_length_m": 22.0,
+        "width_m": 22.0,
+        "relief_amplitude_cm": 93.1,
+        "canopy_occluded": true,
+        "raw_log_bf": 14.285,
+        "calibrated_log_bf": 1.5165,
+        "posterior_prob": 0.82,
+        "snr_sigma": 10.02,
+        "novelty_status": "UNCHARTED_CANDIDATE",
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "redteam_reason": "Visual inspection: textbook sub-canopy circular prehistoric Veluwe barrow mound (~22m diameter, +75-93cm symmetric bell-curve profile in both E-W and N-S cross-sections, SYM=0.95, SNR=10.02 sigma, P=0.820) seated on ridge-end beneath dense Vierhouten woodland; uncharted in Wikidata/OSM.",
+        "plate_path": "docs/plates/CHT-NL-203.jpg"
       }
     },
     {
@@ -326,6 +471,35 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.915039,
+          49.3841
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-FR-016",
+        "theater": "FRANCE_LIDAR_HD",
+        "country": "France",
+        "region": "Hauts-de-France — Forêt de Compiègne (Central)",
+        "morphology": "barrow_mound",
+        "diameter_or_length_m": 14.0,
+        "width_m": 14.0,
+        "relief_amplitude_cm": 41.7,
+        "canopy_occluded": true,
+        "raw_log_bf": 13.744,
+        "calibrated_log_bf": 1.4333,
+        "posterior_prob": 0.8074,
+        "snr_sigma": 8.85,
+        "novelty_status": "UNCHARTED_CANDIDATE",
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "redteam_reason": "Visual inspection: crisp sub-canopy ring-ditched circular barrow/tumulus (~16m positive convex dome +25-42cm surrounded by continuous -12cm circular ring-ditch, SYM=0.93, SNR=8.85 sigma, P=0.807) completely concealed under unbroken canopy in Forêt de Compiègne; uncharted in Wikidata/OSM.",
+        "plate_path": "docs/plates/CHT-FR-016.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           7.306812,
           46.912351
         ]
@@ -413,6 +587,35 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          37.612738,
+          31.956416
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-MENA-215",
+        "theater": "MENA_ARID",
+        "country": "Jordan",
+        "region": "Harrat al-Sham - Wisad Pools Far-East Basalt Plain",
+        "morphology": "arid_stone_enclosure",
+        "diameter_or_length_m": 18.0,
+        "width_m": 18.0,
+        "relief_amplitude_cm": 16.8,
+        "canopy_occluded": false,
+        "raw_log_bf": 13.377,
+        "calibrated_log_bf": 1.3768,
+        "posterior_prob": 0.7985,
+        "snr_sigma": 8.27,
+        "novelty_status": "UNCHARTED_CANDIDATE",
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "redteam_reason": "Visual inspection: unmistakable prehistoric basalt multi-cellular stone enclosure cluster (~24m 4-chamber core + 2-cell northern satellite compound) on dark basalt promontory overlooking pale wadi in Wisad Pools sector; SNR=8.27 sigma, P=0.798, uncharted in Wikidata/OSM.",
+        "plate_path": "docs/plates/CHT-MENA-215.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           0.676059,
           52.453651
         ]
@@ -464,6 +667,35 @@
         "redteam_status": "IRONCLAD_SURVIVOR",
         "redteam_reason": "Visual audit (1m Wales DTM VAT/SLRM/SVF + Optical + S2): crisp ~22m plowed-down circular barrow mound (+38cm symmetric dome identical in E-W and N-S cross-sections with flanking -15cm ring-ditch troughs, SNR=8.22sigma, Sym=0.94, S2 cropmark BF=+0.72, P=0.790) paired with an adjacent sub-surface mound/enclosure earthwork 20-45m WNW beneath flat featureless green pasture in the Brynsiencyn/Llanidan ritual landscape on Anglesey; zero Wikidata/OSM heritage overlap.",
         "plate_path": "docs/plates/CHT-WA-011.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.061603,
+          48.683675
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-FR-020",
+        "theater": "FRANCE_LIDAR_HD",
+        "country": "France",
+        "region": "Lorraine — Forêt de Haye (Central Plateau)",
+        "morphology": "rectilinear_enclosure",
+        "diameter_or_length_m": 14.0,
+        "width_m": 14.0,
+        "relief_amplitude_cm": 60.7,
+        "canopy_occluded": false,
+        "raw_log_bf": 12.822,
+        "calibrated_log_bf": 1.2914,
+        "posterior_prob": 0.7844,
+        "snr_sigma": 8.13,
+        "novelty_status": "UNCHARTED_CANDIDATE",
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "redteam_reason": "Visual inspection: unmistakable sub-canopy Gallo-Roman multi-room rectilinear stone-walled enclosure/villa complex (~90m x 55m partitioned rectangular wall footings +20-40cm relief + adjoining northern enclosure wall, SYM=0.93, SNR=8.13 sigma, P=0.784) completely hidden beneath unbroken dense forest canopy in Forêt de Haye; uncharted in Wikidata/OSM.",
+        "plate_path": "docs/plates/CHT-FR-020.jpg"
       }
     },
     {

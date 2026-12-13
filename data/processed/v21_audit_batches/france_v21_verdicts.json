@@ -1,0 +1,83 @@
+{
+  "CHT-FR-001": [
+    "PROVISIONAL_HOLD",
+    "Visual inspection: ~48m sub-canopy D-shaped embanked basin (-40cm recessed interior, +45cm bank) abutting a meandering forest stream in Forêt de Haguenau; could be a medieval moated earthwork (maison forte) or historic woodland fishpond/mardelle — held for SRA Grand Est check."
+  ],
+  "CHT-FR-002": [
+    "KILLED_MODERN",
+    "Visual inspection: irregular multi-lobed historic sandstone quarry excavation (carrière de grès) with spoil banks bisected by a straight forestry road in Forêt de Fontainebleau."
+  ],
+  "CHT-FR-003": [
+    "KILLED_NATURAL",
+    "Visual inspection: chaotic natural Fontainebleau sandstone boulder outcrops bordering a straight forest road."
+  ],
+  "CHT-FR-004": [
+    "KILLED_MODERN",
+    "Visual inspection: deep irregular extraction pit / bomb crater with jagged spoil rim amidst WWI/WWII pockmarked terrain in Forêt de Compiègne."
+  ],
+  "CHT-FR-005": [
+    "KILLED_NATURAL",
+    "Visual inspection: natural meandering woodland stream / palaeochannel bend in Forêt de Haguenau."
+  ],
+  "CHT-FR-006": [
+    "IRONCLAD_SURVIVOR",
+    "Visual inspection: textbook sub-canopy circular Hallstatt/Bronze Age tumulus (tertre funéraire, ~28-34m diameter, +40-61cm smooth convex dome, SYM=0.90, SNR=9.59 sigma, P=0.834) isolated on dead-flat Rhine plain floor in Forêt de Haguenau beneath unbroken canopy; uncharted in Wikidata/OSM."
+  ],
+  "CHT-FR-007": [
+    "KILLED_MODERN",
+    "Visual inspection: large multi-basin historic sandstone quarry pit (carrière de grès) with deeply excavated interior and spoil berms in Forêt de Fontainebleau."
+  ],
+  "CHT-FR-008": [
+    "KILLED_MODERN",
+    "Visual inspection: rectangular excavated pond/depression beside a meandering stream at a plowed field margin in Forêt de la Reine."
+  ],
+  "CHT-FR-009": [
+    "KILLED_MODERN",
+    "Visual inspection: straight modern forestry parcel drainage ditches and road margin in Forêt de Tronçais."
+  ],
+  "CHT-FR-010": [
+    "KILLED_MODERN",
+    "Visual inspection: straight forestry road/ditch verge with irregular spoil mounds in Forêt de Haguenau."
+  ],
+  "CHT-FR-011": [
+    "KILLED_MODERN",
+    "Visual inspection: straight modern forestry road and drainage ditch intersection in Forêt de Tronçais."
+  ],
+  "CHT-FR-012": [
+    "KILLED_MODERN",
+    "Visual inspection: straight paved/gravel forest road with flanking drainage ditches and circular marl pits (mardelles) in Forêt de la Reine."
+  ],
+  "CHT-FR-013": [
+    "KILLED_NATURAL",
+    "Visual inspection: natural stream/ditch Y-junction in open pasture bordering Forêt de la Reine."
+  ],
+  "CHT-FR-014": [
+    "KILLED_MODERN",
+    "Visual inspection: forest-edge road bordering plowed farmland with orthogonal forestry drainage grid in Forêt de Rambouillet."
+  ],
+  "CHT-FR-015": [
+    "KILLED_MODERN",
+    "Visual inspection: deep triangular/D-shaped pond or marl pit immediately beside a straight modern forest road in Forêt de la Reine."
+  ],
+  "CHT-FR-016": [
+    "IRONCLAD_SURVIVOR",
+    "Visual inspection: crisp sub-canopy ring-ditched circular barrow/tumulus (~16m positive convex dome +25-42cm surrounded by continuous -12cm circular ring-ditch, SYM=0.93, SNR=8.85 sigma, P=0.807) completely concealed under unbroken canopy in Forêt de Compiègne; uncharted in Wikidata/OSM."
+  ],
+  "CHT-FR-017": [
+    "KILLED_MODERN",
+    "Visual inspection: crosshair falls directly on a straight diagonal forestry road verge in Forêt de Châtillon (separate rectangular enclosure sits off-target in SE quadrant)."
+  ],
+  "CHT-FR-018": [
+    "KILLED_MODERN",
+    "Visual inspection: small rectangular foundation/pit sandwiched directly between two parallel modern forestry roads in Forêt de Compiègne."
+  ],
+  "CHT-FR-019": [
+    "KILLED_MODERN",
+    "Visual inspection: parallel linear forestry road and ditch corridor with spoil berms in Forêt de Tronçais."
+  ],
+  "CHT-FR-020": {
+    "status": "IRONCLAD_SURVIVOR",
+    "morphology": "rectilinear_enclosure",
+    "reason": "Visual inspection: unmistakable sub-canopy Gallo-Roman multi-room rectilinear stone-walled enclosure/villa complex (~90m x 55m partitioned rectangular wall footings +20-40cm relief + adjoining northern enclosure wall, SYM=0.93, SNR=8.13 sigma, P=0.784) completely hidden beneath unbroken dense forest canopy in Forêt de Haye; uncharted in Wikidata/OSM."
+  }
+}

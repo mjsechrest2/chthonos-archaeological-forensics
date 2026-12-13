@@ -1,7 +1,7 @@
 # Theater 6: South America (Andean Coast & Foothills) — High-Res Optical & C-Band SAR Survey
 
-**Pipeline:** CHTHONOS v2.0 (Operation Stratigraphy) Multi-Modal Archaeological Forensics  
-**Generated (UTC):** 2026-12-13T22:01:07Z  
+**Pipeline:** CHTHONOS v2.1 (Operation Deep Field) Multi-Modal Archaeological Forensics  
+**Generated (UTC):** 2026-12-13T23:06:16Z  
 **Sensors:** Esri World Imagery (0.3m–0.6m), Sentinel-1 RTC C-Band SAR (VV/VH), COP-DEM  
 **Exclusion Registries:** Wikidata SPARQL, OSM Overpass  
 

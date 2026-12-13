@@ -1,0 +1,980 @@
+[
+  {
+    "candidate_id": "CHT-DE-201",
+    "theater": "GERMANY_NRW_DGM",
+    "country": "Germany",
+    "region": "NRW - Kottenforst (Buschhoven / Villip Woods)",
+    "zone_id": "DE208",
+    "corridor": "Kottenforst",
+    "wave": "v2.1_wave5_deep_eu",
+    "lat": 50.655067,
+    "lon": 7.034975,
+    "morphology": "rectilinear_enclosure",
+    "diameter_or_length_m": 44.0,
+    "width_m": 31.0,
+    "relief_amplitude_cm": 156.0,
+    "canopy_occluded": true,
+    "canopy_fraction": 1.0,
+    "data_sources": [
+      "NRW_1m_DGM",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 13.119,
+      "family_b_cropmark_bf": 1.345,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 15.855,
+      "calibrated_log_bf": 1.7582,
+      "posterior_prob": 0.853,
+      "radial_or_ortho_score": 0.816,
+      "snr_sigma": 12.73
+    },
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 43.5,
+      "azimuth_coverage": 1.0,
+      "compactness": 0.705,
+      "plow_fft_score": 0.0,
+      "mean_slope_deg": 3.21,
+      "from_rect_v2": true,
+      "full_window_canopy_fraction": 1.0,
+      "s2_features": {
+        "delta_ndvi_z": -0.284,
+        "ndre_z": -1.568,
+        "swir_soil_z": -0.255,
+        "persistence": 1.0,
+        "ndvi_dry_local": 0.434,
+        "ndvi_dry_tile_p90": 0.619
+      },
+      "meta_features": {
+        "detector_version": "rectilinear_v2",
+        "orientation_deg": 105.0,
+        "aspect_ratio": 1.4,
+        "sides_verified": 4,
+        "corner_coherence": 0.75,
+        "isolation_score": 0.997,
+        "interior_flatness": 0.827,
+        "svf_contrast": 0.0202,
+        "interior_elevation_cm": -29.1,
+        "dipole_sign": "positive_bank",
+        "center_slrm_cm": -18.5,
+        "tile_mad_cm": 6.97
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "plate_path": "docs/plates/CHT-DE-201.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-DE-201.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 1.0,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 1.45,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 1.22,
+          "core_max_neg_m": 0.44,
+          "core_max_pos_m": 0.97,
+          "snr_sigma": 12.73,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 1.0,
+    "dedup_hit": null
+  },
+  {
+    "candidate_id": "CHT-DE-202",
+    "theater": "GERMANY_NRW_DGM",
+    "country": "Germany",
+    "region": "NRW - Haard (Flaesheim / Dachsberg Woods)",
+    "zone_id": "DE209",
+    "corridor": "Haard",
+    "wave": "v2.1_wave5_deep_eu",
+    "lat": 51.712788,
+    "lon": 7.225651,
+    "morphology": "barrow_mound",
+    "diameter_or_length_m": 22.0,
+    "width_m": 22.0,
+    "relief_amplitude_cm": 144.2,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.996,
+    "data_sources": [
+      "NRW_1m_DGM",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 13.36,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 15.186,
+      "calibrated_log_bf": 1.6552,
+      "posterior_prob": 0.8396,
+      "radial_or_ortho_score": 0.949,
+      "snr_sigma": 10.97
+    },
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 43.7,
+      "azimuth_coverage": 1.0,
+      "compactness": 0.987,
+      "plow_fft_score": 0.0,
+      "mean_slope_deg": 9.87,
+      "from_rect_v2": false,
+      "full_window_canopy_fraction": 0.933,
+      "s2_features": {
+        "delta_ndvi_z": -0.466,
+        "ndre_z": -0.231,
+        "swir_soil_z": -0.253,
+        "persistence": 0.0,
+        "ndvi_dry_local": 0.437,
+        "ndvi_dry_tile_p90": 0.554
+      },
+      "meta_features": {
+        "scale_m": 22.0,
+        "dipole_sign": "positive",
+        "center_slrm_cm": 38.3,
+        "tile_mad_cm": 9.24
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": 331.4,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "plate_path": "docs/plates/CHT-DE-202.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-DE-202.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": "osm_historic_nearest_m",
+          "nearest_m": 331.4,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.959,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 4.37,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 2.82,
+          "core_max_neg_m": 0.4,
+          "core_max_pos_m": 0.79,
+          "snr_sigma": 10.97,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.959,
+    "dedup_hit": null
+  },
+  {
+    "candidate_id": "CHT-DE-203",
+    "theater": "GERMANY_NRW_DGM",
+    "country": "Germany",
+    "region": "NRW - Wahner Heide (Telegraphenberg / Troisdorf Woods)",
+    "zone_id": "DE204",
+    "corridor": "Wahner Heide",
+    "wave": "v2.1_wave5_deep_eu",
+    "lat": 50.824919,
+    "lon": 7.176278,
+    "morphology": "rectilinear_enclosure",
+    "diameter_or_length_m": 66.0,
+    "width_m": 47.0,
+    "relief_amplitude_cm": 165.3,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.99,
+    "data_sources": [
+      "NRW_1m_DGM",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 12.362,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 14.188,
+      "calibrated_log_bf": 1.5016,
+      "posterior_prob": 0.8178,
+      "radial_or_ortho_score": 0.779,
+      "snr_sigma": 11.51
+    },
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 34.3,
+      "azimuth_coverage": 1.0,
+      "compactness": 0.712,
+      "plow_fft_score": 0.0,
+      "mean_slope_deg": 7.87,
+      "from_rect_v2": true,
+      "full_window_canopy_fraction": 0.989,
+      "s2_features": {
+        "delta_ndvi_z": 0.303,
+        "ndre_z": -0.379,
+        "swir_soil_z": -0.169,
+        "persistence": 0.0,
+        "ndvi_dry_local": 0.526,
+        "ndvi_dry_tile_p90": 0.597
+      },
+      "meta_features": {
+        "detector_version": "rectilinear_v2",
+        "orientation_deg": 30.0,
+        "aspect_ratio": 1.4,
+        "sides_verified": 4,
+        "corner_coherence": 1.0,
+        "isolation_score": 0.944,
+        "interior_flatness": 0.214,
+        "svf_contrast": 0.0212,
+        "interior_elevation_cm": 55.8,
+        "dipole_sign": "negative_moat",
+        "center_slrm_cm": 77.8,
+        "tile_mad_cm": 13.56
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": 238.9,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "plate_path": "docs/plates/CHT-DE-203.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-DE-203.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": "osm_historic_nearest_m",
+          "nearest_m": 238.9,
+          "exclusion_radius_m": 104.4,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.905,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 6.66,
+          "dominant_wavelength_m": 15.36,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 5.38,
+          "core_max_neg_m": 0.63,
+          "core_max_pos_m": 0.65,
+          "snr_sigma": 11.51,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.905,
+    "dedup_hit": null
+  },
+  {
+    "candidate_id": "CHT-DE-204",
+    "theater": "GERMANY_NRW_DGM",
+    "country": "Germany",
+    "region": "NRW - Wahner Heide (Telegraphenberg / Troisdorf Woods)",
+    "zone_id": "DE204",
+    "corridor": "Wahner Heide",
+    "wave": "v2.1_wave5_deep_eu",
+    "lat": 50.8244,
+    "lon": 7.172408,
+    "morphology": "barrow_mound",
+    "diameter_or_length_m": 34.0,
+    "width_m": 34.0,
+    "relief_amplitude_cm": 104.5,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.971,
+    "data_sources": [
+      "NRW_1m_DGM",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 12.477,
+      "family_b_cropmark_bf": 0.72,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 14.77,
+      "calibrated_log_bf": 1.5913,
+      "posterior_prob": 0.8308,
+      "radial_or_ortho_score": 0.931,
+      "snr_sigma": 7.87
+    },
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 54.5,
+      "azimuth_coverage": 1.0,
+      "compactness": 0.983,
+      "plow_fft_score": 0.0,
+      "mean_slope_deg": 5.89,
+      "from_rect_v2": false,
+      "full_window_canopy_fraction": 0.977,
+      "s2_features": {
+        "delta_ndvi_z": 0.131,
+        "ndre_z": 0.088,
+        "swir_soil_z": 0.289,
+        "persistence": 0.75,
+        "ndvi_dry_local": 0.575,
+        "ndvi_dry_tile_p90": 0.597
+      },
+      "meta_features": {
+        "scale_m": 34.0,
+        "dipole_sign": "positive",
+        "center_slrm_cm": 58.9,
+        "tile_mad_cm": 11.46
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": 459.0,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "plate_path": "docs/plates/CHT-DE-204.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-DE-204.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": "wikidata_nearest_m",
+          "nearest_m": 459.0,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.755,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 2.87,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 3.49,
+          "core_max_neg_m": 0.37,
+          "core_max_pos_m": 0.68,
+          "snr_sigma": 7.87,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.755,
+    "dedup_hit": null
+  },
+  {
+    "candidate_id": "CHT-DE-205",
+    "theater": "GERMANY_NRW_DGM",
+    "country": "Germany",
+    "region": "NRW - K\u00f6nigsforst (Forsbach / R\u00f6srath Interior Woods)",
+    "zone_id": "DE205",
+    "corridor": "K\u00f6nigsforst",
+    "wave": "v2.1_wave5_deep_eu",
+    "lat": 50.91592,
+    "lon": 7.155337,
+    "morphology": "rectilinear_enclosure",
+    "diameter_or_length_m": 44.0,
+    "width_m": 31.0,
+    "relief_amplitude_cm": 173.1,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.957,
+    "data_sources": [
+      "NRW_1m_DGM",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 11.559,
+      "family_b_cropmark_bf": 0.27,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.106,
+      "raw_log_bf": 13.48,
+      "calibrated_log_bf": 1.3927,
+      "posterior_prob": 0.801,
+      "radial_or_ortho_score": 0.787,
+      "snr_sigma": 13.06
+    },
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 15.3,
+      "azimuth_coverage": 0.75,
+      "compactness": 0.705,
+      "plow_fft_score": 0.0,
+      "mean_slope_deg": 5.57,
+      "from_rect_v2": true,
+      "full_window_canopy_fraction": 0.953,
+      "s2_features": {
+        "delta_ndvi_z": 0.171,
+        "ndre_z": -0.658,
+        "swir_soil_z": -0.183,
+        "persistence": 0.5,
+        "ndvi_dry_local": 0.498,
+        "ndvi_dry_tile_p90": 0.607
+      },
+      "meta_features": {
+        "detector_version": "rectilinear_v2",
+        "orientation_deg": 75.0,
+        "aspect_ratio": 1.4,
+        "sides_verified": 3,
+        "corner_coherence": 0.75,
+        "isolation_score": 0.95,
+        "interior_flatness": 0.586,
+        "svf_contrast": 0.0318,
+        "interior_elevation_cm": -58.3,
+        "dipole_sign": "negative_moat",
+        "center_slrm_cm": -23.4,
+        "tile_mad_cm": 14.53
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "plate_path": "docs/plates/CHT-DE-205.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-DE-205.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.995,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 3.25,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 2.79,
+          "core_max_neg_m": 0.67,
+          "core_max_pos_m": 0.79,
+          "snr_sigma": 13.06,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.995,
+    "dedup_hit": null
+  },
+  {
+    "candidate_id": "CHT-DE-206",
+    "theater": "GERMANY_NRW_DGM",
+    "country": "Germany",
+    "region": "NRW - Eifel (Nettersheim / Marmagen Roman Plateau Forest)",
+    "zone_id": "DE214",
+    "corridor": "Eifel",
+    "wave": "v2.1_wave5_deep_eu",
+    "lat": 50.481719,
+    "lon": 6.60429,
+    "morphology": "rectilinear_enclosure",
+    "diameter_or_length_m": 66.0,
+    "width_m": 47.0,
+    "relief_amplitude_cm": 150.7,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.85,
+    "data_sources": [
+      "NRW_1m_DGM",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 11.125,
+      "family_b_cropmark_bf": 1.17,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 13.716,
+      "calibrated_log_bf": 1.429,
+      "posterior_prob": 0.8068,
+      "radial_or_ortho_score": 0.574,
+      "snr_sigma": 13.03
+    },
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 32.7,
+      "azimuth_coverage": 0.75,
+      "compactness": 0.712,
+      "plow_fft_score": 0.0,
+      "mean_slope_deg": 6.11,
+      "from_rect_v2": true,
+      "full_window_canopy_fraction": 0.834,
+      "s2_features": {
+        "delta_ndvi_z": 0.46,
+        "ndre_z": -0.43,
+        "swir_soil_z": -0.169,
+        "persistence": 1.0,
+        "ndvi_dry_local": 0.496,
+        "ndvi_dry_tile_p90": 0.577
+      },
+      "meta_features": {
+        "detector_version": "rectilinear_v2",
+        "orientation_deg": 135.0,
+        "aspect_ratio": 1.4,
+        "sides_verified": 3,
+        "corner_coherence": 0.75,
+        "isolation_score": 0.65,
+        "interior_flatness": 0.316,
+        "svf_contrast": 0.0246,
+        "interior_elevation_cm": 23.0,
+        "dipole_sign": "positive_bank",
+        "center_slrm_cm": -0.5,
+        "tile_mad_cm": 13.52
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "plate_path": "docs/plates/CHT-DE-206.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-DE-206.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 104.4,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.967,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 3.63,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 4.23,
+          "core_max_neg_m": 0.99,
+          "core_max_pos_m": 0.52,
+          "snr_sigma": 13.03,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.967,
+    "dedup_hit": null
+  },
+  {
+    "candidate_id": "CHT-DE-207",
+    "theater": "GERMANY_NRW_DGM",
+    "country": "Germany",
+    "region": "NRW - Senne (H\u00f6velhof / Moosheide Pine Forest)",
+    "zone_id": "DE202",
+    "corridor": "Senne",
+    "wave": "v2.1_wave5_deep_eu",
+    "lat": 51.840791,
+    "lon": 8.699516,
+    "morphology": "barrow_mound",
+    "diameter_or_length_m": 22.0,
+    "width_m": 22.0,
+    "relief_amplitude_cm": 109.4,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.916,
+    "data_sources": [
+      "NRW_1m_DGM",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 11.714,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 0.498,
+      "raw_log_bf": 13.012,
+      "calibrated_log_bf": 1.3207,
+      "posterior_prob": 0.7893,
+      "radial_or_ortho_score": 0.871,
+      "snr_sigma": 8.47
+    },
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 29.0,
+      "azimuth_coverage": 1.0,
+      "compactness": 0.968,
+      "plow_fft_score": 0.0,
+      "mean_slope_deg": 5.82,
+      "from_rect_v2": false,
+      "full_window_canopy_fraction": 0.843,
+      "s2_features": {
+        "delta_ndvi_z": -0.293,
+        "ndre_z": 0.235,
+        "swir_soil_z": -0.163,
+        "persistence": 0.0,
+        "ndvi_dry_local": 0.426,
+        "ndvi_dry_tile_p90": 0.518
+      },
+      "meta_features": {
+        "scale_m": 22.0,
+        "dipole_sign": "positive",
+        "center_slrm_cm": 19.7,
+        "tile_mad_cm": 13.32
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "plate_path": "docs/plates/CHT-DE-207.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-DE-207.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.968,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 2.46,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 1.96,
+          "core_max_neg_m": 0.46,
+          "core_max_pos_m": 0.58,
+          "snr_sigma": 8.47,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.968,
+    "dedup_hit": null
+  },
+  {
+    "candidate_id": "CHT-DE-208",
+    "theater": "GERMANY_NRW_DGM",
+    "country": "Germany",
+    "region": "NRW - Hohe Mark (Rekener Berge / Gro\u00df Reken Forest)",
+    "zone_id": "DE211",
+    "corridor": "Hohe Mark",
+    "wave": "v2.1_wave5_deep_eu",
+    "lat": 51.793324,
+    "lon": 7.06335,
+    "morphology": "barrow_mound",
+    "diameter_or_length_m": 14.0,
+    "width_m": 14.0,
+    "relief_amplitude_cm": 80.5,
+    "canopy_occluded": false,
+    "canopy_fraction": 0.129,
+    "data_sources": [
+      "NRW_1m_DGM",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 10.83,
+      "family_b_cropmark_bf": 0.571,
+      "family_c_sar_optical_bf": 0.0,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 12.267,
+      "calibrated_log_bf": 1.2059,
+      "posterior_prob": 0.7696,
+      "radial_or_ortho_score": 0.82,
+      "snr_sigma": 7.63
+    },
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 21.4,
+      "azimuth_coverage": 1.0,
+      "compactness": 0.955,
+      "plow_fft_score": 0.0,
+      "mean_slope_deg": 6.34,
+      "from_rect_v2": false,
+      "full_window_canopy_fraction": 0.158,
+      "s2_features": {
+        "delta_ndvi_z": 0.701,
+        "ndre_z": 0.306,
+        "swir_soil_z": -0.102,
+        "persistence": 0.667,
+        "ndvi_dry_local": 0.457,
+        "ndvi_dry_tile_p90": 0.583
+      },
+      "meta_features": {
+        "scale_m": 14.0,
+        "dipole_sign": "positive",
+        "center_slrm_cm": 15.2,
+        "tile_mad_cm": 8.54
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "plate_path": "docs/plates/CHT-DE-208.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-DE-208.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [
+        "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=13.5x, \u03bb\u224812.63m) \u2014 inspect for plowing/drains"
+      ],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0039,
+          "optical_canopy_frac": 0.04,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "WARN",
+          "fft_stripe_ratio": 13.5,
+          "dominant_wavelength_m": 12.63,
+          "center_pivot_flag": false,
+          "reason": "Strong directional FFT stripe periodicity (anisotropy=13.5x, \u03bb\u224812.63m) \u2014 inspect for plowing/drains"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 1.97,
+          "core_max_neg_m": 0.31,
+          "core_max_pos_m": 0.31,
+          "snr_sigma": 7.63,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.04,
+    "dedup_hit": null
+  }
+]

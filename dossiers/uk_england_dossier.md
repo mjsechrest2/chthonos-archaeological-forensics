@@ -1,7 +1,7 @@
 # Theater 1: United Kingdom (England) — 1m Bare-Earth LiDAR Sub-Canopy Survey
 
-**Pipeline:** CHTHONOS v2.0 (Operation Stratigraphy) Multi-Modal Archaeological Forensics  
-**Generated (UTC):** 2026-12-13T22:01:07Z  
+**Pipeline:** CHTHONOS v2.1 (Operation Deep Field) Multi-Modal Archaeological Forensics  
+**Generated (UTC):** 2026-12-13T23:06:16Z  
 **Sensors:** UK Environment Agency 1m LiDAR DTM (2022 Composite), Sentinel-2 L2A Multi-Season Cropmarks, Esri 0.3m–0.6m Optical  
 **Exclusion Registries:** Historic England NHLE (Scheduled Monuments & Listed Buildings), Wikidata SPARQL, OSM Overpass  
 
@@ -11,13 +11,13 @@
 
 | Metric | Value |
 |---|---|
-| Candidates Audited (Automated + Visual Red-Team) | **41** |
+| Candidates Audited (Automated + Visual Red-Team) | **47** |
 | **Ironclad Uncharted Survivors** | **3** |
 | Provisional Holds | 2 |
-| Red-Team Falsified Kills | 36 (87.8% kill rate) |
-| Kills Breakdown (Modern / Natural / Known / Low-SNR) | 30 / 6 / 0 / 0 |
-| Survey Tiles Screened | 56 |
-| Area Screened (km²) | 35.93 km² |
+| Red-Team Falsified Kills | 42 (89.4% kill rate) |
+| Kills Breakdown (Modern / Natural / Known / Low-SNR) | 33 / 9 / 0 / 0 |
+| Survey Tiles Screened | 70 |
+| Area Screened (km²) | 44.91 km² |
 
 ### Theater Master Composite Evidence Plate
 
@@ -80,11 +80,13 @@ High kill rates are an intentional hallmark of CHTHONOS scientific rigor: every 
 | CHT-UK-011 | `51.82930, -2.63305` | barrow mound | **KILLED_MODERN** | Visual audit (VAT/SLRM/Optical): Forest of Dean post-medieval ironstone/coal bell-pit mine shaft cluster alongside road. |
 | CHT-UK-001 | `55.20743, -1.97743` | rectilinear enclosure | **KILLED_NATURAL** | Visual audit (VAT/SLRM/Optical): winding natural moorland stream meander in open Harwood moorland, not a rectilinear enclosure. |
 | CHT-UK-003 | `55.20707, -1.97086` | rectilinear enclosure | **KILLED_NATURAL** | Visual audit (VAT/SLRM/Optical) + H_forestry_track (99% edge-to-edge): meandering natural moorland stream channel. |
+| CHT-UK-201 | `50.74331, -2.17918` | annular ringwork | **KILLED_MODERN** | Visual inspection: paired deep extraction pits / bomb craters with irregular spoil rims in Wareham Forest, Dorset. |
 | CHT-UK-013 | `55.27074, -2.24093` | annular ringwork | **KILLED_NATURAL** | Visual audit (VAT/SLRM/Optical): incised natural moorland burn/gully in Redesdale, not an annular ringwork. |
 | CHT-UK-015 | `51.82863, -2.63169` | annular ringwork | **KILLED_MODERN** | Visual audit (VAT/SLRM/Optical): deep -170cm Forest of Dean ironstone bell-pit shaft immediately adjacent to modern tarmac road and houses. |
 | CHT-UK-005 | `54.16372, -1.09433` | barrow mound | **KILLED_MODERN** | Visual audit (VAT/SLRM/SVF): asymmetric woodland quarry/bell-pit spoil complex with deep crescent extraction scoops in Howardian Hills. |
 | CHT-UK-037 | `51.21247, -1.94056` | barrow mound | **KILLED_MODERN** | Visual audit (VAT/SLRM/Optical): Salisbury Plain military vehicle track crossroads clearly visible in Panel 4. |
 | CHT-UK-009 | `51.38909, -1.67147` | barrow mound | **KILLED_MODERN** | Visual audit (VAT/SLRM/SVF): 45m asymmetric deep extraction pit (-110cm) with single-sided spoil bank (+100cm) — classic historic Savernake chalk/clay marl quarry. |
+| CHT-UK-202 | `51.24318, -1.97300` | barrow mound | **KILLED_MODERN** | Visual inspection: two small modern spoil heaps/pits immediately beside a straight military track on Salisbury Plain. |
 | CHT-UK-020 | `51.18590, -1.42874` | barrow mound | **KILLED_MODERN** | Visual audit (VAT/SLRM) + H_forestry_track (99%): straight WWII Harewood Forest railway/trackway cutting with rectangular ammunition-depot revetment bays. |
 | CHT-UK-023 | `51.18320, -1.43160` | barrow mound | **KILLED_MODERN** | Visual audit (VAT/SLRM): WWII Harewood Forest earthwork munition-store bunker/revetment next to rectangular borrow pit. |
 | CHT-UK-026 | `51.76452, -0.71032` | barrow mound | **KILLED_MODERN** | Visual audit (VAT/SLRM/Optical): modern forestry gravel-track fork/junction clearly visible in Panel 4. |
@@ -92,6 +94,7 @@ High kill rates are an intentional hallmark of CHTHONOS scientific rigor: every 
 | CHT-UK-028 | `50.73414, -2.14248` | barrow mound | **KILLED_MODERN** | Visual audit (VAT/SLRM/Optical): modern gravel forestry road crossing drainage ditch dead-center in Panel 4. |
 | CHT-UK-035 | `50.67350, -2.07153` | barrow mound | **KILLED_MODERN** | Visual audit (VAT/SLRM/Optical): elongated heathland hummock immediately adjacent to straight diagonal firebreak/track visible in Panel 4. |
 | CHT-UK-027 | `51.18327, -1.42612` | barrow mound | **KILLED_MODERN** | Visual audit (VAT/SLRM/Optical): forestry drainage track intersection immediately adjacent to modern building in Panel 4. |
+| CHT-UK-205 | `50.74282, -2.17551` | barrow mound | **KILLED_MODERN** | Visual inspection: faceted pyramidal LiDAR interpolation artifact over a modern structure/bunker footprint beside a straight track in Wareham Forest. |
 | CHT-UK-101 | `51.22378, -2.01551` | barrow mound | **KILLED_MODERN** | Visual audit (1m EA VAT/SLRM/SVF + Optical): modern Salisbury Plain military/agricultural dirt track junction and roadside earth bank directly south of concrete hardstanding. |
 | CHT-UK-021 | `50.92470, -1.67559` | barrow mound | **KILLED_MODERN** | Visual audit (VAT/SLRM/Optical): hummocky New Forest gravel-extraction pits & spoil heaps beside gravel track/clearing. |
 | CHT-UK-025 | `50.85755, -1.55451` | barrow mound | **KILLED_MODERN** | Visual audit (VAT/SLRM): hummocky gravel extraction workings and irregular spoil heaps under Denny Wood. |
@@ -100,8 +103,11 @@ High kill rates are an intentional hallmark of CHTHONOS scientific rigor: every 
 | CHT-UK-024 | `50.79591, -1.61810` | barrow mound | **KILLED_NATURAL** | Visual audit (VAT/SLRM): natural wooded stream interfluve nose between incised drainage channels with conifer TIN facets. |
 | CHT-UK-033 | `51.27928, -1.62021` | barrow mound | **KILLED_MODERN** | Visual audit (VAT/SLRM/Optical) + H_agri_plow_fft (24.5x): straight woodland-edge boundary bank/ditch. |
 | CHT-UK-022 | `50.92167, -1.67311` | rectilinear enclosure | **KILLED_MODERN** | Visual audit (VAT/SLRM): braided parallel woodland holloways/trackways, not a closed rectilinear enclosure. |
+| CHT-UK-203 | `52.32678, 0.63829` | rectilinear enclosure | **KILLED_NATURAL** | Visual inspection: chaotic cluster of forestry stump-grubbing / periglacial hummocks across Breckland plantation. |
+| CHT-UK-204 | `52.32871, 0.63896` | rectilinear enclosure | **KILLED_NATURAL** | Visual inspection: chaotic cluster of forestry stump-grubbing / periglacial hummocks across Breckland plantation. |
 | CHT-UK-031 | `51.15482, -0.71196` | barrow mound | **KILLED_MODERN** | Visual audit (VAT/SLRM/Optical): military training heathland tracks and disturbed sand craters on Hankley/Thursley Common. |
 | CHT-UK-102 | `52.46487, 0.62430` | rectilinear enclosure | **KILLED_MODERN** | Visual audit (1m EA VAT/SLRM/SVF + Optical): irregular woodland chalk/marl extraction pits with crescentic spoil dumps under Weeting Heath trees, not a rectilinear enclosure. |
+| CHT-UK-206 | `50.84477, -1.45223` | barrow mound | **KILLED_NATURAL** | Visual inspection: natural braided woodland stream / erosional gully next to a straight raised forest road in New Forest. |
 | CHT-UK-103 | `52.46382, 0.62418` | rectilinear enclosure | **KILLED_MODERN** | Visual audit (1m EA VAT/SLRM/SVF + Optical): adjacent woodland extraction pit complex with deep negative depressions (-50cm+) and irregular spoil heaps. |
 
 ---

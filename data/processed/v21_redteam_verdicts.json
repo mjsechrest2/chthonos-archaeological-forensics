@@ -1,0 +1,435 @@
+{
+  "CHT-MENA-201": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual inspection: irregular bright silt playa/qa mudflat depression in dark basalt harra; no built stone walls."
+  },
+  "CHT-MENA-202": {
+    "status": "IRONCLAD_SURVIVOR",
+    "reason": "Visual inspection: razor-sharp prehistoric basalt multi-cellular stone enclosure/wheel compound (~48m x 34m) with 6 distinct internal dry-stone chambers, flanking cairns along western rim, and adjacent NE annex on Wisad Pools mudflat; SNR=13.68 sigma, P=0.828, uncharted in Wikidata/OSM."
+  },
+  "CHT-MENA-203": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual inspection: natural alluvial fan and braided wadi outflow onto bright silt; no anthropogenic masonry."
+  },
+  "CHT-MENA-204": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual inspection: irregular natural dark basalt outcrop bordering bright sand sheet."
+  },
+  "CHT-MENA-205": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual inspection: natural dendritic sand pockets trapped between fractured basalt lava flows in Harrat Khaybar."
+  },
+  "CHT-MENA-206": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual inspection: small irregular white silt pocket between natural basalt lava tongues."
+  },
+  "CHT-MENA-207": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual inspection: diffuse mottled basalt scree and rocky outcrop bordering desert sand; no coherent walls."
+  },
+  "CHT-MENA-208": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual inspection: natural terraced wadi shoreline bank bordering a bright qa mudflat."
+  },
+  "CHT-MENA-209": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual inspection: natural dendritic wadi confluence filled with bright alluvial silt in Harrat Khaybar."
+  },
+  "CHT-MENA-210": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual inspection: natural dendritic volcanic ridge and erosional drainage texture in Harrat Khaybar."
+  },
+  "CHT-MENA-211": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual inspection: irregular bright alluvial wadi channel and windblown sand sheet in Harrat Khaybar."
+  },
+  "CHT-MENA-212": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual inspection: irregular mottled basalt and sand deflation patch lacking any coherent built wall geometry."
+  },
+  "CHT-MENA-213": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual inspection: straight modern graded desert vehicle road and track intersection."
+  },
+  "CHT-MENA-214": {
+    "status": "KILLED_MODERN",
+    "reason": "Auto-triage + visual inspection: modern bulldozed desert water-harvesting basin/dam (mahafir) with fresh spoil berms."
+  },
+  "CHT-MENA-215": {
+    "status": "IRONCLAD_SURVIVOR",
+    "reason": "Visual inspection: unmistakable prehistoric basalt multi-cellular stone enclosure cluster (~24m 4-chamber core + 2-cell northern satellite compound) on dark basalt promontory overlooking pale wadi in Wisad Pools sector; SNR=8.27 sigma, P=0.798, uncharted in Wikidata/OSM."
+  },
+  "CHT-MENA-216": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual inspection: straight modern desert vehicle track cutting diagonally across mottled basalt/sand."
+  },
+  "CHT-MENA-217": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual inspection: natural curved sandstone/basalt outcrop and talus ridge in AlUla sector."
+  },
+  "CHT-MENA-218": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual inspection: natural cluster of dark desert shrubs/trees or scattered boulders on flat sand."
+  },
+  "CHT-MENA-219": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual inspection: parallel wind-scoured bedrock strata and yardang grooves."
+  },
+  "CHT-MENA-220": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual inspection: natural elongated volcanic/sandstone yardang mesas casting dark shadows."
+  },
+  "CHT-MENA-221": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual inspection: natural braided wadi channel junction enclosing a small alluvial sand bar."
+  },
+  "CHT-MENA-222": {
+    "status": "PROVISIONAL_HOLD",
+    "reason": "Visual inspection: ~55m horseshoe/annular pale-silt clearing around central dark basalt rise in Wisad Pools sector; lacks crisp built dry-stone wall courses at 0.5m optical \u2014 held for EAMENA archival check."
+  },
+  "CHT-MENA-223": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual inspection: straight modern multi-lane graded desert road / pipeline track corridor."
+  },
+  "CHT-MENA-224": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual inspection: natural volcanic cinder cone crater rim (~100m diameter) with bright silt floor in Harrat Khaybar."
+  },
+  "CHT-FR-001": {
+    "status": "PROVISIONAL_HOLD",
+    "reason": "Visual inspection: ~48m sub-canopy D-shaped embanked basin (-40cm recessed interior, +45cm bank) abutting a meandering forest stream in For\u00eat de Haguenau; could be a medieval moated earthwork (maison forte) or historic woodland fishpond/mardelle \u2014 held for SRA Grand Est check."
+  },
+  "CHT-FR-002": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual inspection: irregular multi-lobed historic sandstone quarry excavation (carri\u00e8re de gr\u00e8s) with spoil banks bisected by a straight forestry road in For\u00eat de Fontainebleau."
+  },
+  "CHT-FR-003": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual inspection: chaotic natural Fontainebleau sandstone boulder outcrops bordering a straight forest road."
+  },
+  "CHT-FR-004": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual inspection: deep irregular extraction pit / bomb crater with jagged spoil rim amidst WWI/WWII pockmarked terrain in For\u00eat de Compi\u00e8gne."
+  },
+  "CHT-FR-005": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual inspection: natural meandering woodland stream / palaeochannel bend in For\u00eat de Haguenau."
+  },
+  "CHT-FR-006": {
+    "status": "IRONCLAD_SURVIVOR",
+    "reason": "Visual inspection: textbook sub-canopy circular Hallstatt/Bronze Age tumulus (tertre fun\u00e9raire, ~28-34m diameter, +40-61cm smooth convex dome, SYM=0.90, SNR=9.59 sigma, P=0.834) isolated on dead-flat Rhine plain floor in For\u00eat de Haguenau beneath unbroken canopy; uncharted in Wikidata/OSM."
+  },
+  "CHT-FR-007": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual inspection: large multi-basin historic sandstone quarry pit (carri\u00e8re de gr\u00e8s) with deeply excavated interior and spoil berms in For\u00eat de Fontainebleau."
+  },
+  "CHT-FR-008": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual inspection: rectangular excavated pond/depression beside a meandering stream at a plowed field margin in For\u00eat de la Reine."
+  },
+  "CHT-FR-009": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual inspection: straight modern forestry parcel drainage ditches and road margin in For\u00eat de Tron\u00e7ais."
+  },
+  "CHT-FR-010": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual inspection: straight forestry road/ditch verge with irregular spoil mounds in For\u00eat de Haguenau."
+  },
+  "CHT-FR-011": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual inspection: straight modern forestry road and drainage ditch intersection in For\u00eat de Tron\u00e7ais."
+  },
+  "CHT-FR-012": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual inspection: straight paved/gravel forest road with flanking drainage ditches and circular marl pits (mardelles) in For\u00eat de la Reine."
+  },
+  "CHT-FR-013": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual inspection: natural stream/ditch Y-junction in open pasture bordering For\u00eat de la Reine."
+  },
+  "CHT-FR-014": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual inspection: forest-edge road bordering plowed farmland with orthogonal forestry drainage grid in For\u00eat de Rambouillet."
+  },
+  "CHT-FR-015": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual inspection: deep triangular/D-shaped pond or marl pit immediately beside a straight modern forest road in For\u00eat de la Reine."
+  },
+  "CHT-FR-016": {
+    "status": "IRONCLAD_SURVIVOR",
+    "reason": "Visual inspection: crisp sub-canopy ring-ditched circular barrow/tumulus (~16m positive convex dome +25-42cm surrounded by continuous -12cm circular ring-ditch, SYM=0.93, SNR=8.85 sigma, P=0.807) completely concealed under unbroken canopy in For\u00eat de Compi\u00e8gne; uncharted in Wikidata/OSM."
+  },
+  "CHT-FR-017": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual inspection: crosshair falls directly on a straight diagonal forestry road verge in For\u00eat de Ch\u00e2tillon (separate rectangular enclosure sits off-target in SE quadrant)."
+  },
+  "CHT-FR-018": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual inspection: small rectangular foundation/pit sandwiched directly between two parallel modern forestry roads in For\u00eat de Compi\u00e8gne."
+  },
+  "CHT-FR-019": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual inspection: parallel linear forestry road and ditch corridor with spoil berms in For\u00eat de Tron\u00e7ais."
+  },
+  "CHT-FR-020": {
+    "status": "IRONCLAD_SURVIVOR",
+    "reason": "Visual inspection: unmistakable sub-canopy Gallo-Roman multi-room rectilinear stone-walled enclosure/villa complex (~90m x 55m partitioned rectangular wall footings +20-40cm relief + adjoining northern enclosure wall, SYM=0.93, SNR=8.13 sigma, P=0.784) completely hidden beneath unbroken dense forest canopy in For\u00eat de Haye; uncharted in Wikidata/OSM.",
+    "morphology": "rectilinear_enclosure"
+  },
+  "CHT-NL-201": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual inspection: irregular natural drift-sand dunes along a winding forest track in Diever/Berkenheuvel, Drenthe."
+  },
+  "CHT-NL-202": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual inspection: Y-shaped modern forest track fork flanked by drift-sand hummocks in Drenthe."
+  },
+  "CHT-NL-203": {
+    "status": "IRONCLAD_SURVIVOR",
+    "reason": "Visual inspection: textbook sub-canopy circular prehistoric Veluwe barrow mound (~22m diameter, +75-93cm symmetric bell-curve profile in both E-W and N-S cross-sections, SYM=0.95, SNR=10.02 sigma, P=0.820) seated on ridge-end beneath dense Vierhouten woodland; uncharted in Wikidata/OSM."
+  },
+  "CHT-NL-204": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual inspection: modern buildings/houses visible in LiDAR and optical imagery alongside drift-sand dunes near Kootwijk."
+  },
+  "CHT-NL-205": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual inspection: irregular natural blowout hollow / deep pit in Vierhouten woodland."
+  },
+  "CHT-NL-206": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual inspection: natural heathland island/dike with footpath loop between two large flat vennen ponds on Strabrechtse Heide."
+  },
+  "CHT-NL-207": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual inspection: natural parabolic drift-sand dune blowout on Strabrechtse Heide."
+  },
+  "CHT-NL-208": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual inspection: crisp right-angle junction of straight modern forestry roads and ditches near Elspeet."
+  },
+  "CHT-NL-209": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual inspection: irregular natural heathland drift-sand ridges bordering a pond on Strabrechtse Heide."
+  },
+  "CHT-NL-210": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual inspection: natural drift-sand ridges adjacent to a curved forestry track on Strabrechtse Heide."
+  },
+  "CHT-NL-211": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual inspection: straight parallel forestry drainage ditches (rabatten) beside natural ponds on Kampina."
+  },
+  "CHT-NL-212": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual inspection: straight modern forestry road T-junction in Borger/Buinen, Drenthe."
+  },
+  "CHT-NL-213": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual inspection: straight modern forestry road crossroads in Speulderbos, Veluwe."
+  },
+  "CHT-NL-214": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual inspection: straight modern forestry road crossroads and parcel ditches in Speulderbos, Veluwe."
+  },
+  "CHT-NL-215": {
+    "status": "PROVISIONAL_HOLD",
+    "reason": "Visual inspection: crisp ~42m x 30m sub-canopy oval raised-bank enclosure (+38cm ring-bank) adjacent to a straight forestry track in Uddel, Veluwe; possible historic sheepfold (schaapskooi), schans, or wildlife pond dike \u2014 held for RCE Archis / Erfgoed Gezocht check."
+  },
+  "CHT-NL-216": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual inspection: four parallel straight modern rectangular forestry trenches beside a forest road in Borger/Buinen, Drenthe."
+  },
+  "CHT-UK-201": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual inspection: paired deep extraction pits / bomb craters with irregular spoil rims in Wareham Forest, Dorset."
+  },
+  "CHT-UK-202": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual inspection: two small modern spoil heaps/pits immediately beside a straight military track on Salisbury Plain."
+  },
+  "CHT-UK-203": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual inspection: chaotic cluster of forestry stump-grubbing / periglacial hummocks across Breckland plantation."
+  },
+  "CHT-UK-204": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual inspection: chaotic cluster of forestry stump-grubbing / periglacial hummocks across Breckland plantation."
+  },
+  "CHT-UK-205": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual inspection: faceted pyramidal LiDAR interpolation artifact over a modern structure/bunker footprint beside a straight track in Wareham Forest."
+  },
+  "CHT-UK-206": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual inspection: natural braided woodland stream / erosional gully next to a straight raised forest road in New Forest."
+  },
+  "CHT-US-201": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual inspection: natural forested wetland slough / swamp depression along Black Warrior River terrace, Alabama."
+  },
+  "CHT-US-202": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual inspection: natural incised wooded creek bank bordering a modern plowed field along White River, Indiana."
+  },
+  "CHT-US-203": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual inspection: natural dendritic erosional arroyo gully cutting into a sandstone mesa edge in Chaco East, New Mexico."
+  },
+  "CHT-US-204": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual inspection: plowed modern agricultural field with linear drainage/tillage stripes near Crawfish River, Wisconsin."
+  },
+  "CHT-US-205": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual inspection: right-angle modern agricultural field drainage ditch corner along White River, Indiana."
+  },
+  "CHT-US-206": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual inspection: modern excavated farm pond ringed by trees in the middle of a plowed field, Indiana."
+  },
+  "CHT-US-207": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual inspection: natural winding swamp/stream channel bank along Black Warrior River, Alabama."
+  },
+  "CHT-US-208": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual inspection: natural dendritic erosional arroyo gully in Chaco East, New Mexico."
+  },
+  "CHT-US-209": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual inspection: meandering natural stream valley and incised terrace bank along White River, Indiana."
+  },
+  "CHT-US-210": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual inspection: modern divided highway embankment bordering plowed fields near Rock River, Wisconsin."
+  },
+  "CHT-DE-201": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual inspection: flat-bottomed water-filled woodland pond with raised bank directly visible in optical imagery in Kottenforst."
+  },
+  "CHT-DE-202": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual inspection: straight parallel modern forestry/mining spoil embankments alongside a graded road in Haard."
+  },
+  "CHT-DE-203": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual inspection: irregular L-shaped former military training berm along intersecting tracks in Wahner Heide."
+  },
+  "CHT-DE-204": {
+    "status": "IRONCLAD_SURVIVOR",
+    "reason": "Visual inspection: twin pair of smooth, symmetric circular positive domes (~24m primary mound +55-104cm Gaussian profile in E-W/N-S cross-sections paired with ~36m circular tumulus 35m NE, SYM=0.93, SNR=7.87 sigma, P=0.831) typical of Rhineland Hallstatt/Bronze Age Hugelgraber in Wahner Heide; uncharted in Wikidata/OSM (nearest Wiki 459m; LVR Bodendenkmalpflege check recommended)."
+  },
+  "CHT-DE-205": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual inspection: modern dammed triangular woodland pond and rectangular basin beside a straight forest road in Konigsforst."
+  },
+  "CHT-DE-206": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual inspection: natural meandering forested stream channel bordering a straight road near Nettersheim, Eifel."
+  },
+  "CHT-DE-207": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual inspection: rectangular modern military/forestry compound beside a straight paved road in Senne Hovelhof."
+  },
+  "CHT-DE-208": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual inspection: straight modern road and field-boundary T-junction between plowed farmland and woodland in Hohe Mark."
+  },
+  "CHT-BE-202": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual inspection: chaotic inland drift-sand dunes (landduinen) cut by a straight forestry firebreak in Bosland, Limburg."
+  },
+  "CHT-BE-203": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual inspection: chaotic inland drift-sand dunes (landduinen) flanking a straight forestry firebreak in Bosland, Limburg."
+  },
+  "CHT-BE-204": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual inspection: modern excavated pond with artificial island directly visible in optical imagery in Postel, Antwerp Campine."
+  },
+  "CHT-BE-205": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual inspection: irregular drift-sand hummocks sandwiched between two straight modern canal/road embankments in Postel."
+  },
+  "CHT-BE-206": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual inspection: straight forestry road and drainage-ditch parcel corner next to a modern house visible in optical imagery in Postel."
+  },
+  "CHT-BE-207": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual inspection: straight forestry road crossing a deep natural gully/stream beside parallel forestry drainage furrows in Meerdaalwoud."
+  },
+  "CHT-EE-201": {
+    "status": "PROVISIONAL_HOLD",
+    "reason": "Visual inspection: crisp ~34m circular bush-covered stone mound (+110-150cm relief, SYM=0.99, P=0.897) sitting directly on a straight boundary between two plowed arable fields near Hanila/Salevere, Laanemaa; could be a prehistoric stone-cist grave (kivikirstkalme) or agricultural field-clearance stone heap (kivihunnik) \u2014 held for Muinsuskaitseamet check."
+  },
+  "CHT-EE-202": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual inspection: modern farmstead buildings and parallel straight agricultural drainage ditches near Hanila/Salevere."
+  },
+  "CHT-EE-203": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual inspection: straight modern road embankment and parallel utility/drainage verge near Kihelkonna, Saaremaa."
+  },
+  "CHT-EE-204": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual inspection: classic meandering natural forested river/stream valley in Lahemaa (Kolga/Tsitre)."
+  },
+  "CHT-EE-205": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual inspection: small rectangular barn/shed foundation and stone clearance pile beside straight farm lanes in Valjala, Saaremaa."
+  },
+  "CHT-EE-206": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual inspection: crisp rectangular historic/modern farmstead building foundations and farmyard beside a road in Hellamaa, Muhu."
+  },
+  "CHT-EE-207": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual inspection: cluster of small field-clearance stone piles and limestone karst pits in pine woodland near Koguva, Muhu."
+  },
+  "CHT-EE-208": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual inspection: sharp V-shaped junction of two straight modern forestry drainage ditches near Nova, Laanemaa."
+  },
+  "CHT-EE-209": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual inspection: elongated natural linear bedrock/esker ridge with minor quarry spoil near Kihelkonna, Saaremaa."
+  },
+  "CHT-EE-210": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual inspection: small irregular karst pit and stone heap along criss-crossing tracks near Koguva, Muhu."
+  },
+  "CHT-EE-211": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual inspection: straight modern forestry and field drainage ditches next to a modern house visible in optical imagery near Nova."
+  },
+  "CHT-EE-212": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual inspection: natural meandering incised stream valley in Harjumaa (Kuusalu/Kahala)."
+  },
+  "CHT-EE-213": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual inspection: irregular limestone karst depression / small extraction pit on alvar terrain near Hellamaa, Muhu."
+  },
+  "CHT-EE-214": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual inspection: winding modern forestry tracks and WWII coastal defensive trench lines on Tahkuna peninsula, Hiiumaa."
+  },
+  "CHT-EE-215": {
+    "status": "KILLED_MODERN",
+    "reason": "Visual inspection: pair of parallel straight modern forestry roads and drainage ditches on Tahkuna peninsula, Hiiumaa."
+  },
+  "CHT-WA-201": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual inspection: craggy natural bedrock knoll (+232cm) protruding inside an enclosed pasture beside modern farm buildings near Newborough, Anglesey."
+  },
+  "CHT-WA-202": {
+    "status": "IRONCLAD_SURVIVOR",
+    "reason": "Visual inspection: razor-sharp, perfectly symmetric +150cm conical circular barrow mound (~14m diameter) encircled by a continuous -20cm ring-ditch (SYM=0.98, SNR=13.63 sigma, P=0.861) on open heathland of Fairwood Common, Gower; uncharted in Wikidata/OSM (nearest Wiki 406m; Coflein/Heneb HER check recommended)."
+  },
+  "CHT-WA-203": {
+    "status": "KILLED_NATURAL",
+    "reason": "Visual inspection: irregular natural rocky outcrop at a scrubby field corner near Newborough, Anglesey."
+  }
+}

@@ -1,5 +1,5 @@
 """
-CHTHONOS v2.0 ("Operation Stratigraphy") — Adversarial Red-Team Falsification Engine & Forensic Catalog Exporter.
+CHTHONOS v2.1 ("Operation Deep Field") — Adversarial Red-Team Falsification Engine & Forensic Catalog Exporter.
 
 Implements:
 1. Automated Mundane-Null Competition tests on real `.npz` multi-modal patches:
@@ -123,10 +123,17 @@ THEATER_META: Dict[str, Dict[str, str]] = {
         "sensors": "Estonian Land Board (Maa-amet) 1m Bare-Earth LiDAR DTM, Sentinel-2 L2A, Esri 0.3m–0.6m Optical",
         "registries": "Wikidata SPARQL, OSM Overpass (historic/archaeological_site), Modern Infrastructure Exclusion",
     },
+    "FRANCE_LIDAR_HD": {
+        "slug": "france_lidarhd",
+        "dossier_file": "france_lidarhd_dossier.md",
+        "title": "Theater 11: France (IGN LiDAR HD) — 0.5m Bare-Earth LiDAR Forest Survey",
+        "sensors": "IGN France LiDAR HD 0.5m Bare-Earth DTM (Lambert-93), Sentinel-2 L2A, Esri 0.3m–0.6m Optical",
+        "registries": "Wikidata SPARQL, OSM Overpass (historic/archaeological_site), Modern Infrastructure Exclusion",
+    },
     "NORTH_AFRICA_ARID": {
         "slug": "north_africa_arid",
         "dossier_file": "north_africa_arid_dossier.md",
-        "title": "Theater 11: North Africa (Arid Sahara / Atlas Margin) — High-Res Optical & C-Band SAR Survey",
+        "title": "Theater 12: North Africa (Arid Sahara / Atlas Margin) — High-Res Optical & C-Band SAR Survey",
         "sensors": "Esri World Imagery (0.3m–0.6m), Sentinel-1 RTC C-Band SAR (VV/VH), COP-DEM",
         "registries": "Wikidata SPARQL, Pleiades Gazetteer, OSM Overpass",
     },
@@ -797,6 +804,8 @@ def _verification_links(lat: float, lon: float, theater: str) -> str:
         extra = f" · [Coflein](https://coflein.gov.uk/) · [DataMapWales](https://datamap.gov.wales/)"
     elif theater == "ESTONIA_MAAAMET_1M":
         extra = f" · [Maa-amet X-GIS](https://xgis.maaamet.ee/xgis2/page/app/maainfo)"
+    elif theater == "FRANCE_LIDAR_HD":
+        extra = f" · [Géoportail IGN](https://www.geoportail.gouv.fr/carte)"
     return f"{gm} · {ge} · {osm}{extra}"
 
 

@@ -1,4 +1,4 @@
-# CHTHONOS v2.0 ("Operation Stratigraphy") — Verified Archaeological Researcher Outreach Pack
+# CHTHONOS v2.1 ("Operation Deep Field") — Verified Archaeological Researcher Outreach Pack
 
 **Investigator:** Michael Sechrest  
 **Live Discovery Portal:** [https://mjsechrest2.github.io/chthonos-archaeological-forensics/](https://mjsechrest2.github.io/chthonos-archaeological-forensics/)  
@@ -117,20 +117,31 @@ Every outreach letter in `outreach/emails/` adheres to strict archaeological eth
 | **University of Tartu** | Prof. Aivar Kriiska (Head, Dept. of Archaeology) | Prehistoric & Laboratory Archaeology, Baltic ALS/LiDAR | `aivar.kriiska@ut.ee` / `ajalugu@ut.ee` |
 | **University of Tartu** | Dr. Mari Tõrv (Assoc. Prof. of Archaeology) | Deputy Head of Research, Dept. of Archaeology | `mari.torv@ut.ee` |
 
+### 11. France — Ancient Forest Tumuli & Enclosures Bare-Earth LiDAR (`FRANCE_LIDAR_HD`)
+| Institution | Contact / Team | Focus | Verified Email / Portal |
+|---|---|---|---|
+| **INRAP** | Marc Bouiron (Dir. scientifique et technique) & Archipel | Preventive archaeology, innovation & Archipel open data | `marc.bouiron@inrap.fr` / `support-archipel@inrap.fr` |
+| **DRAC Bourgogne-Franche-Comté (SRA)** | Laëtitia Deudon (Conservatrice régionale) | Regional Patriarche archive & Burgundy/Franche-Comté surveys | `laetitia.deudon@culture.gouv.fr` |
+| **DRAC Grand Est (SRA)** | Pôle Patrimoines / SRA Strasbourg–Châlons–Metz | Alsace (Haguenau), Lorraine & Champagne-Ardenne archive | [culture.gouv.fr/Regions/Drac-Grand-Est](https://www.culture.gouv.fr/Regions/Drac-Grand-Est) |
+| **CNRS Chrono-environnement (UMR 6249)** | Dr. Laure Nuninger (CNRS Research Fellow) | Forest LiDAR archaeology & ancient landscape modeling | `laure.nuninger@univ-fcomte.fr` / `chrono-env.direction@univ-fcomte.fr` |
+| **CNRS Chrono-environnement (UMR 6249)** | Dr. Vincent Bichet (Senior Researcher) | Airborne LiDAR prospection & Jura/Burgundy surveys | `vincent.bichet@univ-fcomte.fr` |
+| **UMR 7044 Archimède (Strasbourg)** | Prof. Michel Humm (Laboratory Director) | Alsace & Haguenau Bronze/Iron Age necropolis research | `michel.humm@unistra.fr` |
+
 ---
 
 ## Tailored, Ready-to-Send Outreach Emails (`outreach/emails/`)
 
-All **10** theater outreach letters are finalized for **CHTHONOS v2.0 ("Operation Stratigraphy")** with exact coordinates, dimensions, relief metrics, Platt posterior probabilities, live GitHub Pages links, direct GeoJSON downloads, the Illustrated Executive PDF Dossier link, and honest scientific caveats:
+All **11** theater outreach letters are finalized for **CHTHONOS v2.1 ("Operation Deep Field")** with exact coordinates, dimensions, relief metrics, Platt posterior probabilities, live GitHub Pages links, direct GeoJSON downloads, the Illustrated Executive PDF Dossier link, and honest scientific caveats:
 
 1. [01_uk_england_historic_england_and_universities.md](emails/01_uk_england_historic_england_and_universities.md) — **UK / England** (`3` Ironclad: `CHT-UK-034`, `CHT-UK-036`, `CHT-UK-029`) → Historic England Aerial Investigation & Mapping / NHLE + Bradford, York, Exeter
-2. [02_netherlands_rce_utrecht_leiden_heritage_quest.md](emails/02_netherlands_rce_utrecht_leiden_heritage_quest.md) — **Netherlands / Veluwe** (`5` Ironclad: `CHT-NL-003`, `CHT-NL-004`, `CHT-NL-015`, `CHT-NL-014`, **+ v2.0 `CHT-NL-112`**) → Utrecht (*Constructing the Limes*), Leiden (Digital Archaeology), *Erfgoed Gezocht* / Erfgoed Gelderland, RCE
+2. [02_netherlands_rce_utrecht_leiden_heritage_quest.md](emails/02_netherlands_rce_utrecht_leiden_heritage_quest.md) — **Netherlands / Veluwe** (`6` Ironclad: `CHT-NL-003`, `CHT-NL-004`, `CHT-NL-015`, `CHT-NL-014`, `CHT-NL-112`, **+ v2.1 `CHT-NL-203`**) → Utrecht (*Constructing the Limes*), Leiden (Digital Archaeology), *Erfgoed Gezocht* / Erfgoed Gelderland, RCE
 3. [03_switzerland_cantonal_archaeology_bern_zurich.md](emails/03_switzerland_cantonal_archaeology_bern_zurich.md) — **Switzerland / Plateau** (`3` Ironclad: `CHT-CH-025`, `CHT-CH-019`, `CHT-CH-028` + Hold `CHT-CH-024`) → ADB Bern, Kantonsarchäologie Zürich, Archäologie Schweiz, Aargau, Thurgau, Vaud, Basel, Bern
 4. [04_united_states_alabama_oar_chaco_cast.md](emails/04_united_states_alabama_oar_chaco_cast.md) — **United States** (`2` Ironclad: `CHT-US-024` Hale Co., AL & `CHT-US-019` Sandoval Co., NM) → Univ. of Alabama OAR (Moundville), Chaco Research Archive (UVA), CAST, AAS, OHC, ISAS, OSA-UK, LA DCRT, TDEC
-5. [05_arid_mena_eamena_apaame_aaksa.md](emails/05_arid_mena_eamena_apaame_aaksa.md) — **Arid MENA** (`4` Ironclad: `CHT-MENA-002` Jordan Burqu, `CHT-MENA-027` Saudi Harrat Khaybar, `CHT-MENA-014` Jordan Wisad, **+ v2.0 `CHT-MENA-104`** Jordan Burqu North) → Oxford EAMENA, APAAME, UWA AAKSA, Harvard
+5. [05_arid_mena_eamena_apaame_aaksa.md](emails/05_arid_mena_eamena_apaame_aaksa.md) — **Arid MENA** (`6` Ironclad: `CHT-MENA-002`, `CHT-MENA-027`, `CHT-MENA-014`, `CHT-MENA-104`, **+ v2.1 `CHT-MENA-202` & `CHT-MENA-215`** Wisad Pools Jordan) → Oxford EAMENA, APAAME, UWA AAKSA, Harvard
 6. [06_south_america_geopacha_yamagata_chile.md](emails/06_south_america_geopacha_yamagata_chile.md) — **South America / Andes** (`0` Ironclad honest null + `1` Provisional Hold `CHT-SA-050`) → GeoPACHA (Vanderbilt & Brown), Yamagata University Institute of Nasca, UTA MASMA & CMN Chile
-7. [07_germany_nrw_lvr_lwl.md](emails/07_germany_nrw_lvr_lwl.md) — **Germany (NRW)** *(NEW NATION! `1` Ironclad: `CHT-DE-013` Senne Augustdorf 34m Plaggengrabhügel + ring-ditch)* → LVR-Amt für Bodendenkmalpflege im Rheinland, LWL-Archäologie für Westfalen, Bochum, Bonn, Cologne
-8. [08_belgium_flanders_oe_ugent.md](emails/08_belgium_flanders_oe_ugent.md) — **Belgium (Flanders)** *(NEW NATION! `1` Ironclad: `CHT-BE-008` Ravels Wolfsdonk 96m×80m rounded-corner bank-and-ditch enclosure + Hold `CHT-BE-007`)* → Agentschap Onroerend Erfgoed (CAI), Ghent University (UGent)
-9. [09_wales_rcahmw_heneb_cadw.md](emails/09_wales_rcahmw_heneb_cadw.md) — **Wales** *(NEW NATION! `1` Ironclad: `CHT-WA-011` Anglesey Brynsiencyn/Llanidan 22m ring-ditch barrow + adjacent mound)* → RCAHMW (Coflein / Aerial Survey), Heneb (Trust for Welsh Archaeology), Cadw
-10. [10_estonia_muinsuskaitseamet_tartu.md](emails/10_estonia_muinsuskaitseamet_tartu.md) — **Estonia** *(NEW NATION! `1` Ironclad: `CHT-EE-010` Saaremaa Kaarma 80m×65m dry-stone enclosure & central cairn + Hold `CHT-EE-015`)* → Muinsuskaitseamet, University of Tartu Institute of History & Archaeology
+7. [07_germany_nrw_lvr_lwl.md](emails/07_germany_nrw_lvr_lwl.md) — **Germany (NRW)** (`2` Ironclad: `CHT-DE-013` Senne Augustdorf 34m Plaggengrabhügel + **v2.1 `CHT-DE-204`** Wahner Heide twin barrow pair) → LVR-Amt für Bodendenkmalpflege im Rheinland, LWL-Archäologie für Westfalen, Bochum, Bonn, Cologne
+8. [08_belgium_flanders_oe_ugent.md](emails/08_belgium_flanders_oe_ugent.md) — **Belgium (Flanders)** (`1` Ironclad: `CHT-BE-008` Ravels Wolfsdonk 96m×80m rounded-corner bank-and-ditch enclosure + Hold `CHT-BE-007`) → Agentschap Onroerend Erfgoed (CAI), Ghent University (UGent)
+9. [09_wales_rcahmw_heneb_cadw.md](emails/09_wales_rcahmw_heneb_cadw.md) — **Wales** (`2` Ironclad: `CHT-WA-011` Anglesey ring-ditch barrow + **v2.1 `CHT-WA-202`** Gower Fairwood Common 14m `+150cm` ring-ditched barrow) → RCAHMW (Coflein / Aerial Survey), Heneb (Trust for Welsh Archaeology), Cadw
+10. [10_estonia_muinsuskaitseamet_tartu.md](emails/10_estonia_muinsuskaitseamet_tartu.md) — **Estonia** (`1` Ironclad: `CHT-EE-010` Saaremaa Kaarma 80m×65m dry-stone enclosure & central cairn + Holds `CHT-EE-015`, `CHT-EE-201`) → Muinsuskaitseamet, University of Tartu Institute of History & Archaeology
+11. [11_france_inrap_drac_cnrs.md](emails/11_france_inrap_drac_cnrs.md) — **France (IGN LiDAR HD 0.5m)** *(NEW THEATER 11! `3` Ironclad: `CHT-FR-006` Haguenau Hallstatt tumulus, `CHT-FR-016` Compiègne ring-ditched barrow, `CHT-FR-020` Forêt de Haye multi-room Gallo-Roman stone enclosure + Hold `CHT-FR-001`)* → INRAP, DRAC/SRA Bourgogne-Franche-Comté & Grand Est, CNRS Chrono-environnement Besançon, UMR 7044 Archimède Strasbourg
 

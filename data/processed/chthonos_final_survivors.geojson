@@ -1,7 +1,7 @@
 {
   "type": "FeatureCollection",
   "name": "CHTHONOS_v2_Ironclad_Uncharted_Candidates",
-  "generated_utc": "2026-12-13T22:01:07Z",
+  "generated_utc": "2026-12-13T23:06:16Z",
   "features": [
     {
       "type": "Feature",
@@ -48,6 +48,53 @@
         "data_sources": "PDOK_AHN4_0.5m_DTM; Sentinel2_L2A; Esri_0.3m",
         "google_maps_url": "https://www.google.com/maps/@?api=1&map_action=map&center=52.169540,5.878102&zoom=18&basemap=satellite",
         "osm_url": "https://www.openstreetmap.org/?mlat=52.169540&mlon=5.878102#map=17/52.169540/5.878102"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -4.084479,
+          51.607355
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-WA-202",
+        "theater": "WALES_LIDAR_1M",
+        "country": "United Kingdom (Wales)",
+        "region": "Swansea - Gower (Fairwood Common / Clyne Ridge)",
+        "lat": 51.607355,
+        "lon": -4.084479,
+        "morphology": "barrow_mound",
+        "diameter_or_length_m": 14.0,
+        "width_m": 14.0,
+        "relief_amplitude_cm": 165.1,
+        "canopy_occluded": false,
+        "family_a_lidar_bf": 15.104,
+        "family_b_cropmark_bf": 1.17,
+        "family_c_sar_optical_bf": 0.0,
+        "family_d_context_bf": 0.274,
+        "raw_log_bf": 16.297,
+        "calibrated_log_bf": 1.8262,
+        "posterior_prob": 0.8613,
+        "radial_or_ortho_score": 0.98,
+        "snr_sigma": 13.63,
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": 406.0,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "novelty_status": "UNCHARTED_CANDIDATE",
+        "fft_stripe_ratio": 2.31,
+        "mean_slope_deg": 1.89,
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "redteam_reason": "Visual inspection: razor-sharp, perfectly symmetric +150cm conical circular barrow mound (~14m diameter) encircled by a continuous -20cm ring-ditch (SYM=0.98, SNR=13.63 sigma, P=0.861) on open heathland of Fairwood Common, Gower; uncharted in Wikidata/OSM (nearest Wiki 406m; Coflein/Heneb HER check recommended).",
+        "visual_inspected": true,
+        "plate_path": "docs/plates/CHT-WA-202.jpg",
+        "data_sources": "Wales_1m_DTM; Sentinel2_L2A; Esri_World_Imagery_z17",
+        "google_maps_url": "https://www.google.com/maps/@?api=1&map_action=map&center=51.607355,-4.084479&zoom=18&basemap=satellite",
+        "osm_url": "https://www.openstreetmap.org/?mlat=51.607355&mlon=-4.084479#map=17/51.607355/-4.084479"
       }
     },
     {
@@ -290,6 +337,100 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          7.852004,
+          48.828186
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-FR-006",
+        "theater": "FRANCE_LIDAR_HD",
+        "country": "France",
+        "region": "Alsace \u2014 For\u00eat de Haguenau (Oberhoffen)",
+        "lat": 48.828186,
+        "lon": 7.852004,
+        "morphology": "barrow_mound",
+        "diameter_or_length_m": 34.0,
+        "width_m": 34.0,
+        "relief_amplitude_cm": 61.0,
+        "canopy_occluded": true,
+        "family_a_lidar_bf": 12.32,
+        "family_b_cropmark_bf": 1.17,
+        "family_c_sar_optical_bf": 1.1,
+        "family_d_context_bf": 1.2,
+        "raw_log_bf": 14.911,
+        "calibrated_log_bf": 1.613,
+        "posterior_prob": 0.8338,
+        "radial_or_ortho_score": 0.902,
+        "snr_sigma": 9.59,
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "novelty_status": "UNCHARTED_CANDIDATE",
+        "fft_stripe_ratio": 2.3,
+        "mean_slope_deg": 2.01,
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "redteam_reason": "Visual inspection: textbook sub-canopy circular Hallstatt/Bronze Age tumulus (tertre fun\u00e9raire, ~28-34m diameter, +40-61cm smooth convex dome, SYM=0.90, SNR=9.59 sigma, P=0.834) isolated on dead-flat Rhine plain floor in For\u00eat de Haguenau beneath unbroken canopy; uncharted in Wikidata/OSM.",
+        "visual_inspected": true,
+        "plate_path": "docs/plates/CHT-FR-006.jpg",
+        "data_sources": "FR_IGN_LIDAR_HD_05m; Sentinel2_L2A; Esri_World_Imagery_z17",
+        "google_maps_url": "https://www.google.com/maps/@?api=1&map_action=map&center=48.828186,7.852004&zoom=18&basemap=satellite",
+        "osm_url": "https://www.openstreetmap.org/?mlat=48.828186&mlon=7.852004#map=17/48.828186/7.852004"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.172408,
+          50.8244
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-DE-204",
+        "theater": "GERMANY_NRW_DGM",
+        "country": "Germany",
+        "region": "NRW - Wahner Heide (Telegraphenberg / Troisdorf Woods)",
+        "lat": 50.8244,
+        "lon": 7.172408,
+        "morphology": "barrow_mound",
+        "diameter_or_length_m": 34.0,
+        "width_m": 34.0,
+        "relief_amplitude_cm": 104.5,
+        "canopy_occluded": true,
+        "family_a_lidar_bf": 12.477,
+        "family_b_cropmark_bf": 0.72,
+        "family_c_sar_optical_bf": 1.1,
+        "family_d_context_bf": 1.2,
+        "raw_log_bf": 14.77,
+        "calibrated_log_bf": 1.5913,
+        "posterior_prob": 0.8308,
+        "radial_or_ortho_score": 0.931,
+        "snr_sigma": 7.87,
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": 459.0,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "novelty_status": "UNCHARTED_CANDIDATE",
+        "fft_stripe_ratio": 2.87,
+        "mean_slope_deg": 3.49,
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "redteam_reason": "Visual inspection: twin pair of smooth, symmetric circular positive domes (~24m primary mound +55-104cm Gaussian profile in E-W/N-S cross-sections paired with ~36m circular tumulus 35m NE, SYM=0.93, SNR=7.87 sigma, P=0.831) typical of Rhineland Hallstatt/Bronze Age Hugelgraber in Wahner Heide; uncharted in Wikidata/OSM (nearest Wiki 459m; LVR Bodendenkmalpflege check recommended).",
+        "visual_inspected": true,
+        "plate_path": "docs/plates/CHT-DE-204.jpg",
+        "data_sources": "NRW_1m_DGM; Sentinel2_L2A; Esri_World_Imagery_z17",
+        "google_maps_url": "https://www.google.com/maps/@?api=1&map_action=map&center=50.824400,7.172408&zoom=18&basemap=satellite",
+        "osm_url": "https://www.openstreetmap.org/?mlat=50.824400&mlon=7.172408#map=17/50.824400/7.172408"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           6.002935,
           52.100082
         ]
@@ -330,6 +471,100 @@
         "data_sources": "PDOK_AHN4_0.5m_DTM; Sentinel2_L2A; Esri_0.3m",
         "google_maps_url": "https://www.google.com/maps/@?api=1&map_action=map&center=52.100082,6.002935&zoom=18&basemap=satellite",
         "osm_url": "https://www.openstreetmap.org/?mlat=52.100082&mlon=6.002935#map=17/52.100082/6.002935"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.468167,
+          31.990104
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-MENA-202",
+        "theater": "MENA_ARID",
+        "country": "Jordan",
+        "region": "Harrat al-Sham - Wisad Pools Northwest Wheel Plain",
+        "lat": 31.990104,
+        "lon": 37.468167,
+        "morphology": "arid_stone_enclosure",
+        "diameter_or_length_m": 18.0,
+        "width_m": 18.0,
+        "relief_amplitude_cm": 36.0,
+        "canopy_occluded": false,
+        "family_a_lidar_bf": 0.0,
+        "family_b_cropmark_bf": 0.0,
+        "family_c_sar_optical_bf": 13.62,
+        "family_d_context_bf": 1.2,
+        "raw_log_bf": 14.637,
+        "calibrated_log_bf": 1.5707,
+        "posterior_prob": 0.8279,
+        "radial_or_ortho_score": 0.867,
+        "snr_sigma": 13.68,
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "novelty_status": "UNCHARTED_CANDIDATE",
+        "fft_stripe_ratio": 0.0,
+        "mean_slope_deg": null,
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "redteam_reason": "Visual inspection: razor-sharp prehistoric basalt multi-cellular stone enclosure/wheel compound (~48m x 34m) with 6 distinct internal dry-stone chambers, flanking cairns along western rim, and adjacent NE annex on Wisad Pools mudflat; SNR=13.68 sigma, P=0.828, uncharted in Wikidata/OSM.",
+        "visual_inspected": true,
+        "plate_path": "docs/plates/CHT-MENA-202.jpg",
+        "data_sources": "Esri_z18_0.51m_Optical; Sentinel1_RTC_SAR; COP_DEM_GLO30",
+        "google_maps_url": "https://www.google.com/maps/@?api=1&map_action=map&center=31.990104,37.468167&zoom=18&basemap=satellite",
+        "osm_url": "https://www.openstreetmap.org/?mlat=31.990104&mlon=37.468167#map=17/31.990104/37.468167"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.874354,
+          52.310742
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-NL-203",
+        "theater": "NETHERLANDS_AHN4",
+        "country": "Netherlands",
+        "region": "Gelderland - Veluwe (Vierhouten East / Gortelse Bos)",
+        "lat": 52.310742,
+        "lon": 5.874354,
+        "morphology": "barrow_mound",
+        "diameter_or_length_m": 22.0,
+        "width_m": 22.0,
+        "relief_amplitude_cm": 93.1,
+        "canopy_occluded": true,
+        "family_a_lidar_bf": 12.459,
+        "family_b_cropmark_bf": 0.0,
+        "family_c_sar_optical_bf": 1.1,
+        "family_d_context_bf": 1.2,
+        "raw_log_bf": 14.285,
+        "calibrated_log_bf": 1.5165,
+        "posterior_prob": 0.82,
+        "radial_or_ortho_score": 0.949,
+        "snr_sigma": 10.02,
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "novelty_status": "UNCHARTED_CANDIDATE",
+        "fft_stripe_ratio": 4.64,
+        "mean_slope_deg": 4.54,
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "redteam_reason": "Visual inspection: textbook sub-canopy circular prehistoric Veluwe barrow mound (~22m diameter, +75-93cm symmetric bell-curve profile in both E-W and N-S cross-sections, SYM=0.95, SNR=10.02 sigma, P=0.820) seated on ridge-end beneath dense Vierhouten woodland; uncharted in Wikidata/OSM.",
+        "visual_inspected": true,
+        "plate_path": "docs/plates/CHT-NL-203.jpg",
+        "data_sources": "PDOK_AHN4_0.5m_DTM; Sentinel2_L2A; Esri_World_Imagery_z17",
+        "google_maps_url": "https://www.google.com/maps/@?api=1&map_action=map&center=52.310742,5.874354&zoom=18&basemap=satellite",
+        "osm_url": "https://www.openstreetmap.org/?mlat=52.310742&mlon=5.874354#map=17/52.310742/5.874354"
       }
     },
     {
@@ -525,6 +760,53 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          2.915039,
+          49.3841
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-FR-016",
+        "theater": "FRANCE_LIDAR_HD",
+        "country": "France",
+        "region": "Hauts-de-France \u2014 For\u00eat de Compi\u00e8gne (Central)",
+        "lat": 49.3841,
+        "lon": 2.915039,
+        "morphology": "barrow_mound",
+        "diameter_or_length_m": 14.0,
+        "width_m": 14.0,
+        "relief_amplitude_cm": 41.7,
+        "canopy_occluded": true,
+        "family_a_lidar_bf": 11.743,
+        "family_b_cropmark_bf": 0.27,
+        "family_c_sar_optical_bf": 1.1,
+        "family_d_context_bf": 1.2,
+        "raw_log_bf": 13.744,
+        "calibrated_log_bf": 1.4333,
+        "posterior_prob": 0.8074,
+        "radial_or_ortho_score": 0.926,
+        "snr_sigma": 8.85,
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "novelty_status": "UNCHARTED_CANDIDATE",
+        "fft_stripe_ratio": 2.92,
+        "mean_slope_deg": 0.98,
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "redteam_reason": "Visual inspection: crisp sub-canopy ring-ditched circular barrow/tumulus (~16m positive convex dome +25-42cm surrounded by continuous -12cm circular ring-ditch, SYM=0.93, SNR=8.85 sigma, P=0.807) completely concealed under unbroken canopy in For\u00eat de Compi\u00e8gne; uncharted in Wikidata/OSM.",
+        "visual_inspected": true,
+        "plate_path": "docs/plates/CHT-FR-016.jpg",
+        "data_sources": "FR_IGN_LIDAR_HD_05m; Sentinel2_L2A; Esri_World_Imagery_z17",
+        "google_maps_url": "https://www.google.com/maps/@?api=1&map_action=map&center=49.384100,2.915039&zoom=18&basemap=satellite",
+        "osm_url": "https://www.openstreetmap.org/?mlat=49.384100&mlon=2.915039#map=17/49.384100/2.915039"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           7.306812,
           46.912351
         ]
@@ -666,6 +948,53 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          37.612738,
+          31.956416
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-MENA-215",
+        "theater": "MENA_ARID",
+        "country": "Jordan",
+        "region": "Harrat al-Sham - Wisad Pools Far-East Basalt Plain",
+        "lat": 31.956416,
+        "lon": 37.612738,
+        "morphology": "arid_stone_enclosure",
+        "diameter_or_length_m": 18.0,
+        "width_m": 18.0,
+        "relief_amplitude_cm": 16.8,
+        "canopy_occluded": false,
+        "family_a_lidar_bf": 0.0,
+        "family_b_cropmark_bf": 0.0,
+        "family_c_sar_optical_bf": 12.36,
+        "family_d_context_bf": 1.2,
+        "raw_log_bf": 13.377,
+        "calibrated_log_bf": 1.3768,
+        "posterior_prob": 0.7985,
+        "radial_or_ortho_score": 0.729,
+        "snr_sigma": 8.27,
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "novelty_status": "UNCHARTED_CANDIDATE",
+        "fft_stripe_ratio": 0.0,
+        "mean_slope_deg": null,
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "redteam_reason": "Visual inspection: unmistakable prehistoric basalt multi-cellular stone enclosure cluster (~24m 4-chamber core + 2-cell northern satellite compound) on dark basalt promontory overlooking pale wadi in Wisad Pools sector; SNR=8.27 sigma, P=0.798, uncharted in Wikidata/OSM.",
+        "visual_inspected": true,
+        "plate_path": "docs/plates/CHT-MENA-215.jpg",
+        "data_sources": "Esri_z18_0.51m_Optical; Sentinel1_RTC_SAR; COP_DEM_GLO30",
+        "google_maps_url": "https://www.google.com/maps/@?api=1&map_action=map&center=31.956416,37.612738&zoom=18&basemap=satellite",
+        "osm_url": "https://www.openstreetmap.org/?mlat=31.956416&mlon=37.612738#map=17/31.956416/37.612738"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           0.676059,
           52.453651
         ]
@@ -753,6 +1082,53 @@
         "data_sources": "Wales_1m_DTM; Sentinel2_L2A; Esri_World_Imagery_z17",
         "google_maps_url": "https://www.google.com/maps/@?api=1&map_action=map&center=53.192315,-4.272137&zoom=18&basemap=satellite",
         "osm_url": "https://www.openstreetmap.org/?mlat=53.192315&mlon=-4.272137#map=17/53.192315/-4.272137"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.061603,
+          48.683675
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-FR-020",
+        "theater": "FRANCE_LIDAR_HD",
+        "country": "France",
+        "region": "Lorraine \u2014 For\u00eat de Haye (Central Plateau)",
+        "lat": 48.683675,
+        "lon": 6.061603,
+        "morphology": "rectilinear_enclosure",
+        "diameter_or_length_m": 14.0,
+        "width_m": 14.0,
+        "relief_amplitude_cm": 60.7,
+        "canopy_occluded": false,
+        "family_a_lidar_bf": 11.607,
+        "family_b_cropmark_bf": 0.27,
+        "family_c_sar_optical_bf": 0.0,
+        "family_d_context_bf": 1.2,
+        "raw_log_bf": 12.822,
+        "calibrated_log_bf": 1.2914,
+        "posterior_prob": 0.7844,
+        "radial_or_ortho_score": 0.927,
+        "snr_sigma": 8.13,
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "novelty_status": "UNCHARTED_CANDIDATE",
+        "fft_stripe_ratio": 1.72,
+        "mean_slope_deg": 0.77,
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "redteam_reason": "Visual inspection: unmistakable sub-canopy Gallo-Roman multi-room rectilinear stone-walled enclosure/villa complex (~90m x 55m partitioned rectangular wall footings +20-40cm relief + adjoining northern enclosure wall, SYM=0.93, SNR=8.13 sigma, P=0.784) completely hidden beneath unbroken dense forest canopy in For\u00eat de Haye; uncharted in Wikidata/OSM.",
+        "visual_inspected": true,
+        "plate_path": "docs/plates/CHT-FR-020.jpg",
+        "data_sources": "FR_IGN_LIDAR_HD_05m; Sentinel2_L2A; Esri_World_Imagery_z17",
+        "google_maps_url": "https://www.google.com/maps/@?api=1&map_action=map&center=48.683675,6.061603&zoom=18&basemap=satellite",
+        "osm_url": "https://www.openstreetmap.org/?mlat=48.683675&mlon=6.061603#map=17/48.683675/6.061603"
       }
     },
     {

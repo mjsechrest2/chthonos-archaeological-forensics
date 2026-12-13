@@ -1,11 +1,11 @@
 """
-CHTHONOS v2.0 ("Operation Stratigraphy") — Publication-Grade Forensic Evidence Plate Generator.
+CHTHONOS v2.1 ("Operation Deep Field") — Publication-Grade Forensic Evidence Plate Generator.
 
 Renders:
 1. Individual 6-panel Forensic Evidence Plates (`docs/plates/{candidate_id}.jpg`)
    supporting Bare-Earth LiDAR theaters (UK, NL, CH, US + v2.0 Germany NRW,
-   Belgium Flanders, Wales, Estonia) and Arid Optical+SAR theaters (MENA,
-   South America, North Africa).
+   Belgium Flanders, Wales, Estonia + v2.1 France IGN LiDAR HD 0.5m) and
+   Arid Optical+SAR theaters (MENA, South America, North Africa).
 2. Per-theater Composite Master Plates (`docs/plates/theater_{slug}_plate.jpg`)
    showing the top Ironclad survivors side-by-side.
 3. Global Multi-Theater Showcase Plate (`docs/plates/chthonos_global_master_plate.jpg`).
@@ -54,7 +54,7 @@ STATUS_STYLES: Dict[str, Tuple[str, str]] = {
     "KILLED_LOW_SNR": (ACCENT_SLATE, "KILLED: LOW SNR"),
 }
 
-PIPELINE_VERSION = "CHTHONOS v2.0 (Operation Stratigraphy)"
+PIPELINE_VERSION = "CHTHONOS v2.1 (Operation Deep Field)"
 
 THEATER_SLUGS: Dict[str, str] = {
     # v1.0 theaters
@@ -70,6 +70,8 @@ THEATER_SLUGS: Dict[str, str] = {
     "WALES_LIDAR_1M": "wales_lidar",
     "ESTONIA_MAAAMET_1M": "estonia_baltic",
     "NORTH_AFRICA_ARID": "north_africa_arid",
+    # v2.1 theaters
+    "FRANCE_LIDAR_HD": "france_lidarhd",
 }
 
 # Human-readable short names (plate titles / global showcase)
@@ -85,12 +87,13 @@ THEATER_LABELS: Dict[str, str] = {
     "WALES_LIDAR_1M": "Wales (NRW/WG 1m LiDAR)",
     "ESTONIA_MAAAMET_1M": "Estonia (Maa-amet 1m DTM)",
     "NORTH_AFRICA_ARID": "North Africa Arid (Optical + S1 SAR)",
+    "FRANCE_LIDAR_HD": "France (IGN LiDAR HD 0.5m)",
 }
 
 # Arid optical+SAR theaters (no bare-earth LiDAR; Esri optical is primary)
 ARID_THEATERS = frozenset({"MENA_ARID", "SOUTH_AMERICA_ANDEAN", "NORTH_AFRICA_ARID"})
 # Native LiDAR DTM resolution fallbacks (used only if patch lacks pixel_size_m)
-HALF_METER_THEATERS = frozenset({"NETHERLANDS_AHN4", "SWITZERLAND_ALTI3D"})
+HALF_METER_THEATERS = frozenset({"NETHERLANDS_AHN4", "SWITZERLAND_ALTI3D", "FRANCE_LIDAR_HD"})
 LIDAR_SOURCE_LABELS: Dict[str, str] = {
     "UK_ENGLAND_LIDAR": "EA 1m DTM",
     "NETHERLANDS_AHN4": "AHN4 0.5m DTM",
@@ -100,6 +103,7 @@ LIDAR_SOURCE_LABELS: Dict[str, str] = {
     "BELGIUM_FLANDERS_DHMV": "DHMV II DTM",
     "WALES_LIDAR_1M": "Wales 1m DTM",
     "ESTONIA_MAAAMET_1M": "Maa-amet DTM",
+    "FRANCE_LIDAR_HD": "IGN LiDAR HD 0.5m",
 }
 
 # Registry distance keys -> short telemetry labels (generic: any `*_nearest_m` is shown)
@@ -113,6 +117,7 @@ REGISTRY_LABELS: Dict[str, str] = {
     "nrw_bodendenkmal_nearest_m": "NRW-BD",
     "onroerend_erfgoed_nearest_m": "OE",
     "muinsus_nearest_m": "Muinsus",
+    "merimee_nearest_m": "Mérimée",
     "pleiades_nearest_m": "Pleiades",
 }
 
@@ -811,7 +816,7 @@ def render_theater_master_plate(
 
     fig.text(
         0.03, 1.0 - (0.18 / fig_h),
-        f"CHTHONOS v2.0 THEATER MASTER PLATE  |  {theater_label(theater_name)}  ({len(candidates)} IRONCLAD {'SURVIVOR' if len(candidates) == 1 else 'SURVIVORS'}"
+        f"CHTHONOS v2.1 THEATER MASTER PLATE  |  {theater_label(theater_name)}  ({len(candidates)} IRONCLAD {'SURVIVOR' if len(candidates) == 1 else 'SURVIVORS'}"
         + (f", TOP {n} SHOWN)" if len(candidates) > n else ")"),
         color=TEXT_PRIMARY, fontsize=14.0, fontweight="bold", va="top",
     )
@@ -943,7 +948,7 @@ def render_global_master_plate(
 
     fig.text(
         0.022, 1.0 - 0.30 / fig_h,
-        "CHTHONOS v2.0 \"OPERATION STRATIGRAPHY\" — GLOBAL MULTI-THEATER ARCHAEOLOGICAL DISCOVERY SHOWCASE",
+        "CHTHONOS v2.1 \"OPERATION DEEP FIELD\" — GLOBAL MULTI-THEATER ARCHAEOLOGICAL DISCOVERY SHOWCASE",
         color=TEXT_PRIMARY, fontsize=15.0, fontweight="bold", va="top",
     )
     fig.text(
@@ -1011,7 +1016,7 @@ def render_audit_contact_sheet(
     candidates: List[Dict[str, Any]],
     out_path: str | Path,
     base_dir: Optional[Path] = None,
-    title: str = "CHTHONOS v2.0 VISUAL RED-TEAM CONTACT SHEET",
+    title: str = "CHTHONOS v2.1 VISUAL RED-TEAM CONTACT SHEET",
     dpi: int = 140,
 ) -> Optional[Path]:
     """Render a crisp 4-column visual triage contact sheet (VAT/Opt | SLRM/Zoom | SVF/SAR | Optical Truth)."""

@@ -1733,3 +1733,110 @@ def fetch_ee_maaamet_dtm(
         res_m=res_m,
         use_cache=use_cache,
     )
+
+
+# ---------------------------------------------------------------------------
+# 9. CHTHONOS v2.1 France IGN LiDAR HD 0.5m Bare-Earth DTM (EPSG:2154)
+# ---------------------------------------------------------------------------
+
+def fetch_fr_lidarhd_dtm(
+    lat: float,
+    lon: float,
+    half_size_m: float = 300.0,
+    res_m: float = 0.5,
+    use_cache: bool = True,
+) -> Tuple[np.ndarray, Dict[str, Any]]:
+    """Fetch France IGN LiDAR HD 0.5m Bare-Earth DTM via Geoplateforme WMS-R 1.3.0 (EPSG:2154)."""
+    params = {
+        "lat": round(float(lat), 6),
+        "lon": round(float(lon), 6),
+        "half_size_m": float(half_size_m),
+        "res_m": float(res_m),
+    }
+    if use_cache:
+        cached = _load_cache("fr_lidarhd_dtm", params)
+        if cached is not None:
+            return cached
+
+    tr = _get_transformer("EPSG:4326", "EPSG:2154")
+    cx, cy = tr.transform(float(lon), float(lat))
+    res_f = float(res_m)
+    min_x = math.floor((cx - half_size_m) / res_f) * res_f
+    max_x = math.ceil((cx + half_size_m) / res_f) * res_f
+    min_y = math.floor((cy - half_size_m) / res_f) * res_f
+    max_y = math.ceil((cy + half_size_m) / res_f) * res_f
+    width = max(1, int(round((max_x - min_x) / res_f)))
+    height = max(1, int(round((max_y - min_y) / res_f)))
+    dst_tf = transform_from_bounds(min_x, min_y, max_x, max_y, width, height)
+
+    wms_url = "https://data.geopf.fr/wms-r/wms"
+    layer_id = "IGNF_LIDAR-HD_MNT_ELEVATION.ELEVATIONGRIDCOVERAGE.LAMB93"
+    query = {
+        "SERVICE": "WMS",
+        "VERSION": "1.3.0",
+        "REQUEST": "GetMap",
+        "LAYERS": layer_id,
+        "STYLES": "",
+        "CRS": "EPSG:2154",
+        "BBOX": f"{min_x:.3f},{min_y:.3f},{max_x:.3f},{max_y:.3f}",
+        "WIDTH": str(width),
+        "HEIGHT": str(height),
+        "FORMAT": "image/geotiff",
+    }
+
+    last_err: Optional[Exception] = None
+    tiff_bytes: Optional[bytes] = None
+    for attempt in range(4):
+        try:
+            resp = _get_session().get(wms_url, params=query, timeout=45)
+            if resp.status_code == 200:
+                ct = resp.headers.get("Content-Type", "").lower()
+                if (
+                    "tiff" in ct
+                    or resp.content[:4] in (b"II*\x00", b"MM\x00*", b"II+\x00", b"MM\x00+")
+                ):
+                    tiff_bytes = resp.content
+                    break
+                last_err = RuntimeError(
+                    f"FR_IGN_LIDAR_HD_05m WMS returned non-GeoTIFF (ct={ct}): {resp.text[:250]}"
+                )
+            else:
+                last_err = RuntimeError(
+                    f"FR_IGN_LIDAR_HD_05m WMS failed ({resp.status_code}): {resp.text[:250]}"
+                )
+        except Exception as exc:
+            last_err = exc
+        if attempt < 3:
+            time.sleep(1.5 * (attempt + 1))
+
+    if tiff_bytes is None:
+        raise last_err or RuntimeError("FR_IGN_LIDAR_HD_05m WMS failed after retries")
+
+    with MemoryFile(tiff_bytes) as mem:
+        with mem.open() as src:
+            raw = src.read(1).astype(np.float32)
+            raw[~np.isfinite(raw)] = np.nan
+            raw[raw < -1000.0] = np.nan
+            raw[np.isclose(raw, -99999.0, rtol=1e-5, atol=1e-3)] = np.nan
+            arr = _mask_nodata_float32(raw, src.nodata)
+            tf = src.transform if (src.transform is not None and src.transform != Affine.identity()) else dst_tf
+            pix_m = float(abs(src.res[0])) if src.res and src.res[0] > 0 else res_f
+
+    valid_frac = float(np.mean(np.isfinite(arr)))
+    meta = _make_meta(
+        crs_str="EPSG:2154",
+        transform=tf,
+        shape=arr.shape,
+        pixel_size_m=pix_m,
+        source="FR_IGN_LIDAR_HD_05m",
+        center_lat=lat,
+        center_lon=lon,
+        extra={
+            "layer_id": layer_id,
+            "requested_res_m": res_f,
+            "valid_fraction": valid_frac,
+        },
+    )
+    if use_cache:
+        _save_cache("fr_lidarhd_dtm", params, arr, meta)
+    return arr, meta

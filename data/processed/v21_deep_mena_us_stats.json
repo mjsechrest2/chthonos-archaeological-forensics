@@ -1,0 +1,42 @@
+{
+  "campaign": "CHTHONOS v2.1 Wave 5 Deep Field (MENA + US)",
+  "generated_utc": "2026-12-13T22:49:33.584492+00:00",
+  "calibration_frozen": true,
+  "totals": {
+    "tiles_attempted": 47,
+    "tiles_screened": 42,
+    "total_area_km2": 37.27,
+    "raw_detections": 1028,
+    "auto_killed_modern": 6,
+    "auto_killed_known": 0,
+    "forwarded_to_redteam": 34
+  },
+  "theaters": {
+    "MENA_ARID": {
+      "theater": "MENA_ARID",
+      "wave": "v21_deep_field_wave5",
+      "tiles_attempted": 24,
+      "tiles_screened": 24,
+      "jordan_tiles": 14,
+      "saudi_tiles": 10,
+      "total_area_km2": 19.44,
+      "raw_detections": 375,
+      "auto_killed_modern": 0,
+      "auto_killed_known": 0,
+      "forwarded_to_redteam": 24,
+      "elapsed_s": 320.1
+    },
+    "US_3DEP_LIDAR": {
+      "theater": "US_3DEP_LIDAR",
+      "wave": "v21_deep_field_wave5",
+      "tiles_attempted": 23,
+      "tiles_screened": 18,
+      "total_area_km2": 17.83,
+      "raw_detections": 653,
+      "auto_killed_modern": 6,
+      "auto_killed_known": 0,
+      "forwarded_to_redteam": 10,
+      "elapsed_s": 315.7
+    }
+  }
+}

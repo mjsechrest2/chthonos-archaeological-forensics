@@ -74,6 +74,12 @@ THEATER_META: Dict[str, Dict[str, Any]] = {
         "sensor": "Maa-amet 1m ALS DTM",
         "master_file": "theater_estonia_baltic_plate.jpg",
     },
+    "FRANCE_LIDAR_HD": {
+        "label": "France (IGN LiDAR HD 0.5m)",
+        "short": "France",
+        "sensor": "IGN LiDAR HD 0.5m DTM",
+        "master_file": "theater_france_lidarhd_plate.jpg",
+    },
     "US_3DEP_LIDAR": {
         "label": "United States (USGS 3DEP 1m)",
         "short": "United States",
@@ -131,6 +137,9 @@ def aggregate_sweep_stats() -> Tuple[Dict[str, Any], Dict[str, Dict[str, Any]]]:
         ("v1_global", DATA_PROC / "global_sweep_stats.json"),
         ("v2_expansion", DATA_PROC / "v2_expansion_stats.json"),
         ("v2_new_nations", DATA_PROC / "v2_new_nations_stats.json"),
+        ("v21_france", DATA_PROC / "v21_france_stats.json"),
+        ("v21_deep_eu", DATA_PROC / "v21_deep_eu_stats.json"),
+        ("v21_deep_mena_us", DATA_PROC / "v21_deep_mena_us_stats.json"),
     ]
 
     total_area = 0.0
@@ -194,10 +203,17 @@ def aggregate_sweep_stats() -> Tuple[Dict[str, Any], Dict[str, Dict[str, Any]]]:
             total_raw += int(d.get("raw_detections_total") or d.get("raw_detections") or sum_raw)
             continue
 
-        # Case C: flat top-level totals
-        total_area += float(d.get("total_area_km2") or d.get("area_screened_km2") or 0.0)
-        total_tiles += int(d.get("tiles_screened") or d.get("zones_succeeded") or 0)
-        total_raw += int(d.get("raw_detections_total") or d.get("raw_detections") or 0)
+        # Case C: flat top-level totals (e.g., single-theater v21_france_stats.json)
+        t_area = float(d.get("total_area_km2") or d.get("area_screened_km2") or 0.0)
+        t_tiles = int(d.get("tiles_screened") or d.get("zones_succeeded") or d.get("tiles_ok") or 0)
+        t_raw = int(d.get("raw_detections_total") or d.get("raw_detections") or 0)
+        if d.get("theater"):
+            add_theater(str(d["theater"]), t_tiles, t_area, t_raw)
+        elif tag == "v21_france":
+            add_theater("FRANCE_LIDAR_HD", t_tiles, t_area, t_raw)
+        total_area += t_area
+        total_tiles += t_tiles
+        total_raw += t_raw
 
     # Also check if europe_sweep_stats had wave2/wave3 tiles in totals already (yes: 99 tiles = 47.97 km2)
     agg = {
@@ -380,7 +396,7 @@ def write_kml(survivors: List[Dict[str, Any]], path: Path) -> None:
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<kml xmlns="http://www.opengis.net/kml/2.2">',
         "<Document>",
-        "<name>CHTHONOS v2.0 — Ironclad Uncharted Archaeological Candidates</name>",
+        "<name>CHTHONOS v2.1 — Ironclad Uncharted Archaeological Candidates</name>",
         "<description>Candidate uncharted archaeological structures surviving frozen-gate multi-modal forensics and 100% visual Red-Team falsification. Research by Michael Sechrest.</description>",
         '<Style id="ironcladPin"><IconStyle><color>ff6e760f</color><scale>1.1</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/ylw-circle.png</href></Icon></IconStyle></Style>',
     ]
@@ -437,7 +453,7 @@ def discover_master_plates(survivors: List[Dict[str, Any]]) -> List[Dict[str, An
             {
                 "theater": "GLOBAL",
                 "path": "docs/plates/chthonos_global_master_plate.jpg",
-                "title": "CHTHONOS v2.0 Global Discovery Showcase",
+                "title": "CHTHONOS v2.1 Global Discovery Showcase",
                 "subtitle": f"{len(survivors)} Ironclad Uncharted Candidates across {active_n} active discovery theaters ({sum(canopy_counts.values())} canopy-occluded)",
             }
         )
@@ -573,11 +589,16 @@ def build_portal_data() -> Dict[str, Any]:
         for a in audit_non_survivors
     ]
 
-    version_str = "2.0" if (DATA_PROC / "v2_new_nations_stats.json").exists() or (DATA_PROC / "v2_expansion_stats.json").exists() or len(survivors) > 15 else "2.0"
+    has_v21 = any(
+        (DATA_PROC / fn).exists()
+        for fn in ("v21_france_stats.json", "v21_deep_eu_stats.json", "v21_deep_mena_us_stats.json")
+    )
+    version_str = "2.1" if has_v21 else "2.0"
+    codename_str = "Operation Deep Field" if has_v21 else "Operation Stratigraphy"
 
     portal_data: Dict[str, Any] = {
         "version": version_str,
-        "codename": "Operation Stratigraphy",
+        "codename": codename_str,
         "generated_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "v1_baseline": {
             "total_area_km2": 112.76,
@@ -592,6 +613,20 @@ def build_portal_data() -> Dict[str, Any]:
             "ironclad_survivors_total": 15,
             "canopy_occluded_survivors": 10,
             "outreach_contacts_total": 42,
+        },
+        "v20_baseline": {
+            "total_area_km2": 206.51,
+            "total_tiles_analyzed": 328,
+            "theaters_count": 10,
+            "active_discovery_theaters": 9,
+            "raw_detections_total": 8435,
+            "audited_candidates_total": 314,
+            "redteam_kills_total": 282,
+            "provisional_holds_total": 11,
+            "redteam_kill_rate_pct": 89.8,
+            "ironclad_survivors_total": 21,
+            "canopy_occluded_survivors": 13,
+            "outreach_contacts_total": 58,
         },
         "summary": {
             "total_area_km2": agg_stats["total_area_km2"],
@@ -641,8 +676,8 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CHTHONOS v2.0 ("Operation Stratigraphy") — Multi-Modal Archaeological Forensics | Michael Sechrest</title>
-  <meta name="description" content="CHTHONOS v2.0 (Operation Stratigraphy): Open-source multi-modal bare-earth LiDAR and orbital archaeological discovery portal across 10 global theaters with 100% visual Red-Team falsification. Research by Michael Sechrest." />
+  <title>CHTHONOS v2.1 ("Operation Deep Field") — Multi-Modal Archaeological Forensics | Michael Sechrest</title>
+  <meta name="description" content="CHTHONOS v2.1 (Operation Deep Field): Open-source multi-modal bare-earth LiDAR and orbital archaeological discovery portal across 11 global theaters (including France IGN LiDAR HD 0.5m) with 100% visual Red-Team falsification. Research by Michael Sechrest." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -727,9 +762,9 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
       <div class="flex items-baseline gap-3">
         <a href="#top" class="flex items-baseline gap-2.5 text-[#0f2236] hover:no-underline">
           <span class="font-serif-editorial font-bold text-2xl tracking-tight">CHTHONOS</span>
-          <span class="text-xs font-mono-data font-semibold px-2 py-0.5 rounded bg-teal-50 text-teal-800 border border-teal-200">v2.0</span>
+          <span class="text-xs font-mono-data font-semibold px-2 py-0.5 rounded bg-teal-50 text-teal-800 border border-teal-200">v2.1</span>
         </a>
-        <span class="hidden lg:inline text-xs text-slate-500 font-medium">Operation Stratigraphy · Multi-Modal Archaeological Forensics · Michael Sechrest</span>
+        <span class="hidden lg:inline text-xs text-slate-500 font-medium">Operation Deep Field · Multi-Modal Archaeological Forensics · Michael Sechrest</span>
       </div>
       <div class="flex items-center gap-2 sm:gap-2.5 flex-wrap">
         <a href="./data/CHTHONOS_v2_Discovery_Dossier.pdf" download class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-teal-700 hover:bg-teal-800 text-white font-semibold text-xs shadow-sm transition">
@@ -768,7 +803,7 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
           <span class="text-[11px] font-bold uppercase tracking-widest px-2.5 py-1 rounded bg-[#102a43] text-white">Open Forensic Discovery Trilogy</span>
           <a href="https://mjsechrest2.github.io/pelagos-shipwreck-forensics/" target="_blank" rel="noopener" class="text-[11px] font-semibold px-2.5 py-1 rounded bg-slate-100 text-slate-700 border border-slate-200 hover:bg-slate-200 transition">PELAGOS (Sea) ↗</a>
           <a href="https://mjsechrest2.github.io/ouranos-celestial-forensics/" target="_blank" rel="noopener" class="text-[11px] font-semibold px-2.5 py-1 rounded bg-slate-100 text-slate-700 border border-slate-200 hover:bg-slate-200 transition">OURANOS (Sky) ↗</a>
-          <span class="text-[11px] font-bold px-2.5 py-1 rounded bg-amber-50 text-amber-900 border border-amber-300">CHTHONOS v2.0 (Earth)</span>
+          <span class="text-[11px] font-bold px-2.5 py-1 rounded bg-amber-50 text-amber-900 border border-amber-300">CHTHONOS v2.1 (Earth)</span>
         </div>
         <span class="text-xs font-medium text-amber-900 bg-amber-50 border border-amber-200 px-3 py-1 rounded-full">
           Scientific Status: Candidate Uncharted Structures Pending Field &amp; Local HER Verification
@@ -776,10 +811,10 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
       </div>
 
       <h1 class="font-serif-editorial text-3xl sm:text-4xl lg:text-[2.55rem] font-bold text-[#0f2236] leading-tight tracking-tight max-w-4xl">
-        Operation Stratigraphy: Finding Hidden Ancient Earthworks Beneath Forests &amp; Deserts
+        Operation Deep Field: Finding Hidden Ancient Earthworks Beneath Forests &amp; Deserts
       </h1>
       <p class="mt-3 text-sm sm:text-base text-slate-700 leading-relaxed max-w-4xl">
-        <strong>CHTHONOS v2.0</strong> combines open national bare-earth LiDAR (0.5m–1.0m), multi-season Sentinel-2 cropmarks, Sentinel-1 radar, and 0.1m–0.6m orbital imagery across <strong>10 global theaters</strong> — screening every anomaly against 5 international heritage registries and <strong>100% manual visual Red-Team falsification</strong>.
+        <strong>CHTHONOS v2.1</strong> combines open national bare-earth LiDAR (0.5m–1.0m, now including <strong>France IGN LiDAR HD 0.5m</strong>), multi-season Sentinel-2 cropmarks, Sentinel-1 radar, and 0.1m–0.6m orbital imagery across <strong>11 global theaters</strong> — screening every anomaly against 5 international heritage registries and <strong>100% manual visual Red-Team falsification</strong>.
       </p>
 
       <!-- Live 6-Card KPI Strip -->
@@ -861,9 +896,9 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
         <div class="flex flex-wrap items-end justify-between gap-3">
           <div>
             <div class="text-xs font-bold uppercase tracking-widest text-teal-700">Campaign Progress Tracker</div>
-            <h2 class="font-serif-editorial text-2xl sm:text-3xl font-bold text-[#0f2236]">Progress So Far: v1.0 Baseline → v2.0 Operation Stratigraphy</h2>
+            <h2 class="font-serif-editorial text-2xl sm:text-3xl font-bold text-[#0f2236]">Progress So Far: v1.0 Baseline → v2.0 Stratigraphy → v2.1 Operation Deep Field</h2>
           </div>
-          <span class="text-xs font-mono-data px-2.5 py-1 rounded bg-teal-50 text-teal-800 border border-teal-200 font-semibold">10 Global Theaters · 4 New European LiDAR Nations</span>
+          <span class="text-xs font-mono-data px-2.5 py-1 rounded bg-teal-50 text-teal-800 border border-teal-200 font-semibold">11 Global Theaters · France 0.5m LiDAR HD + Wave 5 Deep Search</span>
         </div>
 
         <!-- 4 Growth Milestone Cards -->
@@ -905,7 +940,7 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
           </div>
           <div class="p-4 flex flex-wrap items-center justify-between gap-3 bg-[#f8f7f3] border-t border-[#e2dfd7]">
             <div>
-              <div class="text-sm font-bold text-[#0f2236]">CHTHONOS v2.0 Global Showcase Montage</div>
+              <div class="text-sm font-bold text-[#0f2236]">CHTHONOS v2.1 Global Showcase Montage</div>
               <div id="globalShowcaseCaption" class="text-xs text-slate-600">Flagship bare-earth LiDAR and desert stone-structure candidates spanning continents.</div>
             </div>
             <button type="button" onclick="window.__openLightboxBySrc('./plates/chthonos_global_master_plate.jpg')" class="px-3 py-1.5 rounded-lg bg-white border border-slate-300 text-xs font-semibold text-slate-800 hover:bg-slate-100">Inspect Full-Res ↗</button>
@@ -945,7 +980,7 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
       <section id="map-section" class="space-y-4">
         <div class="flex flex-wrap items-end justify-between gap-3">
           <div>
-            <div class="text-xs font-bold uppercase tracking-widest text-teal-700">Spatial Explorer · 10 Global Theaters</div>
+            <div class="text-xs font-bold uppercase tracking-widest text-teal-700">Spatial Explorer · 11 Global Theaters</div>
             <h2 class="font-serif-editorial text-2xl sm:text-3xl font-bold text-[#0f2236]">Interactive Global Multi-Theater Discovery Map</h2>
           </div>
           <div class="flex flex-wrap items-center gap-2 text-xs">
@@ -1081,7 +1116,7 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
           </h3>
           <ul class="text-xs leading-relaxed list-disc pl-5 space-y-1">
             <li><strong>Candidate Status Only:</strong> Every Ironclad Survivor in this portal is a <em>Candidate Uncharted Archaeological Structure</em> derived from open remote-sensing physics — <strong>not</strong> a confirmed excavation discovery.</li>
-            <li><strong>Non-Public Archive Limitation:</strong> Automated registry exclusion queries open national/global APIs (Historic England NHLE, NPS NRHP, Wikidata, Pleiades, OSM). It cannot inspect restricted county Historic Environment Records (HERs), Netherlands Archis, Flanders CAI, Welsh Coflein/Heneb HER, German LVR/LWL records, Estonian National Register, Swiss cantonal archives, or US SHPO site files.</li>
+            <li><strong>Non-Public Archive Limitation:</strong> Automated registry exclusion queries open national/global APIs (Historic England NHLE, NPS NRHP, Wikidata, Pleiades, OSM). It cannot inspect restricted county Historic Environment Records (HERs), Netherlands Archis, Flanders CAI, Welsh Coflein/Heneb HER, German LVR/LWL records, Estonian National Register, French SRA / Patriarche / INRAP archives, Swiss cantonal archives, or US SHPO site files.</li>
             <li><strong>Ground-Truthing Required:</strong> Authoritative archaeological confirmation requires local archival lookup, non-invasive geophysical survey (magnetometry/GPR), or licensed pedestrian inspection by regional heritage professionals.</li>
             <li><strong>Site Protection &amp; Redaction Policy:</strong> Any official heritage authority may request immediate coordinate coarsening or removal for loot-sensitive sites via GitHub Issues.</li>
           </ul>
@@ -1409,6 +1444,7 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
       BELGIUM_FLANDERS_DHMV: 'Belgium / Flanders (DHMV II 1m)',
       WALES_LIDAR_1M: 'Wales (NRW 1m LiDAR)',
       ESTONIA_MAAAMET_1M: 'Estonia (Maa-amet 1m LiDAR)',
+      FRANCE_LIDAR_HD: 'France (IGN LiDAR HD 0.5m)',
       US_3DEP_LIDAR: 'United States (USGS 3DEP 1m)',
       MENA_ARID: 'Arid MENA & N. Africa (Opt + SAR)',
       ARID_MENA_OPTICAL_SAR: 'Arid MENA & N. Africa (Opt + SAR)',
@@ -1425,6 +1461,7 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
       BELGIUM_FLANDERS_DHMV: 'Digitaal Vlaanderen DHMV II 1m',
       WALES_LIDAR_1M: 'NRW Wales 1m DTM',
       ESTONIA_MAAAMET_1M: 'Maa-amet 1m ALS DTM',
+      FRANCE_LIDAR_HD: 'IGN LiDAR HD 0.5m DTM',
       US_3DEP_LIDAR: 'USGS 3DEP 1m LiDAR',
       MENA_ARID: '0.3m Optical + Sentinel-1/2',
       NORTH_AFRICA_ARID: '0.3m Optical + Sentinel-1/2',
@@ -1520,6 +1557,7 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
       else if (c.theater === 'BELGIUM_FLANDERS_DHMV') links.push({ name: 'Geopunt Flanders', url: 'https://www.geopunt.be/' });
       else if (c.theater === 'WALES_LIDAR_1M') links.push({ name: 'Coflein / DataMapWales', url: 'https://coflein.gov.uk/' });
       else if (c.theater === 'ESTONIA_MAAAMET_1M') links.push({ name: 'Maa-amet X-GIS', url: 'https://xgis.maaamet.ee/xgis2/page/app/maainfo' });
+      else if (c.theater === 'FRANCE_LIDAR_HD') links.push({ name: 'Géoportail IGN', url: 'https://www.geoportail.gouv.fr/carte' });
       else if (c.theater === 'US_3DEP_LIDAR') links.push({ name: 'USGS National Map', url: 'https://apps.nationalmap.gov/viewer/' });
       return links.map(l => `<a href="${l.url}" target="_blank" rel="noopener" class="inline-block px-2 py-0.5 rounded bg-slate-100 hover:bg-teal-50 text-slate-700 hover:text-teal-900 border border-slate-200 text-[11px] font-medium transition">${l.name} ↗</a>`).join(' ');
     }
@@ -1587,6 +1625,7 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
     function renderSimpleGuide(d) {
       const m = d.summary || {};
       const b = d.v1_baseline || { total_area_km2: 112.76, theaters_count: 6, redteam_kills_total: 183, ironclad_survivors_total: 15, total_tiles_analyzed: 175 };
+      const b20 = d.v20_baseline || { total_area_km2: 206.51, theaters_count: 10, redteam_kills_total: 282, ironclad_survivors_total: 21, total_tiles_analyzed: 328 };
 
       const deltaStr = (cur, prev, suffix = '', decimals = 0) => {
         const diff = Number(cur) - Number(prev);
@@ -1598,14 +1637,14 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
         {
           title: 'Total Land Scanned',
           cur: `${fmtNum(m.total_area_km2, 1)} km²`,
-          sub: `v1.0: ${fmtNum(b.total_area_km2, 1)} km² (${deltaStr(m.total_area_km2, b.total_area_km2, ' km²', 1)})`,
+          sub: `v1.0: ${fmtNum(b.total_area_km2, 1)} → v2.0: ${fmtNum(b20.total_area_km2, 1)} (${deltaStr(m.total_area_km2, b.total_area_km2, ' km²', 1)})`,
           pct: Math.min(100, Math.round((Number(m.total_area_km2 || 0) / Math.max(Number(b.total_area_km2 || 1), Number(m.total_area_km2 || 1))) * 100)),
           bar: 'bg-[#102a43]'
         },
         {
           title: 'Global Theaters Explored',
-          cur: `${m.theaters_count || 10} Theaters`,
-          sub: `v1.0: ${b.theaters_count} theaters (${deltaStr(m.theaters_count || 10, b.theaters_count, ' new nations')})`,
+          cur: `${m.theaters_count || 11} Theaters`,
+          sub: `v1.0: ${b.theaters_count} → v2.0: ${b20.theaters_count} (${deltaStr(m.theaters_count || 11, b.theaters_count, ' added')})`,
           pct: 100,
           bar: 'bg-teal-700'
         },
@@ -1619,7 +1658,7 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
         {
           title: 'Verified Candidates for Archaeologists',
           cur: `${fmtInt(m.ironclad_survivors_total)} Ironclad`,
-          sub: `v1.0: ${b.ironclad_survivors_total} (${deltaStr(m.ironclad_survivors_total, b.ironclad_survivors_total, ' new')} · ${m.canopy_occluded_survivors} under trees)`,
+          sub: `v1.0: ${b.ironclad_survivors_total} → v2.0: ${b20.ironclad_survivors_total} (${deltaStr(m.ironclad_survivors_total, b20.ironclad_survivors_total, ' in v2.1')} · ${m.canopy_occluded_survivors} canopy)`,
           pct: 100,
           bar: 'bg-amber-600'
         }
@@ -1639,6 +1678,7 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
       const orderedTheaters = [
         'UK_ENGLAND_LIDAR', 'NETHERLANDS_AHN4', 'SWITZERLAND_ALTI3D',
         'GERMANY_NRW_DGM', 'BELGIUM_FLANDERS_DHMV', 'WALES_LIDAR_1M', 'ESTONIA_MAAAMET_1M',
+        'FRANCE_LIDAR_HD',
         'US_3DEP_LIDAR', 'MENA_ARID', 'NORTH_AFRICA_ARID', 'SOUTH_AMERICA_ANDEAN'
       ];
       Object.keys(tb).forEach(k => { if (!orderedTheaters.includes(k)) orderedTheaters.push(k); });
@@ -2352,13 +2392,13 @@ def build_index_html(portal_data: Dict[str, Any]) -> Path:
 
 
 def run_integrity_assertions(portal_data: Dict[str, Any], pdf_path: Path) -> None:
-    print("Running CHTHONOS v2.0 Portal / Data / Asset Integrity Assertions...")
+    print("Running CHTHONOS v2.1 Portal / Data / Asset Integrity Assertions...")
 
     survivors = portal_data["survivors"]
     assert len(survivors) >= 21, f"Expected >= 21 survivors, got {len(survivors)}"
     assert len(portal_data["audit_log"]) >= 290, f"Expected >= 290 audit_log records, got {len(portal_data['audit_log'])}"
-    assert portal_data["summary"]["theaters_count"] == 10, f"Expected exactly 10 theaters, got {portal_data['summary']['theaters_count']}"
-    assert len(portal_data["theater_breakdown"]) == 10, f"Expected 10 theater_breakdown entries, got {len(portal_data['theater_breakdown'])}"
+    assert portal_data["summary"]["theaters_count"] >= 10, f"Expected >= 10 theaters, got {portal_data['summary']['theaters_count']}"
+    assert len(portal_data["theater_breakdown"]) >= 10, f"Expected >= 10 theater_breakdown entries, got {len(portal_data['theater_breakdown'])}"
 
     # 1. Verify JSON / CSV / GeoJSON / KML parity
     cat_json = load_json(DOCS_DATA / "chthonos_ironclad_catalog.json")

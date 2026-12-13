@@ -1,59 +1,75 @@
-# CHTHONOS v2.0 ("Operation Stratigraphy") — Multi-Modal Bare-Earth LiDAR & Orbital Archaeological Forensics
+# CHTHONOS v2.1 ("Operation Deep Field") — Multi-Modal Bare-Earth LiDAR & Orbital Archaeological Forensics
 
 **Research by Michael Sechrest** · **Live Interactive Discovery Portal:** [https://mjsechrest2.github.io/chthonos-archaeological-forensics/](https://mjsechrest2.github.io/chthonos-archaeological-forensics/) · **Illustrated PDF Dossier:** [CHTHONOS_v2_Discovery_Dossier.pdf](docs/data/CHTHONOS_v2_Discovery_Dossier.pdf)
 
-Completing the open-source forensic discovery trilogy alongside **[PELAGOS](https://mjsechrest2.github.io/pelagos-shipwreck-forensics/)** *(Sea — Maritime Shipwreck Forensics)* and **[OURANOS](https://mjsechrest2.github.io/ouranos-celestial-forensics/)** *(Sky — Celestial Compact Remnant Forensics)*, **CHTHONOS v2.0 ("Operation Stratigraphy")** *(Earth)* screens **206.51 km² across 328 live geospatial tiles** spanning **10 global theaters** (including **4 brand-new European 1m bare-earth LiDAR nations**: Germany NRW, Belgium Flanders, Wales, and Estonia!) using **4 physically independent evidence families**, locked frozen-gate Platt calibration, multi-registry archival exclusion, and **100.0% manual visual Red-Team falsification**.
+Completing the open-source forensic discovery trilogy alongside **[PELAGOS](https://mjsechrest2.github.io/pelagos-shipwreck-forensics/)** *(Sea — Maritime Shipwreck Forensics)* and **[OURANOS](https://mjsechrest2.github.io/ouranos-celestial-forensics/)** *(Sky — Celestial Compact Remnant Forensics)*, **CHTHONOS v2.1 ("Operation Deep Field")** *(Earth)* screens **299.60 km² across 476 live geospatial tiles** spanning **11 global theaters** (now unlocking **Theater 11: France IGN LiDAR HD 0.5m** alongside Wave 5 Deep Search across Europe, Arid MENA, and USGS 3DEP!) using **4 physically independent evidence families**, locked frozen-gate Platt calibration, multi-registry archival exclusion, and **100.0% manual visual Red-Team falsification**.
 
-![CHTHONOS v2.0 Global 9-Theater Showcase](docs/plates/chthonos_global_master_plate.jpg)
+![CHTHONOS v2.1 Global 10-Theater Showcase](docs/plates/chthonos_global_master_plate.jpg)
 
 ---
 
-## Campaign Progress Scorecard (v1.0 → v2.0)
+## Campaign Progress Scorecard (v1.0 → v2.0 → v2.1)
 
-| Metric | CHTHONOS v1.0 | **CHTHONOS v2.0 ("Operation Stratigraphy")** | Growth |
-|---|---:|---:|---:|
-| **Total Area Screened (Live Rasters)** | `112.76 km²` | **`206.51 km²`** | `+93.75 km² (+83.1%)` |
-| **Geospatial Tiles Analyzed** | `175` | **`328`** | `+153 tiles` |
-| **Global Theaters (Active Discovery)** | `6 (5 active)` | **`10 (9 active)`** | `+4 new European LiDAR nations` |
-| **Raw Multi-Physics Detections** | `3,498` | **`8,435`** | `+4,937 raw detections` |
-| **Visually Audited 6-Panel Plates (100% Manual)** | `205` | **`314`** | `+109 audited plates` |
-| **False Alarms Ruthlessly Killed (Kill Rate)** | `183 (89.3%)` | **`282 (89.8%)`** | `+99 traps caught` |
-| **Provisional Holds (Follow-Up)** | `7` | **`11`** | `+4 holds` |
-| **Ironclad Uncharted Candidates (Sub-Canopy)** | `15 (10 canopy)` | **`21 (13 canopy)`** | **`+6 new Ironclad`** |
-| **Verified Heritage & Academic Outreach Contacts** | `42 (6 theaters)` | **`58 (10 theaters)`** | `+16 verified contacts` |
+| Metric | CHTHONOS v1.0 | CHTHONOS v2.0 | **CHTHONOS v2.1 ("Operation Deep Field")** | Total Growth |
+|---|---:|---:|---:|---:|
+| **Total Area Screened (Live Rasters)** | `112.76 km²` | `206.51 km²` | **`299.60 km²`** | `+186.84 km² (+165.7%)` |
+| **Geospatial Tiles Analyzed** | `175` | `328` | **`476`** | `+301 tiles` |
+| **Global Theaters (Active Discovery)** | `6 (5 active)` | `10 (9 active)` | **`11 (10 active)`** | `+5 European LiDAR nations` |
+| **Raw Multi-Physics Detections** | `3,498` | `8,435` | **`13,100`** | `+9,602 raw detections` |
+| **Visually Audited 6-Panel Plates (100%)** | `205` | `314` | **`422`** | `+217 audited plates` |
+| **False Alarms Ruthlessly Killed (Kill Rate)** | `183 (89.3%)` | `282 (89.8%)` | **`378 (89.6%)`** | `+195 traps caught` |
+| **Provisional Holds (Follow-Up)** | `7` | `11` | **`15`** | `+8 holds` |
+| **Ironclad Uncharted Candidates (Sub-Canopy)** | `15 (10 canopy)` | `21 (13 canopy)` | **`29 (17 canopy)`** | **`+14 new Ironclad`** |
+| **Verified Heritage & Academic Contacts** | `42 (6 theaters)` | `58 (10 theaters)` | **`64 (11 theaters)`** | `+22 verified contacts` |
 
 - **Frozen-Gate Blind Validation (`70` real-coordinate controls: `34` Positive Ancient Structures + `36` Negative Modern/Natural Traps — locked strictly prior to v1.0 & v2.0 sweeps):**
   - **Overall ROC-AUC:** **`0.8856`** (`95% CI: [0.7949, 0.9526]`; Brier Score **`0.1323`**, ECE **`0.0480`**, Platt scaling `a = 0.15391`, `b = -0.682045`).
   - **Per-Theater ROC-AUC:** UK **`0.9556`** · US **`0.9286`** · Arid MENA **`0.9048`** · Netherlands **`0.8889`** · Switzerland **`0.6333`** *(steep Jura hillslope limitation documented honestly, leading to flat-terrace isolation gating)*.
   - **Empirical Null Floor (Locked Ironclad Gate `raw log BF ≥ 12.0855`, `P ≥ 0.7646`):** **`0.0%` (`0 / 26`) Modern Infrastructure FPR** (100% rejection of roundabouts, quarries, golf courses, WWTPs, reservoirs, wind turbines, farmyards, and center-pivot irrigation) and **`5.6%` (`2 / 36`)** overall Empirical Null Floor (`90.9%` Precision, `58.8%` Recall [`20/34`]).
-- **Adversarial Red-Team Falsification (`314` audited plates — `100.0%` visual inspection):**
-  - **282 ruthlessly killed (`89.8%` Red-Team Kill Rate):** `133 KILLED_MODERN`, `119 KILLED_NATURAL`, `29 KILLED_LOW_SNR`, and `1 KILLED_KNOWN`.
-  - **11 Provisional Holds** (including `CHT-CH-024`, `CHT-SA-050`, `CHT-BE-007`, `CHT-EE-015`, `CHT-NL-119`, `CHT-MENA-115`).
-  - **21 Ironclad Uncharted Survivors** across **9 active discovery theaters (10 countries)** — **13 completely sub-canopy occluded** (minimum pairwise separation **`1,352 m`**, zero duplicates) — plus an **honest scientific null result** in South America (`0 / 56` Ironclad, `98.2%` kill rate).
+- **Adversarial Red-Team Falsification (`422` audited plates — `100.0%` visual inspection):**
+  - **378 ruthlessly killed (`89.6%` Red-Team Kill Rate):** every modern road, quarry, WWII crater, farm pond, forestry ditch, natural stream, and geological outcrop visually falsified and logged transparently.
+  - **15 Provisional Holds** (including `CHT-FR-001`, `CHT-NL-215`, `CHT-MENA-222`, `CHT-EE-201`, `CHT-CH-024`, `CHT-SA-050`, `CHT-BE-007`).
+  - **29 Ironclad Uncharted Survivors** across **10 active discovery theaters (11 countries)** — **17 sub-canopy occluded** (strict `>=100m` spatial deduplication verified across all 29!) — plus an **honest scientific null result** in South America (`0 / 56` Ironclad, `98.2%` kill rate).
 
 ---
 
-## 10-Theater Screening & Survival Breakdown
+## 11-Theater Screening & Survival Breakdown
 
 | Theater | Primary Open Sensor | Tiles | Area (km²) | Raw Detections | Audited | Killed (Kill %) | Holds | **Ironclad (Canopy)** |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| **Netherlands** (`NETHERLANDS_AHN4`) | PDOK AHN4 0.5m DTM | `36` | `12.04` | `920` | `34` | `27 (79.4%)` | `2` | **`5 (4)`** |
-| **Arid MENA & N. Africa** (`MENA_ARID`) | 0.3m Optical + S1/S2 | `36` | `29.16` | `466` | `54` | `47 (87.0%)` | `3` | **`4 (0)`** |
-| **UK / England** (`UK_ENGLAND_LIDAR`) | EA 1m Bare-Earth DTM | `56` | `35.93` | `1,589` | `41` | `36 (87.8%)` | `2` | **`3 (2)`** |
+| **Netherlands** (`NETHERLANDS_AHN4`) | PDOK AHN4 0.5m DTM | `52` | `17.42` | `1,477` | `50` | `41 (82.0%)` | `3` | **`6 (5)`** |
+| **Arid MENA & N. Africa** (`MENA_ARID`) | 0.3m Optical + S1/S2 | `60` | `48.60` | `841` | `78` | `68 (87.2%)` | `4` | **`6 (0)`** |
+| **France** *(NEW v2.1)* (`FRANCE_LIDAR_HD`) | IGN LiDAR HD 0.5m DTM | `26` | `9.38` | `938` | `20` | `16 (80.0%)` | `1` | **`3 (2)`** |
+| **UK / England** (`UK_ENGLAND_LIDAR`) | EA 1m Bare-Earth DTM | `70` | `44.91` | `2,001` | `47` | `42 (89.4%)` | `2` | **`3 (2)`** |
 | **Switzerland** (`SWITZERLAND_ALTI3D`) | swisstopo 0.5m DTM | `50` | `18.03` | `1,451` | `36` | `32 (88.9%)` | `1` | **`3 (3)`** |
-| **United States** (`US_3DEP_LIDAR`) | USGS 3DEP 1m LiDAR | `26` | `25.91` | `558` | `37` | `35 (94.6%)` | `0` | **`2 (1)`** |
-| **Germany (NRW)** *(NEW v2.0)* (`GERMANY_NRW_DGM`) | Geobasis NRW 1m DGM | `28` | `17.96` | `927` | `15` | `14 (93.3%)` | `0` | **`1 (1)`** |
-| **Belgium (Flanders)** *(NEW v2.0)* (`BELGIUM_FLANDERS_DHMV`) | Digitaal Vlaanderen 1m | `14` | `8.98` | `548` | `12` | `10 (83.3%)` | `1` | **`1 (1)`** |
-| **Wales** *(NEW v2.0)* (`WALES_LIDAR_1M`) | DataMapWales 1m COG | `26` | `16.68` | `896` | `13` | `12 (92.3%)` | `0` | **`1 (0)`** |
-| **Estonia** *(NEW v2.0)* (`ESTONIA_MAAAMET_1M`) | Maa-amet 1m ALS DTM | `14` | `8.98` | `532` | `16` | `14 (87.5%)` | `1` | **`1 (1)`** |
+| **Germany (NRW)** (`GERMANY_NRW_DGM`) | Geobasis NRW 1m DGM | `42` | `26.95` | `1,453` | `23` | `21 (91.3%)` | `0` | **`2 (2)`** |
+| **Wales** (`WALES_LIDAR_1M`) | DataMapWales 1m COG | `38` | `24.38` | `1,232` | `16` | `14 (87.5%)` | `0` | **`2 (0)`** |
+| **United States** (`US_3DEP_LIDAR`) | USGS 3DEP 1m LiDAR | `44` | `43.74` | `1,211` | `47` | `45 (95.7%)` | `0` | **`2 (1)`** |
+| **Belgium (Flanders)** (`BELGIUM_FLANDERS_DHMV`) | Digitaal Vlaanderen 1m | `26` | `16.68` | `1,002` | `18` | `16 (88.9%)` | `1` | **`1 (1)`** |
+| **Estonia** (`ESTONIA_MAAAMET_1M`) | Maa-amet 1m ALS DTM | `26` | `16.68` | `946` | `31` | `28 (90.3%)` | `2` | **`1 (1)`** |
 | **South America / Andes** (`SOUTH_AMERICA_ANDEAN`) | 0.5m Optical + S1/S2 | `42` | `32.83` | `548` | `56` | `55 (98.2%)` | `1` | **`0 (0)`** *(Honest Null)* |
-| **TOTAL (10 Theaters)** | **Multi-Modal LiDAR + Orbital** | **`328`** | **`206.51`** | **`8,435`** | **`314`** | **`282 (89.8%)`** | **`11`** | **`21 (13)`** |
+| **TOTAL (11 Theaters)** | **Multi-Modal LiDAR + Orbital** | **`476`** | **`299.60`** | **`13,100`** | **`422`** | **`378 (89.6%)`** | **`15`** | **`29 (17)`** |
 
 ---
 
-## Final 21 Ironclad Uncharted Candidates
+## Final 29 Ironclad Uncharted Candidates (21 v1.0/v2.0 + 8 New v2.1)
 
-> **Mandatory Scientific Status:** Every survivor below is a **Candidate Uncharted Archaeological Structure** derived from open remote-sensing physics — **not** a confirmed excavation discovery. Automated novelty screening queries open public registries (Historic England NHLE, NPS NRHP, Wikidata, Pleiades, OpenStreetMap) and cannot replace restricted county HERs, Dutch Archis, Flemish CAI, Welsh Coflein/Heneb HER, German LVR/LWL records, Estonian National Register, Swiss cantonal inventories, SHPO site files, or field ground-truthing.
+> **Mandatory Scientific Status:** Every survivor below is a **Candidate Uncharted Archaeological Structure** derived from open remote-sensing physics — **not** a confirmed excavation discovery. Automated novelty screening queries open public registries (Historic England NHLE, NPS NRHP, Wikidata, Pleiades, OpenStreetMap) and cannot replace restricted county HERs, Dutch Archis, Flemish CAI, Welsh Coflein/Heneb HER, German LVR/LWL records, Estonian National Register, French SRA / Patriarche / INRAP archives, Swiss cantonal inventories, SHPO site files, or field ground-truthing.
+
+### New v2.1 ("Operation Deep Field") Ironclad Survivors (8)
+
+| Candidate ID | Theater | Region (Country) | WGS84 (Lat, Lon) | Morphology | Size / Relief | Canopy | Raw log BF | Platt P | Nearest Open Registry |
+|---|---|---|---|---|---:|---:|---:|---:|---|
+| **`CHT-WA-202`** *(v2.1)* | `WALES_LIDAR_1M` | Swansea — Gower Fairwood Common (Wales) | `51.60735, -4.08448` | Conical Barrow + Ring-Ditch | 14.0m / 165.1cm | Open | `16.30` | `86.1%` | Wiki: 406 m |
+| **`CHT-FR-006`** *(v2.1)* | `FRANCE_LIDAR_HD` | Alsace — Forêt de Haguenau (FR) | `48.82819, 7.85200` | Hallstatt/Bronze Age Tumulus | 34.0m / 61.0cm | Yes | `14.91` | `83.4%` | Clear (>500m) |
+| **`CHT-DE-204`** *(v2.1)* | `GERMANY_NRW_DGM` | NRW — Wahner Heide Telegraphenberg (DE) | `50.82440, 7.17241` | Twin Rhineland Barrow Pair | 34.0m / 104.5cm | Yes | `14.77` | `83.1%` | Wiki: 459 m |
+| **`CHT-MENA-202`** *(v2.1)* | `MENA_ARID` | Harrat al-Sham — Wisad Pools NW (Jordan) | `31.99010, 37.46817` | 6-Chamber Basalt Wheel Compound | 18.0m / Opt+SAR | Open | `14.64` | `82.8%` | Clear (>500m) |
+| **`CHT-NL-203`** *(v2.1)* | `NETHERLANDS_AHN4` | Veluwe — Vierhouten / Gortelse Bos (NL) | `52.31074, 5.87435` | Bell-Curve Barrow Mound | 22.0m / 93.1cm | Yes | `14.29` | `82.0%` | Clear (>500m) |
+| **`CHT-FR-016`** *(v2.1)* | `FRANCE_LIDAR_HD` | Hauts-de-France — Forêt de Compiègne (FR) | `49.38410, 2.91504` | Ring-Ditched Barrow / Tumulus | 14.0m / 41.7cm | Yes | `13.74` | `80.7%` | Clear (>500m) |
+| **`CHT-MENA-215`** *(v2.1)* | `MENA_ARID` | Harrat al-Sham — Wisad Pools Far-East (Jordan) | `31.95642, 37.61274` | 4-Chamber Basalt Enclosure Cluster | 18.0m / Opt+SAR | Open | `13.38` | `79.8%` | Clear (>500m) |
+| **`CHT-FR-020`** *(v2.1)* | `FRANCE_LIDAR_HD` | Lorraine — Forêt de Haye (FR) | `48.68368, 6.06160` | Multi-Room Gallo-Roman Enclosure | 90×55m / 60.7cm | Yes* | `12.82` | `78.4%` | Clear (>500m) |
+
+### Locked v1.0 & v2.0 Ironclad Survivors (21)
 
 | Candidate ID | Theater | Region (Country) | WGS84 (Lat, Lon) | Morphology | Size / Relief | Canopy | Raw log BF | Platt P | Nearest Open Registry |
 |---|---|---|---|---|---:|---:|---:|---:|---|
@@ -99,9 +115,9 @@ Completing the open-source forensic discovery trilogy alongside **[PELAGOS](http
   4. **Scientific Validation & Outreach** — 70-Site Blind Validation Chart.js plots, 4-Family Bayesian Explorer, Direct GIS/PDF Downloads, and Verified 10-Theater Outreach Directory
 - `docs/data/CHTHONOS_v2_Discovery_Dossier.pdf` — Museum-grade illustrated multi-page executive PDF dossier generated via ReportLab + Pillow (`src/build_pdf_dossier.py`)
 - `docs/data/` — Open GIS & benchmark pack (`chthonos_ironclad_catalog.{geojson,csv,kml,json}`, `chthonos_redteam_audit.{csv,json}`, `chthonos_validation_summary.json`, `chthonos_portal_data.json`)
-- `docs/plates/` — All **314** individual 6-panel Forensic Evidence Plates + **9 Per-Theater Master Composite Plates** + **3×3 Global 9-Theater Showcase Plate**
-- `dossiers/` — Ten theater-level Markdown forensic dossiers (`uk_england`, `netherlands_veluwe`, `switzerland_alpine`, `us_3dep`, `mena_arid`, `south_america`, `germany_nrw`, `belgium_flanders`, `wales_lidar`, `estonia_baltic`)
-- `outreach/` — Verified 10-theater heritage agency & academic directory (`researcher_directory.json` with **58 live-verified contacts**, `RESEARCHER_OUTREACH_PACK.md`) and **10** tailored outreach letters (`outreach/emails/01..10_*.md`)
+- `docs/plates/` — All **422** individual 6-panel Forensic Evidence Plates + **10 Per-Theater Master Composite Plates** + **Global 10-Theater Showcase Plate**
+- `dossiers/` — Eleven theater-level Markdown forensic dossiers (`uk_england`, `netherlands_veluwe`, `switzerland_alpine`, `us_3dep`, `mena_arid`, `south_america`, `germany_nrw`, `belgium_flanders`, `wales_lidar`, `estonia_baltic`, `france_lidarhd`)
+- `outreach/` — Verified 11-theater heritage agency & academic directory (`researcher_directory.json` with **64 live-verified contacts**, `RESEARCHER_OUTREACH_PACK.md`) and **11** tailored outreach letters (`outreach/emails/01..11_*.md`)
 - `src/core/` — Live open-data connectors for 8 national/global LiDAR & orbital endpoints (`connectors.py`), LiDAR visualization (`lidar_viz.py`), multi-modal + rectilinear v2 detectors (`detectors.py`), sub-additive Bayesian fusion (`bayesian_fusion.py`), and multi-registry vetting (`registry_vetting.py`)
 - `src/build_v2_portal.py` & `src/build_pdf_dossier.py` — Reproducible portal data sync, HTML generator, PDF renderer, and automated asset/schema integrity assertions
 - `.github/workflows/chthonos_ci.yml` — Automated GitHub Actions CI validating catalog schema, GeoJSON/CSV/KML parity, plate existence, PDF validity, portal sync, and core Bayesian physics

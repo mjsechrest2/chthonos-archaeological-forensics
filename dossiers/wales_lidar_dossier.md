@@ -1,7 +1,7 @@
 # Theater 9: Wales (Uplands & Valleys) — 1m Bare-Earth LiDAR DTM Survey
 
-**Pipeline:** CHTHONOS v2.0 (Operation Stratigraphy) Multi-Modal Archaeological Forensics  
-**Generated (UTC):** 2026-12-13T22:01:07Z  
+**Pipeline:** CHTHONOS v2.1 (Operation Deep Field) Multi-Modal Archaeological Forensics  
+**Generated (UTC):** 2026-12-13T23:06:16Z  
 **Sensors:** DataMapWales / NRW 1m Bare-Earth LiDAR DTM, Sentinel-2 L2A, Esri 0.3m–0.6m Optical  
 **Exclusion Registries:** Wikidata SPARQL, OSM Overpass (historic/archaeological_site), Modern Infrastructure Exclusion  
 
@@ -11,13 +11,13 @@
 
 | Metric | Value |
 |---|---|
-| Candidates Audited (Automated + Visual Red-Team) | **13** |
-| **Ironclad Uncharted Survivors** | **1** |
+| Candidates Audited (Automated + Visual Red-Team) | **16** |
+| **Ironclad Uncharted Survivors** | **2** |
 | Provisional Holds | 0 |
-| Red-Team Falsified Kills | 12 (92.3% kill rate) |
-| Kills Breakdown (Modern / Natural / Known / Low-SNR) | 4 / 8 / 0 / 0 |
-| Survey Tiles Screened | 26 |
-| Area Screened (km²) | 16.68 km² |
+| Red-Team Falsified Kills | 14 (87.5% kill rate) |
+| Kills Breakdown (Modern / Natural / Known / Low-SNR) | 4 / 10 / 0 / 0 |
+| Survey Tiles Screened | 38 |
+| Area Screened (km²) | 24.38 km² |
 
 ### Theater Master Composite Evidence Plate
 
@@ -29,9 +29,18 @@
 
 | Candidate ID | Region | WGS84 (Lat, Lon) | Morphology | Size (m) | Relief (cm) | Cal Log-BF | Platt P | Nearest Known | Verification |
 |---|---|---|---|---:|---:|---:|---:|---|---|
+| **CHT-WA-202** | Swansea - Gower (Fairwood Common / Clyne Ridge) | `51.607355, -4.084479` | barrow mound | 14.0 × 14.0 | 165 | 1.83 | 0.861 | 406 m | [Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=51.607355,-4.084479&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@51.607355,-4.084479,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=51.607355&mlon=-4.084479#map=17/51.607355/-4.084479) · [Coflein](https://coflein.gov.uk/) · [DataMapWales](https://datamap.gov.wales/) |
 | **CHT-WA-011** | Anglesey Brynsiencyn / Llanidan | `53.192315, -4.272137` | barrow mound | 22.0 × 22.0 | 56 | 1.32 | 0.790 | > 1,500 m | [Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=53.192315,-4.272137&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@53.192315,-4.272137,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=53.192315&mlon=-4.272137#map=17/53.192315/-4.272137) · [Coflein](https://coflein.gov.uk/) · [DataMapWales](https://datamap.gov.wales/) |
 
 ### Individual Candidate Forensic Profiles
+
+#### CHT-WA-202 — Barrow Mound (Swansea - Gower (Fairwood Common / Clyne Ridge))
+- **Coordinates:** `51.607355, -4.084479` ([Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=51.607355,-4.084479&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@51.607355,-4.084479,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=51.607355&mlon=-4.084479#map=17/51.607355/-4.084479) · [Coflein](https://coflein.gov.uk/) · [DataMapWales](https://datamap.gov.wales/))
+- **Dimensions & Relief:** 14.0 m × 14.0 m; relief amplitude `165.1 cm`; canopy occluded: `False`
+- **4-Family Evidence Log-BF:** A (LiDAR) `15.10` | B (S2 Cropmark) `1.17` | C (SAR/Optical) `0.00` | D (Context) `0.27` → Calibrated `1.83` (Platt `P = 0.861`)
+- **Visual Red-Team Justification:** Visual inspection: razor-sharp, perfectly symmetric +150cm conical circular barrow mound (~14m diameter) encircled by a continuous -20cm ring-ditch (SYM=0.98, SNR=13.63 sigma, P=0.861) on open heathland of Fairwood Common, Gower; uncharted in Wikidata/OSM (nearest Wiki 406m; Coflein/Heneb HER check recommended).
+
+![CHT-WA-202 Evidence Plate](../docs/plates/CHT-WA-202.jpg)
 
 #### CHT-WA-011 — Barrow Mound (Anglesey Brynsiencyn / Llanidan)
 - **Coordinates:** `53.192315, -4.272137` ([Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=53.192315,-4.272137&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@53.192315,-4.272137,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=53.192315&mlon=-4.272137#map=17/53.192315/-4.272137) · [Coflein](https://coflein.gov.uk/) · [DataMapWales](https://datamap.gov.wales/))
@@ -49,9 +58,11 @@ High kill rates are an intentional hallmark of CHTHONOS scientific rigor: every 
 
 | Candidate ID | WGS84 (Lat, Lon) | Morphology | Verdict | Falsification Reason |
 |---|---|---|---|---|
+| CHT-WA-201 | `53.17072, -4.36429` | barrow mound | **KILLED_NATURAL** | Visual inspection: craggy natural bedrock knoll (+232cm) protruding inside an enclosed pasture beside modern farm buildings near Newborough, Anglesey. |
 | CHT-WA-007 | `53.32275, -4.33634` | barrow mound | **KILLED_MODERN** | Visual audit (1m Wales DTM VAT/SLRM/SVF + Optical): modern agricultural hedgerow/ditch junction with excavated farm pond (-54cm) and hedge-side clearance mound on Anglesey. |
 | CHT-WA-002 | `52.12238, -3.22084` | rectilinear enclosure | **KILLED_NATURAL** | Visual audit (1m Wales DTM VAT/SLRM/SVF + Optical): natural upland stream channel crossed by straight moorland bridleway track on Llanbedr Hill. |
 | CHT-WA-001 | `51.95193, -4.68501` | rectilinear enclosure | **KILLED_NATURAL** | Visual audit (1m Wales DTM VAT/SLRM/SVF + Optical): incised natural upland moorland stream gully intersected by straight peat drainage grip on Mynydd Preseli East. |
+| CHT-WA-203 | `53.17250, -4.36240` | barrow mound | **KILLED_NATURAL** | Visual inspection: irregular natural rocky outcrop at a scrubby field corner near Newborough, Anglesey. |
 | CHT-WA-009 | `53.31871, -4.34062` | barrow mound | **KILLED_NATURAL** | Visual audit (1m Wales DTM VAT/SLRM/SVF + Optical): natural glacial bedrock outcrop ridge (bare rock exposed in optical imagery) inside pasture near Llanerchymedd. |
 | CHT-WA-008 | `53.17808, -4.34822` | barrow mound | **KILLED_MODERN** | Visual audit (1m Wales DTM VAT/SLRM/SVF + Optical): small rectangular +75cm agricultural/drainage concrete or soil pad aligned parallel to straight modern marsh ditches at Newborough. |
 | CHT-WA-010 | `51.97102, -4.74007` | barrow mound | **KILLED_NATURAL** | Visual audit (1m Wales DTM VAT/SLRM/SVF + Optical): natural parallel downslope upland drainage rills and rocky bracken-covered outcrop hummocks on Preseli slope. |

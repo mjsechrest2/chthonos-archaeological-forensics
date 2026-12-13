@@ -1,0 +1,34 @@
+{
+  "CHT-DE-201": [
+    "KILLED_MODERN",
+    "Visual inspection: flat-bottomed water-filled woodland pond with raised bank directly visible in optical imagery in Kottenforst."
+  ],
+  "CHT-DE-202": [
+    "KILLED_MODERN",
+    "Visual inspection: straight parallel modern forestry/mining spoil embankments alongside a graded road in Haard."
+  ],
+  "CHT-DE-203": [
+    "KILLED_MODERN",
+    "Visual inspection: irregular L-shaped former military training berm along intersecting tracks in Wahner Heide."
+  ],
+  "CHT-DE-204": [
+    "IRONCLAD_SURVIVOR",
+    "Visual inspection: twin pair of smooth, symmetric circular positive domes (~24m primary mound +55-104cm Gaussian profile in E-W/N-S cross-sections paired with ~36m circular tumulus 35m NE, SYM=0.93, SNR=7.87 sigma, P=0.831) typical of Rhineland Hallstatt/Bronze Age Hugelgraber in Wahner Heide; uncharted in Wikidata/OSM (nearest Wiki 459m; LVR Bodendenkmalpflege check recommended)."
+  ],
+  "CHT-DE-205": [
+    "KILLED_MODERN",
+    "Visual inspection: modern dammed triangular woodland pond and rectangular basin beside a straight forest road in Konigsforst."
+  ],
+  "CHT-DE-206": [
+    "KILLED_NATURAL",
+    "Visual inspection: natural meandering forested stream channel bordering a straight road near Nettersheim, Eifel."
+  ],
+  "CHT-DE-207": [
+    "KILLED_MODERN",
+    "Visual inspection: rectangular modern military/forestry compound beside a straight paved road in Senne Hovelhof."
+  ],
+  "CHT-DE-208": [
+    "KILLED_MODERN",
+    "Visual inspection: straight modern road and field-boundary T-junction between plowed farmland and woodland in Hohe Mark."
+  ]
+}

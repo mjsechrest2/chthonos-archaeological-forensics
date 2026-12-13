@@ -1,7 +1,7 @@
 # Theater 3: Switzerland (Jura & Alpine Foreland) — 0.5m swissALTI3D LiDAR Survey
 
-**Pipeline:** CHTHONOS v2.0 (Operation Stratigraphy) Multi-Modal Archaeological Forensics  
-**Generated (UTC):** 2026-12-13T22:01:07Z  
+**Pipeline:** CHTHONOS v2.1 (Operation Deep Field) Multi-Modal Archaeological Forensics  
+**Generated (UTC):** 2026-12-13T23:06:16Z  
 **Sensors:** swisstopo swissALTI3D 0.5m Bare-Earth LiDAR DTM, SWISSIMAGE 0.1m Orthophoto, Sentinel-2 L2A  
 **Exclusion Registries:** Wikidata SPARQL, OSM Overpass (historic/archaeological_site), Modern Infrastructure Exclusion  
 

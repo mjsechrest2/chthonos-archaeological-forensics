@@ -1,5 +1,5 @@
 {
-  "project": "CHTHONOS v2.0 — Operation Stratigraphy: Multi-Modal Archaeological Forensics",
+  "project": "CHTHONOS v2.1 — Operation Deep Field: Multi-Modal Archaeological Forensics",
   "investigator": "Michael Sechrest",
   "portal_url": "https://mjsechrest2.github.io/chthonos-archaeological-forensics/",
   "repository_url": "https://github.com/mjsechrest2/chthonos-archaeological-forensics",
@@ -547,6 +547,62 @@
           "email": "mari.torv@ut.ee",
           "portal_url": "https://ajalugu-arheoloogia.ut.ee/",
           "verification_source": "ut.ee"
+        }
+      ]
+    },
+    {
+      "theater_id": "FRANCE_LIDAR_HD",
+      "theater_name": "France — Ancient Forest Tumuli & Enclosures Bare-Earth LiDAR (IGN LiDAR HD 0.5m DTM)",
+      "contacts": [
+        {
+          "organization": "INRAP — Institut national de recherches archéologiques préventives",
+          "contact_name": "Marc Bouiron (Direction scientifique et technique) & Archipel Data Desk",
+          "role": "National preventive archaeology research, methodological innovation & Archipel open data platform",
+          "email": "marc.bouiron@inrap.fr",
+          "secondary_email": "support-archipel@inrap.fr",
+          "portal_url": "https://www.inrap.fr/",
+          "verification_source": "service-public.gouv.fr / inrap.fr"
+        },
+        {
+          "organization": "DRAC Bourgogne-Franche-Comté — Service régional de l'archéologie (SRA)",
+          "contact_name": "Laëtitia Deudon (Conservatrice régionale de l'archéologie)",
+          "role": "Regional archaeological heritage registry (Patriarche) & Burgundy/Franche-Comté forest surveys",
+          "email": "laetitia.deudon@culture.gouv.fr",
+          "portal_url": "https://www.culture.gouv.fr/Regions/Drac-Bourgogne-Franche-Comte",
+          "verification_source": "culture.gouv.fr"
+        },
+        {
+          "organization": "DRAC Grand Est — Service régional de l'archéologie (SRA, Strasbourg / Châlons / Metz)",
+          "contact_name": "Pôle Patrimoines / SRA Grand Est",
+          "role": "Regional archaeological heritage archive for Alsace (Haguenau), Lorraine & Champagne-Ardenne",
+          "email": null,
+          "portal_url": "https://www.culture.gouv.fr/Regions/Drac-Grand-Est",
+          "verification_source": "culture.gouv.fr (official online contact form; +33 3 88 15 57 00)"
+        },
+        {
+          "organization": "CNRS / Université de Franche-Comté — Laboratoire Chrono-environnement (UMR 6249, Besançon)",
+          "contact_name": "Dr. Laure Nuninger",
+          "role": "CNRS Research Fellow — Forest LiDAR archaeology, spatial modeling & ancient landscape dynamics",
+          "email": "laure.nuninger@univ-fcomte.fr",
+          "secondary_email": "chrono-env.direction@univ-fcomte.fr",
+          "portal_url": "https://chrono-environnement.univ-fcomte.fr/",
+          "verification_source": "univ-fcomte.fr / cnrs.fr"
+        },
+        {
+          "organization": "CNRS / Université de Franche-Comté — Laboratoire Chrono-environnement (UMR 6249, Besançon)",
+          "contact_name": "Dr. Vincent Bichet",
+          "role": "Senior Researcher — Airborne LiDAR archaeological prospection & Jura/Burgundy massif surveys",
+          "email": "vincent.bichet@univ-fcomte.fr",
+          "portal_url": "https://chrono-environnement.univ-fcomte.fr/",
+          "verification_source": "arnia-bfc.fr / univ-fcomte.fr"
+        },
+        {
+          "organization": "CNRS / Université de Strasbourg — UMR 7044 Archimède (MISHA)",
+          "contact_name": "Prof. Michel Humm (Laboratory Director)",
+          "role": "Archaeology & Ancient History of Europe / Alsace & Haguenau necropolis research",
+          "email": "michel.humm@unistra.fr",
+          "portal_url": "https://archimede.unistra.fr/",
+          "verification_source": "unistra.fr"
         }
       ]
     }

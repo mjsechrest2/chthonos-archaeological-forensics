@@ -1,7 +1,7 @@
 # Theater 10: Estonia (Baltic Alvars & Pine Terraces) — 1m Maa-amet Bare-Earth LiDAR Survey
 
-**Pipeline:** CHTHONOS v2.0 (Operation Stratigraphy) Multi-Modal Archaeological Forensics  
-**Generated (UTC):** 2026-12-13T22:01:07Z  
+**Pipeline:** CHTHONOS v2.1 (Operation Deep Field) Multi-Modal Archaeological Forensics  
+**Generated (UTC):** 2026-12-13T23:06:16Z  
 **Sensors:** Estonian Land Board (Maa-amet) 1m Bare-Earth LiDAR DTM, Sentinel-2 L2A, Esri 0.3m–0.6m Optical  
 **Exclusion Registries:** Wikidata SPARQL, OSM Overpass (historic/archaeological_site), Modern Infrastructure Exclusion  
 
@@ -11,13 +11,13 @@
 
 | Metric | Value |
 |---|---|
-| Candidates Audited (Automated + Visual Red-Team) | **16** |
+| Candidates Audited (Automated + Visual Red-Team) | **31** |
 | **Ironclad Uncharted Survivors** | **1** |
-| Provisional Holds | 1 |
-| Red-Team Falsified Kills | 14 (87.5% kill rate) |
-| Kills Breakdown (Modern / Natural / Known / Low-SNR) | 3 / 11 / 0 / 0 |
-| Survey Tiles Screened | 14 |
-| Area Screened (km²) | 8.98 km² |
+| Provisional Holds | 2 |
+| Red-Team Falsified Kills | 28 (90.3% kill rate) |
+| Kills Breakdown (Modern / Natural / Known / Low-SNR) | 11 / 17 / 0 / 0 |
+| Survey Tiles Screened | 26 |
+| Area Screened (km²) | 16.68 km² |
 
 ### Theater Master Composite Evidence Plate
 
@@ -50,19 +50,33 @@ High kill rates are an intentional hallmark of CHTHONOS scientific rigor: every 
 | Candidate ID | WGS84 (Lat, Lon) | Morphology | Verdict | Falsification Reason |
 |---|---|---|---|---|
 | CHT-EE-001 | `59.19098, 24.16593` | rectilinear enclosure | **KILLED_NATURAL** | Visual audit (1m Maa-amet DTM VAT/SLRM/SVF + Optical): classic sinuous meandering sub-canopy woodland stream channel and oxbow loop in Padise Forest. |
+| CHT-EE-202 | `58.68093, 23.59602` | barrow mound | **KILLED_MODERN** | Visual inspection: modern farmstead buildings and parallel straight agricultural drainage ditches near Hanila/Salevere. |
+| CHT-EE-205 | `58.38225, 22.74675` | barrow mound | **KILLED_MODERN** | Visual inspection: small rectangular barn/shed foundation and stone clearance pile beside straight farm lanes in Valjala, Saaremaa. |
+| CHT-EE-203 | `58.42171, 21.99016` | barrow mound | **KILLED_MODERN** | Visual inspection: straight modern road embankment and parallel utility/drainage verge near Kihelkonna, Saaremaa. |
+| CHT-EE-206 | `58.62206, 23.30428` | barrow mound | **KILLED_MODERN** | Visual inspection: crisp rectangular historic/modern farmstead building foundations and farmyard beside a road in Hellamaa, Muhu. |
 | CHT-EE-002 | `59.18953, 24.16578` | rectilinear enclosure | **KILLED_NATURAL** | Visual audit (1m Maa-amet DTM VAT/SLRM/SVF + Optical): adjacent braided meander loops of the same natural sub-canopy stream channel in Padise Forest. |
+| CHT-EE-204 | `59.51051, 25.64015` | rectilinear enclosure | **KILLED_NATURAL** | Visual inspection: classic meandering natural forested river/stream valley in Lahemaa (Kolga/Tsitre). |
 | CHT-EE-005 | `59.45369, 25.98440` | barrow mound | **KILLED_NATURAL** | Visual audit (1m Maa-amet DTM VAT/SLRM/SVF + Optical): parallel linear post-glacial Ancylus/Littorina coastal beach ridges (rannavallid) in Lahemaa Viitna forest. |
 | CHT-EE-003 | `59.45912, 26.46842` | rectilinear enclosure | **KILLED_NATURAL** | Visual audit (1m Maa-amet DTM VAT/SLRM/SVF + Optical): incised winding woodland stream/channelized drainage watercourse in Kunda Forest. |
 | CHT-EE-012 | `58.47938, 22.65624` | rectilinear enclosure | **KILLED_MODERN** | Visual audit (1m Maa-amet DTM VAT/SLRM/SVF + Optical): straight modern agricultural drainage ditch T-junction bordering plowed arable field on Saaremaa Leisi alvar. |
 | CHT-EE-008 | `58.29476, 22.08516` | rectilinear enclosure | **KILLED_NATURAL** | Visual audit (1m Maa-amet DTM VAT/SLRM/SVF + Optical): textbook parallel post-glacial raised coastal beach ridges (rannavallid) under pine forest at Saaremaa Viidumae. |
 | CHT-EE-011 | `58.29297, 22.08751` | barrow mound | **KILLED_MODERN** | Visual audit (1m Maa-amet DTM VAT/SLRM/SVF + Optical): unmistakable sharp zigzagging WWII (1941/1944) military infantry firing trench system beneath forest canopy at Saaremaa Viidumae. |
+| CHT-EE-207 | `58.61009, 23.13753` | barrow mound | **KILLED_NATURAL** | Visual inspection: cluster of small field-clearance stone piles and limestone karst pits in pine woodland near Koguva, Muhu. |
 | CHT-EE-004 | `58.22689, 26.68106` | rectilinear enclosure | **KILLED_NATURAL** | Visual audit (1m Maa-amet DTM VAT/SLRM/SVF + Optical): natural South Estonian glacial kame-and-kettle moraine hummock topography transected by straight E-W forestry ride near Kambja. |
 | CHT-EE-009 | `59.45249, 25.98408` | barrow mound | **KILLED_NATURAL** | Visual audit (1m Maa-amet DTM VAT/SLRM/SVF + Optical): elongated natural post-glacial sand/beach ridge and forestry track in Lahemaa Viitna. |
 | CHT-EE-007 | `58.13180, 24.53953` | barrow mound | **KILLED_NATURAL** | Visual audit (1m Maa-amet DTM VAT/SLRM/SVF + Optical): natural bog lake shoreline with flat TIN-interpolated water surface and shoreline drainage ditch in Rannametsa. |
+| CHT-EE-208 | `59.20604, 23.62817` | barrow mound | **KILLED_MODERN** | Visual inspection: sharp V-shaped junction of two straight modern forestry drainage ditches near Nova, Laanemaa. |
 | CHT-EE-006 | `59.46000, 26.47362` | barrow mound | **KILLED_NATURAL** | Visual audit (1m Maa-amet DTM VAT/SLRM/SVF + Optical): branching natural incised forest stream gully in Kunda Forest. |
 | CHT-EE-013 | `59.54664, 25.94599` | barrow mound | **KILLED_NATURAL** | Visual audit (1m Maa-amet DTM VAT/SLRM/SVF + Optical): natural post-glacial raised shoreline escarpment crossed by straight modern forestry drainage ditches in Lahemaa. |
 | CHT-EE-016 | `58.04738, 22.15291` | barrow mound | **KILLED_MODERN** | Visual audit (1m Maa-amet DTM VAT/SLRM/SVF + Optical): compact steep-sided +55cm circular dugout/mound terminating twin parallel NW-SE track/berm lines on Saaremaa Sorve Peninsula; characteristic of 1944 WWII coastal fortification/bunker emplacement. |
 | CHT-EE-014 | `59.54222, 25.95555` | barrow mound | **KILLED_NATURAL** | Visual audit (1m Maa-amet DTM VAT/SLRM/SVF + Optical): continuous SW-NE linear post-glacial raised coastal beach ridge (rannavall) under Lahemaa pine forest. |
+| CHT-EE-212 | `59.46776, 25.48845` | barrow mound | **KILLED_NATURAL** | Visual inspection: natural meandering incised stream valley in Harjumaa (Kuusalu/Kahala). |
+| CHT-EE-209 | `58.42047, 21.98710` | barrow mound | **KILLED_NATURAL** | Visual inspection: elongated natural linear bedrock/esker ridge with minor quarry spoil near Kihelkonna, Saaremaa. |
+| CHT-EE-210 | `58.61129, 23.14519` | barrow mound | **KILLED_NATURAL** | Visual inspection: small irregular karst pit and stone heap along criss-crossing tracks near Koguva, Muhu. |
+| CHT-EE-214 | `59.04778, 22.61204` | rectilinear enclosure | **KILLED_MODERN** | Visual inspection: winding modern forestry tracks and WWII coastal defensive trench lines on Tahkuna peninsula, Hiiumaa. |
+| CHT-EE-211 | `59.21031, 23.63126` | rectilinear enclosure | **KILLED_MODERN** | Visual inspection: straight modern forestry and field drainage ditches next to a modern house visible in optical imagery near Nova. |
+| CHT-EE-213 | `58.62101, 23.31098` | barrow mound | **KILLED_NATURAL** | Visual inspection: irregular limestone karst depression / small extraction pit on alvar terrain near Hellamaa, Muhu. |
+| CHT-EE-215 | `59.04624, 22.60910` | rectilinear enclosure | **KILLED_MODERN** | Visual inspection: pair of parallel straight modern forestry roads and drainage ditches on Tahkuna peninsula, Hiiumaa. |
 
 ---
 
