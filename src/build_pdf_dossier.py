@@ -8,7 +8,7 @@ Reads:
   - docs/plates/*.jpg
 
 Writes:
-  - docs/data/CHTHONOS_v3_2_Discovery_Dossier.pdf
+  - docs/data/CHTHONOS_v3_3_Discovery_Dossier.pdf
 
 Uses ReportLab + Pillow to produce a museum-grade, multi-page illustrated report
 suitable for both non-technical readers (plain-English executive summary, progress
@@ -48,7 +48,7 @@ from reportlab.platypus import (
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 PORTAL_DATA_PATH = PROJECT_ROOT / "docs" / "data" / "chthonos_portal_data.json"
 DIRECTORY_PATH = PROJECT_ROOT / "outreach" / "researcher_directory.json"
-OUTPUT_PDF_PATH = PROJECT_ROOT / "docs" / "data" / "CHTHONOS_v3_2_Discovery_Dossier.pdf"
+OUTPUT_PDF_PATH = PROJECT_ROOT / "docs" / "data" / "CHTHONOS_v3_3_Discovery_Dossier.pdf"
 
 # Editorial palette matching docs/index.html
 NAVY = colors.HexColor("#102A43")
@@ -255,7 +255,7 @@ def select_flagships(survivors: List[Dict[str, Any]], max_count: int = 10) -> Li
 class NumberedCanvas(canvas.Canvas):
     """Canvas with subtle editorial header/footer and Page X of Y numbering."""
 
-    def __init__(self, *args, version_label: str = "v3.2", codename: str = "Operation Meridian", **kwargs):
+    def __init__(self, *args, version_label: str = "v3.3", codename: str = "Operation Half-Thousand", **kwargs):
         super().__init__(*args, **kwargs)
         self._saved_page_states: List[dict] = []
         self._version_label = version_label
@@ -1043,9 +1043,9 @@ def build_pdf(
             "All scoring weights and Platt logistic calibration parameters were frozen on the original 70-site blind control "
             "suite (5 theaters: UK, Netherlands, Switzerland, USA, MENA; ROC-AUC 0.8856, 0.0% [0/26] modern-trap FPR). "
             "Evaluating the exact unchanged frozen gate (log BF ≥ 12.0855, P ≥ 76.5%, ZERO parameter tuning) out-of-sample "
-            "on 70 new real-coordinate controls across 7 European LiDAR expansion theaters — 50 v3.0 controls (DE-NRW, BE, "
-            "Wales, EE, FR; AUC 0.9040) plus 20 new v3.2 controls (Scotland SRSP 1m &amp; Germany Brandenburg DGM1; "
-            "v3.2 OOS ROC-AUC <b>0.9700</b>, <b>0.0% FPR</b>, Scotland AUC = 1.0000) — yields a combined 70-site OOS ROC-AUC "
+            "on 70 new real-coordinate controls across 7 European LiDAR expansion theaters — 50 EU OOS controls (DE-NRW, BE, "
+            "Wales, EE, FR; AUC 0.9040) plus 20 SC+BB OOS controls (Scotland SRSP 1m &amp; Germany Brandenburg DGM1; "
+            "SC+BB OOS ROC-AUC <b>0.9700</b>, <b>0.0% FPR</b>, Scotland AUC = 1.0000) — yields a combined 70-site OOS ROC-AUC "
             "of <b>0.9200</b> and a combined 140-site 12-theater ROC-AUC of <b>0.8979</b>.",
             styles["body"],
         )
@@ -1071,10 +1071,10 @@ def build_pdf(
     val_summary_rows = [
         [Paragraph("Benchmark Metric", styles["cell_hdr"]), Paragraph("Locked Result", styles["cell_hdr"]), Paragraph("Interpretation", styles["cell_hdr"])],
         [Paragraph("Combined 140-Site ROC-AUC (95% CI)", styles["cell_bold"]), Paragraph(f"<b>{auc:.4f}</b> [{ci[0]:.4f}, {ci[1]:.4f}]", styles["cell"]), Paragraph(f"12 global theaters ({val.get('n_positives', 69)} Pos / {val.get('n_negatives', 71)} Neg); Brier {brier:.4f}, ECE {ece:.4f}", styles["cell"])],
-        [Paragraph("v3.2 20-Site OOS ROC-AUC (SC + BB)", styles["cell_bold"]), Paragraph(f"<b>{float(oos20_m.get('roc_auc', 0.97)):.4f}</b> (TP={oos20_fg.get('tp',5)}/10, FP={oos20_fg.get('fp',0)}/10)", styles["cell"]), Paragraph("Zero-tuning OOS in Scotland (AUC=1.000) &amp; Brandenburg (AUC=0.960); 0.0% FPR", styles["cell"])],
+        [Paragraph("20-Site OOS ROC-AUC (SC + BB)", styles["cell_bold"]), Paragraph(f"<b>{float(oos20_m.get('roc_auc', 0.97)):.4f}</b> (TP={oos20_fg.get('tp',5)}/10, FP={oos20_fg.get('fp',0)}/10)", styles["cell"]), Paragraph("Zero-tuning OOS in Scotland (AUC=1.000) &amp; Brandenburg (AUC=0.960); 0.0% FPR", styles["cell"])],
         [Paragraph("Combined 70-Site OOS ROC-AUC (7 EU)", styles["cell_bold"]), Paragraph(f"<b>{float(oos70_m.get('roc_auc', 0.92)):.4f}</b> (TP={oos70_fg.get('tp',20)}/35, FP={oos70_fg.get('fp',2)}/35)", styles["cell"]), Paragraph("Zero-tuning OOS across DE-NRW, BE, Wales, EE, FR, Scotland, Brandenburg", styles["cell"])],
         [Paragraph("Original 70-Site Calibration ROC-AUC", styles["cell_bold"]), Paragraph(f"{float(orig_m.get('roc_auc', 0.8856)):.4f} (TP={orig_fg.get('tp',20)}/34, FP={orig_fg.get('fp',2)}/36)", styles["cell"]), Paragraph("Locked calibration split (UK, NL, CH, US, MENA); 0.0% modern FPR", styles["cell"])],
-        [Paragraph("Locked Ironclad Gate", styles["cell_bold"]), Paragraph(f"log BF ≥ {gate_bf:.2f} (P ≥ {gate_p:.1f}%)", styles["cell"]), Paragraph("Platt a=0.1539, b=-0.6820; untouched across v1.0–v3.2", styles["cell"])],
+        [Paragraph("Locked Ironclad Gate", styles["cell_bold"]), Paragraph(f"log BF ≥ {gate_bf:.2f} (P ≥ {gate_p:.1f}%)", styles["cell"]), Paragraph("Platt a=0.1539, b=-0.6820; untouched across v1.0–v3.3", styles["cell"])],
         [Paragraph("Modern Infrastructure Trap FPR", styles["cell_bold"]), Paragraph(f"<b>{mfpr:.1f}%</b> ({val.get('modern_infrastructure_fp', 1)}/{val.get('modern_infrastructure_total', 48)})", styles["cell"]), Paragraph("47/48 modern traps rejected; 1 unmapped quarry spoil mound in EE", styles["cell"])],
         [Paragraph("Overall Empirical Null Floor (FPR)", styles["cell_bold"]), Paragraph(f"{fpr:.1f}% ({val.get('fp', 4)}/{val.get('n_negatives', 71)})", styles["cell"]), Paragraph("3 natural landforms + 1 unmapped quarry leaked; caught by visual audit", styles["cell"])],
         [Paragraph("Combined Blind Recall / Precision", styles["cell_bold"]), Paragraph(f"{rec:.1f}% ({val.get('tp', 40)}/{val.get('n_positives', 69)}) / {prec:.1f}%", styles["cell"]), Paragraph("Conservative high-precision gate (F1=0.7080) minimizing false discoveries", styles["cell"])],

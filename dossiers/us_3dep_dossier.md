@@ -1,7 +1,7 @@
 # Theater 4: United States — 1m USGS 3DEP Bare-Earth LiDAR Woodland & Mesa Survey
 
-**Pipeline:** CHTHONOS v3.2 (Operation Meridian) Multi-Modal Archaeological Forensics  
-**Generated (UTC):** 2026-12-14T12:43:15Z  
+**Pipeline:** CHTHONOS v3.3 (Operation Half-Thousand) Multi-Modal Archaeological Forensics  
+**Generated (UTC):** 2026-12-14T15:13:45Z  
 **Sensors:** USGS 3DEP 1m LiDAR DTM (Planetary Computer), Sentinel-2 L2A, Esri 0.3m–0.6m Optical  
 **Exclusion Registries:** NPS National Register of Historic Places (NRHP), Wikidata SPARQL, OSM Overpass  
 
@@ -11,11 +11,11 @@
 
 | Metric | Value |
 |---|---|
-| Candidates Audited (Automated + Visual Red-Team) | **47** |
+| Candidates Audited (Automated + Visual Red-Team) | **55** |
 | **Ironclad Uncharted Survivors** | **2** |
 | Provisional Holds | 0 |
-| Red-Team Falsified Kills | 45 (95.7% kill rate) |
-| Kills Breakdown (Modern / Natural / Known / Low-SNR) | 21 / 24 / 0 / 0 |
+| Red-Team Falsified Kills | 53 (96.4% kill rate) |
+| Kills Breakdown (Modern / Natural / Known / Low-SNR) | 23 / 30 / 0 / 0 |
 
 ---
 
@@ -72,9 +72,13 @@ High kill rates are an intentional hallmark of CHTHONOS scientific rigor: every 
 | CHT-US-101 | `40.14669, -85.59435` | rectilinear enclosure | **KILLED_MODERN** | Visual audit (USGS 3DEP VAT/SLRM/SVF + Optical): modern excavated rectangular farm pond with standing water and curved SE spoil levee at agricultural field corner. |
 | CHT-US-026 | `35.91405, -107.45684` | stepped platform | **KILLED_MODERN** | Visual audit (3DEP VAT/SLRM/Optical): modern desert dirt-road Y-junction clearly visible in Panel 4. |
 | CHT-US-203 | `35.98173, -107.56893` | rectilinear enclosure | **KILLED_NATURAL** | Visual inspection: natural dendritic erosional arroyo gully cutting into a sandstone mesa edge in Chaco East, New Mexico. |
+| CHT-US-801 | `40.10501, -85.75894` | rectilinear enclosure | **KILLED_MODERN** | Visual audit (USGS 3DEP 1m VAT/SLRM + Esri optical): modern farm road, pond embankment, and creek bend along White River, Indiana. |
 | CHT-US-012 | `36.82354, -107.93989` | annular ringwork | **KILLED_NATURAL** | Visual audit (3DEP VAT/SLRM/Optical): natural eroded badlands mesa spurs and arroyos. |
+| CHT-US-802 | `37.94739, -87.98423` | rectilinear enclosure | **KILLED_NATURAL** | Visual audit (USGS 3DEP 1m VAT/SLRM + Esri optical): natural sinuous creek meander channel and alluvial terrace bank along Wabash River, Indiana. |
 | CHT-US-102 | `33.07770, -87.63988` | barrow mound | **KILLED_MODERN** | Visual audit (USGS 3DEP VAT/SLRM/SVF + Optical): irregular logging/clearcut spoil hummocks along straight forestry access road in cutover pine stand; off-center peak. |
 | CHT-US-027 | `35.91233, -107.45320` | stepped platform | **KILLED_NATURAL** | Visual audit (3DEP VAT/SLRM/Optical): natural irregular pinyon-covered sandstone mesa knob/outlier. |
+| CHT-US-803 | `38.79246, -90.02384` | rectilinear enclosure | **KILLED_NATURAL** | Visual audit (USGS 3DEP 1m VAT/SLRM + Esri optical): natural creek meander loop crossed by a modern road bridge in American Bottom, Illinois. |
+| CHT-US-804 | `33.06871, -88.16052` | barrow mound | **KILLED_NATURAL** | Visual audit (USGS 3DEP 1m VAT/SLRM + Esri optical): natural river oxbow/meander terrace spur under forest canopy along Tombigbee River, Alabama. |
 | CHT-US-103 | `33.07843, -87.64128` | rectilinear enclosure | **KILLED_MODERN** | Visual audit (USGS 3DEP VAT/SLRM/SVF + Optical): linear cluster of modern forestry excavation/slash spoil mounds directly bordering straight E-W logging road. |
 | CHT-US-013 | `33.10636, -91.67996` | barrow mound | **KILLED_MODERN** | Visual audit (3DEP VAT/SLRM/Optical): modern pine-plantation logging road beside natural pimple-mound terrain. |
 | CHT-US-014 | `36.52314, -107.52428` | annular ringwork | **KILLED_MODERN** | Visual audit (3DEP VAT/SLRM/Optical): incised arroyo immediately adjacent to modern oil/gas well pad and gravel access road. |
@@ -83,12 +87,16 @@ High kill rates are an intentional hallmark of CHTHONOS scientific rigor: every 
 | CHT-US-205 | `40.11531, -85.51439` | barrow mound | **KILLED_MODERN** | Visual inspection: right-angle modern agricultural field drainage ditch corner along White River, Indiana. |
 | CHT-US-104 | `40.14650, -85.59613` | barrow mound | **KILLED_MODERN** | Visual audit (USGS 3DEP VAT/SLRM/SVF + Optical): modern rural residence/homestead yard, driveway, and rectangular property fencing clearly visible in optical imagery. |
 | CHT-US-206 | `40.11580, -85.94623` | barrow mound | **KILLED_MODERN** | Visual inspection: modern excavated farm pond ringed by trees in the middle of a plowed field, Indiana. |
+| CHT-US-805 | `33.08291, -87.66689` | rectilinear enclosure | **KILLED_NATURAL** | Visual audit (USGS 3DEP 1m VAT/SLRM + Esri optical): natural meandering floodplain creek channel along Black Warrior River, Alabama. |
 | CHT-US-207 | `32.99372, -87.65453` | stepped platform | **KILLED_NATURAL** | Visual inspection: natural winding swamp/stream channel bank along Black Warrior River, Alabama. |
 | CHT-US-016 | `33.10766, -91.68801` | barrow mound | **KILLED_NATURAL** | Visual audit (3DEP VAT/SLRM/Optical): natural Lower Mississippi Valley Mima / prairie pimple-mound field (35+ identical 14m geological mounds across pine plantation). |
 | CHT-US-017 | `38.66682, -84.08604` | annular ringwork | **KILLED_NATURAL** | Visual audit (3DEP VAT/SLRM/Optical): natural dendritic erosional hillside ravines and gullies. |
 | CHT-US-208 | `35.98332, -107.56403` | rectilinear enclosure | **KILLED_NATURAL** | Visual inspection: natural dendritic erosional arroyo gully in Chaco East, New Mexico. |
 | CHT-US-018 | `36.82728, -107.94875` | annular ringwork | **KILLED_NATURAL** | Visual audit (3DEP VAT/SLRM/Optical): natural dendritic badlands arroyo drainage. |
 | CHT-US-020 | `33.10558, -91.68397` | barrow mound | **KILLED_NATURAL** | Visual audit (3DEP VAT/SLRM/Optical): natural Mima/pimple-mound field beside pine-plantation drainage ditch and logging road. |
+| CHT-US-806 | `33.08482, -87.66793` | barrow mound | **KILLED_NATURAL** | Visual audit (USGS 3DEP 1m VAT/SLRM + Esri optical): natural floodplain meander bank along Black Warrior River, Alabama. |
+| CHT-US-807 | `40.10118, -85.75240` | rectilinear enclosure | **KILLED_MODERN** | Visual audit (USGS 3DEP 1m VAT/SLRM + Esri optical): modern residential buildings, driveways, and road grid clearly visible in optical imagery along White River, Indiana. |
+| CHT-US-808 | `43.11231, -88.76968` | barrow mound | **KILLED_NATURAL** | Visual audit (USGS 3DEP 1m VAT/SLRM + Esri optical): irregular natural wetland depression/pond margin along Rock River, Wisconsin. |
 | CHT-US-105 | `43.11836, -88.85629` | rectilinear enclosure | **KILLED_MODERN** | Visual audit (USGS 3DEP VAT/SLRM/SVF + Optical): modern Wisconsin farmstead with white-roofed barn, outbuildings, and gravel access driveway. |
 | CHT-US-209 | `40.11199, -85.94765` | barrow mound | **KILLED_NATURAL** | Visual inspection: meandering natural stream valley and incised terrace bank along White River, Indiana. |
 | CHT-US-106 | `43.11641, -88.85606` | rectilinear enclosure | **KILLED_MODERN** | Visual audit (USGS 3DEP VAT/SLRM/SVF + Optical): modern rural homestead, county road embankment, and rectangular tree-lined pasture fenceline. |

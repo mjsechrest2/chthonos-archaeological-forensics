@@ -1,7 +1,7 @@
 {
   "type": "FeatureCollection",
   "name": "CHTHONOS_v2_Ironclad_Uncharted_Candidates",
-  "generated_utc": "2026-12-14T12:43:15Z",
+  "generated_utc": "2026-12-14T15:13:46Z",
   "features": [
     {
       "type": "Feature",
@@ -1371,6 +1371,53 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          5.59527,
+          51.393929
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-NL-810",
+        "theater": "NETHERLANDS_AHN4",
+        "country": "Netherlands",
+        "region": "Noord-Brabant \u2014 Strabrechtse Heide / Heeze Woods",
+        "lat": 51.393929,
+        "lon": 5.59527,
+        "morphology": "barrow_mound",
+        "diameter_or_length_m": 26.0,
+        "width_m": 24.0,
+        "relief_amplitude_cm": 73.8,
+        "canopy_occluded": true,
+        "family_a_lidar_bf": 11.639,
+        "family_b_cropmark_bf": 0.0,
+        "family_c_sar_optical_bf": 1.1,
+        "family_d_context_bf": 1.2,
+        "raw_log_bf": 13.465,
+        "calibrated_log_bf": 1.3903,
+        "posterior_prob": 0.8006,
+        "radial_or_ortho_score": 0.963,
+        "snr_sigma": 6.02,
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "novelty_status": "UNCHARTED_CANDIDATE",
+        "fft_stripe_ratio": 1.56,
+        "mean_slope_deg": 1.15,
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "redteam_reason": "Visual audit (AHN4 0.5m VAT/SLRM/SVF + Esri optical, full-plate zoom): textbook circular burial barrow (26.0x24.0m symmetric +40cm convex dome in both E-W and N-S elevation profiles, total relief 73.8cm, radial symmetry 0.96, encircled by a shallow -15 to -20cm ring-ditch halo of ~38m outer diameter) on pristine Strabrechtse Heide heathland, Noord-Brabant \u2014 first Noord-Brabant discovery (BF=13.47, P=0.801, SNR=6.02s).",
+        "visual_inspected": true,
+        "plate_path": "docs/plates/CHT-NL-810.jpg",
+        "data_sources": "PDOK_AHN4_0.5m_DTM; Sentinel2_L2A; Esri_World_Imagery_z17",
+        "google_maps_url": "https://www.google.com/maps/@?api=1&map_action=map&center=51.393929,5.595270&zoom=18&basemap=satellite",
+        "osm_url": "https://www.openstreetmap.org/?mlat=51.393929&mlon=5.595270#map=17/51.393929/5.595270"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           37.914862,
           32.635406
         ]
@@ -1411,6 +1458,53 @@
         "data_sources": "Esri_z18_0.50m_Optical; Sentinel1_RTC_SAR; COP_DEM_GLO30",
         "google_maps_url": "https://www.google.com/maps/@?api=1&map_action=map&center=32.635406,37.914862&zoom=18&basemap=satellite",
         "osm_url": "https://www.openstreetmap.org/?mlat=32.635406&mlon=37.914862#map=17/32.635406/37.914862"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.996862,
+          32.27547
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-MENA-818",
+        "theater": "MENA_ARID",
+        "country": "Jordan",
+        "region": "Harrat al-Sham - Ruwayshid Central-South Basalt Shelf",
+        "lat": 32.27547,
+        "lon": 37.996862,
+        "morphology": "arid_stone_enclosure",
+        "diameter_or_length_m": 68.0,
+        "width_m": 48.0,
+        "relief_amplitude_cm": 20.5,
+        "canopy_occluded": false,
+        "family_a_lidar_bf": 0.0,
+        "family_b_cropmark_bf": 0.0,
+        "family_c_sar_optical_bf": 12.373,
+        "family_d_context_bf": 1.2,
+        "raw_log_bf": 13.39,
+        "calibrated_log_bf": 1.3788,
+        "posterior_prob": 0.7988,
+        "radial_or_ortho_score": 0.749,
+        "snr_sigma": 12.18,
+        "nhle_nearest_m": null,
+        "nrhp_nearest_m": null,
+        "wikidata_nearest_m": null,
+        "osm_historic_nearest_m": null,
+        "osm_modern_kill": false,
+        "novelty_status": "UNCHARTED_CANDIDATE",
+        "fft_stripe_ratio": 0.0,
+        "mean_slope_deg": null,
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "redteam_reason": "Visual audit (Esri z18 0.50m + S1 RTC SAR, full-plate zoom): unmistakable multi-cellular basalt dry-stone enclosure complex (68.0x48.0m overall compound footprint anchored by a crisp ~18x16m thick-walled circular basalt ring-chamber enclosing a sunken interior and abutting pale cleared courtyards) in pristine Jordanian Ruwayshid harra (BF=13.39, P=0.799, SNR=12.18s, sym=0.75).",
+        "visual_inspected": true,
+        "plate_path": "docs/plates/CHT-MENA-818.jpg",
+        "data_sources": "Esri_z18_0.50m_Optical; Sentinel1_RTC_SAR; COP_DEM_GLO30",
+        "google_maps_url": "https://www.google.com/maps/@?api=1&map_action=map&center=32.275470,37.996862&zoom=18&basemap=satellite",
+        "osm_url": "https://www.openstreetmap.org/?mlat=32.275470&mlon=37.996862#map=17/32.275470/37.996862"
       }
     },
     {

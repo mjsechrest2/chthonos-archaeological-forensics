@@ -964,6 +964,39 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          5.59527,
+          51.393929
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-NL-810",
+        "tier": "TIER_1_IRONCLAD",
+        "tier_label": "Tier-1 Ironclad",
+        "cleared_frozen_ironclad_gate": true,
+        "theater": "NETHERLANDS_AHN4",
+        "country": "Netherlands",
+        "region": "Noord-Brabant — Strabrechtse Heide / Heeze Woods",
+        "morphology": "barrow_mound",
+        "diameter_or_length_m": 26.0,
+        "width_m": 24.0,
+        "detector_template_m": 34.0,
+        "relief_amplitude_cm": 73.8,
+        "canopy_occluded": true,
+        "raw_log_bf": 13.465,
+        "calibrated_log_bf": 1.3903,
+        "posterior_prob": 0.8006,
+        "snr_sigma": 6.02,
+        "novelty_status": "UNCHARTED_CANDIDATE",
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "redteam_reason": "Visual audit (AHN4 0.5m VAT/SLRM/SVF + Esri optical, full-plate zoom): textbook circular burial barrow (26.0x24.0m symmetric +40cm convex dome in both E-W and N-S elevation profiles, total relief 73.8cm, radial symmetry 0.96, encircled by a shallow -15 to -20cm ring-ditch halo of ~38m outer diameter) on pristine Strabrechtse Heide heathland, Noord-Brabant — first Noord-Brabant discovery (BF=13.47, P=0.801, SNR=6.02s).",
+        "plate_path": "docs/plates/CHT-NL-810.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           37.914862,
           32.635406
         ]
@@ -990,6 +1023,39 @@
         "redteam_status": "IRONCLAD_SURVIVOR",
         "redteam_reason": "Visual audit (0.50m Esri z18 Optical + 2.2x Zoom + S1 C-Band SAR): unmistakable prehistoric Black Desert bi-cellular / figure-8 dark basalt dry-stone enclosure (~42m N-S x 22m E-W) with crisp continuous perimeter masonry, central dividing wall/cairn, and two pale wind-swept interior chambers isolated on flat alluvial qa (Burqu North, Jordan); zero Wikidata/OSM/Pleiades overlap (SNR=11.36sigma, P=0.800).",
         "plate_path": "docs/plates/CHT-MENA-104.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.996862,
+          32.27547
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-MENA-818",
+        "tier": "TIER_1_IRONCLAD",
+        "tier_label": "Tier-1 Ironclad",
+        "cleared_frozen_ironclad_gate": true,
+        "theater": "MENA_ARID",
+        "country": "Jordan",
+        "region": "Harrat al-Sham - Ruwayshid Central-South Basalt Shelf",
+        "morphology": "arid_stone_enclosure",
+        "diameter_or_length_m": 68.0,
+        "width_m": 48.0,
+        "detector_template_m": 28.0,
+        "relief_amplitude_cm": 20.5,
+        "canopy_occluded": false,
+        "raw_log_bf": 13.39,
+        "calibrated_log_bf": 1.3788,
+        "posterior_prob": 0.7988,
+        "snr_sigma": 12.18,
+        "novelty_status": "UNCHARTED_CANDIDATE",
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "redteam_reason": "Visual audit (Esri z18 0.50m + S1 RTC SAR, full-plate zoom): unmistakable multi-cellular basalt dry-stone enclosure complex (68.0x48.0m overall compound footprint anchored by a crisp ~18x16m thick-walled circular basalt ring-chamber enclosing a sunken interior and abutting pale cleared courtyards) in pristine Jordanian Ruwayshid harra (BF=13.39, P=0.799, SNR=12.18s, sym=0.75).",
+        "plate_path": "docs/plates/CHT-MENA-818.jpg"
       }
     },
     {

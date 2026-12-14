@@ -1,7 +1,7 @@
 # Theater 9: Wales (Uplands & Valleys) — 1m Bare-Earth LiDAR DTM Survey
 
-**Pipeline:** CHTHONOS v3.2 (Operation Meridian) Multi-Modal Archaeological Forensics  
-**Generated (UTC):** 2026-12-14T12:43:15Z  
+**Pipeline:** CHTHONOS v3.3 (Operation Half-Thousand) Multi-Modal Archaeological Forensics  
+**Generated (UTC):** 2026-12-14T15:13:45Z  
 **Sensors:** DataMapWales / NRW 1m Bare-Earth LiDAR DTM, Sentinel-2 L2A, Esri 0.3m–0.6m Optical  
 **Exclusion Registries:** Wikidata SPARQL, OSM Overpass (historic/archaeological_site), Modern Infrastructure Exclusion  
 

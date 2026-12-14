@@ -55,7 +55,7 @@ STATUS_STYLES: Dict[str, Tuple[str, str]] = {
     "KILLED_LOW_SNR": (ACCENT_SLATE, "KILLED: LOW SNR"),
 }
 
-PIPELINE_VERSION = "CHTHONOS v3.2 (Operation Meridian)"
+PIPELINE_VERSION = "CHTHONOS v3.3 (Operation Half-Thousand)"
 
 THEATER_SLUGS: Dict[str, str] = {
     # v1.0 theaters
@@ -826,7 +826,7 @@ def render_theater_master_plate(
 
     fig.text(
         0.03, 1.0 - (0.18 / fig_h),
-        f"CHTHONOS v3.1 THEATER MASTER PLATE  |  {theater_label(theater_name)}  ({len(candidates)} IRONCLAD {'SURVIVOR' if len(candidates) == 1 else 'SURVIVORS'}"
+        f"CHTHONOS v3.3 THEATER MASTER PLATE  |  {theater_label(theater_name)}  ({len(candidates)} IRONCLAD {'SURVIVOR' if len(candidates) == 1 else 'SURVIVORS'}"
         + (f", TOP {n} SHOWN)" if len(candidates) > n else ")"),
         color=TEXT_PRIMARY, fontsize=14.0, fontweight="bold", va="top",
     )
@@ -958,7 +958,7 @@ def render_global_master_plate(
 
     fig.text(
         0.022, 1.0 - 0.30 / fig_h,
-        "CHTHONOS v3.1 \"OPERATION NEW HORIZONS\" — GLOBAL MULTI-THEATER ARCHAEOLOGICAL DISCOVERY SHOWCASE",
+        "CHTHONOS v3.3 \"OPERATION HALF-THOUSAND\" — GLOBAL MULTI-THEATER ARCHAEOLOGICAL DISCOVERY SHOWCASE",
         color=TEXT_PRIMARY, fontsize=15.0, fontweight="bold", va="top",
     )
     fig.text(
@@ -1026,7 +1026,7 @@ def render_audit_contact_sheet(
     candidates: List[Dict[str, Any]],
     out_path: str | Path,
     base_dir: Optional[Path] = None,
-    title: str = "CHTHONOS v3.1 VISUAL RED-TEAM CONTACT SHEET",
+    title: str = "CHTHONOS v3.3 VISUAL RED-TEAM CONTACT SHEET",
     dpi: int = 140,
 ) -> Optional[Path]:
     """Render a crisp 4-column visual triage contact sheet (VAT/Opt | SLRM/Zoom | SVF/SAR | Optical Truth)."""

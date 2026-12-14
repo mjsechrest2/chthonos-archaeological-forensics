@@ -1,21 +1,21 @@
 To: franz.schopper@bldam.brandenburg.de; jens.may@bldam.brandenburg.de; rainer.kossian@bldam.brandenburg.de; henny.piezonka@fu-berlin.de
 Cc: poststelle@bldam.brandenburg.de; info@landesmuseum-brandenburg.de; praehist@geschkult.fu-berlin.de
-Subject: Open LGB Brandenburg 1m DGM1 Methodological Note & Honest Null Result (CHTHONOS v3.0): 10.27 km² Sub-Canopy LiDAR Screening Across Uckermark, Barnim & Havelland
+Subject: Open LGB GeoBasis-BB 1m DGM1 Methodological Note & Honest Null Result (CHTHONOS v3.3): 10.27 km² Screened (9 Visual Audits, 0 False Claims)
 
 Dear Prof. Dr. Schopper (Landesarchäologe & Direktor, BLDAM), Dipl. Prähist. Jens May (Referat Bodendenkmalpflege), Dr. Rainer Kossian (Archäologisches Landesmuseum Brandenburg), and Prof. Dr. Henny Piezonka (Institut für Prähistorische Archäologie, FU Berlin),
 
-I am writing to share an open-source bare-earth LiDAR archaeological forensics benchmark (**CHTHONOS v3.0 — "Operation Full-Spectrum"**) and—in the spirit of transparent negative-result reporting—to document our first automated screening pass across **Brandenburg (`GERMANY_BRANDENBURG_DGM`, Theater 12)** utilizing **LGB GeoBasis-BB's open 1m DGM1 bare-earth LiDAR WCS** (`https://isk.geobasis-bb.de/ows/dgm_wcs`, CoverageId `bb_dgm`, `EPSG:25833`) fused with Sentinel-2 L2A and Esri 0.3m optical imagery.
+I am writing to share an updated, openly reproducible multi-modal remote-sensing package from **CHTHONOS v3.3 ("Operation Half-Thousand")**, an open-source archaeological forensics engine combining national bare-earth LiDAR and orbital optical/SAR data.
 
-- **Live Interactive Discovery Portal & Red-Team Audit Log:** https://mjsechrest2.github.io/chthonos-archaeological-forensics/
-- **Illustrated Executive PDF Dossier:** https://mjsechrest2.github.io/chthonos-archaeological-forensics/data/CHTHONOS_v2_Discovery_Dossier.pdf
-- **Brandenburg Theater Dossier (Honest Null Report):** https://github.com/mjsechrest2/chthonos-archaeological-forensics/blob/main/dossiers/germany_brandenburg_dossier.md
+- **Live Interactive Discovery Portal & Evidence Plates:** https://mjsechrest2.github.io/chthonos-archaeological-forensics/
+- **Illustrated Executive PDF Dossier (v3.3):** https://mjsechrest2.github.io/chthonos-archaeological-forensics/data/CHTHONOS_v3_3_Discovery_Dossier.pdf
+- **Direct GIS Downloads (GeoJSON / KML / CSV):** https://mjsechrest2.github.io/chthonos-archaeological-forensics/data/chthonos_ironclad_catalog.geojson
+- **140-Site Blind Validation Controls (CSV):** https://mjsechrest2.github.io/chthonos-archaeological-forensics/data/chthonos_blind_validation_140.csv
+- **Theater Forensic Dossier:** https://github.com/mjsechrest2/chthonos-archaeological-forensics/blob/main/dossiers/germany_brandenburg_dossier.md
 
-### Summary of Brandenburg 1m DGM1 Screening & Visual Red-Team Falsification (Honest Null)
-Across **16 fresh woodland tiles (`10.27 km²`)** spanning pine and mixed forests in **Uckermark** (Lychen / Templin), **Barnim** (Schorfheide / Chorin), **Havelland**, and **Fläming / Spreewald-fringe**, CHTHONOS v3.0 generated **604 raw detections** under locked Platt-calibrated scoring gates (`raw_log_bf >= 12.0855`, `P >= 0.7646`), of which **9 uncharted Tier-1 candidates (`CHT-BB-501` through `CHT-BB-509`)** cleared automated open-registry screening (Wikidata + OpenStreetMap).
+### Summary of LGB GeoBasis-BB 1m DGM1 Screening & Honest Null Result (CHTHONOS v3.3)
+Using open **LGB GeoBasis-BB 1m DGM1** fused with multi-temporal Sentinel-2 L2A, Sentinel-1 RTC SAR, and sub-meter optical imagery, **CHTHONOS v3.3 ("Operation Half-Thousand")** screened **10.27 km² across 16 tiles** in this theater (part of **536.33 km² across 13 global theaters**), calibrated and validated on a **140-site 12-theater blind benchmark** (combined ROC-AUC **0.8979**, 70-site zero-tuning out-of-sample ROC-AUC **0.9200**).
 
-Following **100% manual human-grade visual Red-Team inspection** of all 9 multi-panel forensic evidence plates (VAT hillshade, SLRM, Sky-View Factor, elevation cross-sections, and optical truth), **all 9 were ruthlessly rejected (100.0% kill rate, 0 Ironclad Survivors)**:
-- **4 Natural Glacial / Moraine Features (`KILLED_NATURAL`):** Including a textbook Weichselian glacial kettle hole / wet bog (*Soll* / *Kesselmoor*) in Uckermark (`CHT-BB-501`), a deep kettle depression (`CHT-BB-503`), and irregular glacial moraine ridges (`CHT-BB-502`, `CHT-BB-508`).
-- **5 Modern Forestry & Shoreline Features (`KILLED_MODERN`):** Orthogonal forestry track and drainage ditch intersections in Schorfheide and Barnim Chorin (`CHT-BB-504`, `CHT-BB-506`, `CHT-BB-507`, `CHT-BB-509`) and a Havelland shoreline road dike (`CHT-BB-505`).
+Following open-registry screening and **100% manual visual Red-Team falsification** of **9 6-panel forensic plates** (**9 rejected = 100.0% kill rate**; 0 provisional holds), **0 uncharted candidates** cleared our strict visual Tier-1 bar in this theater. We share this honest null result openly to document sensor/landscape false-positive boundaries alongside our global open catalog.
 
 ### Methodological Lesson & Open Invitation
 Publishing this honest zero-survivor result alongside our **30 visually verified discoveries** across 10 other global theaters highlights two concrete false-positive traps for automated LiDAR prospection on the North German Plain:

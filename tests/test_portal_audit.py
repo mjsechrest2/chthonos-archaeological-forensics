@@ -21,6 +21,9 @@ import csv
 import json
 import math
 import re
+import shutil
+import subprocess
+import tempfile
 import xml.etree.ElementTree as ET
 from collections import Counter
 from pathlib import Path
@@ -425,9 +428,10 @@ def test_cross_format_catalog_parity_and_separation(
 # ---------------------------------------------------------------------------
 
 
-def test_no_stale_strings_in_portal_and_readme() -> None:
+def test_no_stale_strings_in_portal_and_readme(portal_data: Dict[str, Any]) -> None:
     forbidden_patterns = [
         (re.compile(r"70-site\s+benchmark", re.IGNORECASE), "70-site benchmark"),
+        (re.compile(r"\b120-site\b", re.IGNORECASE), "120-site"),
         (re.compile(r"\b11\s+Global\b"), "11 Global"),
         (re.compile(r"\b12\s+Global\b"), "12 Global"),
     ]
@@ -437,6 +441,58 @@ def test_no_stale_strings_in_portal_and_readme() -> None:
         for rx, label in forbidden_patterns:
             m = rx.search(text)
             assert m is None, f"Stale string '{label}' found in {path.name}: {m.group(0)!r}"
+
+    # In v3.3+, docs/index.html (excluding embedded JSON data) must have zero stale v3.1 / v3.2 strings
+    if _version_tuple(portal_data.get("version", "0")) >= (3, 3):
+        html_text = (DOCS_DIR / "index.html").read_text(encoding="utf-8")
+        html_no_embedded = re.sub(
+            r"window\.CHTHONOS_EMBEDDED_DATA\s*=\s*\{.*?\};",
+            "window.CHTHONOS_EMBEDDED_DATA = {};",
+            html_text,
+            flags=re.S,
+        )
+        for rx, label in [
+            (re.compile(r"\bv3\.2\b"), "v3.2"),
+            (re.compile(r"\bv3\.1\b"), "v3.1"),
+            (re.compile(r"CHTHONOS_v3_2_Discovery_Dossier\.pdf"), "CHTHONOS_v3_2_Discovery_Dossier.pdf"),
+            (re.compile(r"CHTHONOS_v3_1_Discovery_Dossier\.pdf"), "CHTHONOS_v3_1_Discovery_Dossier.pdf"),
+        ]:
+            m = rx.search(html_no_embedded)
+            assert m is None, f"Stale string '{label}' found in docs/index.html: {m.group(0)!r}"
+
+
+def test_html_js_syntax_and_all_local_links_valid() -> None:
+    html_text = (DOCS_DIR / "index.html").read_text(encoding="utf-8")
+
+    # 1. Every local href="./data/..." and src="./plates/..." must exist on disk
+    local_data_hrefs = set(re.findall(r'href=["\'](\./data/[^"\']+)["\']', html_text))
+    assert local_data_hrefs, "No ./data/ href links found in docs/index.html"
+    assert "./data/chthonos_blind_validation_140.csv" in local_data_hrefs, (
+        "Tab 4 Direct Downloads must include ./data/chthonos_blind_validation_140.csv"
+    )
+    for rel in local_data_hrefs:
+        p = DOCS_DIR / rel[2:]
+        assert p.exists() and p.stat().st_size > 0, f"Broken or empty local href in docs/index.html: {rel}"
+
+    # 2. Validate inline <script> JS syntax with node --check (if available) + brace balance
+    scripts = re.findall(r"<script(?:\s+[^>]*)?>(.*?)</script>", html_text, flags=re.S | re.I)
+    inline_scripts = [sc for sc in scripts if sc.strip()]
+    assert inline_scripts, "No inline <script> blocks found in docs/index.html"
+
+    node_bin = shutil.which("node")
+    for idx, sc in enumerate(inline_scripts):
+        if node_bin:
+            with tempfile.NamedTemporaryFile("w", suffix=".js", delete=False, encoding="utf-8") as tf:
+                tf.write(sc)
+                tpath = Path(tf.name)
+            try:
+                res = subprocess.run([node_bin, "--check", str(tpath)], capture_output=True, text=True, timeout=15)
+                assert res.returncode == 0, f"JS syntax error in <script> block {idx}: {res.stderr.strip()}"
+            finally:
+                tpath.unlink(missing_ok=True)
+        else:
+            # Lightweight structural sanity fallback if node is unavailable
+            assert "window.CHTHONOS_EMBEDDED_DATA" in sc or "function " in sc or "const " in sc
 
 
 def test_referenced_plates_and_pdfs_valid_magic_bytes(
@@ -487,15 +543,27 @@ def test_referenced_plates_and_pdfs_valid_magic_bytes(
         with p.open("rb") as f:
             assert f.read(5) == PDF_MAGIC, f"Invalid PDF magic bytes: {p}"
 
-    # 4. In v3.2+, verify v3.2 PDF AND legacy v3.1 & v2 synced copies exist with valid PDF magic
-    if _version_tuple(portal_data.get("version", "0")) >= (3, 2):
-        for pdf_name in [
+    # 4. In v3.3+, verify v3.3 PDF AND legacy v3.2, v3.1 & v2 synced copies exist with valid PDF magic
+    ver_t = _version_tuple(portal_data.get("version", "0"))
+    if ver_t >= (3, 3):
+        required_pdfs = [
+            "CHTHONOS_v3_3_Discovery_Dossier.pdf",
             "CHTHONOS_v3_2_Discovery_Dossier.pdf",
             "CHTHONOS_v3_1_Discovery_Dossier.pdf",
             "CHTHONOS_v2_Discovery_Dossier.pdf",
-        ]:
-            p = DOCS_DATA / pdf_name
-            assert p.exists(), f"Missing required v3.2/legacy synced PDF: {p}"
-            assert p.stat().st_size > 50_000, f"PDF too small: {p}"
-            with p.open("rb") as f:
-                assert f.read(5) == PDF_MAGIC, f"Invalid PDF magic bytes: {p}"
+        ]
+    elif ver_t >= (3, 2):
+        required_pdfs = [
+            "CHTHONOS_v3_2_Discovery_Dossier.pdf",
+            "CHTHONOS_v3_1_Discovery_Dossier.pdf",
+            "CHTHONOS_v2_Discovery_Dossier.pdf",
+        ]
+    else:
+        required_pdfs = []
+
+    for pdf_name in required_pdfs:
+        p = DOCS_DATA / pdf_name
+        assert p.exists(), f"Missing required synced PDF: {p}"
+        assert p.stat().st_size > 50_000, f"PDF too small: {p}"
+        with p.open("rb") as f:
+            assert f.read(5) == PDF_MAGIC, f"Invalid PDF magic bytes: {p}"

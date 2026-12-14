@@ -1,7 +1,7 @@
 # Theater 11: France (IGN LiDAR HD) — 0.5m Bare-Earth LiDAR Forest Survey
 
-**Pipeline:** CHTHONOS v3.2 (Operation Meridian) Multi-Modal Archaeological Forensics  
-**Generated (UTC):** 2026-12-14T12:43:15Z  
+**Pipeline:** CHTHONOS v3.3 (Operation Half-Thousand) Multi-Modal Archaeological Forensics  
+**Generated (UTC):** 2026-12-14T15:13:45Z  
 **Sensors:** IGN France LiDAR HD 0.5m Bare-Earth DTM (Lambert-93), Sentinel-2 L2A, Esri 0.3m–0.6m Optical  
 **Exclusion Registries:** Wikidata SPARQL, OSM Overpass (historic/archaeological_site), Modern Infrastructure Exclusion  
 

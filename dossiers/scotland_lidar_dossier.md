@@ -1,7 +1,7 @@
 # Theater 13: Scotland — 1m Bare-Earth LiDAR DTM Survey (Borders, Lothian, Strathmore & Fife)
 
-**Pipeline:** CHTHONOS v3.2 (Operation Meridian) Multi-Modal Archaeological Forensics  
-**Generated (UTC):** 2026-12-14T12:43:15Z  
+**Pipeline:** CHTHONOS v3.3 (Operation Half-Thousand) Multi-Modal Archaeological Forensics  
+**Generated (UTC):** 2026-12-14T15:13:45Z  
 **Sensors:** Scottish Remote Sensing Portal (SRSP / Scottish Government) 1m Bare-Earth LiDAR DTM (EPSG:27700), Sentinel-2 L2A, Esri 0.3m–0.6m Optical  
 **Exclusion Registries:** Wikidata SPARQL, OSM Overpass (historic/archaeological_site), Modern Infrastructure Exclusion (pending HES Trove/Canmore cross-check)  
 
