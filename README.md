@@ -1,6 +1,6 @@
 # CHTHONOS v3.1 ("Operation New Horizons") — Multi-Modal Bare-Earth LiDAR & Orbital Archaeological Forensics
 
-**Research by Michael Sechrest** · **Live Interactive Discovery Portal:** [https://mjsechrest2.github.io/chthonos-archaeological-forensics/](https://mjsechrest2.github.io/chthonos-archaeological-forensics/) · **Illustrated PDF Dossier:** [CHTHONOS_v2_Discovery_Dossier.pdf](docs/data/CHTHONOS_v2_Discovery_Dossier.pdf)
+**Research by Michael Sechrest** · **Live Interactive Discovery Portal:** [https://mjsechrest2.github.io/chthonos-archaeological-forensics/](https://mjsechrest2.github.io/chthonos-archaeological-forensics/) · **Illustrated PDF Dossier:** [CHTHONOS_v3_1_Discovery_Dossier.pdf](docs/data/CHTHONOS_v3_1_Discovery_Dossier.pdf)
 
 Completing the open-source forensic discovery trilogy alongside **[PELAGOS](https://mjsechrest2.github.io/pelagos-shipwreck-forensics/)** *(Sea — Maritime Shipwreck Forensics)* and **[OURANOS](https://mjsechrest2.github.io/ouranos-celestial-forensics/)** *(Sky — Celestial Compact Remnant Forensics)*, **CHTHONOS v3.1 ("Operation New Horizons")** *(Earth)* screens **432.08 km² across 704 live geospatial tiles** spanning **13 global theaters** (including newly unlocked **Theater 13: Scotland SRSP 1m Bare-Earth LiDAR**, **France IGN LiDAR HD 0.5m**, **Germany Brandenburg LGB 1m DGM1**, and **Wave 9 Jordanian Black Desert basalt harraat**) using **4 physically independent evidence families**, a **120-site 10-theater frozen-gate blind validation benchmark** (including a **50-site zero-tuning out-of-sample proof** achieving **OOS ROC-AUC 0.9040**), multi-registry archival exclusion, and **100.0% manual visual Red-Team falsification**.
 
@@ -127,7 +127,7 @@ Completing the open-source forensic discovery trilogy alongside **[PELAGOS](http
   2. **Interactive Map & Catalog** — 10-Theater Leaflet Map with quick-jump controls, searchable Ironclad Catalog, live filtered CSV/GeoJSON/KML exports, and Forensic Dossier Drawer
   3. **Evidence Plates & Red-Team Audit** — Global + 9 Theater Master Plates, 6-Panel Lightbox Gallery, Mandatory Scientific Caveats, and Full Transparent Kill Log
   4. **Scientific Validation & Outreach** — 70-Site Blind Validation Chart.js plots, 4-Family Bayesian Explorer, Direct GIS/PDF Downloads, and Verified 10-Theater Outreach Directory
-- `docs/data/CHTHONOS_v2_Discovery_Dossier.pdf` — Museum-grade illustrated multi-page executive PDF dossier generated via ReportLab + Pillow (`src/build_pdf_dossier.py`)
+- `docs/data/CHTHONOS_v3_1_Discovery_Dossier.pdf` — Museum-grade illustrated multi-page executive PDF dossier generated via ReportLab + Pillow (`src/build_pdf_dossier.py`)
 - `docs/data/` — Open GIS & benchmark pack (`chthonos_ironclad_catalog.{geojson,csv,kml,json}`, `chthonos_redteam_audit.{csv,json}`, `chthonos_validation_summary.json`, `chthonos_portal_data.json`)
 - `docs/plates/` — All **534** individual 6-panel Forensic Evidence Plates + **11 Per-Theater Master Composite Plates** + **Global 11-Theater Showcase Plate**
 - `dossiers/` — Thirteen theater-level Markdown forensic dossiers (`uk_england`, `netherlands_veluwe`, `switzerland_alpine`, `us_3dep`, `mena_arid`, `south_america`, `germany_nrw`, `belgium_flanders`, `wales_lidar`, `estonia_baltic`, `france_lidarhd`, `germany_brandenburg`, `scotland_lidar`)

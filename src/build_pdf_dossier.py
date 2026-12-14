@@ -8,7 +8,7 @@ Reads:
   - docs/plates/*.jpg
 
 Writes:
-  - docs/data/CHTHONOS_v2_Discovery_Dossier.pdf
+  - docs/data/CHTHONOS_v3_1_Discovery_Dossier.pdf
 
 Uses ReportLab + Pillow to produce a museum-grade, multi-page illustrated report
 suitable for both non-technical readers (plain-English executive summary, progress
@@ -48,7 +48,7 @@ from reportlab.platypus import (
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 PORTAL_DATA_PATH = PROJECT_ROOT / "docs" / "data" / "chthonos_portal_data.json"
 DIRECTORY_PATH = PROJECT_ROOT / "outreach" / "researcher_directory.json"
-OUTPUT_PDF_PATH = PROJECT_ROOT / "docs" / "data" / "CHTHONOS_v2_Discovery_Dossier.pdf"
+OUTPUT_PDF_PATH = PROJECT_ROOT / "docs" / "data" / "CHTHONOS_v3_1_Discovery_Dossier.pdf"
 
 # Editorial palette matching docs/index.html
 NAVY = colors.HexColor("#102A43")

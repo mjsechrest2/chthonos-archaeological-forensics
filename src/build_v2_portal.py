@@ -832,7 +832,7 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
         <span class="hidden lg:inline text-xs text-slate-500 font-medium">Operation New Horizons · Multi-Modal Archaeological Forensics · Michael Sechrest</span>
       </div>
       <div class="flex items-center gap-2 sm:gap-2.5 flex-wrap">
-        <a href="./data/CHTHONOS_v2_Discovery_Dossier.pdf" download class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-teal-700 hover:bg-teal-800 text-white font-semibold text-xs shadow-sm transition">
+        <a href="./data/CHTHONOS_v3_1_Discovery_Dossier.pdf" download class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-teal-700 hover:bg-teal-800 text-white font-semibold text-xs shadow-sm transition">
           <span>Download PDF Report</span>
           <span class="font-mono-data">↓</span>
         </a>
@@ -897,7 +897,7 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
         <div class="p-3.5 rounded-xl bg-teal-50/70 border border-teal-200">
           <div class="text-[11px] font-bold uppercase tracking-wider text-teal-800">Blind Recall</div>
           <div id="kpiRecall" class="mt-1 text-2xl font-extrabold text-teal-900 font-mono-data">—</div>
-          <div id="kpiRecallSub" class="text-xs text-teal-700 mt-0.5">70-site benchmark</div>
+          <div id="kpiRecallSub" class="text-xs text-teal-700 mt-0.5">120-site 10-theater benchmark</div>
         </div>
         <div class="p-3.5 rounded-xl bg-teal-50/70 border border-teal-200">
           <div class="text-[11px] font-bold uppercase tracking-wider text-teal-800">Empirical Null Floor</div>
@@ -963,7 +963,7 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
             <div class="text-xs font-bold uppercase tracking-widest text-teal-700">Campaign Progress Tracker</div>
             <h2 class="font-serif-editorial text-2xl sm:text-3xl font-bold text-[#0f2236]">Progress So Far: v1.0 Baseline → v2.0 Stratigraphy → v3.0 Full-Spectrum</h2>
           </div>
-          <span class="text-xs font-mono-data px-2.5 py-1 rounded bg-teal-50 text-teal-800 border border-teal-200 font-semibold">12 Global Theaters · 120-Site 10-Theater OOS Blind Validation + Wave 8</span>
+          <span class="text-xs font-mono-data px-2.5 py-1 rounded bg-teal-50 text-teal-800 border border-teal-200 font-semibold">13 Global Theaters · 120-Site 10-Theater OOS Blind Validation + Wave 8</span>
         </div>
 
         <!-- 4 Growth Milestone Cards -->
@@ -1022,11 +1022,11 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
           <div class="text-xs font-bold uppercase tracking-widest text-amber-300">Take It With You · Or Dive Into the Raw Data</div>
           <h3 class="font-serif-editorial text-2xl font-bold">Download the Illustrated Executive PDF or Explore the Live Map</h3>
           <p class="text-xs sm:text-sm text-slate-200 leading-relaxed">
-            Share the illustrated museum-grade PDF dossier with colleagues, friends, or heritage officers — or switch to the full interactive GIS map, searchable catalog, and 70-site blind validation lab.
+            Share the illustrated museum-grade PDF dossier with colleagues, friends, or heritage officers — or switch to the full interactive GIS map, searchable catalog, and 120-site 10-theater blind validation lab.
           </p>
         </div>
         <div class="flex flex-wrap gap-3">
-          <a href="./data/CHTHONOS_v2_Discovery_Dossier.pdf" download class="px-4 py-2.5 rounded-lg bg-amber-400 hover:bg-amber-300 text-[#0f2236] font-bold text-xs sm:text-sm shadow transition">
+          <a href="./data/CHTHONOS_v3_1_Discovery_Dossier.pdf" download class="px-4 py-2.5 rounded-lg bg-amber-400 hover:bg-amber-300 text-[#0f2236] font-bold text-xs sm:text-sm shadow transition">
             Download Illustrated PDF Report ↓
           </a>
           <button type="button" onclick="window.__switchTab('explore')" class="px-4 py-2.5 rounded-lg bg-white/15 hover:bg-white/25 border border-white/30 text-white font-semibold text-xs sm:text-sm transition">
@@ -1045,7 +1045,7 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
       <section id="map-section" class="space-y-4">
         <div class="flex flex-wrap items-end justify-between gap-3">
           <div>
-            <div class="text-xs font-bold uppercase tracking-widest text-teal-700">Spatial Explorer · 11 Global Theaters</div>
+            <div class="text-xs font-bold uppercase tracking-widest text-teal-700">Spatial Explorer · 13 Global Theaters</div>
             <h2 class="font-serif-editorial text-2xl sm:text-3xl font-bold text-[#0f2236]">Interactive Global Multi-Theater Discovery Map</h2>
           </div>
           <div class="flex flex-wrap items-center gap-2 text-xs">
@@ -1398,7 +1398,7 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
 
             <div class="bg-white/10 backdrop-blur rounded-xl p-4 border border-white/15 space-y-2">
               <div class="text-xs font-bold uppercase tracking-wider text-amber-300">Direct Downloads</div>
-              <a href="./data/CHTHONOS_v2_Discovery_Dossier.pdf" download class="flex items-center justify-between px-3 py-2 rounded-lg bg-amber-400 hover:bg-amber-300 text-[#0f2236] text-xs font-bold transition">
+              <a href="./data/CHTHONOS_v3_1_Discovery_Dossier.pdf" download class="flex items-center justify-between px-3 py-2 rounded-lg bg-amber-400 hover:bg-amber-300 text-[#0f2236] text-xs font-bold transition">
                 <span>Illustrated Executive Dossier (PDF)</span>
                 <span class="font-mono-data">↓</span>
               </a>
@@ -1445,7 +1445,7 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
         <strong class="text-slate-800">CHTHONOS v3.1 ("Operation New Horizons")</strong> — Multi-Modal Archaeological Forensics · Research by <strong class="text-slate-800">Michael Sechrest</strong>
       </div>
       <div class="flex flex-wrap items-center gap-4">
-        <a href="./data/CHTHONOS_v2_Discovery_Dossier.pdf" download class="font-semibold text-teal-800 hover:underline">PDF Dossier ↓</a>
+        <a href="./data/CHTHONOS_v3_1_Discovery_Dossier.pdf" download class="font-semibold text-teal-800 hover:underline">PDF Dossier ↓</a>
         <a href="https://mjsechrest2.github.io/pelagos-shipwreck-forensics/" target="_blank" rel="noopener" class="hover:text-slate-900">Pelagos (Maritime)</a>
         <a href="https://mjsechrest2.github.io/ouranos-celestial-forensics/" target="_blank" rel="noopener" class="hover:text-slate-900">Ouranos (Celestial)</a>
         <a href="https://github.com/mjsechrest2/chthonos-archaeological-forensics" target="_blank" rel="noopener" class="hover:text-slate-900">GitHub Repository</a>
@@ -2541,7 +2541,7 @@ def run_integrity_assertions(portal_data: Dict[str, Any], pdf_path: Path) -> Non
     html_text = (DOCS_DIR / "index.html").read_text(encoding="utf-8")
     assert "__EMBEDDED_DATA_JSON__" not in html_text
     for required_snippet in [
-        "CHTHONOS_v2_Discovery_Dossier.pdf",
+        "CHTHONOS_v3_1_Discovery_Dossier.pdf",
         "1. Simple Guide",
         "2. Interactive Map",
         "3. Evidence Plates",
