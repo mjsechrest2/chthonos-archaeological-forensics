@@ -80,6 +80,12 @@ THEATER_META: Dict[str, Dict[str, Any]] = {
         "sensor": "IGN LiDAR HD 0.5m DTM",
         "master_file": "theater_france_lidarhd_plate.jpg",
     },
+    "GERMANY_BRANDENBURG_DGM": {
+        "label": "Germany / Brandenburg (LGB 1m DGM1)",
+        "short": "Germany (Brandenburg)",
+        "sensor": "LGB GeoBasis-BB 1m DGM1",
+        "master_file": "theater_germany_brandenburg_plate.jpg",
+    },
     "US_3DEP_LIDAR": {
         "label": "United States (USGS 3DEP 1m)",
         "short": "United States",
@@ -142,6 +148,7 @@ def aggregate_sweep_stats() -> Tuple[Dict[str, Any], Dict[str, Dict[str, Any]]]:
         ("v21_deep_mena_us", DATA_PROC / "v21_deep_mena_us_stats.json"),
         ("v23_goldmine", DATA_PROC / "v23_goldmine_stats.json"),
         ("v24_france", DATA_PROC / "v24_france_stats.json"),
+        ("v30_wave8", DATA_PROC / "v3_wave8_stats.json"),
     ]
 
     total_area = 0.0
@@ -228,9 +235,17 @@ def aggregate_sweep_stats() -> Tuple[Dict[str, Any], Dict[str, Dict[str, Any]]]:
 
 
 def build_validation_payload() -> Dict[str, Any]:
-    val_sum = load_json(DATA_VAL / "validation_summary.json") if (DATA_VAL / "validation_summary.json").exists() else {}
+    v3_sum_path = DATA_VAL / "validation_summary_v3.json"
+    v3_res_path = DATA_VAL / "blind_validation_results_v3.json"
+    use_v3 = v3_sum_path.exists() and v3_res_path.exists()
+
+    val_sum = load_json(v3_sum_path) if use_v3 else (
+        load_json(DATA_VAL / "validation_summary.json") if (DATA_VAL / "validation_summary.json").exists() else {}
+    )
     gates = load_json(DATA_VAL / "frozen_gates.json") if (DATA_VAL / "frozen_gates.json").exists() else {}
-    raw_res = load_json(DATA_VAL / "blind_validation_results.json") if (DATA_VAL / "blind_validation_results.json").exists() else []
+    raw_res = load_json(v3_res_path) if use_v3 else (
+        load_json(DATA_VAL / "blind_validation_results.json") if (DATA_VAL / "blind_validation_results.json").exists() else []
+    )
 
     if isinstance(raw_res, dict) and "results" in raw_res:
         results_list = raw_res["results"]
@@ -239,12 +254,10 @@ def build_validation_payload() -> Dict[str, Any]:
     else:
         results_list = []
 
-    # Always build fresh per-control outcomes from blind_validation_results.json (never reuse stale cached FN/TN)
-    existing_val_path = DOCS_DATA / "chthonos_validation_summary.json"
-    existing = load_json(existing_val_path) if existing_val_path.exists() else {}
-
+    om = val_sum.get("overall_metrics") or {}
+    fg = om.get("frozen_gate_performance") or {}
     vm = gates.get("validation_metrics_at_gate") or val_sum.get("overall") or val_sum
-    platt = gates.get("platt_calibration") or gates.get("platt") or {}
+    platt = om.get("platt_calibration") or gates.get("platt_calibration") or gates.get("platt") or {}
     controls = []
     tp_c = fn_c = fp_c = tn_c = 0
     for r in results_list:
@@ -266,6 +279,7 @@ def build_validation_payload() -> Dict[str, Any]:
                 "ground_truth": "POSITIVE" if is_pos else "NEGATIVE",
                 "name": r.get("name") or r.get("description"),
                 "theater": canon_theater(r.get("theater") or ""),
+                "validation_split": r.get("validation_split", "original_calibration_70"),
                 "lat": r.get("lat"),
                 "lon": r.get("lon"),
                 "raw_log_bf": r.get("raw_log_bf") if r.get("raw_log_bf") is not None else r.get("effective_log_bf"),
@@ -275,47 +289,56 @@ def build_validation_payload() -> Dict[str, Any]:
                 "outcome": outcome,
             }
         )
-    assert tp_c == 20 and fn_c == 14 and fp_c == 2 and tn_c == 34, (
-        f"Blind validation control outcome mismatch: TP={tp_c} FN={fn_c} FP={fp_c} TN={tn_c}"
-    )
+    if use_v3:
+        assert len(controls) == 120 and tp_c == 35 and fn_c == 24 and fp_c == 4 and tn_c == 57, (
+            f"v3 120-site blind validation mismatch: N={len(controls)} TP={tp_c} FN={fn_c} FP={fp_c} TN={tn_c}"
+        )
+    else:
+        assert tp_c == 20 and fn_c == 14 and fp_c == 2 and tn_c == 34, (
+            f"Blind validation control outcome mismatch: TP={tp_c} FN={fn_c} FP={fp_c} TN={tn_c}"
+        )
 
-    out = dict(existing) if existing.get("roc_auc") else {
-        "roc_auc": vm.get("roc_auc", 0.8856),
-        "roc_auc_ci95": vm.get("roc_auc_ci95", [0.7949, 0.9526]),
-        "detector_only_roc_auc": vm.get("detector_only_roc_auc", 0.7484),
-        "brier_score": vm.get("brier_score", 0.1323),
-        "ece": vm.get("ece", 0.048),
+    out = {
+        "schema_version": val_sum.get("schema_version", "3.0" if use_v3 else "1.0"),
+        "n_total": len(controls),
+        "n_theaters": len(val_sum.get("per_theater") or {}),
+        "roc_auc": om.get("roc_auc", vm.get("roc_auc", 0.8886)),
+        "roc_auc_ci95": om.get("roc_auc_ci95", vm.get("roc_auc_ci95", [0.8241, 0.9433])),
+        "detector_only_roc_auc": om.get("detector_only_roc_auc", vm.get("detector_only_roc_auc", 0.7827)),
+        "brier_score": om.get("brier_score", vm.get("brier_score", 0.1316)),
+        "ece": om.get("ece", vm.get("ece", 0.0439)),
         "platt_a": platt.get("a", gates.get("platt_a", 0.15391)),
         "platt_b": platt.get("b", gates.get("platt_b", -0.682045)),
-        "frozen_threshold_bf": gates.get("min_raw_log_bf", 12.0855),
-        "frozen_min_prob": gates.get("min_posterior_prob", 0.7646),
-        "recall": vm.get("recall_tpr", 0.5882),
-        "fpr": vm.get("empirical_null_fpr", 0.0556),
-        "precision": vm.get("precision", 0.9091),
-        "f1_score": vm.get("f1_score", 0.7143),
+        "frozen_threshold_bf": fg.get("raw_log_bf_threshold", gates.get("min_raw_log_bf", 12.0855)),
+        "frozen_min_prob": om.get("frozen_gate_min_posterior_prob", gates.get("min_posterior_prob", 0.7646)),
+        "recall": fg.get("recall_tpr", vm.get("recall_tpr", 0.5932)),
+        "fpr": fg.get("empirical_null_fpr", vm.get("empirical_null_fpr", 0.0656)),
+        "precision": fg.get("precision", vm.get("precision", 0.8974)),
+        "f1_score": fg.get("f1_score", vm.get("f1_score", 0.7143)),
         "tp": tp_c,
         "fp": fp_c,
         "fn": fn_c,
         "tn": tn_c,
-        "n_positives": vm.get("n_positive", 34),
-        "n_negatives": vm.get("n_negative", 36),
-        "modern_infrastructure_fpr": vm.get("modern_infrastructure_fpr", 0.0),
-        "modern_infrastructure_fp": vm.get("modern_infrastructure_fp", 0),
-        "modern_infrastructure_total": vm.get("modern_infrastructure_total", 26),
+        "n_positives": tp_c + fn_c,
+        "n_negatives": fp_c + tn_c,
+        "modern_infrastructure_fpr": om.get("modern_infrastructure_fpr", vm.get("modern_infrastructure_fpr", 0.0244)),
+        "modern_infrastructure_fp": om.get("modern_infrastructure_fp", vm.get("modern_infrastructure_fp", 1)),
+        "modern_infrastructure_total": om.get("modern_infrastructure_total", vm.get("modern_infrastructure_total", 41)),
+        "natural_feature_fpr": om.get("untagged_natural_trap_fpr", 0.1364),
+        "natural_feature_fp": om.get("untagged_natural_trap_fp", 3),
+        "natural_feature_total": om.get("untagged_natural_trap_total", 22),
         "per_theater": val_sum.get("per_theater", {}),
         "per_trap_category": val_sum.get("per_trap_category", {}),
         "roc_curve": val_sum.get("roc_curve", []),
         "calibration_curve": val_sum.get("calibration_curve", []),
+        "out_of_sample_50": val_sum.get("out_of_sample_50"),
+        "original_70": val_sum.get("original_70"),
+        "controls": controls,
+        "unvalidated_theaters": ["SOUTH_AMERICA_ANDEAN", "GERMANY_BRANDENBURG_DGM"] if use_v3 else [
+            "GERMANY_NRW_DGM", "BELGIUM_FLANDERS_DHMV", "WALES_LIDAR_1M",
+            "ESTONIA_MAAAMET_1M", "FRANCE_LIDAR_HD", "SOUTH_AMERICA_ANDEAN",
+        ],
     }
-    out["controls"] = controls
-    out["tp"], out["fn"], out["fp"], out["tn"] = tp_c, fn_c, fp_c, tn_c
-    out["natural_feature_fpr"] = 0.20
-    out["natural_feature_fp"] = 2
-    out["natural_feature_total"] = 10
-    out["unvalidated_theaters"] = [
-        "GERMANY_NRW_DGM", "BELGIUM_FLANDERS_DHMV", "WALES_LIDAR_1M",
-        "ESTONIA_MAAAMET_1M", "FRANCE_LIDAR_HD", "SOUTH_AMERICA_ANDEAN",
-    ]
     return out
 
 
@@ -427,7 +450,7 @@ def write_kml(survivors: List[Dict[str, Any]], path: Path) -> None:
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<kml xmlns="http://www.opengis.net/kml/2.2">',
         "<Document>",
-        "<name>CHTHONOS v2.3 — Ironclad Uncharted Archaeological Candidates</name>",
+        "<name>CHTHONOS v3.0 — Verified Uncharted Archaeological Candidates</name>",
         "<description>Candidate uncharted archaeological structures surviving frozen-gate multi-modal forensics and 100% visual Red-Team falsification. Research by Michael Sechrest.</description>",
         '<Style id="ironcladPin"><IconStyle><color>ff6e760f</color><scale>1.1</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/ylw-circle.png</href></Icon></IconStyle></Style>',
     ]
@@ -484,7 +507,7 @@ def discover_master_plates(survivors: List[Dict[str, Any]]) -> List[Dict[str, An
             {
                 "theater": "GLOBAL",
                 "path": "docs/plates/chthonos_global_master_plate.jpg",
-                "title": "CHTHONOS v2.3 Global Discovery Showcase",
+                "title": "CHTHONOS v3.0 Global Discovery Showcase",
                 "subtitle": f"{len(survivors)} Ironclad Uncharted Candidates across {active_n} active discovery theaters ({sum(canopy_counts.values())} canopy-occluded)",
             }
         )
@@ -620,13 +643,14 @@ def build_portal_data() -> Dict[str, Any]:
         for a in audit_non_survivors
     ]
 
+    has_v30 = (DATA_PROC / "v3_wave8_stats.json").exists() or (DATA_VAL / "validation_summary_v3.json").exists()
     has_v23 = (DATA_PROC / "v23_goldmine_stats.json").exists()
     has_v21 = any(
         (DATA_PROC / fn).exists()
         for fn in ("v21_france_stats.json", "v21_deep_eu_stats.json", "v21_deep_mena_us_stats.json")
     )
-    version_str = "2.3" if has_v23 else ("2.1" if has_v21 else "2.0")
-    codename_str = "Operation Deep Field" if (has_v23 or has_v21) else "Operation Stratigraphy"
+    version_str = "3.0" if has_v30 else ("2.3" if has_v23 else ("2.1" if has_v21 else "2.0"))
+    codename_str = "Operation Full-Spectrum" if has_v30 else ("Operation Deep Field" if (has_v23 or has_v21) else "Operation Stratigraphy")
 
     portal_data: Dict[str, Any] = {
         "version": version_str,
@@ -708,8 +732,8 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CHTHONOS v2.3 ("Operation Deep Field") — Multi-Modal Archaeological Forensics | Michael Sechrest</title>
-  <meta name="description" content="CHTHONOS v2.3 (Operation Deep Field): Open-source multi-modal bare-earth LiDAR and orbital archaeological discovery portal across 11 global theaters (including France IGN LiDAR HD 0.5m) with 100% visual Red-Team falsification. Research by Michael Sechrest." />
+  <title>CHTHONOS v3.0 ("Operation Full-Spectrum") — Multi-Modal Archaeological Forensics | Michael Sechrest</title>
+  <meta name="description" content="CHTHONOS v3.0 (Operation Full-Spectrum): Open-source multi-modal bare-earth LiDAR and orbital archaeological discovery portal across 12 global theaters with 120-site 10-theater frozen-gate blind validation and 100% visual Red-Team falsification. Research by Michael Sechrest." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -794,9 +818,9 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
       <div class="flex items-baseline gap-3">
         <a href="#top" class="flex items-baseline gap-2.5 text-[#0f2236] hover:no-underline">
           <span class="font-serif-editorial font-bold text-2xl tracking-tight">CHTHONOS</span>
-          <span class="text-xs font-mono-data font-semibold px-2 py-0.5 rounded bg-teal-50 text-teal-800 border border-teal-200">v2.3</span>
+          <span class="text-xs font-mono-data font-semibold px-2 py-0.5 rounded bg-teal-50 text-teal-800 border border-teal-200">v3.0</span>
         </a>
-        <span class="hidden lg:inline text-xs text-slate-500 font-medium">Operation Deep Field · Multi-Modal Archaeological Forensics · Michael Sechrest</span>
+        <span class="hidden lg:inline text-xs text-slate-500 font-medium">Operation Full-Spectrum · Multi-Modal Archaeological Forensics · Michael Sechrest</span>
       </div>
       <div class="flex items-center gap-2 sm:gap-2.5 flex-wrap">
         <a href="./data/CHTHONOS_v2_Discovery_Dossier.pdf" download class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-teal-700 hover:bg-teal-800 text-white font-semibold text-xs shadow-sm transition">
@@ -835,7 +859,7 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
           <span class="text-[11px] font-bold uppercase tracking-widest px-2.5 py-1 rounded bg-[#102a43] text-white">Open Forensic Discovery Trilogy</span>
           <a href="https://mjsechrest2.github.io/pelagos-shipwreck-forensics/" target="_blank" rel="noopener" class="text-[11px] font-semibold px-2.5 py-1 rounded bg-slate-100 text-slate-700 border border-slate-200 hover:bg-slate-200 transition">PELAGOS (Sea) ↗</a>
           <a href="https://mjsechrest2.github.io/ouranos-celestial-forensics/" target="_blank" rel="noopener" class="text-[11px] font-semibold px-2.5 py-1 rounded bg-slate-100 text-slate-700 border border-slate-200 hover:bg-slate-200 transition">OURANOS (Sky) ↗</a>
-          <span class="text-[11px] font-bold px-2.5 py-1 rounded bg-amber-50 text-amber-900 border border-amber-300">CHTHONOS v2.3 (Earth)</span>
+          <span class="text-[11px] font-bold px-2.5 py-1 rounded bg-amber-50 text-amber-900 border border-amber-300">CHTHONOS v3.0 (Earth)</span>
         </div>
         <span class="text-xs font-medium text-amber-900 bg-amber-50 border border-amber-200 px-3 py-1 rounded-full">
           Scientific Status: Candidate Uncharted Structures Pending Field &amp; Local HER Verification
@@ -843,10 +867,10 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
       </div>
 
       <h1 class="font-serif-editorial text-3xl sm:text-4xl lg:text-[2.55rem] font-bold text-[#0f2236] leading-tight tracking-tight max-w-4xl">
-        Operation Deep Field: Finding Hidden Ancient Earthworks Beneath Forests &amp; Deserts
+        Operation Full-Spectrum: Finding Hidden Ancient Earthworks Beneath Forests &amp; Deserts
       </h1>
       <p class="mt-3 text-sm sm:text-base text-slate-700 leading-relaxed max-w-4xl">
-        <strong>CHTHONOS v2.3</strong> combines open national bare-earth LiDAR (0.5m–1.0m, now including <strong>France IGN LiDAR HD 0.5m</strong>), multi-season Sentinel-2 cropmarks, Sentinel-1 radar, and 0.1m–0.6m orbital imagery across <strong>11 global theaters</strong> — screening every anomaly against 5 international heritage registries and <strong>100% manual visual Red-Team falsification</strong>.
+        <strong>CHTHONOS v3.0</strong> combines open national bare-earth LiDAR (0.5m–1.0m across 9 European &amp; US LiDAR regimes including France IGN LiDAR HD 0.5m and Germany Brandenburg DGM1), multi-season Sentinel-2 cropmarks, Sentinel-1 radar, and 0.1m–0.6m orbital imagery across <strong>12 global theaters</strong> — calibrated and out-of-sample blind-validated on <strong>120 real-coordinate controls across 10 theaters</strong> with <strong>100% manual visual Red-Team falsification</strong>.
       </p>
 
       <!-- Live 6-Card KPI Strip -->
@@ -923,14 +947,14 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
         </div>
       </section>
 
-      <!-- Campaign Progress So Far Tracker (v1.0 -> v2.0 -> v2.2) -->
+      <!-- Campaign Progress So Far Tracker (v1.0 -> v2.0 -> v3.0) -->
       <section class="editorial-card p-6 space-y-5">
         <div class="flex flex-wrap items-end justify-between gap-3">
           <div>
             <div class="text-xs font-bold uppercase tracking-widest text-teal-700">Campaign Progress Tracker</div>
-            <h2 class="font-serif-editorial text-2xl sm:text-3xl font-bold text-[#0f2236]">Progress So Far: v1.0 Baseline → v2.0 Stratigraphy → v2.2 Audit-Hardened</h2>
+            <h2 class="font-serif-editorial text-2xl sm:text-3xl font-bold text-[#0f2236]">Progress So Far: v1.0 Baseline → v2.0 Stratigraphy → v3.0 Full-Spectrum</h2>
           </div>
-          <span class="text-xs font-mono-data px-2.5 py-1 rounded bg-teal-50 text-teal-800 border border-teal-200 font-semibold">11 Global Theaters · France 0.5m LiDAR HD + Wave 5 Deep Search</span>
+          <span class="text-xs font-mono-data px-2.5 py-1 rounded bg-teal-50 text-teal-800 border border-teal-200 font-semibold">12 Global Theaters · 120-Site 10-Theater OOS Blind Validation + Wave 8</span>
         </div>
 
         <!-- 4 Growth Milestone Cards -->
@@ -968,11 +992,11 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
         <!-- Global Showcase Hero Plate -->
         <div class="editorial-card overflow-hidden">
           <div class="bg-slate-950">
-            <img src="./plates/chthonos_global_master_plate.jpg" alt="CHTHONOS v2.2 Global Discovery Showcase Plate" class="w-full max-h-[440px] object-contain mx-auto plate-img" onclick="window.__openLightboxBySrc('./plates/chthonos_global_master_plate.jpg')" />
+            <img src="./plates/chthonos_global_master_plate.jpg" alt="CHTHONOS v3.0 Global Discovery Showcase Plate" class="w-full max-h-[440px] object-contain mx-auto plate-img" onclick="window.__openLightboxBySrc('./plates/chthonos_global_master_plate.jpg')" />
           </div>
           <div class="p-4 flex flex-wrap items-center justify-between gap-3 bg-[#f8f7f3] border-t border-[#e2dfd7]">
             <div>
-              <div class="text-sm font-bold text-[#0f2236]">CHTHONOS v2.2 Global Showcase Montage</div>
+              <div class="text-sm font-bold text-[#0f2236]">CHTHONOS v3.0 Global Showcase Montage</div>
               <div id="globalShowcaseCaption" class="text-xs text-slate-600">Flagship bare-earth LiDAR and desert stone-structure candidates spanning continents.</div>
             </div>
             <button type="button" onclick="window.__openLightboxBySrc('./plates/chthonos_global_master_plate.jpg')" class="px-3 py-1.5 rounded-lg bg-white border border-slate-300 text-xs font-semibold text-slate-800 hover:bg-slate-100">Inspect Full-Res ↗</button>
@@ -1276,21 +1300,23 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
       <section id="validation" class="space-y-4">
         <div class="flex flex-wrap items-end justify-between gap-2">
           <div>
-            <div class="text-xs font-bold uppercase tracking-widest text-teal-700">Empirical Calibration · Locked Before Sweeps</div>
-            <h2 class="font-serif-editorial text-2xl sm:text-3xl font-bold text-[#0f2236]">70-Site Frozen-Gate Blind Validation Benchmark</h2>
+            <div class="text-xs font-bold uppercase tracking-widest text-teal-700">Empirical Calibration &amp; Zero-Tuning Out-of-Sample Proof</div>
+            <h2 class="font-serif-editorial text-2xl sm:text-3xl font-bold text-[#0f2236]">120-Site 10-Theater Frozen-Gate Blind Validation Benchmark</h2>
           </div>
           <div id="valSummaryBadges" class="flex flex-wrap gap-2 text-xs font-mono-data"></div>
         </div>
 
+        <div id="valSplitBanner" class="grid grid-cols-1 md:grid-cols-3 gap-4"></div>
+
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
           <div class="editorial-card p-5">
             <div class="flex items-center justify-between mb-3">
-              <h3 class="text-sm font-bold text-[#0f2236]">ROC Curve &amp; Operating Threshold (Blind Controls)</h3>
+              <h3 class="text-sm font-bold text-[#0f2236]">ROC Curve &amp; Operating Threshold (120 Blind Controls)</h3>
               <span id="rocBadge" class="text-xs font-mono-data px-2 py-0.5 rounded bg-teal-50 text-teal-800 border border-teal-200">AUC: —</span>
             </div>
             <div class="h-72 relative"><canvas id="rocChart"></canvas></div>
             <p class="text-xs text-slate-500 mt-3 leading-relaxed">
-              Positive controls comprise 34 subtle known archaeological earthworks &amp; stone structures; negative controls comprise 36 modern quarries, roundabouts, ponds, farmyards, golf courses, wind turbines, center-pivots, and natural landforms. <strong>Honest limitations:</strong> natural-feature false-positive rate is <strong>20.0% (2/10</strong> untagged karst/chalk formations, demonstrating why 100% visual Red-Team audit is mandatory), and the 6 newer v2.0/v2.1 expansion theaters (Germany NRW, Belgium Flanders, Wales, Estonia, France, South America) do not yet have dedicated blind-validation control suites.
+              Combines the original <strong>70-site calibration suite</strong> (5 theaters: UK, NL, CH, US, MENA) with a <strong>50-site zero-tuning out-of-sample (OOS) suite</strong> across the 5 European LiDAR expansion theaters (Germany NRW, Belgium Flanders, Wales, Estonia, France IGN LiDAR HD) evaluated under the exact unchanged locked gate (<code class="font-mono-data">log BF ≥ 12.0855</code>, <code class="font-mono-data">P ≥ 76.5%</code>). <strong>Honest limitations:</strong> untagged natural landforms still leak at <strong>13.6% (3/22</strong> karst/chalk traps), and 1 unmapped quarry spoil mound leaked in Estonia (<strong>2.4% [1/41]</strong> modern-trap FPR), demonstrating why 100% visual Red-Team audit remains mandatory. South America and Brandenburg (honest null theaters) do not yet have dedicated blind-control suites.
             </p>
           </div>
 
@@ -1354,7 +1380,7 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
               <div class="text-xs font-bold uppercase tracking-widest text-amber-300">Open Science &amp; Field Verification</div>
               <h2 class="font-serif-editorial text-2xl sm:text-3xl font-bold text-white">Researcher Collaboration &amp; Ground-Truthing Packages</h2>
               <p class="text-sm text-slate-200 leading-relaxed">
-                CHTHONOS v2.2 is an open-science initiative developed by <strong>Michael Sechrest</strong>. We warmly invite heritage authorities and academic remote-sensing teams across all 11 theaters — including <strong>Historic England</strong>, <strong>RCE / Utrecht / Leiden</strong>, <strong>Swiss Cantonal Archaeology</strong>, <strong>LVR / LWL NRW</strong>, <strong>Onroerend Erfgoed / UGent</strong>, <strong>RCAHMW / Heneb / Cadw</strong>, <strong>Muinsuskaitseamet / Univ. of Tartu</strong>, <strong>INRAP / DRAC / CNRS</strong>, <strong>US SHPOs / CAST / Chaco Archive</strong>, <strong>Oxford EAMENA / APAAME / UWA AAKSA</strong>, and <strong>GeoPACHA / Yamagata</strong> — to cross-check candidates against restricted local archives.
+                CHTHONOS v3.0 is an open-science initiative developed by <strong>Michael Sechrest</strong>. We warmly invite heritage authorities and academic remote-sensing teams across all 12 theaters — including <strong>Historic England</strong>, <strong>RCE / Utrecht / Leiden</strong>, <strong>Swiss Cantonal Archaeology</strong>, <strong>LVR / LWL NRW</strong>, <strong>BLDAM / FU Berlin (Brandenburg)</strong>, <strong>Onroerend Erfgoed / UGent</strong>, <strong>RCAHMW / Heneb / Cadw</strong>, <strong>Muinsuskaitseamet / Univ. of Tartu</strong>, <strong>INRAP / DRAC / CNRS</strong>, <strong>US SHPOs / CAST / Chaco Archive</strong>, <strong>Oxford EAMENA / APAAME / UWA AAKSA</strong>, and <strong>GeoPACHA / Yamagata</strong> — to cross-check candidates against restricted local archives.
               </p>
               <p class="text-xs text-slate-300 leading-relaxed">
                 All GIS packages, illustrated PDF dossier, forensic evidence plates, source code, and blind validation benchmarks are released openly. Any official heritage authority may request immediate coordinate coarsening or redaction via GitHub Issues.
@@ -1407,7 +1433,7 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
   <footer class="border-t border-[#e2dfd7] bg-white mt-12 py-8">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 flex flex-wrap items-center justify-between gap-4 text-xs text-slate-500">
       <div>
-        <strong class="text-slate-800">CHTHONOS v2.2 ("Operation Deep Field — Audit-Hardened")</strong> — Multi-Modal Archaeological Forensics · Research by <strong class="text-slate-800">Michael Sechrest</strong>
+        <strong class="text-slate-800">CHTHONOS v3.0 ("Operation Full-Spectrum")</strong> — Multi-Modal Archaeological Forensics · Research by <strong class="text-slate-800">Michael Sechrest</strong>
       </div>
       <div class="flex flex-wrap items-center gap-4">
         <a href="./data/CHTHONOS_v2_Discovery_Dossier.pdf" download class="font-semibold text-teal-800 hover:underline">PDF Dossier ↓</a>
@@ -1590,6 +1616,7 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
       else if (c.theater === 'WALES_LIDAR_1M') links.push({ name: 'Coflein / DataMapWales', url: 'https://coflein.gov.uk/' });
       else if (c.theater === 'ESTONIA_MAAAMET_1M') links.push({ name: 'Maa-amet X-GIS', url: 'https://xgis.maaamet.ee/xgis2/page/app/maainfo' });
       else if (c.theater === 'FRANCE_LIDAR_HD') links.push({ name: 'Géoportail IGN', url: 'https://www.geoportail.gouv.fr/carte' });
+      else if (c.theater === 'GERMANY_BRANDENBURG_DGM') links.push({ name: 'Brandenburg Viewer', url: 'https://bb-viewer.geobasis-bb.de/' });
       else if (c.theater === 'US_3DEP_LIDAR') links.push({ name: 'USGS National Map', url: 'https://apps.nationalmap.gov/viewer/' });
       return links.map(l => `<a href="${l.url}" target="_blank" rel="noopener" class="inline-block px-2 py-0.5 rounded bg-slate-100 hover:bg-teal-50 text-slate-700 hover:text-teal-900 border border-slate-200 text-[11px] font-medium transition">${l.name} ↗</a>`).join(' ');
     }
@@ -1638,9 +1665,10 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
       $('kpiTiles').textContent = fmtInt(m.total_tiles_analyzed);
       $('kpiTilesSub').textContent = `${fmtInt(m.raw_detections_total)} raw detections`;
       $('kpiRecall').textContent = v.recall !== undefined ? `${(v.recall * 100).toFixed(1)}%` : '—';
-      $('kpiRecallSub').textContent = `${v.tp ?? 20} / ${v.n_positives ?? 34} blind positives`;
+      $('kpiRecallSub').textContent = `${v.tp ?? 35} / ${v.n_positives ?? 59} blind positives (${v.n_total ?? 120} sites)`;
       $('kpiFpr').textContent = v.fpr !== undefined ? `${(v.fpr * 100).toFixed(1)}%` : '—';
-      $('kpiAucSub').textContent = `ROC-AUC ${fmtNum(v.roc_auc, 3)} · 0% modern FPR`;
+      const mfprPct = v.modern_infrastructure_fpr !== undefined ? (v.modern_infrastructure_fpr * 100).toFixed(1) : '2.4';
+      $('kpiAucSub').textContent = `ROC-AUC ${fmtNum(v.roc_auc, 3)} · ${mfprPct}% modern FPR`;
       $('kpiKills').textContent = fmtInt(m.redteam_kills_total);
       $('kpiKillsSub').textContent = `${fmtNum(m.redteam_kill_rate_pct, 1)}% false alarms killed`;
       const t1 = state.survivors.filter(s => s.cleared_frozen_ironclad_gate !== false).length;
@@ -1673,14 +1701,14 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
         {
           title: 'Total Land Scanned',
           cur: `${fmtNum(m.total_area_km2, 1)} km²`,
-          sub: `v1.0: ${fmtNum(b.total_area_km2, 1)} → v2.0: ${fmtNum(b20.total_area_km2, 1)} → v2.3: ${fmtNum(m.total_area_km2, 1)} (${deltaStr(m.total_area_km2, b.total_area_km2, ' km² since v1.0', 1)})`,
+          sub: `v1.0: ${fmtNum(b.total_area_km2, 1)} → v2.0: ${fmtNum(b20.total_area_km2, 1)} → v3.0: ${fmtNum(m.total_area_km2, 1)} (${deltaStr(m.total_area_km2, b.total_area_km2, ' km² since v1.0', 1)})`,
           pct: 100,
           bar: 'bg-[#102a43]'
         },
         {
           title: 'Global Theaters Explored',
-          cur: `${m.theaters_count || 11} Theaters`,
-          sub: `v1.0: ${b.theaters_count} → v2.0: ${b20.theaters_count} → v2.3: ${m.theaters_count || 11} (${deltaStr(m.theaters_count || 11, b.theaters_count, ' added since v1.0')})`,
+          cur: `${m.theaters_count || 12} Theaters`,
+          sub: `v1.0: ${b.theaters_count} → v2.0: ${b20.theaters_count} → v3.0: ${m.theaters_count || 12} (${deltaStr(m.theaters_count || 12, b.theaters_count, ' added since v1.0')})`,
           pct: 100,
           bar: 'bg-teal-700'
         },
@@ -1792,6 +1820,30 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
       $('rocBadge').textContent = `AUC: ${fmtNum(v.roc_auc, 3)}`;
       $('brierBadge').textContent = `Brier: ${fmtNum(v.brier_score, 4)}`;
 
+      const oos = v.out_of_sample_50 && v.out_of_sample_50.overall_metrics ? v.out_of_sample_50.overall_metrics : null;
+      const orig = v.original_70 && v.original_70.overall_metrics ? v.original_70.overall_metrics : null;
+      if ($('valSplitBanner') && oos && orig) {
+        const oFg = orig.frozen_gate_performance || {};
+        const sFg = oos.frozen_gate_performance || {};
+        $('valSplitBanner').innerHTML = `
+          <div class="editorial-card p-4 border-l-4 border-l-[#102a43]">
+            <div class="text-[11px] font-bold uppercase tracking-wider text-slate-500">Original Calibration Suite (70 Sites · 5 Theaters)</div>
+            <div class="font-mono-data text-lg font-extrabold text-[#0f2236] mt-1">ROC-AUC ${fmtNum(orig.roc_auc, 4)} · Precision ${(Number(oFg.precision||0)*100).toFixed(1)}%</div>
+            <div class="text-xs text-slate-600 mt-1">TP=${oFg.tp}, FN=${oFg.fn}, FP=${oFg.fp}, TN=${oFg.tn} · Modern FPR 0.0% (0/26)</div>
+          </div>
+          <div class="editorial-card p-4 border-l-4 border-l-teal-700 bg-teal-50/30">
+            <div class="text-[11px] font-bold uppercase tracking-wider text-teal-800">v3.0 Zero-Tuning Out-of-Sample (50 Sites · 5 EU Theaters)</div>
+            <div class="font-mono-data text-lg font-extrabold text-teal-900 mt-1">ROC-AUC ${fmtNum(oos.roc_auc, 4)} · Precision ${(Number(sFg.precision||0)*100).toFixed(1)}%</div>
+            <div class="text-xs text-slate-600 mt-1">TP=${sFg.tp}, FN=${sFg.fn}, FP=${sFg.fp}, TN=${sFg.tn} · FR &amp; Wales AUC=1.000 · Modern FPR 6.7% (1/15)</div>
+          </div>
+          <div class="editorial-card p-4 border-l-4 border-l-amber-600">
+            <div class="text-[11px] font-bold uppercase tracking-wider text-amber-900">Combined Global Benchmark (120 Sites · 10 Theaters)</div>
+            <div class="font-mono-data text-lg font-extrabold text-[#0f2236] mt-1">ROC-AUC ${fmtNum(v.roc_auc, 4)} · Precision ${(Number(v.precision||0)*100).toFixed(1)}%</div>
+            <div class="text-xs text-slate-600 mt-1">TP=${v.tp}, FN=${v.fn}, FP=${v.fp}, TN=${v.tn} · Null FPR ${(Number(v.fpr||0)*100).toFixed(1)}% · ECE ${fmtNum(v.ece, 4)}</div>
+          </div>
+        `;
+      }
+
       const cm = [
         { k: 'True Pos (TP)', v: v.tp ?? '—', cls: 'bg-teal-50 text-teal-900 border-teal-200' },
         { k: 'False Neg (FN)', v: v.fn ?? '—', cls: 'bg-amber-50 text-amber-900 border-amber-200' },
@@ -1866,10 +1918,14 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
       }
       $('theaterValGrid').innerHTML = ptEntries.map(([th, s]) => {
         const auc = Number(s.roc_auc || 0);
+        const isOos = s.validation_split === 'out_of_sample_50';
+        const badge = isOos
+          ? '<span class="ml-1.5 text-[10px] font-mono-data px-1.5 py-0.5 rounded bg-teal-50 text-teal-800 border border-teal-200">OOS-50</span>'
+          : '<span class="ml-1.5 text-[10px] font-mono-data px-1.5 py-0.5 rounded bg-slate-100 text-slate-600 border border-slate-200">CAL-70</span>';
         return `
           <div class="space-y-1">
             <div class="flex items-center justify-between">
-              <span class="font-semibold text-slate-800">${esc(theaterLabel(th))}</span>
+              <span class="font-semibold text-slate-800">${esc(theaterLabel(th))}${badge}</span>
               <span class="font-mono-data text-slate-600">AUC <strong>${auc.toFixed(3)}</strong> · FPR ${(Number(s.fpr || 0) * 100).toFixed(1)}% · n=${s.n_total}</span>
             </div>
             <div class="w-full h-2 rounded-full bg-slate-100 overflow-hidden"><div class="h-full ${auc >= 0.85 ? 'bg-teal-700' : 'bg-amber-600'}" style="width:${Math.min(100, auc * 100)}%"></div></div>
@@ -2390,7 +2446,7 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
     });
     $('btnExportKml').addEventListener('click', () => {
       const pms = state.filtered.map(c => `<Placemark><name>${esc(c.candidate_id)}</name><description>${esc(c.morphology)} - ${esc(c.region)}</description><Point><coordinates>${c.lon},${c.lat},0</coordinates></Point></Placemark>`).join('');
-      const kml = `<?xml version="1.0" encoding="UTF-8"?><kml xmlns="http://www.opengis.net/kml/2.2"><Document><name>CHTHONOS v2.0 Filtered</name>${pms}</Document></kml>`;
+      const kml = `<?xml version="1.0" encoding="UTF-8"?><kml xmlns="http://www.opengis.net/kml/2.2"><Document><name>CHTHONOS v3.0 Filtered</name>${pms}</Document></kml>`;
       downloadBlob(kml, 'chthonos_v2_filtered_catalog.kml', 'application/vnd.google-earth.kml+xml');
     });
 
@@ -2430,13 +2486,16 @@ def build_index_html(portal_data: Dict[str, Any]) -> Path:
 
 
 def run_integrity_assertions(portal_data: Dict[str, Any], pdf_path: Path) -> None:
-    print("Running CHTHONOS v2.3 Portal / Data / Asset Integrity Assertions...")
+    print("Running CHTHONOS v3.0 Portal / Data / Asset Integrity Assertions...")
 
     survivors = portal_data["survivors"]
-    assert len(survivors) >= 21, f"Expected >= 21 survivors, got {len(survivors)}"
-    assert len(portal_data["audit_log"]) >= 290, f"Expected >= 290 audit_log records, got {len(portal_data['audit_log'])}"
-    assert portal_data["summary"]["theaters_count"] >= 10, f"Expected >= 10 theaters, got {portal_data['summary']['theaters_count']}"
-    assert len(portal_data["theater_breakdown"]) >= 10, f"Expected >= 10 theater_breakdown entries, got {len(portal_data['theater_breakdown'])}"
+    assert len(survivors) >= 30, f"Expected >= 30 survivors, got {len(survivors)}"
+    assert len(portal_data["audit_log"]) >= 460, f"Expected >= 460 audit_log records, got {len(portal_data['audit_log'])}"
+    assert portal_data["summary"]["theaters_count"] >= 12, f"Expected >= 12 theaters, got {portal_data['summary']['theaters_count']}"
+    assert len(portal_data["theater_breakdown"]) >= 12, f"Expected >= 12 theater_breakdown entries, got {len(portal_data['theater_breakdown'])}"
+    v = portal_data["validation"]
+    assert len(v.get("controls") or []) == 120, f"Expected 120 blind validation controls, got {len(v.get('controls') or [])}"
+    assert (v.get("tp"), v.get("fn"), v.get("fp"), v.get("tn")) == (35, 24, 4, 57), "120-site TP/FN/FP/TN mismatch"
 
     # 1. Verify JSON / CSV / GeoJSON / KML parity
     cat_json = load_json(DOCS_DATA / "chthonos_ironclad_catalog.json")

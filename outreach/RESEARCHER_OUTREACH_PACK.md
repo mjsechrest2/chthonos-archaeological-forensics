@@ -1,9 +1,9 @@
-# CHTHONOS v2.1 ("Operation Deep Field") — Verified Archaeological Researcher Outreach Pack
+# CHTHONOS v3.0 ("Operation Full-Spectrum") — Verified Archaeological Researcher Outreach Pack
 
 **Investigator:** Michael Sechrest  
 **Live Discovery Portal:** [https://mjsechrest2.github.io/chthonos-archaeological-forensics/](https://mjsechrest2.github.io/chthonos-archaeological-forensics/)  
 **Repository & Open GIS Packages:** [https://github.com/mjsechrest2/chthonos-archaeological-forensics](https://github.com/mjsechrest2/chthonos-archaeological-forensics)  
-**Directory Verified:** 2026-12-13 (100% live institutional/academic contacts; zero fabricated addresses)
+**Directory Verified:** 2026-12-14 (100% live institutional/academic contacts; zero fabricated addresses)
 
 ---
 
@@ -127,11 +127,19 @@ Every outreach letter in `outreach/emails/` adheres to strict archaeological eth
 | **CNRS Chrono-environnement (UMR 6249)** | Dr. Vincent Bichet (Senior Researcher) | Airborne LiDAR prospection & Jura/Burgundy surveys | `vincent.bichet@univ-fcomte.fr` |
 | **UMR 7044 Archimède (Strasbourg)** | Prof. Michel Humm (Laboratory Director) | Alsace & Haguenau Bronze/Iron Age necropolis research | `michel.humm@unistra.fr` |
 
+### 12. Germany (Brandenburg) — Uckermark, Havelland, Fläming & Spreewald Bare-Earth LiDAR (`GERMANY_BRANDENBURG_DGM`)
+| Institution | Contact / Team | Focus | Verified Email / Portal |
+|---|---|---|---|
+| **BLDAM (Brandenburgisches Landesamt für Denkmalpflege)** | Prof. Dr. Franz Schopper (Landesarchäologe & Direktor) | State Archaeologist of Brandenburg; Honorary Prof. FU Berlin | `franz.schopper@bldam.brandenburg.de` / `poststelle@bldam.brandenburg.de` |
+| **BLDAM — Referat Bodendenkmalpflege** | Dipl. Prähist. Jens May | Archaeological Heritage Management (*Bodendenkmalpflege*) | `jens.may@bldam.brandenburg.de` |
+| **BLDAM — Archäologisches Landesmuseum Brandenburg** | Dr. Rainer Kossian | Museum Director & Head of Dept. Archaeology | `rainer.kossian@bldam.brandenburg.de` / `info@landesmuseum-brandenburg.de` |
+| **Freie Universität Berlin — Inst. für Prähistorische Archäologie** | Prof. Dr. Henny Piezonka | Prehistoric Archaeology & Northern/Central European landscapes | `henny.piezonka@fu-berlin.de` / `praehist@geschkult.fu-berlin.de` |
+
 ---
 
 ## Tailored, Ready-to-Send Outreach Emails (`outreach/emails/`)
 
-All **11** theater outreach letters are finalized for **CHTHONOS v2.1 ("Operation Deep Field")** with exact coordinates, dimensions, relief metrics, Platt posterior probabilities, live GitHub Pages links, direct GeoJSON downloads, the Illustrated Executive PDF Dossier link, and honest scientific caveats:
+All **12** theater outreach letters are finalized for **CHTHONOS v3.0 ("Operation Full-Spectrum")** with exact coordinates, dimensions, relief metrics, Platt posterior probabilities, live GitHub Pages links, direct GeoJSON downloads, the Illustrated Executive PDF Dossier link, and honest scientific caveats:
 
 1. [01_uk_england_historic_england_and_universities.md](emails/01_uk_england_historic_england_and_universities.md) — **UK / England** (`3` Ironclad: `CHT-UK-034`, `CHT-UK-036`, `CHT-UK-029`) → Historic England Aerial Investigation & Mapping / NHLE + Bradford, York, Exeter
 2. [02_netherlands_rce_utrecht_leiden_heritage_quest.md](emails/02_netherlands_rce_utrecht_leiden_heritage_quest.md) — **Netherlands / Veluwe** (`6` Ironclad: `CHT-NL-003`, `CHT-NL-004`, `CHT-NL-015`, `CHT-NL-014`, `CHT-NL-112`, **+ v2.1 `CHT-NL-203`**) → Utrecht (*Constructing the Limes*), Leiden (Digital Archaeology), *Erfgoed Gezocht* / Erfgoed Gelderland, RCE
@@ -143,5 +151,6 @@ All **11** theater outreach letters are finalized for **CHTHONOS v2.1 ("Operatio
 8. [08_belgium_flanders_oe_ugent.md](emails/08_belgium_flanders_oe_ugent.md) — **Belgium (Flanders)** (`1` Ironclad: `CHT-BE-008` Ravels Wolfsdonk 96m×80m rounded-corner bank-and-ditch enclosure + Hold `CHT-BE-007`) → Agentschap Onroerend Erfgoed (CAI), Ghent University (UGent)
 9. [09_wales_rcahmw_heneb_cadw.md](emails/09_wales_rcahmw_heneb_cadw.md) — **Wales** (`2` Ironclad: `CHT-WA-011` Anglesey ring-ditch barrow + **v2.1 `CHT-WA-202`** Gower Fairwood Common 14m `+150cm` ring-ditched barrow) → RCAHMW (Coflein / Aerial Survey), Heneb (Trust for Welsh Archaeology), Cadw
 10. [10_estonia_muinsuskaitseamet_tartu.md](emails/10_estonia_muinsuskaitseamet_tartu.md) — **Estonia** (`1` Ironclad: `CHT-EE-010` Saaremaa Kaarma 80m×65m dry-stone enclosure & central cairn + Holds `CHT-EE-015`, `CHT-EE-201`) → Muinsuskaitseamet, University of Tartu Institute of History & Archaeology
-11. [11_france_inrap_drac_cnrs.md](emails/11_france_inrap_drac_cnrs.md) — **France (IGN LiDAR HD 0.5m)** *(NEW THEATER 11! `3` Ironclad: `CHT-FR-006` Haguenau Hallstatt tumulus, `CHT-FR-016` Compiègne ring-ditched barrow, `CHT-FR-020` Forêt de Haye multi-room Gallo-Roman stone enclosure + Hold `CHT-FR-001`)* → INRAP, DRAC/SRA Bourgogne-Franche-Comté & Grand Est, CNRS Chrono-environnement Besançon, UMR 7044 Archimède Strasbourg
+11. [11_france_inrap_drac_cnrs.md](emails/11_france_inrap_drac_cnrs.md) — **France (IGN LiDAR HD 0.5m)** (`5` Verified Discoveries across Forêt de Haguenau, Compiègne, Haye & Châtillon) → INRAP, DRAC/SRA Bourgogne-Franche-Comté & Grand Est, CNRS Chrono-environnement Besançon, UMR 7044 Archimède Strasbourg
+12. [12_germany_brandenburg_bldam.md](emails/12_germany_brandenburg_bldam.md) — **Germany (Brandenburg — LGB 1m DGM1)** *(NEW THEATER 12! `10.27 km²`, `0` Ironclad honest scientific null — 9/9 Wave 8 candidates ruthlessly killed as Weichselian kettle holes / forestry grids)* → BLDAM (Prof. Dr. Franz Schopper, Dipl. Prähist. Jens May, Dr. Rainer Kossian), Freie Universität Berlin (Prof. Dr. Henny Piezonka)
 

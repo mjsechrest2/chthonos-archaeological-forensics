@@ -1,5 +1,5 @@
 """
-CHTHONOS v2.1 ("Operation Deep Field") — Adversarial Red-Team Falsification Engine & Forensic Catalog Exporter.
+CHTHONOS v3.0 ("Operation Full-Spectrum") — Adversarial Red-Team Falsification Engine & Forensic Catalog Exporter.
 
 Implements:
 1. Automated Mundane-Null Competition tests on real `.npz` multi-modal patches:
@@ -130,10 +130,17 @@ THEATER_META: Dict[str, Dict[str, str]] = {
         "sensors": "IGN France LiDAR HD 0.5m Bare-Earth DTM (Lambert-93), Sentinel-2 L2A, Esri 0.3m–0.6m Optical",
         "registries": "Wikidata SPARQL, OSM Overpass (historic/archaeological_site), Modern Infrastructure Exclusion",
     },
+    "GERMANY_BRANDENBURG_DGM": {
+        "slug": "germany_brandenburg",
+        "dossier_file": "germany_brandenburg_dossier.md",
+        "title": "Theater 12: Germany (Brandenburg) — 1m LGB DGM1 Bare-Earth LiDAR Forest & Moraine Survey",
+        "sensors": "LGB GeoBasis-BB 1m DGM1 Bare-Earth LiDAR DTM (EPSG:25833), Sentinel-2 L2A, Esri 0.3m–0.6m Optical",
+        "registries": "Wikidata SPARQL, OSM Overpass (historic/archaeological_site), Modern Infrastructure Exclusion",
+    },
     "NORTH_AFRICA_ARID": {
         "slug": "north_africa_arid",
         "dossier_file": "north_africa_arid_dossier.md",
-        "title": "Theater 12: North Africa (Arid Sahara / Atlas Margin) — High-Res Optical & C-Band SAR Survey",
+        "title": "Theater 13: North Africa (Arid Sahara / Atlas Margin) — High-Res Optical & C-Band SAR Survey",
         "sensors": "Esri World Imagery (0.3m–0.6m), Sentinel-1 RTC C-Band SAR (VV/VH), COP-DEM",
         "registries": "Wikidata SPARQL, Pleiades Gazetteer, OSM Overpass",
     },
@@ -806,6 +813,8 @@ def _verification_links(lat: float, lon: float, theater: str) -> str:
         extra = f" · [Maa-amet X-GIS](https://xgis.maaamet.ee/xgis2/page/app/maainfo)"
     elif theater == "FRANCE_LIDAR_HD":
         extra = f" · [Géoportail IGN](https://www.geoportail.gouv.fr/carte)"
+    elif theater == "GERMANY_BRANDENBURG_DGM":
+        extra = f" · [Brandenburg Viewer (LGB)](https://bb-viewer.geobasis-bb.de/)"
     return f"{gm} · {ge} · {osm}{extra}"
 
 

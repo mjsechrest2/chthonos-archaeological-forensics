@@ -1,30 +1,100 @@
 {
-  "roc_auc": 0.8856,
+  "schema_version": "3.0",
+  "n_total": 120,
+  "n_theaters": 10,
+  "roc_auc": 0.8886,
   "roc_auc_ci95": [
-    0.7949,
-    0.9526
+    0.8241,
+    0.9433
   ],
-  "detector_only_roc_auc": 0.7484,
-  "brier_score": 0.1323,
-  "ece": 0.048,
+  "detector_only_roc_auc": 0.7827,
+  "brier_score": 0.1316,
+  "ece": 0.0439,
   "platt_a": 0.15391,
   "platt_b": -0.682045,
   "frozen_threshold_bf": 12.0855,
   "frozen_min_prob": 0.7646,
-  "recall": 0.5882,
-  "fpr": 0.0556,
-  "precision": 0.9091,
+  "recall": 0.5932,
+  "fpr": 0.0656,
+  "precision": 0.8974,
   "f1_score": 0.7143,
-  "tp": 20,
-  "fp": 2,
-  "fn": 14,
-  "tn": 34,
-  "n_positives": 34,
-  "n_negatives": 36,
-  "modern_infrastructure_fpr": 0.0,
-  "modern_infrastructure_fp": 0,
-  "modern_infrastructure_total": 26,
+  "tp": 35,
+  "fp": 4,
+  "fn": 24,
+  "tn": 57,
+  "n_positives": 59,
+  "n_negatives": 61,
+  "modern_infrastructure_fpr": 0.0244,
+  "modern_infrastructure_fp": 1,
+  "modern_infrastructure_total": 41,
+  "natural_feature_fpr": 0.1364,
+  "natural_feature_fp": 3,
+  "natural_feature_total": 22,
   "per_theater": {
+    "BELGIUM_FLANDERS_DHMV": {
+      "n_total": 10,
+      "n_positive": 5,
+      "n_negative": 5,
+      "tp": 0,
+      "fp": 0,
+      "fn": 5,
+      "tn": 5,
+      "recall_tpr": 0.0,
+      "fpr": 0.0,
+      "roc_auc": 0.84,
+      "brier_score": 0.2442,
+      "mean_pos_log_bf": -0.119,
+      "mean_neg_log_bf": -7.81,
+      "validation_split": "out_of_sample_50"
+    },
+    "ESTONIA_MAAAMET_1M": {
+      "n_total": 10,
+      "n_positive": 5,
+      "n_negative": 5,
+      "tp": 5,
+      "fp": 1,
+      "fn": 0,
+      "tn": 4,
+      "recall_tpr": 1.0,
+      "fpr": 0.2,
+      "roc_auc": 0.88,
+      "brier_score": 0.1333,
+      "mean_pos_log_bf": 15.026,
+      "mean_neg_log_bf": -0.221,
+      "validation_split": "out_of_sample_50"
+    },
+    "FRANCE_LIDAR_HD": {
+      "n_total": 10,
+      "n_positive": 5,
+      "n_negative": 5,
+      "tp": 4,
+      "fp": 0,
+      "fn": 1,
+      "tn": 5,
+      "recall_tpr": 0.8,
+      "fpr": 0.0,
+      "roc_auc": 1.0,
+      "brier_score": 0.0286,
+      "mean_pos_log_bf": 13.655,
+      "mean_neg_log_bf": -13.315,
+      "validation_split": "out_of_sample_50"
+    },
+    "GERMANY_NRW_DGM": {
+      "n_total": 10,
+      "n_positive": 5,
+      "n_negative": 5,
+      "tp": 3,
+      "fp": 1,
+      "fn": 2,
+      "tn": 4,
+      "recall_tpr": 0.6,
+      "fpr": 0.2,
+      "roc_auc": 0.92,
+      "brier_score": 0.1562,
+      "mean_pos_log_bf": 9.877,
+      "mean_neg_log_bf": -6.198,
+      "validation_split": "out_of_sample_50"
+    },
     "MENA_ARID": {
       "n_total": 13,
       "n_positive": 6,
@@ -38,7 +108,8 @@
       "roc_auc": 0.9048,
       "brier_score": 0.0889,
       "mean_pos_log_bf": 11.377,
-      "mean_neg_log_bf": -4.55
+      "mean_neg_log_bf": -4.55,
+      "validation_split": "original_calibration_70"
     },
     "NETHERLANDS_AHN4": {
       "n_total": 12,
@@ -53,7 +124,8 @@
       "roc_auc": 0.8889,
       "brier_score": 0.1518,
       "mean_pos_log_bf": 12.022,
-      "mean_neg_log_bf": -2.636
+      "mean_neg_log_bf": -2.636,
+      "validation_split": "original_calibration_70"
     },
     "SWITZERLAND_ALTI3D": {
       "n_total": 11,
@@ -68,7 +140,8 @@
       "roc_auc": 0.6333,
       "brier_score": 0.2583,
       "mean_pos_log_bf": 3.32,
-      "mean_neg_log_bf": -5.767
+      "mean_neg_log_bf": -5.767,
+      "validation_split": "original_calibration_70"
     },
     "UK_ENGLAND_LIDAR": {
       "n_total": 19,
@@ -83,7 +156,8 @@
       "roc_auc": 0.9556,
       "brier_score": 0.0864,
       "mean_pos_log_bf": 13.49,
-      "mean_neg_log_bf": -4.729
+      "mean_neg_log_bf": -4.729,
+      "validation_split": "original_calibration_70"
     },
     "US_3DEP_LIDAR": {
       "n_total": 15,
@@ -98,7 +172,24 @@
       "roc_auc": 0.9286,
       "brier_score": 0.1202,
       "mean_pos_log_bf": 11.891,
-      "mean_neg_log_bf": -4.002
+      "mean_neg_log_bf": -4.002,
+      "validation_split": "original_calibration_70"
+    },
+    "WALES_LIDAR_1M": {
+      "n_total": 10,
+      "n_positive": 5,
+      "n_negative": 5,
+      "tp": 3,
+      "fp": 0,
+      "fn": 2,
+      "tn": 5,
+      "recall_tpr": 0.6,
+      "fpr": 0.0,
+      "roc_auc": 1.0,
+      "brier_score": 0.0912,
+      "mean_pos_log_bf": 12.162,
+      "mean_neg_log_bf": -5.944,
+      "validation_split": "out_of_sample_50"
     }
   },
   "per_trap_category": {
@@ -111,11 +202,11 @@
       "leaked_ids": []
     },
     "golf_course": {
-      "n": 4,
+      "n": 8,
       "false_positives": 0,
       "fpr": 0.0,
-      "osm_killed": 4,
-      "mean_effective_log_bf": -7.082,
+      "osm_killed": 8,
+      "mean_effective_log_bf": -7.018,
       "leaked_ids": []
     },
     "modern_farmyard": {
@@ -127,15 +218,15 @@
       "leaked_ids": []
     },
     "modern_roundabout": {
-      "n": 5,
+      "n": 8,
       "false_positives": 0,
       "fpr": 0.0,
-      "osm_killed": 5,
-      "mean_effective_log_bf": -10.651,
+      "osm_killed": 8,
+      "mean_effective_log_bf": -11.174,
       "leaked_ids": []
     },
     "natural_geology": {
-      "n": 1,
+      "n": 2,
       "false_positives": 0,
       "fpr": 0.0,
       "osm_killed": 0,
@@ -143,47 +234,50 @@
       "leaked_ids": []
     },
     "natural_knoll": {
-      "n": 6,
+      "n": 12,
       "false_positives": 1,
-      "fpr": 0.1667,
-      "osm_killed": 0,
-      "mean_effective_log_bf": 7.131,
+      "fpr": 0.0833,
+      "osm_killed": 3,
+      "mean_effective_log_bf": 1.616,
       "leaked_ids": [
         "NEG-UK-08"
       ]
     },
     "natural_sinkhole": {
-      "n": 3,
-      "false_positives": 1,
+      "n": 6,
+      "false_positives": 2,
       "fpr": 0.3333,
-      "osm_killed": 1,
-      "mean_effective_log_bf": 3.821,
+      "osm_killed": 2,
+      "mean_effective_log_bf": 2.956,
       "leaked_ids": [
-        "NEG-CH-05"
+        "NEG-CH-05",
+        "NEG-DE-04"
       ]
     },
     "quarry": {
-      "n": 5,
-      "false_positives": 0,
-      "fpr": 0.0,
-      "osm_killed": 4,
-      "mean_effective_log_bf": -9.049,
-      "leaked_ids": []
+      "n": 9,
+      "false_positives": 1,
+      "fpr": 0.1111,
+      "osm_killed": 7,
+      "mean_effective_log_bf": -7.578,
+      "leaked_ids": [
+        "NEG-EE-02"
+      ]
     },
     "reservoir": {
-      "n": 2,
-      "false_positives": 0,
-      "fpr": 0.0,
-      "osm_killed": 2,
-      "mean_effective_log_bf": -7.119,
-      "leaked_ids": []
-    },
-    "wastewater_tanks": {
       "n": 3,
       "false_positives": 0,
       "fpr": 0.0,
       "osm_killed": 3,
-      "mean_effective_log_bf": -13.722,
+      "mean_effective_log_bf": -14.346,
+      "leaked_ids": []
+    },
+    "wastewater_tanks": {
+      "n": 6,
+      "false_positives": 0,
+      "fpr": 0.0,
+      "osm_killed": 6,
+      "mean_effective_log_bf": -11.965,
       "leaked_ids": []
     },
     "wind_turbine": {
@@ -203,387 +297,1266 @@
     },
     {
       "fpr": 0.0,
-      "tpr": 0.0294,
+      "tpr": 0.0169,
       "threshold": 18.125
     },
     {
       "fpr": 0.0,
-      "tpr": 0.0588,
+      "tpr": 0.0339,
+      "threshold": 17.05
+    },
+    {
+      "fpr": 0.0,
+      "tpr": 0.0508,
+      "threshold": 17.041
+    },
+    {
+      "fpr": 0.0,
+      "tpr": 0.0678,
       "threshold": 17.01
     },
     {
       "fpr": 0.0,
-      "tpr": 0.0882,
+      "tpr": 0.0847,
       "threshold": 16.73
     },
     {
       "fpr": 0.0,
-      "tpr": 0.1176,
+      "tpr": 0.1017,
+      "threshold": 16.667
+    },
+    {
+      "fpr": 0.0164,
+      "tpr": 0.1017,
+      "threshold": 16.456
+    },
+    {
+      "fpr": 0.0164,
+      "tpr": 0.1186,
       "threshold": 16.271
     },
     {
-      "fpr": 0.0,
-      "tpr": 0.1471,
+      "fpr": 0.0164,
+      "tpr": 0.1356,
       "threshold": 16.26
     },
     {
-      "fpr": 0.0,
-      "tpr": 0.1765,
+      "fpr": 0.0164,
+      "tpr": 0.1525,
       "threshold": 16.127
     },
     {
-      "fpr": 0.0,
-      "tpr": 0.2059,
+      "fpr": 0.0164,
+      "tpr": 0.1695,
       "threshold": 16.075
     },
     {
-      "fpr": 0.0,
-      "tpr": 0.2353,
+      "fpr": 0.0164,
+      "tpr": 0.1864,
       "threshold": 16.071
     },
     {
-      "fpr": 0.0,
-      "tpr": 0.2647,
+      "fpr": 0.0164,
+      "tpr": 0.2034,
       "threshold": 16.004
     },
     {
-      "fpr": 0.0,
-      "tpr": 0.2941,
+      "fpr": 0.0164,
+      "tpr": 0.2203,
       "threshold": 15.843
     },
     {
-      "fpr": 0.0,
-      "tpr": 0.3235,
+      "fpr": 0.0164,
+      "tpr": 0.2373,
       "threshold": 15.709
     },
     {
-      "fpr": 0.0,
-      "tpr": 0.3529,
+      "fpr": 0.0164,
+      "tpr": 0.2542,
+      "threshold": 15.627
+    },
+    {
+      "fpr": 0.0164,
+      "tpr": 0.2712,
       "threshold": 15.596
     },
     {
-      "fpr": 0.0,
-      "tpr": 0.3824,
+      "fpr": 0.0164,
+      "tpr": 0.2881,
+      "threshold": 15.306
+    },
+    {
+      "fpr": 0.0164,
+      "tpr": 0.3051,
       "threshold": 15.028
     },
     {
-      "fpr": 0.0,
-      "tpr": 0.4118,
+      "fpr": 0.0164,
+      "tpr": 0.322,
+      "threshold": 14.887
+    },
+    {
+      "fpr": 0.0164,
+      "tpr": 0.339,
+      "threshold": 14.877
+    },
+    {
+      "fpr": 0.0164,
+      "tpr": 0.3559,
+      "threshold": 14.742
+    },
+    {
+      "fpr": 0.0164,
+      "tpr": 0.3729,
       "threshold": 14.741
     },
     {
-      "fpr": 0.0,
-      "tpr": 0.4412,
+      "fpr": 0.0164,
+      "tpr": 0.3898,
+      "threshold": 14.625
+    },
+    {
+      "fpr": 0.0164,
+      "tpr": 0.4068,
       "threshold": 14.563
     },
     {
-      "fpr": 0.0278,
-      "tpr": 0.4412,
+      "fpr": 0.0164,
+      "tpr": 0.4237,
+      "threshold": 14.432
+    },
+    {
+      "fpr": 0.0164,
+      "tpr": 0.4407,
+      "threshold": 14.215
+    },
+    {
+      "fpr": 0.0328,
+      "tpr": 0.4407,
       "threshold": 14.05
     },
     {
-      "fpr": 0.0278,
-      "tpr": 0.4706,
+      "fpr": 0.0328,
+      "tpr": 0.4576,
       "threshold": 14.01
     },
     {
-      "fpr": 0.0278,
-      "tpr": 0.5,
+      "fpr": 0.0328,
+      "tpr": 0.4746,
       "threshold": 13.779
     },
     {
-      "fpr": 0.0556,
-      "tpr": 0.5,
+      "fpr": 0.0492,
+      "tpr": 0.4746,
       "threshold": 13.695
     },
     {
-      "fpr": 0.0556,
-      "tpr": 0.5294,
+      "fpr": 0.0656,
+      "tpr": 0.4746,
+      "threshold": 13.673
+    },
+    {
+      "fpr": 0.0656,
+      "tpr": 0.4915,
       "threshold": 13.1
     },
     {
-      "fpr": 0.0556,
-      "tpr": 0.5588,
+      "fpr": 0.0656,
+      "tpr": 0.5085,
+      "threshold": 12.958
+    },
+    {
+      "fpr": 0.0656,
+      "tpr": 0.5254,
+      "threshold": 12.766
+    },
+    {
+      "fpr": 0.0656,
+      "tpr": 0.5424,
       "threshold": 12.604
     },
     {
-      "fpr": 0.0556,
-      "tpr": 0.5882,
+      "fpr": 0.0656,
+      "tpr": 0.5593,
+      "threshold": 12.402
+    },
+    {
+      "fpr": 0.0656,
+      "tpr": 0.5763,
       "threshold": 12.207
     },
     {
-      "fpr": 0.0833,
-      "tpr": 0.5882,
+      "fpr": 0.0656,
+      "tpr": 0.5932,
+      "threshold": 12.105
+    },
+    {
+      "fpr": 0.082,
+      "tpr": 0.5932,
       "threshold": 11.964
     },
     {
-      "fpr": 0.1111,
-      "tpr": 0.5882,
+      "fpr": 0.0984,
+      "tpr": 0.5932,
       "threshold": 11.943
     },
     {
-      "fpr": 0.1389,
-      "tpr": 0.5882,
+      "fpr": 0.1148,
+      "tpr": 0.5932,
       "threshold": 11.578
     },
     {
-      "fpr": 0.1389,
-      "tpr": 0.6176,
+      "fpr": 0.1148,
+      "tpr": 0.6102,
       "threshold": 11.453
     },
     {
-      "fpr": 0.1667,
-      "tpr": 0.6176,
+      "fpr": 0.1311,
+      "tpr": 0.6102,
       "threshold": 11.331
     },
     {
-      "fpr": 0.1667,
-      "tpr": 0.6471,
+      "fpr": 0.1311,
+      "tpr": 0.6271,
       "threshold": 11.314
     },
     {
-      "fpr": 0.1667,
-      "tpr": 0.6765,
+      "fpr": 0.1311,
+      "tpr": 0.6441,
       "threshold": 11.211
     },
     {
-      "fpr": 0.1667,
-      "tpr": 0.7059,
+      "fpr": 0.1311,
+      "tpr": 0.661,
+      "threshold": 10.914
+    },
+    {
+      "fpr": 0.1311,
+      "tpr": 0.678,
+      "threshold": 10.875
+    },
+    {
+      "fpr": 0.1311,
+      "tpr": 0.6949,
+      "threshold": 10.638
+    },
+    {
+      "fpr": 0.1311,
+      "tpr": 0.7119,
       "threshold": 10.587
     },
     {
-      "fpr": 0.1667,
-      "tpr": 0.7353,
+      "fpr": 0.1311,
+      "tpr": 0.7288,
       "threshold": 10.095
     },
     {
-      "fpr": 0.1667,
-      "tpr": 0.7647,
+      "fpr": 0.1311,
+      "tpr": 0.7458,
+      "threshold": 9.937
+    },
+    {
+      "fpr": 0.1311,
+      "tpr": 0.7627,
       "threshold": 9.764
     },
     {
-      "fpr": 0.1944,
-      "tpr": 0.7647,
+      "fpr": 0.1311,
+      "tpr": 0.7797,
+      "threshold": 8.183
+    },
+    {
+      "fpr": 0.1475,
+      "tpr": 0.7797,
+      "threshold": 7.865
+    },
+    {
+      "fpr": 0.1639,
+      "tpr": 0.7797,
       "threshold": 7.621
     },
     {
-      "fpr": 0.1944,
-      "tpr": 0.7941,
+      "fpr": 0.1639,
+      "tpr": 0.7966,
+      "threshold": 7.362
+    },
+    {
+      "fpr": 0.1639,
+      "tpr": 0.8136,
       "threshold": 7.058
     },
     {
-      "fpr": 0.1944,
-      "tpr": 0.8235,
+      "fpr": 0.1639,
+      "tpr": 0.8305,
       "threshold": 6.843
     },
     {
-      "fpr": 0.2222,
-      "tpr": 0.8235,
+      "fpr": 0.1803,
+      "tpr": 0.8305,
+      "threshold": 6.428
+    },
+    {
+      "fpr": 0.1967,
+      "tpr": 0.8305,
       "threshold": 6.245
     },
     {
-      "fpr": 0.2222,
-      "tpr": 0.8529,
+      "fpr": 0.1967,
+      "tpr": 0.8475,
       "threshold": 5.294
     },
     {
-      "fpr": 0.2222,
-      "tpr": 0.8824,
+      "fpr": 0.1967,
+      "tpr": 0.8644,
       "threshold": 5.098
     },
     {
-      "fpr": 0.2222,
-      "tpr": 0.9118,
+      "fpr": 0.2131,
+      "tpr": 0.8644,
+      "threshold": 4.796
+    },
+    {
+      "fpr": 0.2131,
+      "tpr": 0.8814,
       "threshold": 3.649
     },
     {
-      "fpr": 0.25,
-      "tpr": 0.9118,
+      "fpr": 0.2295,
+      "tpr": 0.8814,
       "threshold": 2.562
     },
     {
-      "fpr": 0.2778,
-      "tpr": 0.9118,
+      "fpr": 0.2459,
+      "tpr": 0.8814,
       "threshold": -2.044
     },
     {
-      "fpr": 0.3056,
-      "tpr": 0.9118,
+      "fpr": 0.2623,
+      "tpr": 0.8814,
       "threshold": -3.902
     },
     {
-      "fpr": 0.3611,
-      "tpr": 0.9118,
+      "fpr": 0.3279,
+      "tpr": 0.8814,
       "threshold": -4.0
     },
     {
-      "fpr": 0.3889,
-      "tpr": 0.9118,
+      "fpr": 0.3443,
+      "tpr": 0.8814,
       "threshold": -4.524
     },
     {
-      "fpr": 0.3889,
-      "tpr": 0.9412,
+      "fpr": 0.3443,
+      "tpr": 0.8983,
       "threshold": -4.736
     },
     {
-      "fpr": 0.3889,
-      "tpr": 0.9706,
+      "fpr": 0.3443,
+      "tpr": 0.9153,
       "threshold": -5.154
     },
     {
-      "fpr": 0.4167,
-      "tpr": 0.9706,
+      "fpr": 0.3443,
+      "tpr": 0.9322,
+      "threshold": -5.548
+    },
+    {
+      "fpr": 0.3607,
+      "tpr": 0.9322,
       "threshold": -5.595
     },
     {
-      "fpr": 0.4444,
-      "tpr": 0.9706,
+      "fpr": 0.3607,
+      "tpr": 0.9492,
+      "threshold": -5.77
+    },
+    {
+      "fpr": 0.377,
+      "tpr": 0.9492,
       "threshold": -5.826
     },
     {
-      "fpr": 0.4722,
-      "tpr": 0.9706,
+      "fpr": 0.3934,
+      "tpr": 0.9492,
       "threshold": -5.976
     },
     {
-      "fpr": 0.5,
-      "tpr": 0.9706,
+      "fpr": 0.4098,
+      "tpr": 0.9492,
       "threshold": -6.227
     },
     {
-      "fpr": 0.5278,
-      "tpr": 0.9706,
+      "fpr": 0.4262,
+      "tpr": 0.9492,
       "threshold": -6.243
     },
     {
-      "fpr": 0.5556,
-      "tpr": 0.9706,
+      "fpr": 0.4262,
+      "tpr": 0.9661,
+      "threshold": -6.286
+    },
+    {
+      "fpr": 0.4426,
+      "tpr": 0.9661,
+      "threshold": -6.454
+    },
+    {
+      "fpr": 0.459,
+      "tpr": 0.9661,
       "threshold": -6.631
     },
     {
-      "fpr": 0.5833,
-      "tpr": 0.9706,
+      "fpr": 0.4754,
+      "tpr": 0.9661,
+      "threshold": -6.662
+    },
+    {
+      "fpr": 0.4918,
+      "tpr": 0.9661,
       "threshold": -6.806
     },
     {
-      "fpr": 0.6111,
-      "tpr": 0.9706,
+      "fpr": 0.5082,
+      "tpr": 0.9661,
+      "threshold": -6.836
+    },
+    {
+      "fpr": 0.5082,
+      "tpr": 0.9831,
+      "threshold": -6.999
+    },
+    {
+      "fpr": 0.5246,
+      "tpr": 0.9831,
+      "threshold": -7.071
+    },
+    {
+      "fpr": 0.541,
+      "tpr": 0.9831,
+      "threshold": -7.455
+    },
+    {
+      "fpr": 0.5574,
+      "tpr": 0.9831,
       "threshold": -7.995
     },
     {
-      "fpr": 0.6389,
-      "tpr": 0.9706,
+      "fpr": 0.5738,
+      "tpr": 0.9831,
       "threshold": -8.552
     },
     {
-      "fpr": 0.6667,
-      "tpr": 0.9706,
+      "fpr": 0.5902,
+      "tpr": 0.9831,
+      "threshold": -8.65
+    },
+    {
+      "fpr": 0.6066,
+      "tpr": 0.9831,
       "threshold": -8.832
     },
     {
-      "fpr": 0.6944,
-      "tpr": 0.9706,
+      "fpr": 0.623,
+      "tpr": 0.9831,
+      "threshold": -8.992
+    },
+    {
+      "fpr": 0.6393,
+      "tpr": 0.9831,
       "threshold": -9.137
     },
     {
-      "fpr": 0.7222,
-      "tpr": 0.9706,
+      "fpr": 0.6557,
+      "tpr": 0.9831,
       "threshold": -9.347
     },
     {
-      "fpr": 0.75,
-      "tpr": 0.9706,
+      "fpr": 0.6721,
+      "tpr": 0.9831,
       "threshold": -9.78
     },
     {
-      "fpr": 0.7778,
-      "tpr": 0.9706,
+      "fpr": 0.6885,
+      "tpr": 0.9831,
+      "threshold": -9.914
+    },
+    {
+      "fpr": 0.7049,
+      "tpr": 0.9831,
+      "threshold": -9.942
+    },
+    {
+      "fpr": 0.7213,
+      "tpr": 0.9831,
+      "threshold": -11.065
+    },
+    {
+      "fpr": 0.7377,
+      "tpr": 0.9831,
       "threshold": -11.193
     },
     {
-      "fpr": 0.8056,
-      "tpr": 0.9706,
+      "fpr": 0.7541,
+      "tpr": 0.9831,
       "threshold": -11.548
     },
     {
-      "fpr": 0.8611,
-      "tpr": 0.9706,
+      "fpr": 0.7705,
+      "tpr": 0.9831,
+      "threshold": -11.686
+    },
+    {
+      "fpr": 0.8197,
+      "tpr": 0.9831,
       "threshold": -12.0
     },
     {
-      "fpr": 0.8611,
+      "fpr": 0.8361,
+      "tpr": 0.9831,
+      "threshold": -12.058
+    },
+    {
+      "fpr": 0.8525,
+      "tpr": 0.9831,
+      "threshold": -12.326
+    },
+    {
+      "fpr": 0.8689,
+      "tpr": 0.9831,
+      "threshold": -12.743
+    },
+    {
+      "fpr": 0.8689,
       "tpr": 1.0,
       "threshold": -13.194
     },
     {
-      "fpr": 0.8889,
+      "fpr": 0.8852,
       "tpr": 1.0,
       "threshold": -13.458
     },
     {
-      "fpr": 0.9167,
+      "fpr": 0.9016,
       "tpr": 1.0,
       "threshold": -14.534
     },
     {
-      "fpr": 0.9444,
+      "fpr": 0.918,
       "tpr": 1.0,
       "threshold": -14.976
     },
     {
-      "fpr": 0.9722,
+      "fpr": 0.9344,
+      "tpr": 1.0,
+      "threshold": -15.263
+    },
+    {
+      "fpr": 0.9508,
       "tpr": 1.0,
       "threshold": -20.665
     },
     {
-      "fpr": 1.0,
+      "fpr": 0.9672,
+      "tpr": 1.0,
+      "threshold": -20.748
+    },
+    {
+      "fpr": 0.9836,
       "tpr": 1.0,
       "threshold": -22.039
     },
     {
       "fpr": 1.0,
       "tpr": 1.0,
-      "threshold": -23.039
+      "threshold": -28.8
+    },
+    {
+      "fpr": 1.0,
+      "tpr": 1.0,
+      "threshold": -29.8
     }
   ],
   "calibration_curve": [
     {
       "bin_low": 0.0,
       "bin_high": 0.2,
-      "count": 25,
-      "mean_predicted_prob": 0.111,
-      "empirical_positive_rate": 0.12
+      "count": 47,
+      "mean_predicted_prob": 0.109,
+      "empirical_positive_rate": 0.1489
     },
     {
       "bin_low": 0.2,
       "bin_high": 0.4,
-      "count": 5,
-      "mean_predicted_prob": 0.2234,
+      "count": 7,
+      "mean_predicted_prob": 0.2209,
       "empirical_positive_rate": 0.0
     },
     {
       "bin_low": 0.4,
       "bin_high": 0.6,
-      "count": 7,
-      "mean_predicted_prob": 0.5311,
-      "empirical_positive_rate": 0.7143
+      "count": 9,
+      "mean_predicted_prob": 0.5343,
+      "empirical_positive_rate": 0.5556
     },
     {
       "bin_low": 0.6,
       "bin_high": 0.8,
-      "count": 14,
-      "mean_predicted_prob": 0.7373,
-      "empirical_positive_rate": 0.6429
+      "count": 25,
+      "mean_predicted_prob": 0.7278,
+      "empirical_positive_rate": 0.76
     },
     {
       "bin_low": 0.8,
       "bin_high": 1.0,
-      "count": 19,
-      "mean_predicted_prob": 0.8458,
-      "empirical_positive_rate": 0.8947
+      "count": 32,
+      "mean_predicted_prob": 0.8442,
+      "empirical_positive_rate": 0.875
     }
   ],
+  "out_of_sample_50": {
+    "dataset": {
+      "total_catalog": 50,
+      "evaluated_ok": 50,
+      "failed_fetch": 0,
+      "positive_evaluated": 25,
+      "negative_evaluated": 25,
+      "untagged_natural_negatives": 10
+    },
+    "overall_metrics": {
+      "roc_auc": 0.904,
+      "roc_auc_ci95": [
+        0.7968,
+        0.976
+      ],
+      "detector_only_roc_auc": 0.8464,
+      "brier_score": 0.1307,
+      "ece": 0.1122,
+      "platt_calibration": {
+        "a": 0.15391,
+        "b": -0.682045,
+        "slope": 0.15391,
+        "intercept": -0.682045
+      },
+      "frozen_gate_performance": {
+        "raw_log_bf_threshold": 12.0855,
+        "tp": 15,
+        "fp": 2,
+        "fn": 10,
+        "tn": 23,
+        "recall_tpr": 0.6,
+        "empirical_null_fpr": 0.08,
+        "precision": 0.8824,
+        "f1_score": 0.7143,
+        "youden_j": 0.52
+      },
+      "frozen_gate_min_posterior_prob": 0.7646,
+      "provisional_gate_performance": {
+        "raw_log_bf_threshold": 8.6925,
+        "tp": 19,
+        "fp": 2,
+        "fn": 6,
+        "tn": 23,
+        "recall_tpr": 0.76,
+        "empirical_null_fpr": 0.08,
+        "precision": 0.9048,
+        "f1_score": 0.8261,
+        "youden_j": 0.68
+      },
+      "provisional_gate_min_posterior_prob": 0.6583,
+      "modern_infrastructure_fpr": 0.0667,
+      "modern_infrastructure_fp": 1,
+      "modern_infrastructure_total": 15,
+      "untagged_natural_trap_fpr": 0.1,
+      "untagged_natural_trap_fp": 1,
+      "untagged_natural_trap_total": 10
+    },
+    "per_theater": {
+      "BELGIUM_FLANDERS_DHMV": {
+        "n_total": 10,
+        "n_positive": 5,
+        "n_negative": 5,
+        "tp": 0,
+        "fp": 0,
+        "fn": 5,
+        "tn": 5,
+        "recall_tpr": 0.0,
+        "fpr": 0.0,
+        "roc_auc": 0.84,
+        "brier_score": 0.2442,
+        "mean_pos_log_bf": -0.119,
+        "mean_neg_log_bf": -7.81,
+        "validation_split": "out_of_sample_50"
+      },
+      "ESTONIA_MAAAMET_1M": {
+        "n_total": 10,
+        "n_positive": 5,
+        "n_negative": 5,
+        "tp": 5,
+        "fp": 1,
+        "fn": 0,
+        "tn": 4,
+        "recall_tpr": 1.0,
+        "fpr": 0.2,
+        "roc_auc": 0.88,
+        "brier_score": 0.1333,
+        "mean_pos_log_bf": 15.026,
+        "mean_neg_log_bf": -0.221,
+        "validation_split": "out_of_sample_50"
+      },
+      "FRANCE_LIDAR_HD": {
+        "n_total": 10,
+        "n_positive": 5,
+        "n_negative": 5,
+        "tp": 4,
+        "fp": 0,
+        "fn": 1,
+        "tn": 5,
+        "recall_tpr": 0.8,
+        "fpr": 0.0,
+        "roc_auc": 1.0,
+        "brier_score": 0.0286,
+        "mean_pos_log_bf": 13.655,
+        "mean_neg_log_bf": -13.315,
+        "validation_split": "out_of_sample_50"
+      },
+      "GERMANY_NRW_DGM": {
+        "n_total": 10,
+        "n_positive": 5,
+        "n_negative": 5,
+        "tp": 3,
+        "fp": 1,
+        "fn": 2,
+        "tn": 4,
+        "recall_tpr": 0.6,
+        "fpr": 0.2,
+        "roc_auc": 0.92,
+        "brier_score": 0.1562,
+        "mean_pos_log_bf": 9.877,
+        "mean_neg_log_bf": -6.198,
+        "validation_split": "out_of_sample_50"
+      },
+      "WALES_LIDAR_1M": {
+        "n_total": 10,
+        "n_positive": 5,
+        "n_negative": 5,
+        "tp": 3,
+        "fp": 0,
+        "fn": 2,
+        "tn": 5,
+        "recall_tpr": 0.6,
+        "fpr": 0.0,
+        "roc_auc": 1.0,
+        "brier_score": 0.0912,
+        "mean_pos_log_bf": 12.162,
+        "mean_neg_log_bf": -5.944,
+        "validation_split": "out_of_sample_50"
+      }
+    },
+    "per_trap_category": {
+      "golf_course": {
+        "n": 4,
+        "false_positives": 0,
+        "fpr": 0.0,
+        "osm_killed": 4,
+        "mean_effective_log_bf": -6.954,
+        "leaked_ids": []
+      },
+      "modern_roundabout": {
+        "n": 3,
+        "false_positives": 0,
+        "fpr": 0.0,
+        "osm_killed": 3,
+        "mean_effective_log_bf": -12.045,
+        "leaked_ids": []
+      },
+      "natural_geology": {
+        "n": 1,
+        "false_positives": 0,
+        "fpr": 0.0,
+        "osm_killed": 0,
+        "mean_effective_log_bf": -4.0,
+        "leaked_ids": []
+      },
+      "natural_knoll": {
+        "n": 6,
+        "false_positives": 0,
+        "fpr": 0.0,
+        "osm_killed": 3,
+        "mean_effective_log_bf": -3.899,
+        "leaked_ids": []
+      },
+      "natural_sinkhole": {
+        "n": 3,
+        "false_positives": 1,
+        "fpr": 0.3333,
+        "osm_killed": 1,
+        "mean_effective_log_bf": 2.092,
+        "leaked_ids": [
+          "NEG-DE-04"
+        ]
+      },
+      "quarry": {
+        "n": 4,
+        "false_positives": 1,
+        "fpr": 0.25,
+        "osm_killed": 3,
+        "mean_effective_log_bf": -5.739,
+        "leaked_ids": [
+          "NEG-EE-02"
+        ]
+      },
+      "reservoir": {
+        "n": 1,
+        "false_positives": 0,
+        "fpr": 0.0,
+        "osm_killed": 1,
+        "mean_effective_log_bf": -28.8,
+        "leaked_ids": []
+      },
+      "wastewater_tanks": {
+        "n": 3,
+        "false_positives": 0,
+        "fpr": 0.0,
+        "osm_killed": 3,
+        "mean_effective_log_bf": -10.207,
+        "leaked_ids": []
+      }
+    },
+    "roc_curve": [
+      {
+        "fpr": 0.0,
+        "tpr": 0.0,
+        "threshold": 18.05
+      },
+      {
+        "fpr": 0.0,
+        "tpr": 0.04,
+        "threshold": 17.05
+      },
+      {
+        "fpr": 0.0,
+        "tpr": 0.08,
+        "threshold": 17.041
+      },
+      {
+        "fpr": 0.0,
+        "tpr": 0.12,
+        "threshold": 16.667
+      },
+      {
+        "fpr": 0.04,
+        "tpr": 0.12,
+        "threshold": 16.456
+      },
+      {
+        "fpr": 0.04,
+        "tpr": 0.16,
+        "threshold": 15.627
+      },
+      {
+        "fpr": 0.04,
+        "tpr": 0.2,
+        "threshold": 15.306
+      },
+      {
+        "fpr": 0.04,
+        "tpr": 0.24,
+        "threshold": 14.887
+      },
+      {
+        "fpr": 0.04,
+        "tpr": 0.28,
+        "threshold": 14.877
+      },
+      {
+        "fpr": 0.04,
+        "tpr": 0.32,
+        "threshold": 14.742
+      },
+      {
+        "fpr": 0.04,
+        "tpr": 0.36,
+        "threshold": 14.625
+      },
+      {
+        "fpr": 0.04,
+        "tpr": 0.4,
+        "threshold": 14.432
+      },
+      {
+        "fpr": 0.04,
+        "tpr": 0.44,
+        "threshold": 14.215
+      },
+      {
+        "fpr": 0.08,
+        "tpr": 0.44,
+        "threshold": 13.673
+      },
+      {
+        "fpr": 0.08,
+        "tpr": 0.48,
+        "threshold": 12.958
+      },
+      {
+        "fpr": 0.08,
+        "tpr": 0.52,
+        "threshold": 12.766
+      },
+      {
+        "fpr": 0.08,
+        "tpr": 0.56,
+        "threshold": 12.402
+      },
+      {
+        "fpr": 0.08,
+        "tpr": 0.6,
+        "threshold": 12.105
+      },
+      {
+        "fpr": 0.08,
+        "tpr": 0.64,
+        "threshold": 10.914
+      },
+      {
+        "fpr": 0.08,
+        "tpr": 0.68,
+        "threshold": 10.875
+      },
+      {
+        "fpr": 0.08,
+        "tpr": 0.72,
+        "threshold": 10.638
+      },
+      {
+        "fpr": 0.08,
+        "tpr": 0.76,
+        "threshold": 9.937
+      },
+      {
+        "fpr": 0.08,
+        "tpr": 0.8,
+        "threshold": 8.183
+      },
+      {
+        "fpr": 0.12,
+        "tpr": 0.8,
+        "threshold": 7.865
+      },
+      {
+        "fpr": 0.12,
+        "tpr": 0.84,
+        "threshold": 7.362
+      },
+      {
+        "fpr": 0.16,
+        "tpr": 0.84,
+        "threshold": 6.428
+      },
+      {
+        "fpr": 0.2,
+        "tpr": 0.84,
+        "threshold": 4.796
+      },
+      {
+        "fpr": 0.28,
+        "tpr": 0.84,
+        "threshold": -4.0
+      },
+      {
+        "fpr": 0.28,
+        "tpr": 0.88,
+        "threshold": -5.548
+      },
+      {
+        "fpr": 0.28,
+        "tpr": 0.92,
+        "threshold": -5.77
+      },
+      {
+        "fpr": 0.28,
+        "tpr": 0.96,
+        "threshold": -6.286
+      },
+      {
+        "fpr": 0.32,
+        "tpr": 0.96,
+        "threshold": -6.454
+      },
+      {
+        "fpr": 0.36,
+        "tpr": 0.96,
+        "threshold": -6.662
+      },
+      {
+        "fpr": 0.4,
+        "tpr": 0.96,
+        "threshold": -6.836
+      },
+      {
+        "fpr": 0.4,
+        "tpr": 1.0,
+        "threshold": -6.999
+      },
+      {
+        "fpr": 0.44,
+        "tpr": 1.0,
+        "threshold": -7.071
+      },
+      {
+        "fpr": 0.48,
+        "tpr": 1.0,
+        "threshold": -7.455
+      },
+      {
+        "fpr": 0.52,
+        "tpr": 1.0,
+        "threshold": -8.65
+      },
+      {
+        "fpr": 0.56,
+        "tpr": 1.0,
+        "threshold": -8.992
+      },
+      {
+        "fpr": 0.6,
+        "tpr": 1.0,
+        "threshold": -9.914
+      },
+      {
+        "fpr": 0.64,
+        "tpr": 1.0,
+        "threshold": -9.942
+      },
+      {
+        "fpr": 0.68,
+        "tpr": 1.0,
+        "threshold": -11.065
+      },
+      {
+        "fpr": 0.72,
+        "tpr": 1.0,
+        "threshold": -11.686
+      },
+      {
+        "fpr": 0.76,
+        "tpr": 1.0,
+        "threshold": -12.0
+      },
+      {
+        "fpr": 0.8,
+        "tpr": 1.0,
+        "threshold": -12.058
+      },
+      {
+        "fpr": 0.84,
+        "tpr": 1.0,
+        "threshold": -12.326
+      },
+      {
+        "fpr": 0.88,
+        "tpr": 1.0,
+        "threshold": -12.743
+      },
+      {
+        "fpr": 0.92,
+        "tpr": 1.0,
+        "threshold": -15.263
+      },
+      {
+        "fpr": 0.96,
+        "tpr": 1.0,
+        "threshold": -20.748
+      },
+      {
+        "fpr": 1.0,
+        "tpr": 1.0,
+        "threshold": -28.8
+      },
+      {
+        "fpr": 1.0,
+        "tpr": 1.0,
+        "threshold": -29.8
+      }
+    ],
+    "calibration_curve": [
+      {
+        "bin_low": 0.0,
+        "bin_high": 0.2,
+        "count": 22,
+        "mean_predicted_prob": 0.1067,
+        "empirical_positive_rate": 0.1818
+      },
+      {
+        "bin_low": 0.2,
+        "bin_high": 0.4,
+        "count": 2,
+        "mean_predicted_prob": 0.2146,
+        "empirical_positive_rate": 0.0
+      },
+      {
+        "bin_low": 0.4,
+        "bin_high": 0.6,
+        "count": 2,
+        "mean_predicted_prob": 0.5451,
+        "empirical_positive_rate": 0.0
+      },
+      {
+        "bin_low": 0.6,
+        "bin_high": 0.8,
+        "count": 11,
+        "mean_predicted_prob": 0.7156,
+        "empirical_positive_rate": 0.9091
+      },
+      {
+        "bin_low": 0.8,
+        "bin_high": 1.0,
+        "count": 13,
+        "mean_predicted_prob": 0.8418,
+        "empirical_positive_rate": 0.8462
+      }
+    ]
+  },
+  "original_70": {
+    "dataset": {
+      "total_catalog": 70,
+      "evaluated_ok": 70,
+      "failed_fetch": 0,
+      "positive_evaluated": 34,
+      "negative_evaluated": 36,
+      "untagged_natural_negatives": 12
+    },
+    "overall_metrics": {
+      "roc_auc": 0.8856,
+      "roc_auc_ci95": [
+        0.7949,
+        0.9526
+      ],
+      "detector_only_roc_auc": 0.7484,
+      "brier_score": 0.1323,
+      "ece": 0.048,
+      "platt_calibration": {
+        "a": 0.15391,
+        "b": -0.682045,
+        "slope": 0.15391,
+        "intercept": -0.682045
+      },
+      "frozen_gate_performance": {
+        "raw_log_bf_threshold": 12.0855,
+        "tp": 20,
+        "fp": 2,
+        "fn": 14,
+        "tn": 34,
+        "recall_tpr": 0.5882,
+        "empirical_null_fpr": 0.0556,
+        "precision": 0.9091,
+        "f1_score": 0.7143,
+        "youden_j": 0.5327
+      },
+      "frozen_gate_min_posterior_prob": 0.7646,
+      "provisional_gate_performance": {
+        "raw_log_bf_threshold": 8.6925,
+        "tp": 26,
+        "fp": 6,
+        "fn": 8,
+        "tn": 30,
+        "recall_tpr": 0.7647,
+        "empirical_null_fpr": 0.1667,
+        "precision": 0.8125,
+        "f1_score": 0.7879,
+        "youden_j": 0.598
+      },
+      "provisional_gate_min_posterior_prob": 0.6583,
+      "modern_infrastructure_fpr": 0.0,
+      "modern_infrastructure_fp": 0,
+      "modern_infrastructure_total": 26,
+      "untagged_natural_trap_fpr": 0.1667,
+      "untagged_natural_trap_fp": 2,
+      "untagged_natural_trap_total": 12
+    },
+    "per_theater": {
+      "MENA_ARID": {
+        "n_total": 13,
+        "n_positive": 6,
+        "n_negative": 7,
+        "tp": 2,
+        "fp": 0,
+        "fn": 4,
+        "tn": 7,
+        "recall_tpr": 0.3333,
+        "fpr": 0.0,
+        "roc_auc": 0.9048,
+        "brier_score": 0.0889,
+        "mean_pos_log_bf": 11.377,
+        "mean_neg_log_bf": -4.55,
+        "validation_split": "original_calibration_70"
+      },
+      "NETHERLANDS_AHN4": {
+        "n_total": 12,
+        "n_positive": 6,
+        "n_negative": 6,
+        "tp": 4,
+        "fp": 0,
+        "fn": 2,
+        "tn": 6,
+        "recall_tpr": 0.6667,
+        "fpr": 0.0,
+        "roc_auc": 0.8889,
+        "brier_score": 0.1518,
+        "mean_pos_log_bf": 12.022,
+        "mean_neg_log_bf": -2.636,
+        "validation_split": "original_calibration_70"
+      },
+      "SWITZERLAND_ALTI3D": {
+        "n_total": 11,
+        "n_positive": 5,
+        "n_negative": 6,
+        "tp": 1,
+        "fp": 1,
+        "fn": 4,
+        "tn": 5,
+        "recall_tpr": 0.2,
+        "fpr": 0.1667,
+        "roc_auc": 0.6333,
+        "brier_score": 0.2583,
+        "mean_pos_log_bf": 3.32,
+        "mean_neg_log_bf": -5.767,
+        "validation_split": "original_calibration_70"
+      },
+      "UK_ENGLAND_LIDAR": {
+        "n_total": 19,
+        "n_positive": 10,
+        "n_negative": 9,
+        "tp": 8,
+        "fp": 1,
+        "fn": 2,
+        "tn": 8,
+        "recall_tpr": 0.8,
+        "fpr": 0.1111,
+        "roc_auc": 0.9556,
+        "brier_score": 0.0864,
+        "mean_pos_log_bf": 13.49,
+        "mean_neg_log_bf": -4.729,
+        "validation_split": "original_calibration_70"
+      },
+      "US_3DEP_LIDAR": {
+        "n_total": 15,
+        "n_positive": 7,
+        "n_negative": 8,
+        "tp": 5,
+        "fp": 0,
+        "fn": 2,
+        "tn": 8,
+        "recall_tpr": 0.7143,
+        "fpr": 0.0,
+        "roc_auc": 0.9286,
+        "brier_score": 0.1202,
+        "mean_pos_log_bf": 11.891,
+        "mean_neg_log_bf": -4.002,
+        "validation_split": "original_calibration_70"
+      }
+    }
+  },
   "controls": [
     {
       "control_id": "POS-CH-01",
@@ -591,6 +1564,7 @@
       "ground_truth": "POSITIVE",
       "name": "Bois de Chatel Oppidum",
       "theater": "SWITZERLAND_ALTI3D",
+      "validation_split": "original_calibration_70",
       "lat": 46.86806,
       "lon": 7.05333,
       "raw_log_bf": 6.843,
@@ -605,6 +1579,7 @@
       "ground_truth": "POSITIVE",
       "name": "Mont Vully Oppidum",
       "theater": "SWITZERLAND_ALTI3D",
+      "validation_split": "original_calibration_70",
       "lat": 46.96397,
       "lon": 7.09405,
       "raw_log_bf": 3.649,
@@ -619,6 +1594,7 @@
       "ground_truth": "POSITIVE",
       "name": "Wittnauer Horn Hillfort",
       "theater": "SWITZERLAND_ALTI3D",
+      "validation_split": "original_calibration_70",
       "lat": 47.48306,
       "lon": 7.95917,
       "raw_log_bf": 5.294,
@@ -633,6 +1609,7 @@
       "ground_truth": "POSITIVE",
       "name": "Burgenrain Prehistoric Hilltop Settlement",
       "theater": "SWITZERLAND_ALTI3D",
+      "validation_split": "original_calibration_70",
       "lat": 47.44778,
       "lon": 7.81333,
       "raw_log_bf": -13.194,
@@ -647,6 +1624,7 @@
       "ground_truth": "POSITIVE",
       "name": "Roemischer Wachtturm Koblenz-Kleiner Laufen",
       "theater": "SWITZERLAND_ALTI3D",
+      "validation_split": "original_calibration_70",
       "lat": 47.61414,
       "lon": 8.25497,
       "raw_log_bf": 14.01,
@@ -661,6 +1639,7 @@
       "ground_truth": "POSITIVE",
       "name": "Azraq Basalt Wheel Enclosure (Works of the Old Men)",
       "theater": "MENA_ARID",
+      "validation_split": "original_calibration_70",
       "lat": 32.22976,
       "lon": 36.93798,
       "raw_log_bf": 11.314,
@@ -675,6 +1654,7 @@
       "ground_truth": "POSITIVE",
       "name": "Harrat al-Sham Desert Kite Cluster 1",
       "theater": "MENA_ARID",
+      "validation_split": "original_calibration_70",
       "lat": 32.02528,
       "lon": 37.14522,
       "raw_log_bf": 12.604,
@@ -689,6 +1669,7 @@
       "ground_truth": "POSITIVE",
       "name": "Harrat al-Sham Desert Kite Cluster 2",
       "theater": "MENA_ARID",
+      "validation_split": "original_calibration_70",
       "lat": 32.23694,
       "lon": 37.02808,
       "raw_log_bf": 10.587,
@@ -703,6 +1684,7 @@
       "ground_truth": "POSITIVE",
       "name": "Harrat al-Sham Kite & Enclosure Complex",
       "theater": "MENA_ARID",
+      "validation_split": "original_calibration_70",
       "lat": 32.01833,
       "lon": 37.03722,
       "raw_log_bf": 12.207,
@@ -717,6 +1699,7 @@
       "ground_truth": "POSITIVE",
       "name": "Harrat Khaybar Neolithic Mustatil Cluster",
       "theater": "MENA_ARID",
+      "validation_split": "original_calibration_70",
       "lat": 25.6217,
       "lon": 39.3645,
       "raw_log_bf": 11.453,
@@ -731,6 +1714,7 @@
       "ground_truth": "POSITIVE",
       "name": "Qasr Bshir (Castra Praetorii Mobeni)",
       "theater": "MENA_ARID",
+      "validation_split": "original_calibration_70",
       "lat": 31.33722,
       "lon": 35.98111,
       "raw_log_bf": 10.095,
@@ -745,6 +1729,7 @@
       "ground_truth": "POSITIVE",
       "name": "Romeins Marskamp Ermelosche Heide",
       "theater": "NETHERLANDS_AHN4",
+      "validation_split": "original_calibration_70",
       "lat": 52.28447,
       "lon": 5.69003,
       "raw_log_bf": 11.211,
@@ -759,6 +1744,7 @@
       "ground_truth": "POSITIVE",
       "name": "Hunneschans Uddelermeer",
       "theater": "NETHERLANDS_AHN4",
+      "validation_split": "original_calibration_70",
       "lat": 52.24682,
       "lon": 5.76353,
       "raw_log_bf": 16.26,
@@ -773,6 +1759,7 @@
       "ground_truth": "POSITIVE",
       "name": "Celtic Fields Vaassen (Raatakkers)",
       "theater": "NETHERLANDS_AHN4",
+      "validation_split": "original_calibration_70",
       "lat": 52.29567,
       "lon": 5.93128,
       "raw_log_bf": 16.73,
@@ -787,6 +1774,7 @@
       "ground_truth": "POSITIVE",
       "name": "Veluwe Bronze Age Tumulus (Beekbergen)",
       "theater": "NETHERLANDS_AHN4",
+      "validation_split": "original_calibration_70",
       "lat": 52.1696,
       "lon": 5.93559,
       "raw_log_bf": 17.01,
@@ -801,6 +1789,7 @@
       "ground_truth": "POSITIVE",
       "name": "Veluwe Bronze Age Tumulus (Speuld/Garderen)",
       "theater": "NETHERLANDS_AHN4",
+      "validation_split": "original_calibration_70",
       "lat": 52.21889,
       "lon": 5.68036,
       "raw_log_bf": 16.075,
@@ -815,6 +1804,7 @@
       "ground_truth": "POSITIVE",
       "name": "Vorstengraf Oss (Chieftain's Barrow)",
       "theater": "NETHERLANDS_AHN4",
+      "validation_split": "original_calibration_70",
       "lat": 51.73302,
       "lon": 5.56689,
       "raw_log_bf": -5.154,
@@ -829,6 +1819,7 @@
       "ground_truth": "POSITIVE",
       "name": "Chew Green Roman Camps",
       "theater": "UK_ENGLAND_LIDAR",
+      "validation_split": "original_calibration_70",
       "lat": 55.371,
       "lon": -2.337,
       "raw_log_bf": 9.764,
@@ -843,6 +1834,7 @@
       "ground_truth": "POSITIVE",
       "name": "Cawthorn Roman Camps",
       "theater": "UK_ENGLAND_LIDAR",
+      "validation_split": "original_calibration_70",
       "lat": 54.3,
       "lon": -0.79806,
       "raw_log_bf": 13.1,
@@ -857,6 +1849,7 @@
       "ground_truth": "POSITIVE",
       "name": "Hardknott Roman Fort (Mediobogdum)",
       "theater": "UK_ENGLAND_LIDAR",
+      "validation_split": "original_calibration_70",
       "lat": 54.4033,
       "lon": -3.20317,
       "raw_log_bf": 5.098,
@@ -871,6 +1864,7 @@
       "ground_truth": "POSITIVE",
       "name": "Knowlton Circles (Central Henge)",
       "theater": "UK_ENGLAND_LIDAR",
+      "validation_split": "original_calibration_70",
       "lat": 50.892,
       "lon": -1.96739,
       "raw_log_bf": 14.563,
@@ -885,6 +1879,7 @@
       "ground_truth": "POSITIVE",
       "name": "Arbor Low Henge",
       "theater": "UK_ENGLAND_LIDAR",
+      "validation_split": "original_calibration_70",
       "lat": 53.168,
       "lon": -1.76224,
       "raw_log_bf": 15.843,
@@ -899,6 +1894,7 @@
       "ground_truth": "POSITIVE",
       "name": "Badbury Rings",
       "theater": "UK_ENGLAND_LIDAR",
+      "validation_split": "original_calibration_70",
       "lat": 50.8264,
       "lon": -2.05231,
       "raw_log_bf": 16.004,
@@ -913,6 +1909,7 @@
       "ground_truth": "POSITIVE",
       "name": "Figsbury Ring",
       "theater": "UK_ENGLAND_LIDAR",
+      "validation_split": "original_calibration_70",
       "lat": 51.10342,
       "lon": -1.7323,
       "raw_log_bf": 15.028,
@@ -927,6 +1924,7 @@
       "ground_truth": "POSITIVE",
       "name": "Yarnbury Castle",
       "theater": "UK_ENGLAND_LIDAR",
+      "validation_split": "original_calibration_70",
       "lat": 51.16264,
       "lon": -1.95069,
       "raw_log_bf": 15.596,
@@ -941,6 +1939,7 @@
       "ground_truth": "POSITIVE",
       "name": "Priddy Circles (Circle 1)",
       "theater": "UK_ENGLAND_LIDAR",
+      "validation_split": "original_calibration_70",
       "lat": 51.2725,
       "lon": -2.66079,
       "raw_log_bf": 13.779,
@@ -955,6 +1954,7 @@
       "ground_truth": "POSITIVE",
       "name": "Danebury Hillfort",
       "theater": "UK_ENGLAND_LIDAR",
+      "validation_split": "original_calibration_70",
       "lat": 51.1368,
       "lon": -1.5397,
       "raw_log_bf": 16.127,
@@ -969,6 +1969,7 @@
       "ground_truth": "POSITIVE",
       "name": "Mounds State Park (Great Mound Enclosure)",
       "theater": "US_3DEP_LIDAR",
+      "validation_split": "original_calibration_70",
       "lat": 40.1003,
       "lon": -85.6203,
       "raw_log_bf": -4.736,
@@ -983,6 +1984,7 @@
       "ground_truth": "POSITIVE",
       "name": "Cahokia Mounds (Monks Mound)",
       "theater": "US_3DEP_LIDAR",
+      "validation_split": "original_calibration_70",
       "lat": 38.6606,
       "lon": -90.0621,
       "raw_log_bf": 16.071,
@@ -997,6 +1999,7 @@
       "ground_truth": "POSITIVE",
       "name": "Moundville Archaeological Site",
       "theater": "US_3DEP_LIDAR",
+      "validation_split": "original_calibration_70",
       "lat": 33.00467,
       "lon": -87.63107,
       "raw_log_bf": 14.741,
@@ -1011,6 +2014,7 @@
       "ground_truth": "POSITIVE",
       "name": "Angel Mounds",
       "theater": "US_3DEP_LIDAR",
+      "validation_split": "original_calibration_70",
       "lat": 37.9425,
       "lon": -87.45722,
       "raw_log_bf": 16.271,
@@ -1025,6 +2029,7 @@
       "ground_truth": "POSITIVE",
       "name": "Toltec (Plum Bayou) Mounds",
       "theater": "US_3DEP_LIDAR",
+      "validation_split": "original_calibration_70",
       "lat": 34.64694,
       "lon": -92.06528,
       "raw_log_bf": 18.125,
@@ -1039,6 +2044,7 @@
       "ground_truth": "POSITIVE",
       "name": "Emerald Mound",
       "theater": "US_3DEP_LIDAR",
+      "validation_split": "original_calibration_70",
       "lat": 31.63611,
       "lon": -91.24723,
       "raw_log_bf": 7.058,
@@ -1053,6 +2059,7 @@
       "ground_truth": "POSITIVE",
       "name": "Aztec Ruins National Monument",
       "theater": "US_3DEP_LIDAR",
+      "validation_split": "original_calibration_70",
       "lat": 36.83584,
       "lon": -107.99812,
       "raw_log_bf": 15.709,
@@ -1067,6 +2074,7 @@
       "ground_truth": "NEGATIVE",
       "name": "Brugg/Windisch Modern Roundabout",
       "theater": "SWITZERLAND_ALTI3D",
+      "validation_split": "original_calibration_70",
       "lat": 47.47432,
       "lon": 8.21273,
       "raw_log_bf": -11.548,
@@ -1081,6 +2089,7 @@
       "ground_truth": "NEGATIVE",
       "name": "ARA Eptingen Wastewater Plant",
       "theater": "SWITZERLAND_ALTI3D",
+      "validation_split": "original_calibration_70",
       "lat": 47.39285,
       "lon": 7.81528,
       "raw_log_bf": -22.039,
@@ -1095,6 +2104,7 @@
       "ground_truth": "NEGATIVE",
       "name": "Aargau Active Limestone Quarry",
       "theater": "SWITZERLAND_ALTI3D",
+      "validation_split": "original_calibration_70",
       "lat": 47.51831,
       "lon": 8.06987,
       "raw_log_bf": -20.665,
@@ -1109,6 +2119,7 @@
       "ground_truth": "NEGATIVE",
       "name": "Golfpark Otelfingen",
       "theater": "SWITZERLAND_ALTI3D",
+      "validation_split": "original_calibration_70",
       "lat": 47.45311,
       "lon": 8.40448,
       "raw_log_bf": -5.976,
@@ -1123,6 +2134,7 @@
       "ground_truth": "NEGATIVE",
       "name": "Creugenat Natural Karst Sinkhole",
       "theater": "SWITZERLAND_ALTI3D",
+      "validation_split": "original_calibration_70",
       "lat": 47.39635,
       "lon": 7.02722,
       "raw_log_bf": 14.05,
@@ -1137,6 +2149,7 @@
       "ground_truth": "NEGATIVE",
       "name": "Gurten Forested Natural Hill",
       "theater": "SWITZERLAND_ALTI3D",
+      "validation_split": "original_calibration_70",
       "lat": 46.91722,
       "lon": 7.44361,
       "raw_log_bf": 11.578,
@@ -1151,6 +2164,7 @@
       "ground_truth": "NEGATIVE",
       "name": "Wadi as-Sirhan Center-Pivot Irrigation Circle",
       "theater": "MENA_ARID",
+      "validation_split": "original_calibration_70",
       "lat": 29.96531,
       "lon": 38.36182,
       "raw_log_bf": -2.044,
@@ -1165,6 +2179,7 @@
       "ground_truth": "NEGATIVE",
       "name": "Tabuk Center-Pivot Agricultural Field",
       "theater": "MENA_ARID",
+      "validation_split": "original_calibration_70",
       "lat": 28.1946,
       "lon": 36.7566,
       "raw_log_bf": 11.943,
@@ -1179,6 +2194,7 @@
       "ground_truth": "NEGATIVE",
       "name": "Azraq Highway Roundabout",
       "theater": "MENA_ARID",
+      "validation_split": "original_calibration_70",
       "lat": 31.83408,
       "lon": 36.81251,
       "raw_log_bf": -14.976,
@@ -1193,6 +2209,7 @@
       "ground_truth": "NEGATIVE",
       "name": "Northern Jordan Desert Quarry",
       "theater": "MENA_ARID",
+      "validation_split": "original_calibration_70",
       "lat": 32.11419,
       "lon": 36.09586,
       "raw_log_bf": -8.552,
@@ -1207,6 +2224,7 @@
       "ground_truth": "NEGATIVE",
       "name": "Jordanian Arid Water Reservoir",
       "theater": "MENA_ARID",
+      "validation_split": "original_calibration_70",
       "lat": 31.79245,
       "lon": 36.18164,
       "raw_log_bf": -7.995,
@@ -1221,6 +2239,7 @@
       "ground_truth": "NEGATIVE",
       "name": "Northern Jordan Wind Turbine Pad",
       "theater": "MENA_ARID",
+      "validation_split": "original_calibration_70",
       "lat": 32.48972,
       "lon": 35.84791,
       "raw_log_bf": -6.227,
@@ -1235,6 +2254,7 @@
       "ground_truth": "NEGATIVE",
       "name": "Harrat al-Sham Natural Basalt Mudflat Plain",
       "theater": "MENA_ARID",
+      "validation_split": "original_calibration_70",
       "lat": 32.15,
       "lon": 37.35,
       "raw_log_bf": -4.0,
@@ -1249,6 +2269,7 @@
       "ground_truth": "NEGATIVE",
       "name": "Kreekhuizenplein Roundabout",
       "theater": "NETHERLANDS_AHN4",
+      "validation_split": "original_calibration_70",
       "lat": 51.8818,
       "lon": 4.53601,
       "raw_log_bf": -5.595,
@@ -1263,6 +2284,7 @@
       "ground_truth": "NEGATIVE",
       "name": "Golfclub Anderstein",
       "theater": "NETHERLANDS_AHN4",
+      "validation_split": "original_calibration_70",
       "lat": 52.06333,
       "lon": 5.3975,
       "raw_log_bf": -4.524,
@@ -1277,6 +2299,7 @@
       "ground_truth": "NEGATIVE",
       "name": "Trichterberggroeve Quarry",
       "theater": "NETHERLANDS_AHN4",
+      "validation_split": "original_calibration_70",
       "lat": 50.80888,
       "lon": 5.74535,
       "raw_log_bf": -13.458,
@@ -1291,6 +2314,7 @@
       "ground_truth": "NEGATIVE",
       "name": "Flevoland Wind Turbine Pad",
       "theater": "NETHERLANDS_AHN4",
+      "validation_split": "original_calibration_70",
       "lat": 52.40624,
       "lon": 5.42224,
       "raw_log_bf": -11.193,
@@ -1305,6 +2329,7 @@
       "ground_truth": "NEGATIVE",
       "name": "Kootwijkerzand Natural Drift-Sand Dunes",
       "theater": "NETHERLANDS_AHN4",
+      "validation_split": "original_calibration_70",
       "lat": 52.17332,
       "lon": 5.77406,
       "raw_log_bf": 11.331,
@@ -1319,6 +2344,7 @@
       "ground_truth": "NEGATIVE",
       "name": "Hettenheuvel Glacial Push-Moraine Knoll",
       "theater": "NETHERLANDS_AHN4",
+      "validation_split": "original_calibration_70",
       "lat": 51.91667,
       "lon": 6.23333,
       "raw_log_bf": 7.621,
@@ -1333,6 +2359,7 @@
       "ground_truth": "NEGATIVE",
       "name": "Ratfyn Road Roundabout (Amesbury)",
       "theater": "UK_ENGLAND_LIDAR",
+      "validation_split": "original_calibration_70",
       "lat": 51.1794,
       "lon": -1.76019,
       "raw_log_bf": -9.137,
@@ -1347,6 +2374,7 @@
       "ground_truth": "NEGATIVE",
       "name": "Amesbury Wastewater Treatment Works",
       "theater": "UK_ENGLAND_LIDAR",
+      "validation_split": "original_calibration_70",
       "lat": 51.16738,
       "lon": -1.78278,
       "raw_log_bf": -9.78,
@@ -1361,6 +2389,7 @@
       "ground_truth": "NEGATIVE",
       "name": "Salisbury Golf Centre",
       "theater": "UK_ENGLAND_LIDAR",
+      "validation_split": "original_calibration_70",
       "lat": 51.07672,
       "lon": -1.83233,
       "raw_log_bf": -12.0,
@@ -1375,6 +2404,7 @@
       "ground_truth": "NEGATIVE",
       "name": "Goddard's Quarry",
       "theater": "UK_ENGLAND_LIDAR",
+      "validation_split": "original_calibration_70",
       "lat": 53.27601,
       "lon": -1.66765,
       "raw_log_bf": -14.534,
@@ -1389,6 +2419,7 @@
       "ground_truth": "NEGATIVE",
       "name": "Wiltshire Agricultural Water Reservoir",
       "theater": "UK_ENGLAND_LIDAR",
+      "validation_split": "original_calibration_70",
       "lat": 51.15659,
       "lon": -1.75144,
       "raw_log_bf": -6.243,
@@ -1403,6 +2434,7 @@
       "ground_truth": "NEGATIVE",
       "name": "Northumberland Wind Turbine Pad",
       "theater": "UK_ENGLAND_LIDAR",
+      "validation_split": "original_calibration_70",
       "lat": 55.10368,
       "lon": -1.6238,
       "raw_log_bf": -6.806,
@@ -1417,6 +2449,7 @@
       "ground_truth": "NEGATIVE",
       "name": "Cull-Peppers Dish (Natural Karst Doline)",
       "theater": "UK_ENGLAND_LIDAR",
+      "validation_split": "original_calibration_70",
       "lat": 50.7327,
       "lon": -2.26492,
       "raw_log_bf": 6.245,
@@ -1431,6 +2464,7 @@
       "ground_truth": "NEGATIVE",
       "name": "Huish Down Natural Chalk Knoll",
       "theater": "UK_ENGLAND_LIDAR",
+      "validation_split": "original_calibration_70",
       "lat": 51.3744,
       "lon": -1.77737,
       "raw_log_bf": 13.695,
@@ -1445,6 +2479,7 @@
       "ground_truth": "NEGATIVE",
       "name": "Golden Ball Natural Ridge",
       "theater": "UK_ENGLAND_LIDAR",
+      "validation_split": "original_calibration_70",
       "lat": 51.3755,
       "lon": -1.81412,
       "raw_log_bf": -4.0,
@@ -1459,6 +2494,7 @@
       "ground_truth": "NEGATIVE",
       "name": "Edwardsville Modern Roundabout",
       "theater": "US_3DEP_LIDAR",
+      "validation_split": "original_calibration_70",
       "lat": 38.78006,
       "lon": -89.93203,
       "raw_log_bf": -12.0,
@@ -1473,6 +2509,7 @@
       "ground_truth": "NEGATIVE",
       "name": "Bissell Point Wastewater Treatment Plant",
       "theater": "US_3DEP_LIDAR",
+      "validation_split": "original_calibration_70",
       "lat": 38.67692,
       "lon": -90.19559,
       "raw_log_bf": -9.347,
@@ -1487,6 +2524,7 @@
       "ground_truth": "NEGATIVE",
       "name": "Gateway National Golf Links",
       "theater": "US_3DEP_LIDAR",
+      "validation_split": "original_calibration_70",
       "lat": 38.65868,
       "lon": -90.14296,
       "raw_log_bf": -5.826,
@@ -1501,6 +2539,7 @@
       "ground_truth": "NEGATIVE",
       "name": "Benton County Wind Turbine Pad",
       "theater": "US_3DEP_LIDAR",
+      "validation_split": "original_calibration_70",
       "lat": 40.55059,
       "lon": -87.34874,
       "raw_log_bf": -3.902,
@@ -1515,6 +2554,7 @@
       "ground_truth": "NEGATIVE",
       "name": "Indiana Modern Farmyard & Silo Complex",
       "theater": "US_3DEP_LIDAR",
+      "validation_split": "original_calibration_70",
       "lat": 40.13159,
       "lon": -85.70044,
       "raw_log_bf": -6.631,
@@ -1529,6 +2569,7 @@
       "ground_truth": "NEGATIVE",
       "name": "Bedford Indiana Limestone Quarry",
       "theater": "US_3DEP_LIDAR",
+      "validation_split": "original_calibration_70",
       "lat": 38.9489,
       "lon": -86.5297,
       "raw_log_bf": 11.964,
@@ -1543,6 +2584,7 @@
       "ground_truth": "NEGATIVE",
       "name": "Mitchell Plain Natural Karst Sinkholes",
       "theater": "US_3DEP_LIDAR",
+      "validation_split": "original_calibration_70",
       "lat": 38.73,
       "lon": -86.42,
       "raw_log_bf": -8.832,
@@ -1557,6 +2599,7 @@
       "ground_truth": "NEGATIVE",
       "name": "Brown County Natural Forested Ridge",
       "theater": "US_3DEP_LIDAR",
+      "validation_split": "original_calibration_70",
       "lat": 39.152,
       "lon": -86.228,
       "raw_log_bf": 2.562,
@@ -1564,17 +2607,760 @@
       "predicted_positive": false,
       "gate_pass": false,
       "outcome": "TN"
+    },
+    {
+      "control_id": "POS-BE-01",
+      "label": 1,
+      "ground_truth": "POSITIVE",
+      "name": "Tumulus van Koninksem (Paardsweidestraat)",
+      "theater": "BELGIUM_FLANDERS_DHMV",
+      "validation_split": "out_of_sample_50",
+      "lat": 50.76888,
+      "lon": 5.44443,
+      "raw_log_bf": -6.999,
+      "posterior_prob": 0.1469,
+      "predicted_positive": false,
+      "gate_pass": false,
+      "outcome": "FN"
+    },
+    {
+      "control_id": "POS-BE-02",
+      "label": 1,
+      "ground_truth": "POSITIVE",
+      "name": "Tumulus van Koninksem (Romeinse Kassei)",
+      "theater": "BELGIUM_FLANDERS_DHMV",
+      "validation_split": "out_of_sample_50",
+      "lat": 50.76961,
+      "lon": 5.43902,
+      "raw_log_bf": -5.548,
+      "posterior_prob": 0.1771,
+      "predicted_positive": false,
+      "gate_pass": false,
+      "outcome": "FN"
+    },
+    {
+      "control_id": "POS-BE-03",
+      "label": 1,
+      "ground_truth": "POSITIVE",
+      "name": "Herstappeltombe (Tumulus van Herstappe)",
+      "theater": "BELGIUM_FLANDERS_DHMV",
+      "validation_split": "out_of_sample_50",
+      "lat": 50.72368,
+      "lon": 5.4161,
+      "raw_log_bf": 10.875,
+      "posterior_prob": 0.7294,
+      "predicted_positive": false,
+      "gate_pass": false,
+      "outcome": "FN"
+    },
+    {
+      "control_id": "POS-BE-04",
+      "label": 1,
+      "ground_truth": "POSITIVE",
+      "name": "Tumulus van Middelwinden",
+      "theater": "BELGIUM_FLANDERS_DHMV",
+      "validation_split": "out_of_sample_50",
+      "lat": 50.76154,
+      "lon": 5.04359,
+      "raw_log_bf": -6.286,
+      "posterior_prob": 0.1612,
+      "predicted_positive": false,
+      "gate_pass": false,
+      "outcome": "FN"
+    },
+    {
+      "control_id": "POS-BE-05",
+      "label": 1,
+      "ground_truth": "POSITIVE",
+      "name": "Kemmelberg Iron Age Hillfort",
+      "theater": "BELGIUM_FLANDERS_DHMV",
+      "validation_split": "out_of_sample_50",
+      "lat": 50.77917,
+      "lon": 2.81444,
+      "raw_log_bf": 7.362,
+      "posterior_prob": 0.6109,
+      "predicted_positive": false,
+      "gate_pass": false,
+      "outcome": "FN"
+    },
+    {
+      "control_id": "POS-DE-01",
+      "label": 1,
+      "ground_truth": "POSITIVE",
+      "name": "Römerlager Haltern",
+      "theater": "GERMANY_NRW_DGM",
+      "validation_split": "out_of_sample_50",
+      "lat": 51.73944,
+      "lon": 7.17056,
+      "raw_log_bf": -5.77,
+      "posterior_prob": 0.1722,
+      "predicted_positive": false,
+      "gate_pass": false,
+      "outcome": "FN"
+    },
+    {
+      "control_id": "POS-DE-02",
+      "label": 1,
+      "ground_truth": "POSITIVE",
+      "name": "Hünenburg (Stadtlohn)",
+      "theater": "GERMANY_NRW_DGM",
+      "validation_split": "out_of_sample_50",
+      "lat": 52.007,
+      "lon": 6.877,
+      "raw_log_bf": 15.306,
+      "posterior_prob": 0.8421,
+      "predicted_positive": true,
+      "gate_pass": true,
+      "outcome": "TP"
+    },
+    {
+      "control_id": "POS-DE-03",
+      "label": 1,
+      "ground_truth": "POSITIVE",
+      "name": "Bumannsburg",
+      "theater": "GERMANY_NRW_DGM",
+      "validation_split": "out_of_sample_50",
+      "lat": 51.65397,
+      "lon": 7.67874,
+      "raw_log_bf": 14.625,
+      "posterior_prob": 0.8276,
+      "predicted_positive": true,
+      "gate_pass": true,
+      "outcome": "TP"
+    },
+    {
+      "control_id": "POS-DE-04",
+      "label": 1,
+      "ground_truth": "POSITIVE",
+      "name": "Erdenburg",
+      "theater": "GERMANY_NRW_DGM",
+      "validation_split": "out_of_sample_50",
+      "lat": 50.97058,
+      "lon": 7.17405,
+      "raw_log_bf": 8.183,
+      "posterior_prob": 0.6405,
+      "predicted_positive": false,
+      "gate_pass": false,
+      "outcome": "FN"
+    },
+    {
+      "control_id": "POS-DE-05",
+      "label": 1,
+      "ground_truth": "POSITIVE",
+      "name": "Ringwall Venne",
+      "theater": "GERMANY_NRW_DGM",
+      "validation_split": "out_of_sample_50",
+      "lat": 50.67083,
+      "lon": 7.11889,
+      "raw_log_bf": 17.041,
+      "posterior_prob": 0.8744,
+      "predicted_positive": true,
+      "gate_pass": true,
+      "outcome": "TP"
+    },
+    {
+      "control_id": "POS-EE-01",
+      "label": 1,
+      "ground_truth": "POSITIVE",
+      "name": "Varbola Stronghold (Varbola Jaanilinn)",
+      "theater": "ESTONIA_MAAAMET_1M",
+      "validation_split": "out_of_sample_50",
+      "lat": 59.03984,
+      "lon": 24.51059,
+      "raw_log_bf": 14.215,
+      "posterior_prob": 0.8184,
+      "predicted_positive": true,
+      "gate_pass": true,
+      "outcome": "TP"
+    },
+    {
+      "control_id": "POS-EE-02",
+      "label": 1,
+      "ground_truth": "POSITIVE",
+      "name": "Valjala Stronghold (Valjala maalinn)",
+      "theater": "ESTONIA_MAAAMET_1M",
+      "validation_split": "out_of_sample_50",
+      "lat": 58.39977,
+      "lon": 22.79453,
+      "raw_log_bf": 12.766,
+      "posterior_prob": 0.7829,
+      "predicted_positive": true,
+      "gate_pass": true,
+      "outcome": "TP"
+    },
+    {
+      "control_id": "POS-EE-03",
+      "label": 1,
+      "ground_truth": "POSITIVE",
+      "name": "Kaarma Stronghold (Kaarma maalinn)",
+      "theater": "ESTONIA_MAAAMET_1M",
+      "validation_split": "out_of_sample_50",
+      "lat": 58.34942,
+      "lon": 22.51455,
+      "raw_log_bf": 16.667,
+      "posterior_prob": 0.868,
+      "predicted_positive": true,
+      "gate_pass": true,
+      "outcome": "TP"
+    },
+    {
+      "control_id": "POS-EE-04",
+      "label": 1,
+      "ground_truth": "POSITIVE",
+      "name": "Pöide Stronghold (Pöide maalinn)",
+      "theater": "ESTONIA_MAAAMET_1M",
+      "validation_split": "out_of_sample_50",
+      "lat": 58.50946,
+      "lon": 23.01231,
+      "raw_log_bf": 17.05,
+      "posterior_prob": 0.8746,
+      "predicted_positive": true,
+      "gate_pass": true,
+      "outcome": "TP"
+    },
+    {
+      "control_id": "POS-EE-05",
+      "label": 1,
+      "ground_truth": "POSITIVE",
+      "name": "Muhu Stronghold (Muhu maalinn)",
+      "theater": "ESTONIA_MAAAMET_1M",
+      "validation_split": "out_of_sample_50",
+      "lat": 58.58257,
+      "lon": 23.17351,
+      "raw_log_bf": 14.432,
+      "posterior_prob": 0.8233,
+      "predicted_positive": true,
+      "gate_pass": true,
+      "outcome": "TP"
+    },
+    {
+      "control_id": "POS-FR-01",
+      "label": 1,
+      "ground_truth": "POSITIVE",
+      "name": "Tumulus de Bougon",
+      "theater": "FRANCE_LIDAR_HD",
+      "validation_split": "out_of_sample_50",
+      "lat": 46.37311,
+      "lon": -0.06614,
+      "raw_log_bf": 15.627,
+      "posterior_prob": 0.8485,
+      "predicted_positive": true,
+      "gate_pass": true,
+      "outcome": "TP"
+    },
+    {
+      "control_id": "POS-FR-02",
+      "label": 1,
+      "ground_truth": "POSITIVE",
+      "name": "Tumulus de la Hogue",
+      "theater": "FRANCE_LIDAR_HD",
+      "validation_split": "out_of_sample_50",
+      "lat": 49.0957,
+      "lon": -0.36238,
+      "raw_log_bf": 14.887,
+      "posterior_prob": 0.8333,
+      "predicted_positive": true,
+      "gate_pass": true,
+      "outcome": "TP"
+    },
+    {
+      "control_id": "POS-FR-03",
+      "label": 1,
+      "ground_truth": "POSITIVE",
+      "name": "Tumulus de Dissignac",
+      "theater": "FRANCE_LIDAR_HD",
+      "validation_split": "out_of_sample_50",
+      "lat": 47.27056,
+      "lon": -2.27944,
+      "raw_log_bf": 14.742,
+      "posterior_prob": 0.8302,
+      "predicted_positive": true,
+      "gate_pass": true,
+      "outcome": "TP"
+    },
+    {
+      "control_id": "POS-FR-04",
+      "label": 1,
+      "ground_truth": "POSITIVE",
+      "name": "Oppidum du Fossé des Pandours",
+      "theater": "FRANCE_LIDAR_HD",
+      "validation_split": "out_of_sample_50",
+      "lat": 48.75694,
+      "lon": 7.32889,
+      "raw_log_bf": 12.105,
+      "posterior_prob": 0.7651,
+      "predicted_positive": true,
+      "gate_pass": true,
+      "outcome": "TP"
+    },
+    {
+      "control_id": "POS-FR-05",
+      "label": 1,
+      "ground_truth": "POSITIVE",
+      "name": "Mont Lassois (Vix Oppidum)",
+      "theater": "FRANCE_LIDAR_HD",
+      "validation_split": "out_of_sample_50",
+      "lat": 47.90402,
+      "lon": 4.53098,
+      "raw_log_bf": 10.914,
+      "posterior_prob": 0.7306,
+      "predicted_positive": false,
+      "gate_pass": false,
+      "outcome": "FN"
+    },
+    {
+      "control_id": "POS-WA-01",
+      "label": 1,
+      "ground_truth": "POSITIVE",
+      "name": "Bryn Celli Ddu Passage Tomb",
+      "theater": "WALES_LIDAR_1M",
+      "validation_split": "out_of_sample_50",
+      "lat": 53.2077,
+      "lon": -4.2361,
+      "raw_log_bf": 14.877,
+      "posterior_prob": 0.8331,
+      "predicted_positive": true,
+      "gate_pass": true,
+      "outcome": "TP"
+    },
+    {
+      "control_id": "POS-WA-02",
+      "label": 1,
+      "ground_truth": "POSITIVE",
+      "name": "Tomen y Mur Roman Fort & Amphitheatre",
+      "theater": "WALES_LIDAR_1M",
+      "validation_split": "out_of_sample_50",
+      "lat": 52.9299,
+      "lon": -3.9268,
+      "raw_log_bf": 12.402,
+      "posterior_prob": 0.7732,
+      "predicted_positive": true,
+      "gate_pass": true,
+      "outcome": "TP"
+    },
+    {
+      "control_id": "POS-WA-03",
+      "label": 1,
+      "ground_truth": "POSITIVE",
+      "name": "Pen Dinas Hillfort (Aberystwyth)",
+      "theater": "WALES_LIDAR_1M",
+      "validation_split": "out_of_sample_50",
+      "lat": 52.4016,
+      "lon": -4.0822,
+      "raw_log_bf": 9.937,
+      "posterior_prob": 0.7,
+      "predicted_positive": false,
+      "gate_pass": false,
+      "outcome": "FN"
+    },
+    {
+      "control_id": "POS-WA-04",
+      "label": 1,
+      "ground_truth": "POSITIVE",
+      "name": "Foel Drygarn Hillfort & Cairns",
+      "theater": "WALES_LIDAR_1M",
+      "validation_split": "out_of_sample_50",
+      "lat": 51.97056,
+      "lon": -4.68361,
+      "raw_log_bf": 10.638,
+      "posterior_prob": 0.7222,
+      "predicted_positive": false,
+      "gate_pass": false,
+      "outcome": "FN"
+    },
+    {
+      "control_id": "POS-WA-05",
+      "label": 1,
+      "ground_truth": "POSITIVE",
+      "name": "Y Gaer (Brecon Gaer Roman Fort)",
+      "theater": "WALES_LIDAR_1M",
+      "validation_split": "out_of_sample_50",
+      "lat": 51.9565,
+      "lon": -3.4517,
+      "raw_log_bf": 12.958,
+      "posterior_prob": 0.7879,
+      "predicted_positive": true,
+      "gate_pass": true,
+      "outcome": "TP"
+    },
+    {
+      "control_id": "NEG-BE-01",
+      "label": 0,
+      "ground_truth": "NEGATIVE",
+      "name": "Quinten Metsysplein Roundabout (Leuven)",
+      "theater": "BELGIUM_FLANDERS_DHMV",
+      "validation_split": "out_of_sample_50",
+      "lat": 50.8766,
+      "lon": 4.7123,
+      "raw_log_bf": -12.326,
+      "posterior_prob": 0.0705,
+      "predicted_positive": false,
+      "gate_pass": false,
+      "outcome": "TN"
+    },
+    {
+      "control_id": "NEG-BE-02",
+      "label": 0,
+      "ground_truth": "NEGATIVE",
+      "name": "Royal Antwerp Golf Club",
+      "theater": "BELGIUM_FLANDERS_DHMV",
+      "validation_split": "out_of_sample_50",
+      "lat": 51.34139,
+      "lon": 4.465,
+      "raw_log_bf": -7.071,
+      "posterior_prob": 0.1455,
+      "predicted_positive": false,
+      "gate_pass": false,
+      "outcome": "TN"
+    },
+    {
+      "control_id": "NEG-BE-03",
+      "label": 0,
+      "ground_truth": "NEGATIVE",
+      "name": "Zilvermeer Silica Sand Quarry (Mol)",
+      "theater": "BELGIUM_FLANDERS_DHMV",
+      "validation_split": "out_of_sample_50",
+      "lat": 51.22207,
+      "lon": 5.16906,
+      "raw_log_bf": -6.662,
+      "posterior_prob": 0.1535,
+      "predicted_positive": false,
+      "gate_pass": false,
+      "outcome": "TN"
+    },
+    {
+      "control_id": "NEG-BE-04",
+      "label": 0,
+      "ground_truth": "NEGATIVE",
+      "name": "Lommelse Sahara Natural Inland Dunes",
+      "theater": "BELGIUM_FLANDERS_DHMV",
+      "validation_split": "out_of_sample_50",
+      "lat": 51.24722,
+      "lon": 5.28972,
+      "raw_log_bf": -4.0,
+      "posterior_prob": 0.2146,
+      "predicted_positive": false,
+      "gate_pass": false,
+      "outcome": "TN"
+    },
+    {
+      "control_id": "NEG-BE-05",
+      "label": 0,
+      "ground_truth": "NEGATIVE",
+      "name": "Koppenberg Natural Hill",
+      "theater": "BELGIUM_FLANDERS_DHMV",
+      "validation_split": "out_of_sample_50",
+      "lat": 50.81111,
+      "lon": 3.57778,
+      "raw_log_bf": -8.992,
+      "posterior_prob": 0.1124,
+      "predicted_positive": false,
+      "gate_pass": false,
+      "outcome": "TN"
+    },
+    {
+      "control_id": "NEG-DE-01",
+      "label": 0,
+      "ground_truth": "NEGATIVE",
+      "name": "Oelde Modern Road Roundabout",
+      "theater": "GERMANY_NRW_DGM",
+      "validation_split": "out_of_sample_50",
+      "lat": 51.81253,
+      "lon": 8.13546,
+      "raw_log_bf": -11.065,
+      "posterior_prob": 0.0843,
+      "predicted_positive": false,
+      "gate_pass": false,
+      "outcome": "TN"
+    },
+    {
+      "control_id": "NEG-DE-02",
+      "label": 0,
+      "ground_truth": "NEGATIVE",
+      "name": "Diabaswerk Halbeswig Quarry",
+      "theater": "GERMANY_NRW_DGM",
+      "validation_split": "out_of_sample_50",
+      "lat": 51.32737,
+      "lon": 8.38927,
+      "raw_log_bf": -12.0,
+      "posterior_prob": 0.0739,
+      "predicted_positive": false,
+      "gate_pass": false,
+      "outcome": "TN"
+    },
+    {
+      "control_id": "NEG-DE-03",
+      "label": 0,
+      "ground_truth": "NEGATIVE",
+      "name": "Klärwerk Bottrop Wastewater Plant",
+      "theater": "GERMANY_NRW_DGM",
+      "validation_split": "out_of_sample_50",
+      "lat": 51.51478,
+      "lon": 6.98517,
+      "raw_log_bf": -9.914,
+      "posterior_prob": 0.099,
+      "predicted_positive": false,
+      "gate_pass": false,
+      "outcome": "TN"
+    },
+    {
+      "control_id": "NEG-DE-04",
+      "label": 0,
+      "ground_truth": "NEGATIVE",
+      "name": "Paderborn Plateau Karst Sinkhole",
+      "theater": "GERMANY_NRW_DGM",
+      "validation_split": "out_of_sample_50",
+      "lat": 51.55667,
+      "lon": 8.59821,
+      "raw_log_bf": 13.673,
+      "posterior_prob": 0.8057,
+      "predicted_positive": true,
+      "gate_pass": true,
+      "outcome": "FP"
+    },
+    {
+      "control_id": "NEG-DE-05",
+      "label": 0,
+      "ground_truth": "NEGATIVE",
+      "name": "Kahler Asten Natural Mountain Knoll",
+      "theater": "GERMANY_NRW_DGM",
+      "validation_split": "out_of_sample_50",
+      "lat": 51.17944,
+      "lon": 8.48889,
+      "raw_log_bf": -11.686,
+      "posterior_prob": 0.0772,
+      "predicted_positive": false,
+      "gate_pass": false,
+      "outcome": "TN"
+    },
+    {
+      "control_id": "NEG-EE-01",
+      "label": 0,
+      "ground_truth": "NEGATIVE",
+      "name": "Paljassaare Wastewater Treatment Plant",
+      "theater": "ESTONIA_MAAAMET_1M",
+      "validation_split": "out_of_sample_50",
+      "lat": 59.46764,
+      "lon": 24.70325,
+      "raw_log_bf": -8.65,
+      "posterior_prob": 0.1178,
+      "predicted_positive": false,
+      "gate_pass": false,
+      "outcome": "TN"
+    },
+    {
+      "control_id": "NEG-EE-02",
+      "label": 0,
+      "ground_truth": "NEGATIVE",
+      "name": "Rummu Limestone Quarry",
+      "theater": "ESTONIA_MAAAMET_1M",
+      "validation_split": "out_of_sample_50",
+      "lat": 59.2259,
+      "lon": 24.19768,
+      "raw_log_bf": 16.456,
+      "posterior_prob": 0.8642,
+      "predicted_positive": true,
+      "gate_pass": true,
+      "outcome": "FP"
+    },
+    {
+      "control_id": "NEG-EE-03",
+      "label": 0,
+      "ground_truth": "NEGATIVE",
+      "name": "Niitvälja Golf Course",
+      "theater": "ESTONIA_MAAAMET_1M",
+      "validation_split": "out_of_sample_50",
+      "lat": 59.32133,
+      "lon": 24.31073,
+      "raw_log_bf": -6.836,
+      "posterior_prob": 0.1501,
+      "predicted_positive": false,
+      "gate_pass": false,
+      "outcome": "TN"
+    },
+    {
+      "control_id": "NEG-EE-04",
+      "label": 0,
+      "ground_truth": "NEGATIVE",
+      "name": "Kostivere Natural Karst Field",
+      "theater": "ESTONIA_MAAAMET_1M",
+      "validation_split": "out_of_sample_50",
+      "lat": 59.43806,
+      "lon": 25.10833,
+      "raw_log_bf": 7.865,
+      "posterior_prob": 0.6291,
+      "predicted_positive": false,
+      "gate_pass": false,
+      "outcome": "TN"
+    },
+    {
+      "control_id": "NEG-EE-05",
+      "label": 0,
+      "ground_truth": "NEGATIVE",
+      "name": "Suur Munamägi Natural Moraine Hill",
+      "theater": "ESTONIA_MAAAMET_1M",
+      "validation_split": "out_of_sample_50",
+      "lat": 57.71404,
+      "lon": 27.06005,
+      "raw_log_bf": -9.942,
+      "posterior_prob": 0.0987,
+      "predicted_positive": false,
+      "gate_pass": false,
+      "outcome": "TN"
+    },
+    {
+      "control_id": "NEG-FR-01",
+      "label": 0,
+      "ground_truth": "NEGATIVE",
+      "name": "Station d'épuration Seine Aval",
+      "theater": "FRANCE_LIDAR_HD",
+      "validation_split": "out_of_sample_50",
+      "lat": 48.9737,
+      "lon": 2.16554,
+      "raw_log_bf": -12.058,
+      "posterior_prob": 0.0732,
+      "predicted_positive": false,
+      "gate_pass": false,
+      "outcome": "TN"
+    },
+    {
+      "control_id": "NEG-FR-02",
+      "label": 0,
+      "ground_truth": "NEGATIVE",
+      "name": "Golf de Fontainebleau",
+      "theater": "FRANCE_LIDAR_HD",
+      "validation_split": "out_of_sample_50",
+      "lat": 48.39747,
+      "lon": 2.67895,
+      "raw_log_bf": -6.454,
+      "posterior_prob": 0.1577,
+      "predicted_positive": false,
+      "gate_pass": false,
+      "outcome": "TN"
+    },
+    {
+      "control_id": "NEG-FR-03",
+      "label": 0,
+      "ground_truth": "NEGATIVE",
+      "name": "Barrage de Vouglans Reservoir",
+      "theater": "FRANCE_LIDAR_HD",
+      "validation_split": "out_of_sample_50",
+      "lat": 46.3975,
+      "lon": 5.66556,
+      "raw_log_bf": -28.8,
+      "posterior_prob": 0.006,
+      "predicted_positive": false,
+      "gate_pass": false,
+      "outcome": "TN"
+    },
+    {
+      "control_id": "NEG-FR-04",
+      "label": 0,
+      "ground_truth": "NEGATIVE",
+      "name": "Gouffre de Padirac Natural Karst Chasm",
+      "theater": "FRANCE_LIDAR_HD",
+      "validation_split": "out_of_sample_50",
+      "lat": 44.8582,
+      "lon": 1.75041,
+      "raw_log_bf": -15.263,
+      "posterior_prob": 0.046,
+      "predicted_positive": false,
+      "gate_pass": false,
+      "outcome": "TN"
+    },
+    {
+      "control_id": "NEG-FR-05",
+      "label": 0,
+      "ground_truth": "NEGATIVE",
+      "name": "Ballon d'Alsace Natural Summit",
+      "theater": "FRANCE_LIDAR_HD",
+      "validation_split": "out_of_sample_50",
+      "lat": 47.8222,
+      "lon": 6.84528,
+      "raw_log_bf": -4.0,
+      "posterior_prob": 0.2146,
+      "predicted_positive": false,
+      "gate_pass": false,
+      "outcome": "TN"
+    },
+    {
+      "control_id": "NEG-WA-01",
+      "label": 0,
+      "ground_truth": "NEGATIVE",
+      "name": "Carmarthenshire Modern Roundabout",
+      "theater": "WALES_LIDAR_1M",
+      "validation_split": "out_of_sample_50",
+      "lat": 51.8527,
+      "lon": -4.31635,
+      "raw_log_bf": -12.743,
+      "posterior_prob": 0.0664,
+      "predicted_positive": false,
+      "gate_pass": false,
+      "outcome": "TN"
+    },
+    {
+      "control_id": "NEG-WA-02",
+      "label": 0,
+      "ground_truth": "NEGATIVE",
+      "name": "Aberduna Limestone Quarry",
+      "theater": "WALES_LIDAR_1M",
+      "validation_split": "out_of_sample_50",
+      "lat": 53.14542,
+      "lon": -3.19215,
+      "raw_log_bf": -20.748,
+      "posterior_prob": 0.0203,
+      "predicted_positive": false,
+      "gate_pass": false,
+      "outcome": "TN"
+    },
+    {
+      "control_id": "NEG-WA-03",
+      "label": 0,
+      "ground_truth": "NEGATIVE",
+      "name": "Royal Porthcawl Golf Club",
+      "theater": "WALES_LIDAR_1M",
+      "validation_split": "out_of_sample_50",
+      "lat": 51.492,
+      "lon": -3.726,
+      "raw_log_bf": -7.455,
+      "posterior_prob": 0.1383,
+      "predicted_positive": false,
+      "gate_pass": false,
+      "outcome": "TN"
+    },
+    {
+      "control_id": "NEG-WA-04",
+      "label": 0,
+      "ground_truth": "NEGATIVE",
+      "name": "Fan Brycheiniog Natural Peak",
+      "theater": "WALES_LIDAR_1M",
+      "validation_split": "out_of_sample_50",
+      "lat": 51.88144,
+      "lon": -3.70848,
+      "raw_log_bf": 4.796,
+      "posterior_prob": 0.514,
+      "predicted_positive": false,
+      "gate_pass": false,
+      "outcome": "TN"
+    },
+    {
+      "control_id": "NEG-WA-05",
+      "label": 0,
+      "ground_truth": "NEGATIVE",
+      "name": "Sugar Loaf Natural Summit",
+      "theater": "WALES_LIDAR_1M",
+      "validation_split": "out_of_sample_50",
+      "lat": 51.86211,
+      "lon": -3.05859,
+      "raw_log_bf": 6.428,
+      "posterior_prob": 0.5762,
+      "predicted_positive": false,
+      "gate_pass": false,
+      "outcome": "TN"
     }
   ],
-  "natural_feature_fpr": 0.2,
-  "natural_feature_fp": 2,
-  "natural_feature_total": 10,
   "unvalidated_theaters": [
-    "GERMANY_NRW_DGM",
-    "BELGIUM_FLANDERS_DHMV",
-    "WALES_LIDAR_1M",
-    "ESTONIA_MAAAMET_1M",
-    "FRANCE_LIDAR_HD",
-    "SOUTH_AMERICA_ANDEAN"
+    "SOUTH_AMERICA_ANDEAN",
+    "GERMANY_BRANDENBURG_DGM"
   ]
 }

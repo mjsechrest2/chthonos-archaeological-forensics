@@ -1,7 +1,7 @@
 # Theater 2: Netherlands (Veluwe & Heuvelrug) — 0.5m AHN4 Bare-Earth LiDAR Survey
 
-**Pipeline:** CHTHONOS v2.1 (Operation Deep Field) Multi-Modal Archaeological Forensics  
-**Generated (UTC):** 2026-12-13T23:06:16Z  
+**Pipeline:** CHTHONOS v3.0 (Operation Full-Spectrum) Multi-Modal Archaeological Forensics  
+**Generated (UTC):** 2026-12-14T02:47:39Z  
 **Sensors:** PDOK AHN4 0.5m Bare-Earth LiDAR DTM, Sentinel-2 L2A, Esri 0.3m–0.6m Optical  
 **Exclusion Registries:** Wikidata SPARQL, OSM Overpass (historic/archaeological_site), Modern Infrastructure Exclusion  
 
@@ -11,17 +11,11 @@
 
 | Metric | Value |
 |---|---|
-| Candidates Audited (Automated + Visual Red-Team) | **50** |
+| Candidates Audited (Automated + Visual Red-Team) | **64** |
 | **Ironclad Uncharted Survivors** | **6** |
 | Provisional Holds | 3 |
-| Red-Team Falsified Kills | 41 (82.0% kill rate) |
-| Kills Breakdown (Modern / Natural / Known / Low-SNR) | 24 / 17 / 0 / 0 |
-| Survey Tiles Screened | 52 |
-| Area Screened (km²) | 17.42 km² |
-
-### Theater Master Composite Evidence Plate
-
-![NETHERLANDS_AHN4 Master Plate](../docs/plates/theater_netherlands_veluwe_plate.jpg)
+| Red-Team Falsified Kills | 55 (85.9% kill rate) |
+| Kills Breakdown (Modern / Natural / Known / Low-SNR) | 32 / 23 / 0 / 0 |
 
 ---
 
@@ -94,22 +88,36 @@ High kill rates are an intentional hallmark of CHTHONOS scientific rigor: every 
 
 | Candidate ID | WGS84 (Lat, Lon) | Morphology | Verdict | Falsification Reason |
 |---|---|---|---|---|
+| CHT-NL-301 | `52.17500, 5.75536` | barrow mound | **KILLED_MODERN** | Visual inspection: elongated roadside spoil berm/embankment directly abutting a straight modern forestry track in Veluwe Kootwijk. |
+| CHT-NL-501 | `52.96612, 6.75483` | rectilinear enclosure | **KILLED_MODERN** | Visual audit (AHN4 0.5m VAT/SLRM): modern forestry plantation compartment bounded by straight drainage ditches with faint natural sand-drift ridge inside. |
+| CHT-NL-303 | `52.23821, 5.79469` | barrow mound | **KILLED_NATURAL** | Visual inspection: natural aeolian drift-sand dune hummock and blowout complex in Veluwe Uddel inland sand-drift terrain. |
 | CHT-NL-009 | `52.01012, 5.48531` | annular ringwork | **KILLED_MODERN** | Visual audit (VAT/SLRM): teardrop-shaped -150cm sand-extraction borrow pit (zandafgraving) beside forest crossroads. |
+| CHT-NL-304 | `52.07406, 5.34668` | rectilinear enclosure | **KILLED_MODERN** | Visual inspection: straight modern forestry road and clearing crossroad embankment in Utrechtse Heuvelrug. |
+| CHT-NL-302 | `52.19585, 5.78963` | barrow mound | **KILLED_NATURAL** | Visual inspection: natural elongated parabolic drift-sand dune ridge with adjacent blowout hollow in Veluwe Kootwijk. |
 | CHT-NL-010 | `52.01392, 5.48239` | barrow mound | **KILLED_MODERN** | Visual audit (VAT/SLRM) + H_agri_plow_fft (120.9x): dead-straight deep -160cm forestry drainage/road cutting. |
 | CHT-NL-001 | `52.91015, 6.68227` | barrow mound | **KILLED_MODERN** | Visual audit (VAT/SLRM/Optical): modern woodland campsite with white glamping domes/yurts and access road visible in Panel 4. |
 | CHT-NL-006 | `52.04707, 6.04308` | annular ringwork | **KILLED_NATURAL** | Visual audit (VAT/SLRM): irregular elongated ice-pushed moraine / drift-sand ridge spur. |
 | CHT-NL-008 | `52.35255, 5.78342` | barrow mound | **KILLED_MODERN** | Visual audit (VAT/SLRM): straight linear forest boundary embankment (wildwal) cut by diagonal track. |
 | CHT-NL-007 | `52.23964, 5.85186` | barrow mound | **KILLED_NATURAL** | Visual audit (VAT/SLRM/Optical): natural open heathland drift-sand dune ridge (stuifzand) adjacent to straight gravel road. |
+| CHT-NL-305 | `52.23583, 5.79331` | barrow mound | **KILLED_NATURAL** | Visual inspection: natural curved aeolian drift-sand dune ridge and blowout in open heathland at Veluwe Uddel. |
 | CHT-NL-005 | `52.17058, 5.88434` | barrow mound | **KILLED_NATURAL** | Visual audit (VAT/SLRM/SVF): irregular Veluwe drift-sand hummock/dune ridge with conifer LiDAR no-data holes. |
 | CHT-NL-011 | `52.90987, 6.68348` | barrow mound | **KILLED_MODERN** | Visual audit (VAT/SLRM/Optical): modern woodland campsite access road next to glamping domes visible in Panel 4. |
 | CHT-NL-201 | `52.87800, 6.31876` | barrow mound | **KILLED_NATURAL** | Visual inspection: irregular natural drift-sand dunes along a winding forest track in Diever/Berkenheuvel, Drenthe. |
 | CHT-NL-101 | `52.22769, 5.69217` | barrow mound | **KILLED_MODERN** | Visual audit (0.5m AHN4 VAT/SLRM/SVF + Optical): modern residential homestead, white building, fenced garden, and yard berm. |
 | CHT-NL-106 | `52.34364, 5.91559` | barrow mound | **KILLED_MODERN** | Visual audit (0.5m AHN4 VAT/SLRM/SVF + Optical): straight diagonal forestry road embankment and flanking drainage ditch. |
+| CHT-NL-306 | `52.05658, 5.34842` | rectilinear enclosure | **KILLED_MODERN** | Visual inspection: straight modern forestry track crossroad and drainage ditch intersection adjacent to buildings in Utrechtse Heuvelrug. |
 | CHT-NL-202 | `52.87690, 6.31932` | barrow mound | **KILLED_MODERN** | Visual inspection: Y-shaped modern forest track fork flanked by drift-sand hummocks in Drenthe. |
+| CHT-NL-502 | `52.82422, 6.40033` | barrow mound | **KILLED_NATURAL** | Visual audit (AHN4 0.5m): irregular aeolian cover-sand dune blowouts beside a straight modern woodland path and shed in Dwingelderveld. |
+| CHT-NL-503 | `51.64651, 5.10346` | barrow mound | **KILLED_MODERN** | Visual audit (AHN4 0.5m + Esri optical): braided modern sandy bridleways and heathland vehicle tracks in Loonse en Drunense Duinen. |
+| CHT-NL-504 | `52.96458, 6.75416` | rectilinear enclosure | **KILLED_MODERN** | Visual audit (AHN4 0.5m + Esri optical): rectangular modern conifer plantation stand with LiDAR canopy-dropout stippling beside a drainage canal. |
+| CHT-NL-505 | `52.91443, 6.70967` | barrow mound | **KILLED_MODERN** | Visual audit (AHN4 0.5m + Esri optical): modern agricultural silage clamp / linear earthen hedgerow bank at active field boundary. |
 | CHT-NL-013 | `52.35373, 5.78806` | barrow mound | **KILLED_MODERN** | Visual audit (VAT/SLRM): asymmetric spoil ridge squeezed between parallel forest roads and drainage ditches. |
+| CHT-NL-506 | `52.89583, 6.67863` | barrow mound | **KILLED_NATURAL** | Visual audit (AHN4 0.5m): natural meandering heathland pond (ven) shoreline embankment in Drenthe. |
 | CHT-NL-108 | `52.11529, 5.33541` | barrow mound | **KILLED_MODERN** | Visual audit (0.5m AHN4 VAT/SLRM/SVF + Optical): parallel straight modern heathland sand tracks and firebreak embankments in Soesterduinen. |
 | CHT-NL-109 | `52.04399, 5.36031` | barrow mound | **KILLED_NATURAL** | Visual audit (0.5m AHN4 VAT/SLRM/SVF + Optical): extensive field of 15+ irregular natural drift-sand/periglacial hummocks and hollows. |
+| CHT-NL-507 | `52.89499, 6.67607` | barrow mound | **KILLED_NATURAL** | Visual audit (AHN4 0.5m): natural meandering heathland pond (ven) shoreline ridge in Drenthe. |
 | CHT-NL-102 | `52.00819, 5.80478` | barrow mound | **KILLED_NATURAL** | Visual audit (0.5m AHN4 VAT/SLRM/SVF + Optical): elongated irregular Veluwe drift-sand ridge transected by straight forestry track. |
+| CHT-NL-307 | `52.05429, 5.34740` | annular ringwork | **KILLED_MODERN** | Visual inspection: sharp -60cm WWII bomb crater / military pit with raised ejecta rim directly beside a modern rectangular military earthwork and track in Utrechtse Heuvelrug. |
 | CHT-NL-204 | `52.19184, 5.77490` | barrow mound | **KILLED_MODERN** | Visual inspection: modern buildings/houses visible in LiDAR and optical imagery alongside drift-sand dunes near Kootwijk. |
 | CHT-NL-103 | `52.34381, 5.90826` | barrow mound | **KILLED_NATURAL** | Visual audit (0.5m AHN4 VAT/SLRM/SVF + Optical): chaotic cluster of irregular drift-sand/spoil hummocks and -60cm depression adjacent to excavated woodland pond; off-center peak at -25m. |
 | CHT-NL-208 | `52.28094, 5.79253` | barrow mound | **KILLED_MODERN** | Visual inspection: crisp right-angle junction of straight modern forestry roads and ditches near Elspeet. |

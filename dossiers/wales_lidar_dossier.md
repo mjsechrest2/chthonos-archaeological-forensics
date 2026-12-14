@@ -1,7 +1,7 @@
 # Theater 9: Wales (Uplands & Valleys) — 1m Bare-Earth LiDAR DTM Survey
 
-**Pipeline:** CHTHONOS v2.1 (Operation Deep Field) Multi-Modal Archaeological Forensics  
-**Generated (UTC):** 2026-12-13T23:06:16Z  
+**Pipeline:** CHTHONOS v3.0 (Operation Full-Spectrum) Multi-Modal Archaeological Forensics  
+**Generated (UTC):** 2026-12-14T02:47:39Z  
 **Sensors:** DataMapWales / NRW 1m Bare-Earth LiDAR DTM, Sentinel-2 L2A, Esri 0.3m–0.6m Optical  
 **Exclusion Registries:** Wikidata SPARQL, OSM Overpass (historic/archaeological_site), Modern Infrastructure Exclusion  
 
@@ -11,17 +11,11 @@
 
 | Metric | Value |
 |---|---|
-| Candidates Audited (Automated + Visual Red-Team) | **16** |
+| Candidates Audited (Automated + Visual Red-Team) | **22** |
 | **Ironclad Uncharted Survivors** | **2** |
 | Provisional Holds | 0 |
-| Red-Team Falsified Kills | 14 (87.5% kill rate) |
-| Kills Breakdown (Modern / Natural / Known / Low-SNR) | 4 / 10 / 0 / 0 |
-| Survey Tiles Screened | 38 |
-| Area Screened (km²) | 24.38 km² |
-
-### Theater Master Composite Evidence Plate
-
-![WALES_LIDAR_1M Master Plate](../docs/plates/theater_wales_lidar_plate.jpg)
+| Red-Team Falsified Kills | 20 (90.9% kill rate) |
+| Kills Breakdown (Modern / Natural / Known / Low-SNR) | 7 / 13 / 0 / 0 |
 
 ---
 
@@ -58,18 +52,24 @@ High kill rates are an intentional hallmark of CHTHONOS scientific rigor: every 
 
 | Candidate ID | WGS84 (Lat, Lon) | Morphology | Verdict | Falsification Reason |
 |---|---|---|---|---|
+| CHT-WA-501 | `51.59690, -4.25923` | barrow mound | **KILLED_MODERN** | Visual audit (Wales 1m DTM + Esri optical): modern farm track scrape and quarry scoop at stone field-wall junction on Rhossili Down. |
 | CHT-WA-201 | `53.17072, -4.36429` | barrow mound | **KILLED_NATURAL** | Visual inspection: craggy natural bedrock knoll (+232cm) protruding inside an enclosed pasture beside modern farm buildings near Newborough, Anglesey. |
+| CHT-WA-502 | `51.59179, -4.16840` | barrow mound | **KILLED_NATURAL** | Visual audit (6-panel zoom, Wales 1m DTM): natural interfluve knoll (+22m S of crosshair) framed by braided moorland erosion gullies/holloways on Cefn Bryn. |
 | CHT-WA-007 | `53.32275, -4.33634` | barrow mound | **KILLED_MODERN** | Visual audit (1m Wales DTM VAT/SLRM/SVF + Optical): modern agricultural hedgerow/ditch junction with excavated farm pond (-54cm) and hedge-side clearance mound on Anglesey. |
 | CHT-WA-002 | `52.12238, -3.22084` | rectilinear enclosure | **KILLED_NATURAL** | Visual audit (1m Wales DTM VAT/SLRM/SVF + Optical): natural upland stream channel crossed by straight moorland bridleway track on Llanbedr Hill. |
 | CHT-WA-001 | `51.95193, -4.68501` | rectilinear enclosure | **KILLED_NATURAL** | Visual audit (1m Wales DTM VAT/SLRM/SVF + Optical): incised natural upland moorland stream gully intersected by straight peat drainage grip on Mynydd Preseli East. |
 | CHT-WA-203 | `53.17250, -4.36240` | barrow mound | **KILLED_NATURAL** | Visual inspection: irregular natural rocky outcrop at a scrubby field corner near Newborough, Anglesey. |
+| CHT-WA-503 | `51.59664, -4.16418` | barrow mound | **KILLED_NATURAL** | Visual audit (Wales 1m DTM): small irregular hummock directly bordering a moorland track/holloway and natural stream gully on Cefn Bryn. |
+| CHT-WA-504 | `51.58342, -4.27172` | barrow mound | **KILLED_MODERN** | Visual audit (6-panel zoom, Wales 1m DTM + Esri optical): irregular rocky gorse/bracken hummock immediately adjacent to modern stone field wall and cottage on Rhossili Down. |
 | CHT-WA-009 | `53.31871, -4.34062` | barrow mound | **KILLED_NATURAL** | Visual audit (1m Wales DTM VAT/SLRM/SVF + Optical): natural glacial bedrock outcrop ridge (bare rock exposed in optical imagery) inside pasture near Llanerchymedd. |
 | CHT-WA-008 | `53.17808, -4.34822` | barrow mound | **KILLED_MODERN** | Visual audit (1m Wales DTM VAT/SLRM/SVF + Optical): small rectangular +75cm agricultural/drainage concrete or soil pad aligned parallel to straight modern marsh ditches at Newborough. |
 | CHT-WA-010 | `51.97102, -4.74007` | barrow mound | **KILLED_NATURAL** | Visual audit (1m Wales DTM VAT/SLRM/SVF + Optical): natural parallel downslope upland drainage rills and rocky bracken-covered outcrop hummocks on Preseli slope. |
 | CHT-WA-004 | `53.09323, -3.61639` | rectilinear enclosure | **KILLED_NATURAL** | Visual audit (1m Wales DTM VAT/SLRM/SVF + Optical): classic tight S-bend natural meandering moorland stream channel on Mynydd Hiraethog. |
 | CHT-WA-005 | `53.09380, -3.62114` | rectilinear enclosure | **KILLED_NATURAL** | Visual audit (1m Wales DTM VAT/SLRM/SVF + Optical): adjacent meander loop of the same natural incised moorland stream on Mynydd Hiraethog. |
 | CHT-WA-003 | `52.12177, -3.22275` | barrow mound | **KILLED_NATURAL** | Visual audit (1m Wales DTM VAT/SLRM/SVF + Optical): natural rocky moorland outcrop, scree hummocks, and bog headwater hollow on Llanbedr Hill. |
+| CHT-WA-505 | `53.17732, -4.35603` | barrow mound | **KILLED_NATURAL** | Visual audit (Wales 1m DTM): elongated natural bedrock outcrop / glacial drumlin ridge in Anglesey pasture. |
 | CHT-WA-013 | `53.19469, -4.26500` | barrow mound | **KILLED_MODERN** | Visual audit (1m Wales DTM VAT/SLRM/SVF + Optical): straight woodland-edge hedgerow bank and drainage ditch bordering rocky woodland outcrops near Brynsiencyn. |
+| CHT-WA-506 | `53.18562, -4.34366` | barrow mound | **KILLED_MODERN** | Visual audit (Wales 1m DTM + Esri optical): stone field-wall termination and bedrock knoll immediately beside modern Anglesey farmstead. |
 | CHT-WA-012 | `52.05107, -3.57678` | barrow mound | **KILLED_NATURAL** | Visual audit (1m Wales DTM VAT/SLRM/SVF + Optical): deep natural incised SW-NE upland stream gully on Mynydd Eppynt. |
 | CHT-WA-006 | `51.58651, -4.14602` | rectilinear enclosure | **KILLED_MODERN** | Visual audit (1m Wales DTM VAT/SLRM/SVF + Optical): modern tree-lined sunken agricultural lane, hedgerow banks, and pasture gateway on Cefn Bryn. |
 

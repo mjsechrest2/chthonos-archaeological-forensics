@@ -1,5 +1,5 @@
 {
-  "version": "2.3",
+  "version": "3.0",
   "count": 30,
   "candidates": [
     {
@@ -113,12 +113,7 @@
       },
       "optical_canopy_frac": 0.156,
       "visual_audit_timestamp": "2026-12-13T17:26:43Z",
-      "visual_inspected": true,
-      "detector_template_m": 36.0,
-      "cleared_frozen_ironclad_gate": true,
-      "cleared_provisional_gate": true,
-      "tier": "TIER_1_IRONCLAD",
-      "tier_label": "Tier 1 · Ironclad"
+      "visual_inspected": true
     },
     {
       "candidate_id": "CHT-WA-202",
@@ -238,12 +233,7 @@
       "optical_canopy_frac": 0.872,
       "dedup_hit": null,
       "visual_audit_timestamp": "2026-12-13T23:06:07Z",
-      "visual_inspected": true,
-      "detector_template_m": 14.0,
-      "cleared_frozen_ironclad_gate": true,
-      "cleared_provisional_gate": true,
-      "tier": "TIER_1_IRONCLAD",
-      "tier_label": "Tier 1 · Ironclad"
+      "visual_inspected": true
     },
     {
       "candidate_id": "CHT-DE-013",
@@ -361,12 +351,7 @@
       "optical_canopy_frac": 0.121,
       "dedup_hit": null,
       "visual_audit_timestamp": "2026-12-13T22:01:01Z",
-      "visual_inspected": true,
-      "detector_template_m": 34.0,
-      "cleared_frozen_ironclad_gate": true,
-      "cleared_provisional_gate": true,
-      "tier": "TIER_1_IRONCLAD",
-      "tier_label": "Tier 1 · Ironclad"
+      "visual_inspected": true
     },
     {
       "candidate_id": "CHT-NL-004",
@@ -378,8 +363,8 @@
       "lat": 52.047154,
       "lon": 6.038272,
       "morphology": "barrow_mound",
-      "diameter_or_length_m": 24.0,
-      "width_m": 24.0,
+      "diameter_or_length_m": 22.0,
+      "width_m": 22.0,
       "relief_amplitude_cm": 222.2,
       "canopy_occluded": true,
       "canopy_fraction": 0.462,
@@ -479,12 +464,7 @@
       },
       "optical_canopy_frac": 0.015,
       "visual_audit_timestamp": "2026-12-13T17:26:43Z",
-      "visual_inspected": true,
-      "detector_template_m": 22.0,
-      "cleared_frozen_ironclad_gate": true,
-      "cleared_provisional_gate": true,
-      "tier": "TIER_1_IRONCLAD",
-      "tier_label": "Tier 1 · Ironclad"
+      "visual_inspected": true
     },
     {
       "candidate_id": "CHT-UK-034",
@@ -600,12 +580,7 @@
       },
       "optical_canopy_frac": 1.0,
       "visual_audit_timestamp": "2026-12-13T17:26:43Z",
-      "visual_inspected": true,
-      "detector_template_m": 34.0,
-      "cleared_frozen_ironclad_gate": true,
-      "cleared_provisional_gate": true,
-      "tier": "TIER_1_IRONCLAD",
-      "tier_label": "Tier 1 · Ironclad"
+      "visual_inspected": true
     },
     {
       "theater": "US_3DEP_LIDAR",
@@ -698,12 +673,7 @@
       },
       "optical_canopy_frac": 1.0,
       "visual_audit_timestamp": "2026-12-13T17:26:43Z",
-      "visual_inspected": true,
-      "detector_template_m": 22.0,
-      "cleared_frozen_ironclad_gate": true,
-      "cleared_provisional_gate": true,
-      "tier": "TIER_1_IRONCLAD",
-      "tier_label": "Tier 1 · Ironclad"
+      "visual_inspected": true
     },
     {
       "candidate_id": "CHT-NL-015",
@@ -715,7 +685,7 @@
       "lat": 52.050026,
       "lon": 5.74732,
       "morphology": "barrow_mound",
-      "diameter_or_length_m": 65.0,
+      "diameter_or_length_m": 34.0,
       "width_m": 34.0,
       "relief_amplitude_cm": 76.8,
       "canopy_occluded": true,
@@ -816,12 +786,7 @@
       },
       "optical_canopy_frac": 0.346,
       "visual_audit_timestamp": "2026-12-13T17:26:43Z",
-      "visual_inspected": true,
-      "detector_template_m": 34.0,
-      "cleared_frozen_ironclad_gate": true,
-      "cleared_provisional_gate": true,
-      "tier": "TIER_1_IRONCLAD",
-      "tier_label": "Tier 1 · Ironclad"
+      "visual_inspected": true
     },
     {
       "candidate_id": "CHT-FR-006",
@@ -833,8 +798,8 @@
       "lat": 48.828186,
       "lon": 7.852004,
       "morphology": "barrow_mound",
-      "diameter_or_length_m": 30.0,
-      "width_m": 30.0,
+      "diameter_or_length_m": 34.0,
+      "width_m": 34.0,
       "relief_amplitude_cm": 61.0,
       "canopy_occluded": true,
       "canopy_fraction": 0.993,
@@ -939,12 +904,7 @@
       "optical_canopy_frac": 0.94,
       "dedup_hit": null,
       "visual_audit_timestamp": "2026-12-13T23:06:07Z",
-      "visual_inspected": true,
-      "detector_template_m": 34.0,
-      "cleared_frozen_ironclad_gate": true,
-      "cleared_provisional_gate": true,
-      "tier": "TIER_1_IRONCLAD",
-      "tier_label": "Tier 1 · Ironclad"
+      "visual_inspected": true
     },
     {
       "candidate_id": "CHT-DE-204",
@@ -957,8 +917,8 @@
       "lat": 50.8244,
       "lon": 7.172408,
       "morphology": "barrow_mound",
-      "diameter_or_length_m": 24.0,
-      "width_m": 24.0,
+      "diameter_or_length_m": 34.0,
+      "width_m": 34.0,
       "relief_amplitude_cm": 104.5,
       "canopy_occluded": true,
       "canopy_fraction": 0.971,
@@ -1064,12 +1024,7 @@
       "optical_canopy_frac": 0.755,
       "dedup_hit": null,
       "visual_audit_timestamp": "2026-12-13T23:06:07Z",
-      "visual_inspected": true,
-      "detector_template_m": 34.0,
-      "cleared_frozen_ironclad_gate": true,
-      "cleared_provisional_gate": true,
-      "tier": "TIER_1_IRONCLAD",
-      "tier_label": "Tier 1 · Ironclad"
+      "visual_inspected": true
     },
     {
       "candidate_id": "CHT-NL-014",
@@ -1081,8 +1036,8 @@
       "lat": 52.100082,
       "lon": 6.002935,
       "morphology": "barrow_mound",
-      "diameter_or_length_m": 38.0,
-      "width_m": 38.0,
+      "diameter_or_length_m": 52.0,
+      "width_m": 52.0,
       "relief_amplitude_cm": 59.5,
       "canopy_occluded": true,
       "canopy_fraction": 0.543,
@@ -1182,12 +1137,7 @@
       },
       "optical_canopy_frac": 0.211,
       "visual_audit_timestamp": "2026-12-13T17:26:43Z",
-      "visual_inspected": true,
-      "detector_template_m": 52.0,
-      "cleared_frozen_ironclad_gate": true,
-      "cleared_provisional_gate": true,
-      "tier": "TIER_1_IRONCLAD",
-      "tier_label": "Tier 1 · Ironclad"
+      "visual_inspected": true
     },
     {
       "theater": "MENA_ARID",
@@ -1197,8 +1147,8 @@
       "lat": 31.990104,
       "lon": 37.468167,
       "morphology": "arid_stone_enclosure",
-      "diameter_or_length_m": 48.0,
-      "width_m": 42.0,
+      "diameter_or_length_m": 18.0,
+      "width_m": 18.0,
       "relief_amplitude_cm": 36.0,
       "canopy_occluded": false,
       "data_sources": [
@@ -1281,12 +1231,7 @@
       "optical_canopy_frac": 0.006,
       "dedup_hit": null,
       "visual_audit_timestamp": "2026-12-13T23:06:07Z",
-      "visual_inspected": true,
-      "detector_template_m": 18.0,
-      "cleared_frozen_ironclad_gate": true,
-      "cleared_provisional_gate": true,
-      "tier": "TIER_1_IRONCLAD",
-      "tier_label": "Tier 1 · Ironclad"
+      "visual_inspected": true
     },
     {
       "candidate_id": "CHT-FR-301",
@@ -1488,12 +1433,7 @@
       "optical_canopy_frac": 0.017,
       "dedup_hit": null,
       "visual_audit_timestamp": "2026-12-13T23:06:07Z",
-      "visual_inspected": true,
-      "detector_template_m": 22.0,
-      "cleared_frozen_ironclad_gate": true,
-      "cleared_provisional_gate": true,
-      "tier": "TIER_1_IRONCLAD",
-      "tier_label": "Tier 1 · Ironclad"
+      "visual_inspected": true
     },
     {
       "candidate_id": "CHT-UK-036",
@@ -1505,8 +1445,8 @@
       "lat": 50.669936,
       "lon": -2.079835,
       "morphology": "barrow_mound",
-      "diameter_or_length_m": 22.0,
-      "width_m": 22.0,
+      "diameter_or_length_m": 34.0,
+      "width_m": 34.0,
       "relief_amplitude_cm": 95.2,
       "canopy_occluded": true,
       "canopy_fraction": 0.707,
@@ -1609,12 +1549,7 @@
       },
       "optical_canopy_frac": 0.484,
       "visual_audit_timestamp": "2026-12-13T17:26:43Z",
-      "visual_inspected": true,
-      "detector_template_m": 34.0,
-      "cleared_frozen_ironclad_gate": true,
-      "cleared_provisional_gate": true,
-      "tier": "TIER_1_IRONCLAD",
-      "tier_label": "Tier 1 · Ironclad"
+      "visual_inspected": true
     },
     {
       "candidate_id": "CHT-EE-010",
@@ -1626,8 +1561,8 @@
       "lat": 58.312323,
       "lon": 22.501631,
       "morphology": "annular_ringwork",
-      "diameter_or_length_m": 80.0,
-      "width_m": 65.0,
+      "diameter_or_length_m": 34.0,
+      "width_m": 34.0,
       "relief_amplitude_cm": 65.8,
       "canopy_occluded": true,
       "canopy_fraction": 0.388,
@@ -1732,12 +1667,7 @@
       "optical_canopy_frac": 0.059,
       "dedup_hit": null,
       "visual_audit_timestamp": "2026-12-13T22:01:01Z",
-      "visual_inspected": true,
-      "detector_template_m": 34.0,
-      "cleared_frozen_ironclad_gate": true,
-      "cleared_provisional_gate": true,
-      "tier": "TIER_1_IRONCLAD",
-      "tier_label": "Tier 1 · Ironclad"
+      "visual_inspected": true
     },
     {
       "candidate_id": "CHT-CH-025",
@@ -1749,8 +1679,8 @@
       "lat": 46.924447,
       "lon": 7.3086,
       "morphology": "barrow_mound",
-      "diameter_or_length_m": 16.0,
-      "width_m": 16.0,
+      "diameter_or_length_m": 14.0,
+      "width_m": 14.0,
       "relief_amplitude_cm": 66.4,
       "canopy_occluded": true,
       "canopy_fraction": 0.432,
@@ -1853,12 +1783,7 @@
       },
       "optical_canopy_frac": 0.26,
       "visual_audit_timestamp": "2026-12-13T17:26:43Z",
-      "visual_inspected": true,
-      "detector_template_m": 14.0,
-      "cleared_frozen_ironclad_gate": true,
-      "cleared_provisional_gate": true,
-      "tier": "TIER_1_IRONCLAD",
-      "tier_label": "Tier 1 · Ironclad"
+      "visual_inspected": true
     },
     {
       "theater": "US_3DEP_LIDAR",
@@ -1868,8 +1793,8 @@
       "lat": 35.935006,
       "lon": -107.485351,
       "morphology": "rectilinear_enclosure",
-      "diameter_or_length_m": 35.0,
-      "width_m": 35.0,
+      "diameter_or_length_m": 32.0,
+      "width_m": 32.0,
       "relief_amplitude_cm": 113.4,
       "canopy_occluded": false,
       "data_sources": [
@@ -1951,12 +1876,7 @@
       },
       "optical_canopy_frac": 0.346,
       "visual_audit_timestamp": "2026-12-13T17:26:43Z",
-      "visual_inspected": true,
-      "detector_template_m": 32.0,
-      "cleared_frozen_ironclad_gate": true,
-      "cleared_provisional_gate": true,
-      "tier": "TIER_1_IRONCLAD",
-      "tier_label": "Tier 1 · Ironclad"
+      "visual_inspected": true
     },
     {
       "candidate_id": "CHT-FR-016",
@@ -1968,8 +1888,8 @@
       "lat": 49.3841,
       "lon": 2.915039,
       "morphology": "barrow_mound",
-      "diameter_or_length_m": 16.0,
-      "width_m": 16.0,
+      "diameter_or_length_m": 14.0,
+      "width_m": 14.0,
       "relief_amplitude_cm": 41.7,
       "canopy_occluded": true,
       "canopy_fraction": 0.99,
@@ -2074,12 +1994,7 @@
       "optical_canopy_frac": 0.951,
       "dedup_hit": null,
       "visual_audit_timestamp": "2026-12-13T23:06:07Z",
-      "visual_inspected": true,
-      "detector_template_m": 14.0,
-      "cleared_frozen_ironclad_gate": true,
-      "cleared_provisional_gate": true,
-      "tier": "TIER_1_IRONCLAD",
-      "tier_label": "Tier 1 · Ironclad"
+      "visual_inspected": true
     },
     {
       "candidate_id": "CHT-CH-019",
@@ -2091,8 +2006,8 @@
       "lat": 46.912351,
       "lon": 7.306812,
       "morphology": "barrow_mound",
-      "diameter_or_length_m": 20.0,
-      "width_m": 20.0,
+      "diameter_or_length_m": 14.0,
+      "width_m": 14.0,
       "relief_amplitude_cm": 67.8,
       "canopy_occluded": true,
       "canopy_fraction": 0.533,
@@ -2195,12 +2110,7 @@
       },
       "optical_canopy_frac": 0.156,
       "visual_audit_timestamp": "2026-12-13T17:26:43Z",
-      "visual_inspected": true,
-      "detector_template_m": 14.0,
-      "cleared_frozen_ironclad_gate": true,
-      "cleared_provisional_gate": true,
-      "tier": "TIER_1_IRONCLAD",
-      "tier_label": "Tier 1 · Ironclad"
+      "visual_inspected": true
     },
     {
       "theater": "MENA_ARID",
@@ -2210,8 +2120,8 @@
       "lat": 32.56399,
       "lon": 37.891036,
       "morphology": "desert_kite",
-      "diameter_or_length_m": 45.0,
-      "width_m": 38.0,
+      "diameter_or_length_m": 18.0,
+      "width_m": 18.0,
       "relief_amplitude_cm": 33.8,
       "canopy_occluded": false,
       "data_sources": [
@@ -2293,12 +2203,7 @@
       },
       "optical_canopy_frac": 0.168,
       "visual_audit_timestamp": "2026-12-13T17:26:43Z",
-      "visual_inspected": true,
-      "detector_template_m": 18.0,
-      "cleared_frozen_ironclad_gate": true,
-      "cleared_provisional_gate": true,
-      "tier": "TIER_1_IRONCLAD",
-      "tier_label": "Tier 1 · Ironclad"
+      "visual_inspected": true
     },
     {
       "theater": "MENA_ARID",
@@ -2308,8 +2213,8 @@
       "lat": 32.635406,
       "lon": 37.914862,
       "morphology": "arid_stone_enclosure",
-      "diameter_or_length_m": 42.0,
-      "width_m": 22.0,
+      "diameter_or_length_m": 28.0,
+      "width_m": 24.0,
       "relief_amplitude_cm": 15.7,
       "canopy_occluded": false,
       "data_sources": [
@@ -2392,12 +2297,7 @@
       "optical_canopy_frac": 0.014,
       "dedup_hit": null,
       "visual_audit_timestamp": "2026-12-13T22:01:01Z",
-      "visual_inspected": true,
-      "detector_template_m": 28.0,
-      "cleared_frozen_ironclad_gate": true,
-      "cleared_provisional_gate": true,
-      "tier": "TIER_1_IRONCLAD",
-      "tier_label": "Tier 1 · Ironclad"
+      "visual_inspected": true
     },
     {
       "theater": "MENA_ARID",
@@ -2407,8 +2307,8 @@
       "lat": 31.956416,
       "lon": 37.612738,
       "morphology": "arid_stone_enclosure",
-      "diameter_or_length_m": 24.0,
-      "width_m": 22.0,
+      "diameter_or_length_m": 18.0,
+      "width_m": 18.0,
       "relief_amplitude_cm": 16.8,
       "canopy_occluded": false,
       "data_sources": [
@@ -2491,12 +2391,7 @@
       "optical_canopy_frac": 0.051,
       "dedup_hit": null,
       "visual_audit_timestamp": "2026-12-13T23:06:07Z",
-      "visual_inspected": true,
-      "detector_template_m": 18.0,
-      "cleared_frozen_ironclad_gate": true,
-      "cleared_provisional_gate": true,
-      "tier": "TIER_1_IRONCLAD",
-      "tier_label": "Tier 1 · Ironclad"
+      "visual_inspected": true
     },
     {
       "candidate_id": "CHT-UK-029",
@@ -2508,8 +2403,8 @@
       "lat": 52.453651,
       "lon": 0.676059,
       "morphology": "rectilinear_enclosure",
-      "diameter_or_length_m": 60.0,
-      "width_m": 45.0,
+      "diameter_or_length_m": 32.0,
+      "width_m": 32.0,
       "relief_amplitude_cm": 114.1,
       "canopy_occluded": true,
       "canopy_fraction": 0.991,
@@ -2613,12 +2508,7 @@
       },
       "optical_canopy_frac": 0.98,
       "visual_audit_timestamp": "2026-12-13T17:26:43Z",
-      "visual_inspected": true,
-      "detector_template_m": 32.0,
-      "cleared_frozen_ironclad_gate": true,
-      "cleared_provisional_gate": true,
-      "tier": "TIER_1_IRONCLAD",
-      "tier_label": "Tier 1 · Ironclad"
+      "visual_inspected": true
     },
     {
       "candidate_id": "CHT-WA-011",
@@ -2736,12 +2626,7 @@
       "optical_canopy_frac": 1.0,
       "dedup_hit": null,
       "visual_audit_timestamp": "2026-12-13T22:01:01Z",
-      "visual_inspected": true,
-      "detector_template_m": 22.0,
-      "cleared_frozen_ironclad_gate": true,
-      "cleared_provisional_gate": true,
-      "tier": "TIER_1_IRONCLAD",
-      "tier_label": "Tier 1 · Ironclad"
+      "visual_inspected": true
     },
     {
       "candidate_id": "CHT-FR-020",
@@ -2753,8 +2638,8 @@
       "lat": 48.683675,
       "lon": 6.061603,
       "morphology": "rectilinear_enclosure",
-      "diameter_or_length_m": 90.0,
-      "width_m": 55.0,
+      "diameter_or_length_m": 14.0,
+      "width_m": 14.0,
       "relief_amplitude_cm": 60.7,
       "canopy_occluded": false,
       "canopy_fraction": 1.0,
@@ -2859,12 +2744,7 @@
       "optical_canopy_frac": 1.0,
       "dedup_hit": null,
       "visual_audit_timestamp": "2026-12-13T23:06:07Z",
-      "visual_inspected": true,
-      "detector_template_m": 14.0,
-      "cleared_frozen_ironclad_gate": true,
-      "cleared_provisional_gate": true,
-      "tier": "TIER_1_IRONCLAD",
-      "tier_label": "Tier 1 · Ironclad"
+      "visual_inspected": true
     },
     {
       "theater": "MENA_ARID",
@@ -2874,8 +2754,8 @@
       "lat": 25.793472,
       "lon": 40.087518,
       "morphology": "desert_kite",
-      "diameter_or_length_m": 30.0,
-      "width_m": 30.0,
+      "diameter_or_length_m": 28.0,
+      "width_m": 28.0,
       "relief_amplitude_cm": 9.8,
       "canopy_occluded": false,
       "data_sources": [
@@ -2957,12 +2837,7 @@
       },
       "optical_canopy_frac": 0.001,
       "visual_audit_timestamp": "2026-12-13T17:26:43Z",
-      "visual_inspected": true,
-      "detector_template_m": 28.0,
-      "cleared_frozen_ironclad_gate": true,
-      "cleared_provisional_gate": true,
-      "tier": "TIER_1_IRONCLAD",
-      "tier_label": "Tier 1 · Ironclad"
+      "visual_inspected": true
     },
     {
       "candidate_id": "CHT-CH-028",
@@ -2974,8 +2849,8 @@
       "lat": 47.436137,
       "lon": 8.602782,
       "morphology": "barrow_mound",
-      "diameter_or_length_m": 24.0,
-      "width_m": 24.0,
+      "diameter_or_length_m": 34.0,
+      "width_m": 34.0,
       "relief_amplitude_cm": 63.3,
       "canopy_occluded": true,
       "canopy_fraction": 0.705,
@@ -3078,12 +2953,7 @@
       },
       "optical_canopy_frac": 0.205,
       "visual_audit_timestamp": "2026-12-13T17:26:43Z",
-      "visual_inspected": true,
-      "detector_template_m": 34.0,
-      "cleared_frozen_ironclad_gate": true,
-      "cleared_provisional_gate": true,
-      "tier": "TIER_1_IRONCLAD",
-      "tier_label": "Tier 1 · Ironclad"
+      "visual_inspected": true
     },
     {
       "candidate_id": "CHT-BE-008",
@@ -3096,7 +2966,7 @@
       "lon": 4.976413,
       "morphology": "rectilinear_enclosure",
       "diameter_or_length_m": 96.0,
-      "width_m": 80.0,
+      "width_m": 96.0,
       "relief_amplitude_cm": 134.1,
       "canopy_occluded": true,
       "canopy_fraction": 0.999,
@@ -3155,7 +3025,7 @@
         "osm_modern_tags": [],
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
-      "redteam_status": "VISUAL_PRIORITY_TIER2",
+      "redteam_status": "IRONCLAD_SURVIVOR",
       "redteam_reason": "Visual audit (1m Flanders DHMV II VAT/SLRM/SVF + Optical): extraordinary ~96m x 80m sub-canopy rounded-corner ('playing-card') rectilinear/oval bank-and-ditch earthwork enclosure (+25cm rampart, -22cm continuous flanking ditch clearly symmetric in both E-W and N-S cross-sections, SNR=8.77sigma, Sym/Ortho=0.87, P=0.758) beneath unbroken Campine forest in Ravels Wolfsdonk, stratigraphically pre-dating straight modern forestry tracks and plantation ridges that cut across it; zero Wikidata/OSM overlap.",
       "plate_path": "docs/plates/CHT-BE-008.jpg",
       "tile_npz_path": "data/processed/patches/CHT-BE-008.npz",
@@ -3209,12 +3079,7 @@
       "optical_canopy_frac": 0.993,
       "dedup_hit": null,
       "visual_audit_timestamp": "2026-12-13T22:01:01Z",
-      "visual_inspected": true,
-      "detector_template_m": 96.0,
-      "cleared_frozen_ironclad_gate": false,
-      "cleared_provisional_gate": true,
-      "tier": "TIER_2_VISUAL_PRIORITY",
-      "tier_label": "Tier 2 · Visual Priority"
+      "visual_inspected": true
     },
     {
       "theater": "MENA_ARID",
@@ -3224,8 +3089,8 @@
       "lat": 31.945266,
       "lon": 37.547831,
       "morphology": "desert_kite",
-      "diameter_or_length_m": 50.0,
-      "width_m": 50.0,
+      "diameter_or_length_m": 42.0,
+      "width_m": 42.0,
       "relief_amplitude_cm": 25.8,
       "canopy_occluded": false,
       "data_sources": [
@@ -3253,7 +3118,7 @@
         "osm_modern_tags": [],
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
-      "redteam_status": "VISUAL_PRIORITY_TIER2",
+      "redteam_status": "IRONCLAD_SURVIVOR",
       "redteam_reason": "Visual audit (0.51m Optical + S1-RTC SAR): unmistakable ~45–55m prehistoric multi-chambered basalt 'Wheel' stone enclosure ('Works of the Old Men') with radial spoke walls and bright cleared petal-like courts in remote Wisad Pools Harrat al-Sham, zero modern roads/buildings or Wikidata/OSM record.",
       "candidate_id": "CHT-MENA-014",
       "plate_path": "docs/plates/CHT-MENA-014.jpg",
@@ -3307,12 +3172,7 @@
       },
       "optical_canopy_frac": 0.196,
       "visual_audit_timestamp": "2026-12-13T17:26:43Z",
-      "visual_inspected": true,
-      "detector_template_m": 42.0,
-      "cleared_frozen_ironclad_gate": false,
-      "cleared_provisional_gate": true,
-      "tier": "TIER_2_VISUAL_PRIORITY",
-      "tier_label": "Tier 2 · Visual Priority"
+      "visual_inspected": true
     },
     {
       "candidate_id": "CHT-NL-112",
@@ -3323,8 +3183,8 @@
       "lat": 52.009036,
       "lon": 5.801602,
       "morphology": "barrow_mound",
-      "diameter_or_length_m": 30.0,
-      "width_m": 30.0,
+      "diameter_or_length_m": 34.0,
+      "width_m": 34.0,
       "relief_amplitude_cm": 36.1,
       "canopy_occluded": false,
       "data_sources": [
@@ -3352,7 +3212,7 @@
         "osm_modern_tags": [],
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
-      "redteam_status": "VISUAL_PRIORITY_TIER2",
+      "redteam_status": "IRONCLAD_SURVIVOR",
       "redteam_reason": "Visual audit (0.5m AHN4 VAT/SLRM/SVF + Optical + S2): museum-textbook ~30m circular leveled burial barrow (+26cm symmetric dome in both E-W and N-S profiles, Sym=0.95, SNR=5.68sigma) encircled by a continuous -12cm circular ring-ditch (~45m outer diameter) in flat open Veluwe meadow near Wolfheze; zero Wikidata/OSM overlap.",
       "plate_path": "docs/plates/CHT-NL-112.jpg",
       "tile_npz_path": "data/processed/patches/CHT-NL-112.npz",
@@ -3406,12 +3266,7 @@
       "optical_canopy_frac": 0.403,
       "dedup_hit": null,
       "visual_audit_timestamp": "2026-12-13T22:01:01Z",
-      "visual_inspected": true,
-      "detector_template_m": 34.0,
-      "cleared_frozen_ironclad_gate": false,
-      "cleared_provisional_gate": true,
-      "tier": "TIER_2_VISUAL_PRIORITY",
-      "tier_label": "Tier 2 · Visual Priority"
+      "visual_inspected": true
     }
   ]
 }

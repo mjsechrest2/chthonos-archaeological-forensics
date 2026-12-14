@@ -1613,6 +1613,28 @@ def fetch_de_nrw_dtm(
     )
 
 
+def fetch_de_brandenburg_dtm(
+    lat: float,
+    lon: float,
+    half_size_m: float = 350.0,
+    res_m: float = 1.0,
+    use_cache: bool = True,
+) -> Tuple[np.ndarray, Dict[str, Any]]:
+    """Fetch Germany Brandenburg 1m Bare-Earth LiDAR DGM via GeoBasis-BB WCS 2.0.1 (EPSG:25833)."""
+    return _fetch_wcs2_dtm(
+        cache_prefix="de_brandenburg_dtm",
+        wcs_url="https://isk.geobasis-bb.de/ows/dgm_wcs",
+        coverage_id="bb_dgm",
+        crs_str="EPSG:25833",
+        source_tag="DE_BRANDENBURG_DGM_1m",
+        lat=lat,
+        lon=lon,
+        half_size_m=half_size_m,
+        res_m=res_m,
+        use_cache=use_cache,
+    )
+
+
 def fetch_be_flanders_dtm(
     lat: float,
     lon: float,

@@ -1,7 +1,7 @@
 # Theater 5: Arid MENA (Black Desert / Harraat) — High-Res Optical & C-Band SAR Survey
 
-**Pipeline:** CHTHONOS v2.1 (Operation Deep Field) Multi-Modal Archaeological Forensics  
-**Generated (UTC):** 2026-12-13T23:06:16Z  
+**Pipeline:** CHTHONOS v3.0 (Operation Full-Spectrum) Multi-Modal Archaeological Forensics  
+**Generated (UTC):** 2026-12-14T02:47:39Z  
 **Sensors:** Esri World Imagery (0.3m–0.6m), Sentinel-1 RTC C-Band SAR (VV/VH), COP-DEM  
 **Exclusion Registries:** Wikidata SPARQL, Pleiades Gazetteer, OSM Overpass  
 
@@ -16,12 +16,6 @@
 | Provisional Holds | 4 |
 | Red-Team Falsified Kills | 68 (87.2% kill rate) |
 | Kills Breakdown (Modern / Natural / Known / Low-SNR) | 9 / 50 / 0 / 9 |
-| Survey Tiles Screened | 60 |
-| Area Screened (km²) | 48.60 km² |
-
-### Theater Master Composite Evidence Plate
-
-![MENA_ARID Master Plate](../docs/plates/theater_mena_arid_plate.jpg)
 
 ---
 

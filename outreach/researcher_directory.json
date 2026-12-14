@@ -1,9 +1,9 @@
 {
-  "project": "CHTHONOS v2.1 — Operation Deep Field: Multi-Modal Archaeological Forensics",
+  "project": "CHTHONOS v3.0 — Operation Full-Spectrum: Multi-Modal Archaeological Forensics",
   "investigator": "Michael Sechrest",
   "portal_url": "https://mjsechrest2.github.io/chthonos-archaeological-forensics/",
   "repository_url": "https://github.com/mjsechrest2/chthonos-archaeological-forensics",
-  "verification_date": "2026-12-13",
+  "verification_date": "2026-12-14",
   "verification_policy": "All email addresses and official portals below were verified directly against institutional academic or government web sources via live web search. Zero fabricated or guessed contacts.",
   "theaters": [
     {
@@ -603,6 +603,48 @@
           "email": "michel.humm@unistra.fr",
           "portal_url": "https://archimede.unistra.fr/",
           "verification_source": "unistra.fr"
+        }
+      ]
+    },
+    {
+      "theater_id": "GERMANY_BRANDENBURG_DGM",
+      "theater_name": "Germany (Brandenburg) — Uckermark, Havelland, Fläming & Spreewald Bare-Earth LiDAR (LGB DGM1 1m)",
+      "contacts": [
+        {
+          "organization": "Brandenburgisches Landesamt für Denkmalpflege und Archäologisches Landesmuseum (BLDAM)",
+          "contact_name": "Prof. Dr. Franz Schopper (Landesarchäologe & Direktor)",
+          "role": "State Archaeologist & Director of BLDAM; Honorary Professor at Freie Universität Berlin",
+          "email": "franz.schopper@bldam.brandenburg.de",
+          "secondary_email": "poststelle@bldam.brandenburg.de",
+          "portal_url": "https://bldam-brandenburg.de/",
+          "verification_source": "bldam-brandenburg.de / fu-berlin.de"
+        },
+        {
+          "organization": "BLDAM — Referat Bodendenkmalpflege",
+          "contact_name": "Dipl. Prähist. Jens May",
+          "role": "Head of Archaeological Heritage Management (Bodendenkmalpflege, Brandenburg)",
+          "email": "jens.may@bldam.brandenburg.de",
+          "secondary_email": "poststelle@bldam.brandenburg.de",
+          "portal_url": "https://bldam-brandenburg.de/",
+          "verification_source": "bldam-brandenburg.de"
+        },
+        {
+          "organization": "BLDAM — Archäologisches Landesmuseum Brandenburg",
+          "contact_name": "Dr. Rainer Kossian",
+          "role": "Museum Director & Head of Department of Archaeology (Brandenburg an der Havel)",
+          "email": "rainer.kossian@bldam.brandenburg.de",
+          "secondary_email": "info@landesmuseum-brandenburg.de",
+          "portal_url": "https://www.landesmuseum-brandenburg.de/",
+          "verification_source": "landesmuseum-brandenburg.de / bldam-brandenburg.de"
+        },
+        {
+          "organization": "Freie Universität Berlin — Institut für Prähistorische Archäologie",
+          "contact_name": "Prof. Dr. Henny Piezonka",
+          "role": "Professor of Prehistoric Archaeology (Northern/Central European prehistory & landscape archaeology)",
+          "email": "henny.piezonka@fu-berlin.de",
+          "secondary_email": "praehist@geschkult.fu-berlin.de",
+          "portal_url": "https://www.geschkult.fu-berlin.de/e/praehist/",
+          "verification_source": "fu-berlin.de"
         }
       ]
     }

@@ -1,7 +1,7 @@
 # Theater 3: Switzerland (Jura & Alpine Foreland) — 0.5m swissALTI3D LiDAR Survey
 
-**Pipeline:** CHTHONOS v2.1 (Operation Deep Field) Multi-Modal Archaeological Forensics  
-**Generated (UTC):** 2026-12-13T23:06:16Z  
+**Pipeline:** CHTHONOS v3.0 (Operation Full-Spectrum) Multi-Modal Archaeological Forensics  
+**Generated (UTC):** 2026-12-14T02:47:39Z  
 **Sensors:** swisstopo swissALTI3D 0.5m Bare-Earth LiDAR DTM, SWISSIMAGE 0.1m Orthophoto, Sentinel-2 L2A  
 **Exclusion Registries:** Wikidata SPARQL, OSM Overpass (historic/archaeological_site), Modern Infrastructure Exclusion  
 
@@ -16,12 +16,6 @@
 | Provisional Holds | 1 |
 | Red-Team Falsified Kills | 32 (88.9% kill rate) |
 | Kills Breakdown (Modern / Natural / Known / Low-SNR) | 23 / 7 / 0 / 2 |
-| Survey Tiles Screened | 50 |
-| Area Screened (km²) | 18.03 km² |
-
-### Theater Master Composite Evidence Plate
-
-![SWITZERLAND_ALTI3D Master Plate](../docs/plates/theater_switzerland_alpine_plate.jpg)
 
 ---
 

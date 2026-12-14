@@ -1,7 +1,7 @@
 # Theater 8: Belgium (Flanders / Kempen & Forests) — 1m DHMV II Bare-Earth LiDAR Survey
 
-**Pipeline:** CHTHONOS v2.1 (Operation Deep Field) Multi-Modal Archaeological Forensics  
-**Generated (UTC):** 2026-12-13T23:06:16Z  
+**Pipeline:** CHTHONOS v3.0 (Operation Full-Spectrum) Multi-Modal Archaeological Forensics  
+**Generated (UTC):** 2026-12-14T02:47:39Z  
 **Sensors:** Digitaal Vlaanderen DHMV II 1m Bare-Earth LiDAR DTM, Sentinel-2 L2A, Esri 0.3m–0.6m Optical  
 **Exclusion Registries:** Wikidata SPARQL, OSM Overpass (historic/archaeological_site), Modern Infrastructure Exclusion  
 
@@ -11,17 +11,11 @@
 
 | Metric | Value |
 |---|---|
-| Candidates Audited (Automated + Visual Red-Team) | **18** |
+| Candidates Audited (Automated + Visual Red-Team) | **27** |
 | **Ironclad Uncharted Survivors** | **1** |
 | Provisional Holds | 1 |
-| Red-Team Falsified Kills | 16 (88.9% kill rate) |
-| Kills Breakdown (Modern / Natural / Known / Low-SNR) | 11 / 5 / 0 / 0 |
-| Survey Tiles Screened | 26 |
-| Area Screened (km²) | 16.68 km² |
-
-### Theater Master Composite Evidence Plate
-
-![BELGIUM_FLANDERS_DHMV Master Plate](../docs/plates/theater_belgium_flanders_plate.jpg)
+| Red-Team Falsified Kills | 25 (92.6% kill rate) |
+| Kills Breakdown (Modern / Natural / Known / Low-SNR) | 16 / 9 / 0 / 0 |
 
 ---
 
@@ -52,13 +46,22 @@ High kill rates are an intentional hallmark of CHTHONOS scientific rigor: every 
 | CHT-BE-202 | `51.17192, 5.33478` | barrow mound | **KILLED_NATURAL** | Visual inspection: chaotic inland drift-sand dunes (landduinen) cut by a straight forestry firebreak in Bosland, Limburg. |
 | CHT-BE-203 | `51.17168, 5.33645` | barrow mound | **KILLED_NATURAL** | Visual inspection: chaotic inland drift-sand dunes (landduinen) flanking a straight forestry firebreak in Bosland, Limburg. |
 | CHT-BE-204 | `51.29848, 5.20824` | rectilinear enclosure | **KILLED_MODERN** | Visual inspection: modern excavated pond with artificial island directly visible in optical imagery in Postel, Antwerp Campine. |
+| CHT-BE-501 | `51.17860, 5.36500` | barrow mound | **KILLED_MODERN** | Visual audit (DHMV II 1m): straight forestry compartment road and drainage ditch intersection in Bosland Pijnven. |
+| CHT-BE-502 | `50.97347, 5.60252` | rectilinear enclosure | **KILLED_MODERN** | Visual audit (DHMV II 1m + Esri optical): modern rectangular clearing/structure pad and circular pond adjacent to dense forestry plow furrows. |
 | CHT-BE-001 | `51.00726, 4.99671` | rectilinear enclosure | **KILLED_MODERN** | Visual audit (1m Flanders DHMV II VAT/SLRM/SVF + Optical): modern channelized winding agricultural drainage canal/stream (beek) with raised spoil banks in Averbode. |
 | CHT-BE-002 | `51.38608, 4.43210` | rectilinear enclosure | **KILLED_NATURAL** | Visual audit (1m Flanders DHMV II VAT/SLRM/SVF + Optical): natural parabolic inland drift-sand dune ridges (landduinen) on Kalmthoutse Heide North. |
+| CHT-BE-503 | `51.16230, 5.34683` | barrow mound | **KILLED_NATURAL** | Visual audit (DHMV II 1m): irregular natural Campine inland sand-dune blowout intersected by forestry track in Bosland Pijnven. |
 | CHT-BE-205 | `51.27459, 5.15963` | rectilinear enclosure | **KILLED_NATURAL** | Visual inspection: irregular drift-sand hummocks sandwiched between two straight modern canal/road embankments in Postel. |
+| CHT-BE-504 | `51.16476, 5.34664` | barrow mound | **KILLED_NATURAL** | Visual audit (DHMV II 1m): natural Campine inland sand-dune hummocks bisected by straight forestry track crossroad. |
+| CHT-BE-505 | `51.27526, 5.20402` | barrow mound | **KILLED_MODERN** | Visual audit (DHMV II 1m + Esri optical): textbook agricultural field-corner drainage ditch intersection near Postel Abbey Woods. |
+| CHT-BE-506 | `51.29794, 5.23170` | rectilinear enclosure | **KILLED_NATURAL** | Visual audit (DHMV II 1m): irregular natural Campine sand-dune ridges adjacent to straight forestry canal/road. |
 | CHT-BE-206 | `51.27421, 5.15727` | rectilinear enclosure | **KILLED_MODERN** | Visual inspection: straight forestry road and drainage-ditch parcel corner next to a modern house visible in optical imagery in Postel. |
 | CHT-BE-003 | `51.38775, 4.43615` | rectilinear enclosure | **KILLED_NATURAL** | Visual audit (1m Flanders DHMV II VAT/SLRM/SVF + Optical): natural hummocky drift-sand dunes and wind deflation hollows on Kalmthoutse Heide North. |
+| CHT-BE-507 | `51.15371, 5.32904` | rectilinear enclosure | **KILLED_MODERN** | Visual audit (DHMV II 1m): modern ditched/fenced forestry plantation parcel with dense parallel mechanical plow rows. |
 | CHT-BE-006 | `50.98819, 5.63513` | barrow mound | **KILLED_MODERN** | Visual audit (1m Flanders DHMV II VAT/SLRM/SVF + Optical): straight forestry firebreak track and irregular plantation-edge spoil/dune mounds in Hoge Kempen. |
+| CHT-BE-508 | `51.27131, 5.19627` | barrow mound | **KILLED_MODERN** | Visual audit (DHMV II 1m): straight forestry tracks and drainage ditch junction in Postel Abbey Woods. |
 | CHT-BE-009 | `51.17656, 5.39207` | barrow mound | **KILLED_MODERN** | Visual audit (1m Flanders DHMV II VAT/SLRM/SVF + Optical): perpendicular 4-way modern forestry drainage ditch crossroads in Pijnven Overpelt. |
+| CHT-BE-509 | `51.29557, 5.23584` | annular ringwork | **KILLED_NATURAL** | Visual audit (DHMV II 1m): irregular natural Campine inland sand-dune hummocks and blowout hollows beneath woodland canopy. |
 | CHT-BE-005 | `51.21428, 5.28816` | rectilinear enclosure | **KILLED_MODERN** | Visual audit (1m Flanders DHMV II VAT/SLRM/SVF + Optical): modern graded gravel industrial/sand lot adjacent to straight railway/road embankment in Lommel Kattenbos. |
 | CHT-BE-004 | `51.38281, 4.97721` | barrow mound | **KILLED_MODERN** | Visual audit (1m Flanders DHMV II VAT/SLRM/SVF + Optical): straight forestry road embankment and parallel conifer plantation plowing furrows in Ravels. |
 | CHT-BE-010 | `51.29782, 5.16073` | barrow mound | **KILLED_MODERN** | Visual audit (1m Flanders DHMV II VAT/SLRM/SVF + Optical): straight woodland-edge boundary ditch bordering flat plowed arable field near Postel/Mol. |

@@ -1,7 +1,7 @@
 # Theater 6: South America (Andean Coast & Foothills) — High-Res Optical & C-Band SAR Survey
 
-**Pipeline:** CHTHONOS v2.1 (Operation Deep Field) Multi-Modal Archaeological Forensics  
-**Generated (UTC):** 2026-12-13T23:06:16Z  
+**Pipeline:** CHTHONOS v3.0 (Operation Full-Spectrum) Multi-Modal Archaeological Forensics  
+**Generated (UTC):** 2026-12-14T02:47:39Z  
 **Sensors:** Esri World Imagery (0.3m–0.6m), Sentinel-1 RTC C-Band SAR (VV/VH), COP-DEM  
 **Exclusion Registries:** Wikidata SPARQL, OSM Overpass  
 
@@ -16,8 +16,6 @@
 | Provisional Holds | 1 |
 | Red-Team Falsified Kills | 55 (98.2% kill rate) |
 | Kills Breakdown (Modern / Natural / Known / Low-SNR) | 15 / 21 / 1 / 18 |
-| Survey Tiles Screened | 42 |
-| Area Screened (km²) | 32.83 km² |
 
 ---
 
