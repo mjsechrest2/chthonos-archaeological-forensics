@@ -1,4 +1,4 @@
-# CHTHONOS v3.0 ("Operation Full-Spectrum") — Verified Archaeological Researcher Outreach Pack
+# CHTHONOS v3.1 ("Operation New Horizons") — Verified Archaeological Researcher Outreach Pack
 
 **Investigator:** Michael Sechrest  
 **Live Discovery Portal:** [https://mjsechrest2.github.io/chthonos-archaeological-forensics/](https://mjsechrest2.github.io/chthonos-archaeological-forensics/)  
@@ -135,22 +135,32 @@ Every outreach letter in `outreach/emails/` adheres to strict archaeological eth
 | **BLDAM — Archäologisches Landesmuseum Brandenburg** | Dr. Rainer Kossian | Museum Director & Head of Dept. Archaeology | `rainer.kossian@bldam.brandenburg.de` / `info@landesmuseum-brandenburg.de` |
 | **Freie Universität Berlin — Inst. für Prähistorische Archäologie** | Prof. Dr. Henny Piezonka | Prehistoric Archaeology & Northern/Central European landscapes | `henny.piezonka@fu-berlin.de` / `praehist@geschkult.fu-berlin.de` |
 
+### 13. Scotland — Borders, East Lothian, Strathmore & Fife Bare-Earth LiDAR (`SCOTLAND_LIDAR_1M`)
+| Institution | Contact / Team | Focus | Verified Email / Portal |
+|---|---|---|---|
+| **Historic Environment Scotland (HES)** | Archives & Trove.scot / Canmore Team | National Record of the Historic Environment (Trove/Canmore) & Scheduled Monuments | `archives@hes.scot` / `trove@hes.scot` · [trove.scot](https://www.trove.scot/) |
+| **Historic Environment Scotland (HES)** | NCAP & Heritage Directorate | National Collection of Aerial Photography & remote-sensing digital archives | `ncap@hes.scot` / `HMEnquiries@hes.scot` |
+| **University of Glasgow — Archaeology** | Dr. Tessa Poller & Prof. Michael Given | Airborne LiDAR, 3D landscape visualization (SERF Hillforts) & Landscape Archaeology | `Tessa.Poller@glasgow.ac.uk` / `Michael.Given@glasgow.ac.uk` |
+| **University of Aberdeen — Archaeology** | Prof. Gordon Noble | Digital archaeology, landscape mapping, Neolithic/Bronze Age & Pictish monuments | `g.noble@abdn.ac.uk` |
+| **University of Edinburgh — HCA** | Prof. Ian Ralston | Abercromby Professor of Later European Prehistory (Scottish hillforts & enclosures) | `Ian.Ralston@ed.ac.uk` |
+
 ---
 
 ## Tailored, Ready-to-Send Outreach Emails (`outreach/emails/`)
 
-All **12** theater outreach letters are finalized for **CHTHONOS v3.0 ("Operation Full-Spectrum")** with exact coordinates, dimensions, relief metrics, Platt posterior probabilities, live GitHub Pages links, direct GeoJSON downloads, the Illustrated Executive PDF Dossier link, and honest scientific caveats:
+All **13** theater outreach letters are finalized for **CHTHONOS v3.1 ("Operation New Horizons")** with exact coordinates, dimensions, relief metrics, Platt posterior probabilities, live GitHub Pages links, direct GeoJSON downloads, the Illustrated Executive PDF Dossier link, and honest scientific caveats:
 
 1. [01_uk_england_historic_england_and_universities.md](emails/01_uk_england_historic_england_and_universities.md) — **UK / England** (`3` Ironclad: `CHT-UK-034`, `CHT-UK-036`, `CHT-UK-029`) → Historic England Aerial Investigation & Mapping / NHLE + Bradford, York, Exeter
 2. [02_netherlands_rce_utrecht_leiden_heritage_quest.md](emails/02_netherlands_rce_utrecht_leiden_heritage_quest.md) — **Netherlands / Veluwe** (`6` Ironclad: `CHT-NL-003`, `CHT-NL-004`, `CHT-NL-015`, `CHT-NL-014`, `CHT-NL-112`, **+ v2.1 `CHT-NL-203`**) → Utrecht (*Constructing the Limes*), Leiden (Digital Archaeology), *Erfgoed Gezocht* / Erfgoed Gelderland, RCE
 3. [03_switzerland_cantonal_archaeology_bern_zurich.md](emails/03_switzerland_cantonal_archaeology_bern_zurich.md) — **Switzerland / Plateau** (`3` Ironclad: `CHT-CH-025`, `CHT-CH-019`, `CHT-CH-028` + Hold `CHT-CH-024`) → ADB Bern, Kantonsarchäologie Zürich, Archäologie Schweiz, Aargau, Thurgau, Vaud, Basel, Bern
 4. [04_united_states_alabama_oar_chaco_cast.md](emails/04_united_states_alabama_oar_chaco_cast.md) — **United States** (`2` Ironclad: `CHT-US-024` Hale Co., AL & `CHT-US-019` Sandoval Co., NM) → Univ. of Alabama OAR (Moundville), Chaco Research Archive (UVA), CAST, AAS, OHC, ISAS, OSA-UK, LA DCRT, TDEC
-5. [05_arid_mena_eamena_apaame_aaksa.md](emails/05_arid_mena_eamena_apaame_aaksa.md) — **Arid MENA** (`6` Ironclad: `CHT-MENA-002`, `CHT-MENA-027`, `CHT-MENA-014`, `CHT-MENA-104`, **+ v2.1 `CHT-MENA-202` & `CHT-MENA-215`** Wisad Pools Jordan) → Oxford EAMENA, APAAME, UWA AAKSA, Harvard
+5. [05_arid_mena_eamena_apaame_aaksa.md](emails/05_arid_mena_eamena_apaame_aaksa.md) — **Arid MENA** (`10` Verified: `CHT-MENA-002`, `CHT-MENA-027`, `CHT-MENA-014`, `CHT-MENA-104`, `CHT-MENA-202`, `CHT-MENA-215`, **+ v3.1 `CHT-MENA-605`, `CHT-MENA-610`, `CHT-MENA-612`, `CHT-MENA-615`** Jordanian Black Desert basalt compounds & ring enclosure) → Oxford EAMENA, APAAME, UWA AAKSA, Harvard
 6. [06_south_america_geopacha_yamagata_chile.md](emails/06_south_america_geopacha_yamagata_chile.md) — **South America / Andes** (`0` Ironclad honest null + `1` Provisional Hold `CHT-SA-050`) → GeoPACHA (Vanderbilt & Brown), Yamagata University Institute of Nasca, UTA MASMA & CMN Chile
 7. [07_germany_nrw_lvr_lwl.md](emails/07_germany_nrw_lvr_lwl.md) — **Germany (NRW)** (`2` Ironclad: `CHT-DE-013` Senne Augustdorf 34m Plaggengrabhügel + **v2.1 `CHT-DE-204`** Wahner Heide twin barrow pair) → LVR-Amt für Bodendenkmalpflege im Rheinland, LWL-Archäologie für Westfalen, Bochum, Bonn, Cologne
 8. [08_belgium_flanders_oe_ugent.md](emails/08_belgium_flanders_oe_ugent.md) — **Belgium (Flanders)** (`1` Ironclad: `CHT-BE-008` Ravels Wolfsdonk 96m×80m rounded-corner bank-and-ditch enclosure + Hold `CHT-BE-007`) → Agentschap Onroerend Erfgoed (CAI), Ghent University (UGent)
 9. [09_wales_rcahmw_heneb_cadw.md](emails/09_wales_rcahmw_heneb_cadw.md) — **Wales** (`2` Ironclad: `CHT-WA-011` Anglesey ring-ditch barrow + **v2.1 `CHT-WA-202`** Gower Fairwood Common 14m `+150cm` ring-ditched barrow) → RCAHMW (Coflein / Aerial Survey), Heneb (Trust for Welsh Archaeology), Cadw
 10. [10_estonia_muinsuskaitseamet_tartu.md](emails/10_estonia_muinsuskaitseamet_tartu.md) — **Estonia** (`1` Ironclad: `CHT-EE-010` Saaremaa Kaarma 80m×65m dry-stone enclosure & central cairn + Holds `CHT-EE-015`, `CHT-EE-201`) → Muinsuskaitseamet, University of Tartu Institute of History & Archaeology
 11. [11_france_inrap_drac_cnrs.md](emails/11_france_inrap_drac_cnrs.md) — **France (IGN LiDAR HD 0.5m)** (`5` Verified Discoveries across Forêt de Haguenau, Compiègne, Haye & Châtillon) → INRAP, DRAC/SRA Bourgogne-Franche-Comté & Grand Est, CNRS Chrono-environnement Besançon, UMR 7044 Archimède Strasbourg
-12. [12_germany_brandenburg_bldam.md](emails/12_germany_brandenburg_bldam.md) — **Germany (Brandenburg — LGB 1m DGM1)** *(NEW THEATER 12! `10.27 km²`, `0` Ironclad honest scientific null — 9/9 Wave 8 candidates ruthlessly killed as Weichselian kettle holes / forestry grids)* → BLDAM (Prof. Dr. Franz Schopper, Dipl. Prähist. Jens May, Dr. Rainer Kossian), Freie Universität Berlin (Prof. Dr. Henny Piezonka)
+12. [12_germany_brandenburg_bldam.md](emails/12_germany_brandenburg_bldam.md) — **Germany (Brandenburg — LGB 1m DGM1)** *(`10.27 km²`, `0` Ironclad honest scientific null — 9/9 Wave 8 candidates ruthlessly killed as Weichselian kettle holes / forestry grids)* → BLDAM (Prof. Dr. Franz Schopper, Dipl. Prähist. Jens May, Dr. Rainer Kossian), Freie Universität Berlin (Prof. Dr. Henny Piezonka)
+13. [13_scotland_hes_universities.md](emails/13_scotland_hes_universities.md) — **Scotland (SRSP 1m Bare-Earth LiDAR)** *(NEW THEATER 13! `15.36 km²`, `1` Tier-1 Ironclad `CHT-SC-004` Scottish Borders 16m×15m sub-canopy round barrow/cairn + Hold `CHT-SC-008`, `84.6%` kill rate)* → Historic Environment Scotland (Trove/Canmore Archives & NCAP), University of Glasgow (Dr. Tessa Poller, Prof. Michael Given), University of Aberdeen (Prof. Gordon Noble), University of Edinburgh (Prof. Ian Ralston)
 

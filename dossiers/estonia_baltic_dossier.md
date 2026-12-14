@@ -1,7 +1,7 @@
 # Theater 10: Estonia (Baltic Alvars & Pine Terraces) — 1m Maa-amet Bare-Earth LiDAR Survey
 
-**Pipeline:** CHTHONOS v3.0 (Operation Full-Spectrum) Multi-Modal Archaeological Forensics  
-**Generated (UTC):** 2026-12-14T02:47:39Z  
+**Pipeline:** CHTHONOS v3.1 (Operation New Horizons) Multi-Modal Archaeological Forensics  
+**Generated (UTC):** 2026-12-14T04:03:58Z  
 **Sensors:** Estonian Land Board (Maa-amet) 1m Bare-Earth LiDAR DTM, Sentinel-2 L2A, Esri 0.3m–0.6m Optical  
 **Exclusion Registries:** Wikidata SPARQL, OSM Overpass (historic/archaeological_site), Modern Infrastructure Exclusion  
 
@@ -17,19 +17,23 @@
 | Red-Team Falsified Kills | 37 (92.5% kill rate) |
 | Kills Breakdown (Modern / Natural / Known / Low-SNR) | 20 / 17 / 0 / 0 |
 
+### Theater Master Composite Evidence Plate
+
+![ESTONIA_MAAAMET_1M Master Plate](../docs/plates/theater_estonia_baltic_plate.jpg)
+
 ---
 
 ## 2. Ironclad Uncharted Candidate Catalog
 
 | Candidate ID | Region | WGS84 (Lat, Lon) | Morphology | Size (m) | Relief (cm) | Cal Log-BF | Platt P | Nearest Known | Verification |
 |---|---|---|---|---:|---:|---:|---:|---|---|
-| **CHT-EE-010** | Saaremaa Kaarma Terrace | `58.312323, 22.501631` | annular ringwork | 34.0 × 34.0 | 66 | 1.49 | 0.816 | > 1,500 m | [Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=58.312323,22.501631&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@58.312323,22.501631,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=58.312323&mlon=22.501631#map=17/58.312323/22.501631) · [Maa-amet X-GIS](https://xgis.maaamet.ee/xgis2/page/app/maainfo) |
+| **CHT-EE-010** | Saaremaa Kaarma Terrace | `58.312323, 22.501631` | annular ringwork | 80.0 × 65.0 | 66 | 1.49 | 0.816 | > 1,500 m | [Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=58.312323,22.501631&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@58.312323,22.501631,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=58.312323&mlon=22.501631#map=17/58.312323/22.501631) · [Maa-amet X-GIS](https://xgis.maaamet.ee/xgis2/page/app/maainfo) |
 
 ### Individual Candidate Forensic Profiles
 
 #### CHT-EE-010 — Annular Ringwork (Saaremaa Kaarma Terrace)
 - **Coordinates:** `58.312323, 22.501631` ([Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=58.312323,22.501631&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@58.312323,22.501631,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=58.312323&mlon=22.501631#map=17/58.312323/22.501631) · [Maa-amet X-GIS](https://xgis.maaamet.ee/xgis2/page/app/maainfo))
-- **Dimensions & Relief:** 34.0 m × 34.0 m; relief amplitude `65.8 cm`; canopy occluded: `True`
+- **Dimensions & Relief:** 80.0 m × 65.0 m; relief amplitude `65.8 cm`; canopy occluded: `True`
 - **4-Family Evidence Log-BF:** A (LiDAR) `12.29` | B (S2 Cropmark) `0.00` | C (SAR/Optical) `1.10` | D (Context) `1.20` → Calibrated `1.49` (Platt `P = 0.816`)
 - **Visual Red-Team Justification:** Visual audit (1m Maa-amet DTM VAT/SLRM/SVF + Optical): unmistakable sub-canopy Saaremaa Iron Age / prehistoric dry-stone banked enclosure (~80m x 65m curvilinear/polygonal perimeter wall) containing a prominent +35cm central stone cairn/mound (SNR=8.75sigma, Sym=0.89, P=0.816) beneath dense alvar woodland on Kaarma Terrace, completely invisible in optical imagery and stratigraphically distinct from modern drainage ditches 85m W; zero Wikidata/OSM overlap.
 

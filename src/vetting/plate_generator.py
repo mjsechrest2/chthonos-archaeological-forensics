@@ -1,11 +1,11 @@
 """
-CHTHONOS v3.0 ("Operation Full-Spectrum") — Publication-Grade Forensic Evidence Plate Generator.
+CHTHONOS v3.1 ("Operation New Horizons") — Publication-Grade Forensic Evidence Plate Generator.
 
 Renders:
 1. Individual 6-panel Forensic Evidence Plates (`docs/plates/{candidate_id}.jpg`)
    supporting Bare-Earth LiDAR theaters (UK, NL, CH, US + v2.0 Germany NRW,
    Belgium Flanders, Wales, Estonia + v2.1 France IGN LiDAR HD 0.5m +
-   v3.0 Germany Brandenburg DGM1 1m) and
+   v3.0 Germany Brandenburg DGM1 1m + v3.1 Scotland 1m Bare-Earth LiDAR) and
    Arid Optical+SAR theaters (MENA, South America, North Africa).
 2. Per-theater Composite Master Plates (`docs/plates/theater_{slug}_plate.jpg`)
    showing the top Ironclad survivors side-by-side.
@@ -55,7 +55,7 @@ STATUS_STYLES: Dict[str, Tuple[str, str]] = {
     "KILLED_LOW_SNR": (ACCENT_SLATE, "KILLED: LOW SNR"),
 }
 
-PIPELINE_VERSION = "CHTHONOS v3.0 (Operation Full-Spectrum)"
+PIPELINE_VERSION = "CHTHONOS v3.1 (Operation New Horizons)"
 
 THEATER_SLUGS: Dict[str, str] = {
     # v1.0 theaters
@@ -75,6 +75,8 @@ THEATER_SLUGS: Dict[str, str] = {
     "FRANCE_LIDAR_HD": "france_lidarhd",
     # v3.0 theaters
     "GERMANY_BRANDENBURG_DGM": "germany_brandenburg",
+    # v3.1 theaters
+    "SCOTLAND_LIDAR_1M": "scotland_lidar",
 }
 
 # Human-readable short names (plate titles / global showcase)
@@ -92,6 +94,7 @@ THEATER_LABELS: Dict[str, str] = {
     "NORTH_AFRICA_ARID": "North Africa Arid (Optical + S1 SAR)",
     "FRANCE_LIDAR_HD": "France (IGN LiDAR HD 0.5m)",
     "GERMANY_BRANDENBURG_DGM": "Germany Brandenburg (LGB DGM1 1m)",
+    "SCOTLAND_LIDAR_1M": "Scotland (SRSP 1m LiDAR)",
 }
 
 # Arid optical+SAR theaters (no bare-earth LiDAR; Esri optical is primary)
@@ -109,6 +112,7 @@ LIDAR_SOURCE_LABELS: Dict[str, str] = {
     "ESTONIA_MAAAMET_1M": "Maa-amet DTM",
     "FRANCE_LIDAR_HD": "IGN LiDAR HD 0.5m",
     "GERMANY_BRANDENBURG_DGM": "LGB BB DGM1",
+    "SCOTLAND_LIDAR_1M": "SRSP 1m DTM",
 }
 
 # Registry distance keys -> short telemetry labels (generic: any `*_nearest_m` is shown)
@@ -119,6 +123,7 @@ REGISTRY_LABELS: Dict[str, str] = {
     "osm_historic_nearest_m": "OSM",
     "cadw_nearest_m": "Cadw",
     "coflein_nearest_m": "Coflein",
+    "canmore_nearest_m": "Canmore",
     "nrw_bodendenkmal_nearest_m": "NRW-BD",
     "onroerend_erfgoed_nearest_m": "OE",
     "muinsus_nearest_m": "Muinsus",
@@ -821,7 +826,7 @@ def render_theater_master_plate(
 
     fig.text(
         0.03, 1.0 - (0.18 / fig_h),
-        f"CHTHONOS v3.0 THEATER MASTER PLATE  |  {theater_label(theater_name)}  ({len(candidates)} IRONCLAD {'SURVIVOR' if len(candidates) == 1 else 'SURVIVORS'}"
+        f"CHTHONOS v3.1 THEATER MASTER PLATE  |  {theater_label(theater_name)}  ({len(candidates)} IRONCLAD {'SURVIVOR' if len(candidates) == 1 else 'SURVIVORS'}"
         + (f", TOP {n} SHOWN)" if len(candidates) > n else ")"),
         color=TEXT_PRIMARY, fontsize=14.0, fontweight="bold", va="top",
     )
@@ -953,7 +958,7 @@ def render_global_master_plate(
 
     fig.text(
         0.022, 1.0 - 0.30 / fig_h,
-        "CHTHONOS v3.0 \"OPERATION FULL-SPECTRUM\" — GLOBAL MULTI-THEATER ARCHAEOLOGICAL DISCOVERY SHOWCASE",
+        "CHTHONOS v3.1 \"OPERATION NEW HORIZONS\" — GLOBAL MULTI-THEATER ARCHAEOLOGICAL DISCOVERY SHOWCASE",
         color=TEXT_PRIMARY, fontsize=15.0, fontweight="bold", va="top",
     )
     fig.text(
@@ -1021,7 +1026,7 @@ def render_audit_contact_sheet(
     candidates: List[Dict[str, Any]],
     out_path: str | Path,
     base_dir: Optional[Path] = None,
-    title: str = "CHTHONOS v3.0 VISUAL RED-TEAM CONTACT SHEET",
+    title: str = "CHTHONOS v3.1 VISUAL RED-TEAM CONTACT SHEET",
     dpi: int = 140,
 ) -> Optional[Path]:
     """Render a crisp 4-column visual triage contact sheet (VAT/Opt | SLRM/Zoom | SVF/SAR | Optical Truth)."""

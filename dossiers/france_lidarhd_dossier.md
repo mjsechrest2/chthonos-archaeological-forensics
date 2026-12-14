@@ -1,7 +1,7 @@
 # Theater 11: France (IGN LiDAR HD) — 0.5m Bare-Earth LiDAR Forest Survey
 
-**Pipeline:** CHTHONOS v3.0 (Operation Full-Spectrum) Multi-Modal Archaeological Forensics  
-**Generated (UTC):** 2026-12-14T02:47:39Z  
+**Pipeline:** CHTHONOS v3.1 (Operation New Horizons) Multi-Modal Archaeological Forensics  
+**Generated (UTC):** 2026-12-14T04:03:58Z  
 **Sensors:** IGN France LiDAR HD 0.5m Bare-Earth DTM (Lambert-93), Sentinel-2 L2A, Esri 0.3m–0.6m Optical  
 **Exclusion Registries:** Wikidata SPARQL, OSM Overpass (historic/archaeological_site), Modern Infrastructure Exclusion  
 
@@ -17,22 +17,26 @@
 | Red-Team Falsified Kills | 25 (83.3% kill rate) |
 | Kills Breakdown (Modern / Natural / Known / Low-SNR) | 16 / 8 / 1 / 0 |
 
+### Theater Master Composite Evidence Plate
+
+![FRANCE_LIDAR_HD Master Plate](../docs/plates/theater_france_lidarhd_plate.jpg)
+
 ---
 
 ## 2. Ironclad Uncharted Candidate Catalog
 
 | Candidate ID | Region | WGS84 (Lat, Lon) | Morphology | Size (m) | Relief (cm) | Cal Log-BF | Platt P | Nearest Known | Verification |
 |---|---|---|---|---:|---:|---:|---:|---|---|
-| **CHT-FR-006** | Alsace — Forêt de Haguenau (Oberhoffen) | `48.828186, 7.852004` | barrow mound | 34.0 × 34.0 | 61 | 1.61 | 0.834 | > 1,500 m | [Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=48.828186,7.852004&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@48.828186,7.852004,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=48.828186&mlon=7.852004#map=17/48.828186/7.852004) · [Géoportail IGN](https://www.geoportail.gouv.fr/carte) |
+| **CHT-FR-006** | Alsace — Forêt de Haguenau (Oberhoffen) | `48.828186, 7.852004` | barrow mound | 30.0 × 30.0 | 61 | 1.61 | 0.834 | > 1,500 m | [Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=48.828186,7.852004&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@48.828186,7.852004,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=48.828186&mlon=7.852004#map=17/48.828186/7.852004) · [Géoportail IGN](https://www.geoportail.gouv.fr/carte) |
 | **CHT-FR-301** | Burgundy — Forêt de Châtillon | `47.823850, 4.662236` | rectilinear enclosure | 90.0 × 80.0 | 81 | 1.54 | 0.824 | > 1,500 m | [Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=47.823850,4.662236&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@47.823850,4.662236,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=47.823850&mlon=4.662236#map=17/47.823850/4.662236) · [Géoportail IGN](https://www.geoportail.gouv.fr/carte) |
-| **CHT-FR-016** | Hauts-de-France — Forêt de Compiègne (Central) | `49.384100, 2.915039` | barrow mound | 14.0 × 14.0 | 42 | 1.43 | 0.807 | > 1,500 m | [Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=49.384100,2.915039&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@49.384100,2.915039,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=49.384100&mlon=2.915039#map=17/49.384100/2.915039) · [Géoportail IGN](https://www.geoportail.gouv.fr/carte) |
-| **CHT-FR-020** | Lorraine — Forêt de Haye (Central Plateau) | `48.683675, 6.061603` | rectilinear enclosure | 14.0 × 14.0 | 61 | 1.29 | 0.784 | > 1,500 m | [Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=48.683675,6.061603&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@48.683675,6.061603,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=48.683675&mlon=6.061603#map=17/48.683675/6.061603) · [Géoportail IGN](https://www.geoportail.gouv.fr/carte) |
+| **CHT-FR-016** | Hauts-de-France — Forêt de Compiègne (Central) | `49.384100, 2.915039` | barrow mound | 16.0 × 16.0 | 42 | 1.43 | 0.807 | > 1,500 m | [Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=49.384100,2.915039&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@49.384100,2.915039,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=49.384100&mlon=2.915039#map=17/49.384100/2.915039) · [Géoportail IGN](https://www.geoportail.gouv.fr/carte) |
+| **CHT-FR-020** | Lorraine — Forêt de Haye (Central Plateau) | `48.683675, 6.061603` | rectilinear enclosure | 90.0 × 55.0 | 61 | 1.29 | 0.784 | > 1,500 m | [Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=48.683675,6.061603&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@48.683675,6.061603,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=48.683675&mlon=6.061603#map=17/48.683675/6.061603) · [Géoportail IGN](https://www.geoportail.gouv.fr/carte) |
 
 ### Individual Candidate Forensic Profiles
 
 #### CHT-FR-006 — Barrow Mound (Alsace — Forêt de Haguenau (Oberhoffen))
 - **Coordinates:** `48.828186, 7.852004` ([Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=48.828186,7.852004&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@48.828186,7.852004,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=48.828186&mlon=7.852004#map=17/48.828186/7.852004) · [Géoportail IGN](https://www.geoportail.gouv.fr/carte))
-- **Dimensions & Relief:** 34.0 m × 34.0 m; relief amplitude `61.0 cm`; canopy occluded: `True`
+- **Dimensions & Relief:** 30.0 m × 30.0 m; relief amplitude `61.0 cm`; canopy occluded: `True`
 - **4-Family Evidence Log-BF:** A (LiDAR) `12.32` | B (S2 Cropmark) `1.17` | C (SAR/Optical) `1.10` | D (Context) `1.20` → Calibrated `1.61` (Platt `P = 0.834`)
 - **Visual Red-Team Justification:** Visual inspection: textbook sub-canopy circular Hallstatt/Bronze Age tumulus (tertre funéraire, ~28-34m diameter, +40-61cm smooth convex dome, SYM=0.90, SNR=9.59 sigma, P=0.834) isolated on dead-flat Rhine plain floor in Forêt de Haguenau beneath unbroken canopy; uncharted in Wikidata/OSM.
 
@@ -48,7 +52,7 @@
 
 #### CHT-FR-016 — Barrow Mound (Hauts-de-France — Forêt de Compiègne (Central))
 - **Coordinates:** `49.384100, 2.915039` ([Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=49.384100,2.915039&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@49.384100,2.915039,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=49.384100&mlon=2.915039#map=17/49.384100/2.915039) · [Géoportail IGN](https://www.geoportail.gouv.fr/carte))
-- **Dimensions & Relief:** 14.0 m × 14.0 m; relief amplitude `41.7 cm`; canopy occluded: `True`
+- **Dimensions & Relief:** 16.0 m × 16.0 m; relief amplitude `41.7 cm`; canopy occluded: `True`
 - **4-Family Evidence Log-BF:** A (LiDAR) `11.74` | B (S2 Cropmark) `0.27` | C (SAR/Optical) `1.10` | D (Context) `1.20` → Calibrated `1.43` (Platt `P = 0.807`)
 - **Visual Red-Team Justification:** Visual inspection: crisp sub-canopy ring-ditched circular barrow/tumulus (~16m positive convex dome +25-42cm surrounded by continuous -12cm circular ring-ditch, SYM=0.93, SNR=8.85 sigma, P=0.807) completely concealed under unbroken canopy in Forêt de Compiègne; uncharted in Wikidata/OSM.
 
@@ -56,7 +60,7 @@
 
 #### CHT-FR-020 — Rectilinear Enclosure (Lorraine — Forêt de Haye (Central Plateau))
 - **Coordinates:** `48.683675, 6.061603` ([Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=48.683675,6.061603&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@48.683675,6.061603,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=48.683675&mlon=6.061603#map=17/48.683675/6.061603) · [Géoportail IGN](https://www.geoportail.gouv.fr/carte))
-- **Dimensions & Relief:** 14.0 m × 14.0 m; relief amplitude `60.7 cm`; canopy occluded: `False`
+- **Dimensions & Relief:** 90.0 m × 55.0 m; relief amplitude `60.7 cm`; canopy occluded: `False`
 - **4-Family Evidence Log-BF:** A (LiDAR) `11.61` | B (S2 Cropmark) `0.27` | C (SAR/Optical) `0.00` | D (Context) `1.20` → Calibrated `1.29` (Platt `P = 0.784`)
 - **Visual Red-Team Justification:** Visual inspection: unmistakable sub-canopy Gallo-Roman multi-room rectilinear stone-walled enclosure/villa complex (~90m x 55m partitioned rectangular wall footings +20-40cm relief + adjoining northern enclosure wall, SYM=0.93, SNR=8.13 sigma, P=0.784) completely hidden beneath unbroken dense forest canopy in Forêt de Haye; uncharted in Wikidata/OSM.
 

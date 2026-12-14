@@ -1862,3 +1862,206 @@ def fetch_fr_lidarhd_dtm(
     if use_cache:
         _save_cache("fr_lidarhd_dtm", params, arr, meta)
     return arr, meta
+
+
+# ---------------------------------------------------------------------------
+# 10. CHTHONOS v3.1 Scotland 1m Bare-Earth LiDAR DTM (EPSG:27700, AWS Open Data COGs)
+# ---------------------------------------------------------------------------
+
+_SCOTLAND_S3_BASE = "https://srsp-open-data.s3.eu-west-2.amazonaws.com"
+_SCOTLAND_PHASES_5KM = ("phase-6", "phase-5", "phase-4", "phase-3")
+_SCOTLAND_PHASES_10KM = ("phase-2", "phase-1")
+_SCOTLAND_INDEX_LOCK = threading.Lock()
+_SCOTLAND_TILE_INDEX: Optional[Dict[str, Dict[str, str]]] = None
+
+
+def _get_scotland_tile_index() -> Dict[str, Dict[str, str]]:
+    """Fetch and cache the Scottish Public Sector LiDAR Phases 1-6 S3 COG index.
+
+    Returns dict mapping phase -> {tile_code_upper: s3_key}.
+    Cached on disk in CACHE_DIR/scotland_s3_tile_index.json for instant reuse.
+    """
+    global _SCOTLAND_TILE_INDEX
+    if _SCOTLAND_TILE_INDEX is not None:
+        return _SCOTLAND_TILE_INDEX
+    with _SCOTLAND_INDEX_LOCK:
+        if _SCOTLAND_TILE_INDEX is not None:
+            return _SCOTLAND_TILE_INDEX
+        idx_path = CACHE_DIR / "scotland_s3_tile_index.json"
+        if idx_path.exists():
+            try:
+                loaded = json.loads(idx_path.read_text(encoding="utf-8"))
+                if isinstance(loaded, dict) and loaded.get("phase-3"):
+                    _SCOTLAND_TILE_INDEX = loaded
+                    return _SCOTLAND_TILE_INDEX
+            except Exception:
+                pass
+
+        sess = _get_session()
+        ns = {"s3": "http://s3.amazonaws.com/doc/2006-03-01/"}
+        index: Dict[str, Dict[str, str]] = {}
+        for phase in (*_SCOTLAND_PHASES_5KM, *_SCOTLAND_PHASES_10KM):
+            prefix = f"lidar/{phase}/dtm/27700/gridded/"
+            phase_map: Dict[str, str] = {}
+            token: Optional[str] = None
+            while True:
+                q: Dict[str, str] = {"list-type": "2", "prefix": prefix, "max-keys": "1000"}
+                if token:
+                    q["continuation-token"] = token
+                resp = sess.get(_SCOTLAND_S3_BASE + "/", params=q, timeout=30)
+                if resp.status_code != 200:
+                    break
+                root = ET.fromstring(resp.content)
+                for k_el in root.findall(".//s3:Contents/s3:Key", ns):
+                    key = k_el.text or ""
+                    if not key.lower().endswith(".tif"):
+                        continue
+                    fname = key.rsplit("/", 1)[-1]
+                    code = fname.split("_", 1)[0].upper()
+                    phase_map[code] = key
+                trunc = root.find(".//s3:IsTruncated", ns)
+                if trunc is not None and trunc.text == "true":
+                    nxt = root.find(".//s3:NextContinuationToken", ns)
+                    token = nxt.text if nxt is not None else None
+                    if not token:
+                        break
+                else:
+                    break
+            index[phase] = phase_map
+
+        try:
+            idx_path.write_text(json.dumps(index), encoding="utf-8")
+        except Exception:
+            pass
+        _SCOTLAND_TILE_INDEX = index
+        return _SCOTLAND_TILE_INDEX
+
+
+def fetch_scotland_dtm(
+    lat: float,
+    lon: float,
+    half_size_m: float = 350.0,
+    res_m: float = 1.0,
+    use_cache: bool = True,
+) -> Tuple[np.ndarray, Dict[str, Any]]:
+    """Fetch Scotland 1m Bare-Earth LiDAR DTM via Scottish Remote Sensing Portal AWS Open Data COGs (EPSG:27700).
+
+    Streams true 32-bit float elevation windows directly from `s3://srsp-open-data`
+    (Phases 6->3 50cm COGs prioritized over Phases 2->1 1m COGs), seamlessly compositing
+    across OSGB 5km/10km grid boundaries and phase overlaps.
+    """
+    params = {
+        "lat": round(float(lat), 6),
+        "lon": round(float(lon), 6),
+        "half_size_m": float(half_size_m),
+        "res_m": float(res_m),
+    }
+    if use_cache:
+        cached = _load_cache("scotland_dtm", params)
+        if cached is not None:
+            return cached
+
+    tr = _get_transformer("EPSG:4326", "EPSG:27700")
+    cx, cy = tr.transform(float(lon), float(lat))
+    res_f = float(res_m)
+    min_x = math.floor((cx - half_size_m) / res_f) * res_f
+    max_x = math.ceil((cx + half_size_m) / res_f) * res_f
+    min_y = math.floor((cy - half_size_m) / res_f) * res_f
+    max_y = math.ceil((cy + half_size_m) / res_f) * res_f
+    width = max(1, int(round((max_x - min_x) / res_f)))
+    height = max(1, int(round((max_y - min_y) / res_f)))
+    dst_tf = transform_from_bounds(min_x, min_y, max_x, max_y, width, height)
+    dst_arr = np.full((height, width), np.nan, dtype=np.float32)
+
+    # Enumerate all OSGB 5km quadrants & 10km squares intersecting [min_x, max_x] x [min_y, max_y]
+    xs_5k = list(range(int(math.floor(min_x / 5000.0)) * 5000, int(math.floor(max_x / 5000.0)) * 5000 + 1, 5000))
+    ys_5k = list(range(int(math.floor(min_y / 5000.0)) * 5000, int(math.floor(max_y / 5000.0)) * 5000 + 1, 5000))
+    tiles_5k: List[str] = []
+    tiles_10k: List[str] = []
+    for x0 in xs_5k:
+        for y0 in ys_5k:
+            t5 = _osgb_5km_tile_name(x0 + 2500.0, y0 + 2500.0)
+            if t5:
+                t5u = t5.upper()
+                if t5u not in tiles_5k:
+                    tiles_5k.append(t5u)
+                t10u = t5u[:4]
+                if t10u not in tiles_10k:
+                    tiles_10k.append(t10u)
+
+    index = _get_scotland_tile_index()
+    used_sources: List[str] = []
+    native_res = res_f
+
+    # Composite in priority order: Phases 6->3 (50cm native) then Phases 2->1 (1m native)
+    phase_plan: List[Tuple[str, List[str]]] = [
+        *[(p, tiles_5k) for p in _SCOTLAND_PHASES_5KM],
+        *[(p, tiles_10k) for p in _SCOTLAND_PHASES_10KM],
+    ]
+
+    with rasterio.Env(**GDAL_COG_ENV):
+        for phase, codes in phase_plan:
+            if float(np.mean(np.isfinite(dst_arr))) >= 0.995:
+                break
+            pmap = index.get(phase, {})
+            for code in codes:
+                s3_key = pmap.get(code)
+                if not s3_key:
+                    continue
+                cog_url = f"{_SCOTLAND_S3_BASE}/{s3_key}"
+                try:
+                    with rasterio.open(cog_url) as src:
+                        ix0 = max(min_x, float(src.bounds.left))
+                        iy0 = max(min_y, float(src.bounds.bottom))
+                        ix1 = min(max_x, float(src.bounds.right))
+                        iy1 = min(max_y, float(src.bounds.top))
+                        if ix1 <= ix0 or iy1 <= iy0:
+                            continue
+                        win = window_from_bounds(ix0, iy0, ix1, iy1, src.transform)
+                        raw = _mask_nodata_float32(src.read(1, window=win, boundless=False), src.nodata)
+                        if not np.any(np.isfinite(raw)):
+                            continue
+                        src_tf = src.window_transform(win)
+                        buf = np.full((height, width), np.nan, dtype=np.float32)
+                        reproject(
+                            source=raw,
+                            destination=buf,
+                            src_transform=src_tf,
+                            src_crs=src.crs or "EPSG:27700",
+                            src_nodata=np.nan,
+                            dst_transform=dst_tf,
+                            dst_crs="EPSG:27700",
+                            dst_nodata=np.nan,
+                            resampling=Resampling.bilinear,
+                        )
+                        fill_mask = ~np.isfinite(dst_arr) & np.isfinite(buf)
+                        if np.any(fill_mask):
+                            dst_arr[fill_mask] = buf[fill_mask]
+                            used_sources.append(f"{phase}:{code}")
+                            native_res = min(native_res, float(abs(src.res[0])))
+                except Exception:
+                    continue
+
+    valid_frac = float(np.mean(np.isfinite(dst_arr)))
+    if valid_frac < 0.05:
+        raise RuntimeError(
+            f"Scotland 1m DTM has <5% valid pixels at ({lat:.5f}, {lon:.5f}) [tiles_5k={tiles_5k}, tiles_10k={tiles_10k}]"
+        )
+
+    meta = _make_meta(
+        crs_str="EPSG:27700",
+        transform=dst_tf,
+        shape=dst_arr.shape,
+        pixel_size_m=res_f,
+        source="SCOTLAND_LIDAR_1m",
+        center_lat=lat,
+        center_lon=lon,
+        extra={
+            "used_sources": used_sources,
+            "native_res_m": native_res,
+            "valid_fraction": valid_frac,
+        },
+    )
+    if use_cache:
+        _save_cache("scotland_dtm", params, dst_arr, meta)
+    return dst_arr, meta

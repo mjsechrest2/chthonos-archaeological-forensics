@@ -139,6 +139,39 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -2.518478,
+          55.473036
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-SC-004",
+        "tier": "TIER_1_IRONCLAD",
+        "tier_label": "Tier 1 · Ironclad",
+        "cleared_frozen_ironclad_gate": true,
+        "theater": "SCOTLAND_LIDAR_1M",
+        "country": "Scotland (UK)",
+        "region": "Scottish Borders",
+        "morphology": "barrow_mound",
+        "diameter_or_length_m": 16.0,
+        "width_m": 15.0,
+        "detector_template_m": 22.0,
+        "relief_amplitude_cm": 102.7,
+        "canopy_occluded": true,
+        "raw_log_bf": 15.529,
+        "calibrated_log_bf": 1.708,
+        "posterior_prob": 0.8466,
+        "snr_sigma": 12.7,
+        "novelty_status": "UNCHARTED_CANDIDATE",
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "redteam_reason": "Isolated, razor-sharp sub-canopy round barrow/ring-cairn (16m x 15m, +102.7cm relief, sym=0.99, SNR=12.70 sigma) with smooth bell-shaped E-W/N-S cross-sections, faint flanking ditch (-15cm), and slight central depression preserved beneath dense Scottish Borders conifer plantation; forestry tracks clear by >65m.",
+        "plate_path": "docs/plates/CHT-SC-004.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -1.497348,
           50.810713
         ]
@@ -231,6 +264,39 @@
         "redteam_status": "IRONCLAD_SURVIVOR",
         "redteam_reason": "Visual audit (0.5m AHN4 VAT/SLRM/SVF/Optical): extraordinary sub-canopy cluster of three crisp geometric earthworks (central 24m circular ring-bank +55cm, Sym=0.97; twin 24m circular ring-bank 45m N; 65m×20m elongated oval ring-bank/langbed 55m NW) completely invisible under unbroken Veluwe forest canopy (candidate prehistoric barrow/langbed vs historic military earthwork — pending RCE/Archis check).",
         "plate_path": "docs/plates/CHT-NL-015.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.940659,
+          32.456014
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-MENA-605",
+        "tier": "TIER_1_IRONCLAD",
+        "tier_label": "Tier 1 · Ironclad",
+        "cleared_frozen_ironclad_gate": true,
+        "theater": "MENA_ARID",
+        "country": "Jordan",
+        "region": "Harrat al-Sham - Ruwayshid West-South Basalt Kite Corridor",
+        "morphology": "arid_stone_enclosure",
+        "diameter_or_length_m": 84.0,
+        "width_m": 62.0,
+        "detector_template_m": 18.0,
+        "relief_amplitude_cm": 13.5,
+        "canopy_occluded": false,
+        "raw_log_bf": 14.97,
+        "calibrated_log_bf": 1.622,
+        "posterior_prob": 0.8351,
+        "snr_sigma": 12.92,
+        "novelty_status": "UNCHARTED_CANDIDATE",
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "redteam_reason": "Unmistakable prehistoric multi-cellular basalt dry-stone compound (84m x 62m core, ~14-16 interlocking chambers with pale silt floors and thick stacked-basalt walls) with two long diverging stone guiding walls extending >150m WSW and E; strong S1 SAR VV backscatter, zero modern disturbance.",
+        "plate_path": "docs/plates/CHT-MENA-605.jpg"
       }
     },
     {
@@ -403,6 +469,39 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          38.013615,
+          32.333203
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-MENA-610",
+        "tier": "TIER_1_IRONCLAD",
+        "tier_label": "Tier 1 · Ironclad",
+        "cleared_frozen_ironclad_gate": true,
+        "theater": "MENA_ARID",
+        "country": "Jordan",
+        "region": "Harrat al-Sham - Ruwayshid South-Central Kite Plain",
+        "morphology": "arid_stone_enclosure",
+        "diameter_or_length_m": 64.0,
+        "width_m": 48.0,
+        "detector_template_m": 28.0,
+        "relief_amplitude_cm": 17.3,
+        "canopy_occluded": false,
+        "raw_log_bf": 14.374,
+        "calibrated_log_bf": 1.5303,
+        "posterior_prob": 0.822,
+        "snr_sigma": 12.03,
+        "novelty_status": "UNCHARTED_CANDIDATE",
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "redteam_reason": "Textbook prehistoric multi-cellular basalt dry-stone compound (64m x 48m, ~12-15 tightly clustered curvilinear/polygonal rooms with pale interior silt floors and crisp stacked-basalt walls) dead-center on crosshair in undisturbed Ruwayshid harra, with a companion compound ~85m SE.",
+        "plate_path": "docs/plates/CHT-MENA-610.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           5.874354,
           52.310742
         ]
@@ -535,6 +634,39 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          37.823597,
+          32.678615
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-MENA-612",
+        "tier": "TIER_1_IRONCLAD",
+        "tier_label": "Tier 1 · Ironclad",
+        "cleared_frozen_ironclad_gate": true,
+        "theater": "MENA_ARID",
+        "country": "Jordan",
+        "region": "Harrat al-Sham - Qasr Burqu West-Northwest Kite Field",
+        "morphology": "arid_stone_enclosure",
+        "diameter_or_length_m": 110.0,
+        "width_m": 68.0,
+        "detector_template_m": 28.0,
+        "relief_amplitude_cm": 11.1,
+        "canopy_occluded": false,
+        "raw_log_bf": 14.067,
+        "calibrated_log_bf": 1.483,
+        "posterior_prob": 0.815,
+        "snr_sigma": 10.07,
+        "novelty_status": "UNCHARTED_CANDIDATE",
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "redteam_reason": "Sprawling prehistoric agglomerated multi-cellular basalt settlement/enclosure complex (110m x 68m, ~25-30 interlocking circular and polygonal dry-stone chambers bordering a pale qa' margin) with strong S1 SAR VV double-bounce signature; faint desert track passes ~55m E without disturbing masonry.",
+        "plate_path": "docs/plates/CHT-MENA-612.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -107.485351,
           35.935006
         ]
@@ -561,6 +693,39 @@
         "redteam_status": "IRONCLAD_SURVIVOR",
         "redteam_reason": "Visual audit (3DEP VAT/SLRM/SVF/Optical): crisp ~35m×35m horseshoe/rectilinear rubble-mound enclosure (+45cm raised perimeter walls on W/N/SE enclosing a sunken -30cm circular central depression, Sym=0.78, SNR=13.8σ) on flat San Juan Basin sagebrush bench (Chaco East), isolated from washes/roads with zero NRHP/Wikidata/OSM record — classic Ancestral Puebloan small-house roomblock + kiva morphology.",
         "plate_path": "docs/plates/CHT-US-019.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          38.042245,
+          32.394668
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-MENA-615",
+        "tier": "TIER_1_IRONCLAD",
+        "tier_label": "Tier 1 · Ironclad",
+        "cleared_frozen_ironclad_gate": true,
+        "theater": "MENA_ARID",
+        "country": "Jordan",
+        "region": "Harrat al-Sham - Ruwayshid Far-Southwest Harra Fringe",
+        "morphology": "arid_stone_enclosure",
+        "diameter_or_length_m": 16.0,
+        "width_m": 14.0,
+        "detector_template_m": 18.0,
+        "relief_amplitude_cm": 12.4,
+        "canopy_occluded": false,
+        "raw_log_bf": 13.895,
+        "calibrated_log_bf": 1.4566,
+        "posterior_prob": 0.811,
+        "snr_sigma": 10.7,
+        "novelty_status": "UNCHARTED_CANDIDATE",
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "redteam_reason": "Razor-sharp solitary thick-walled basalt dry-stone ring enclosure (16m x 14m, ~2.5m-wide stacked dark basalt wall enclosing bright flat silt interior) dead-center in completely undisturbed Ruwayshid harra pavement; zero modern tracks, fencing, or vehicles.",
+        "plate_path": "docs/plates/CHT-MENA-615.jpg"
       }
     },
     {

@@ -1,0 +1,30 @@
+{
+  "campaign": "CHTHONOS v3.1 Wave 9 MENA_ARID",
+  "theater": "MENA_ARID",
+  "wave": "v31_new_horizons_wave9",
+  "generated_utc": "2026-12-14T03:51:00.260160+00:00",
+  "calibration_frozen": true,
+  "ironclad_gate": {
+    "min_raw_log_bf": 12.0855,
+    "min_posterior_prob": 0.7646,
+    "min_snr_sigma": 3.5,
+    "min_radial_or_ortho_score": 0.53,
+    "max_slope_deg": 6.5,
+    "max_exg": 0.008
+  },
+  "tiles_attempted": 32,
+  "tiles_screened": 32,
+  "jordan_tiles": 20,
+  "saudi_tiles": 12,
+  "total_area_km2": 25.92,
+  "raw_detections": 512,
+  "passed_geom_slope_filter": 124,
+  "auto_killed_modern": 0,
+  "auto_killed_known": 0,
+  "below_ironclad_gate": 48,
+  "tier1_ironclad_pool": 64,
+  "forwarded_to_redteam": 24,
+  "jordan_forwarded": 18,
+  "saudi_forwarded": 6,
+  "elapsed_s": 436.2
+}

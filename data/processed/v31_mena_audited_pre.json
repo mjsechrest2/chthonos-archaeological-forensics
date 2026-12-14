@@ -1,0 +1,2234 @@
+[
+  {
+    "theater": "MENA_ARID",
+    "country": "Jordan",
+    "region": "Harrat al-Sham - Azraq East North-Central Harra Shelf",
+    "zone_id": "MENAW9-JO-12",
+    "lat": 31.880671,
+    "lon": 37.167577,
+    "morphology": "desert_kite",
+    "diameter_or_length_m": 18.0,
+    "width_m": 18.0,
+    "relief_amplitude_cm": 10.1,
+    "mean_slope_deg": 0.93,
+    "patch_exg": -0.074,
+    "canopy_occluded": false,
+    "data_sources": [
+      "Esri_z18_0.51m_Optical",
+      "Sentinel1_RTC_SAR",
+      "COP_DEM_GLO30"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 0.0,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 14.388,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 15.405,
+      "calibrated_log_bf": 1.6889,
+      "posterior_prob": 0.8441,
+      "radial_or_ortho_score": 0.793,
+      "snr_sigma": 7.67
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "candidate_id": "CHT-MENA-601",
+    "plate_path": "docs/plates/CHT-MENA-601.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-MENA-601.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.157,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 0.0,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": null,
+          "core_max_neg_m": 0.0,
+          "core_max_pos_m": 0.0,
+          "snr_sigma": 7.67,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.157
+  },
+  {
+    "theater": "MENA_ARID",
+    "country": "Saudi Arabia",
+    "region": "Harrat Rahat Central-South - Basalt Mustatil Plateau",
+    "zone_id": "MENAW9-SA-12",
+    "lat": 23.811285,
+    "lon": 39.981431,
+    "morphology": "arid_stone_enclosure",
+    "diameter_or_length_m": 18.0,
+    "width_m": 18.0,
+    "relief_amplitude_cm": 29.2,
+    "mean_slope_deg": 2.12,
+    "patch_exg": -0.0647,
+    "canopy_occluded": false,
+    "data_sources": [
+      "Esri_z17_1.09m_Optical",
+      "Sentinel1_RTC_SAR",
+      "COP_DEM_GLO30"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 0.0,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 14.14,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 15.157,
+      "calibrated_log_bf": 1.6508,
+      "posterior_prob": 0.839,
+      "radial_or_ortho_score": 0.894,
+      "snr_sigma": 12.07
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "candidate_id": "CHT-MENA-602",
+    "plate_path": "docs/plates/CHT-MENA-602.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-MENA-602.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.011,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 0.0,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": null,
+          "core_max_neg_m": 0.0,
+          "core_max_pos_m": 0.0,
+          "snr_sigma": 12.07,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.011
+  },
+  {
+    "theater": "MENA_ARID",
+    "country": "Jordan",
+    "region": "Harrat al-Sham - Ruwayshid West-South Basalt Kite Corridor",
+    "zone_id": "MENAW9-JO-07",
+    "lat": 32.453221,
+    "lon": 37.944141,
+    "morphology": "arid_stone_enclosure",
+    "diameter_or_length_m": 18.0,
+    "width_m": 18.0,
+    "relief_amplitude_cm": 9.6,
+    "mean_slope_deg": 0.36,
+    "patch_exg": -0.0917,
+    "canopy_occluded": false,
+    "data_sources": [
+      "Esri_z18_0.50m_Optical",
+      "Sentinel1_RTC_SAR",
+      "COP_DEM_GLO30"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 0.0,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 14.001,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 15.018,
+      "calibrated_log_bf": 1.6294,
+      "posterior_prob": 0.8361,
+      "radial_or_ortho_score": 0.733,
+      "snr_sigma": 11.2
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "candidate_id": "CHT-MENA-603",
+    "plate_path": "docs/plates/CHT-MENA-603.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-MENA-603.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.01,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 0.0,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": null,
+          "core_max_neg_m": 0.0,
+          "core_max_pos_m": 0.0,
+          "snr_sigma": 11.2,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.01
+  },
+  {
+    "theater": "MENA_ARID",
+    "country": "Jordan",
+    "region": "Harrat al-Sham - Qasr Burqu Far-North-East Harra",
+    "zone_id": "MENAW9-JO-30",
+    "lat": 32.713619,
+    "lon": 38.012312,
+    "morphology": "arid_stone_enclosure",
+    "diameter_or_length_m": 18.0,
+    "width_m": 18.0,
+    "relief_amplitude_cm": 10.7,
+    "mean_slope_deg": 0.4,
+    "patch_exg": -0.0829,
+    "canopy_occluded": false,
+    "data_sources": [
+      "Esri_z18_0.50m_Optical",
+      "Sentinel1_RTC_SAR",
+      "COP_DEM_GLO30"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 0.0,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 13.986,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 15.003,
+      "calibrated_log_bf": 1.6271,
+      "posterior_prob": 0.8358,
+      "radial_or_ortho_score": 0.864,
+      "snr_sigma": 16.29
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "candidate_id": "CHT-MENA-604",
+    "plate_path": "docs/plates/CHT-MENA-604.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-MENA-604.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.0,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 0.0,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": null,
+          "core_max_neg_m": 0.0,
+          "core_max_pos_m": 0.0,
+          "snr_sigma": 16.29,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.0
+  },
+  {
+    "theater": "MENA_ARID",
+    "country": "Jordan",
+    "region": "Harrat al-Sham - Ruwayshid West-South Basalt Kite Corridor",
+    "zone_id": "MENAW9-JO-07",
+    "lat": 32.456014,
+    "lon": 37.940659,
+    "morphology": "arid_stone_enclosure",
+    "diameter_or_length_m": 18.0,
+    "width_m": 18.0,
+    "relief_amplitude_cm": 13.5,
+    "mean_slope_deg": 0.72,
+    "patch_exg": -0.1154,
+    "canopy_occluded": false,
+    "data_sources": [
+      "Esri_z18_0.50m_Optical",
+      "Sentinel1_RTC_SAR",
+      "COP_DEM_GLO30"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 0.0,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 13.953,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 14.97,
+      "calibrated_log_bf": 1.622,
+      "posterior_prob": 0.8351,
+      "radial_or_ortho_score": 0.811,
+      "snr_sigma": 12.92
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "candidate_id": "CHT-MENA-605",
+    "plate_path": "docs/plates/CHT-MENA-605.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-MENA-605.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.04,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 0.0,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": null,
+          "core_max_neg_m": 0.0,
+          "core_max_pos_m": 0.0,
+          "snr_sigma": 12.92,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.04
+  },
+  {
+    "theater": "MENA_ARID",
+    "country": "Jordan",
+    "region": "Harrat al-Sham - Safawi South-Central Lava Plateau",
+    "zone_id": "MENAW9-JO-20",
+    "lat": 32.138343,
+    "lon": 37.376296,
+    "morphology": "desert_kite",
+    "diameter_or_length_m": 18.0,
+    "width_m": 18.0,
+    "relief_amplitude_cm": 22.1,
+    "mean_slope_deg": 1.48,
+    "patch_exg": -0.0592,
+    "canopy_occluded": false,
+    "data_sources": [
+      "Esri_z18_0.51m_Optical",
+      "Sentinel1_RTC_SAR",
+      "COP_DEM_GLO30"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 0.0,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 13.869,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 14.886,
+      "calibrated_log_bf": 1.609,
+      "posterior_prob": 0.8333,
+      "radial_or_ortho_score": 0.722,
+      "snr_sigma": 9.05
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "candidate_id": "CHT-MENA-606",
+    "plate_path": "docs/plates/CHT-MENA-606.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-MENA-606.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.077,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 0.0,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": null,
+          "core_max_neg_m": 0.0,
+          "core_max_pos_m": 0.0,
+          "snr_sigma": 9.05,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.077
+  },
+  {
+    "theater": "MENA_ARID",
+    "country": "Saudi Arabia",
+    "region": "Harrat Khaybar - Far-North-East Kite & Mustatil Field",
+    "zone_id": "MENAW9-SA-17",
+    "lat": 26.0817,
+    "lon": 40.145915,
+    "morphology": "arid_stone_enclosure",
+    "diameter_or_length_m": 88.0,
+    "width_m": 88.0,
+    "relief_amplitude_cm": 12.8,
+    "mean_slope_deg": 1.3,
+    "patch_exg": -0.0357,
+    "canopy_occluded": false,
+    "data_sources": [
+      "Esri_z17_1.07m_Optical",
+      "Sentinel1_RTC_SAR",
+      "COP_DEM_GLO30"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 0.0,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 13.766,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 14.783,
+      "calibrated_log_bf": 1.5932,
+      "posterior_prob": 0.8311,
+      "radial_or_ortho_score": 0.531,
+      "snr_sigma": 11.66
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "candidate_id": "CHT-MENA-607",
+    "plate_path": "docs/plates/CHT-MENA-607.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-MENA-607.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 124.2,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.008,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 0.0,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": null,
+          "core_max_neg_m": 0.0,
+          "core_max_pos_m": 0.0,
+          "snr_sigma": 11.66,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.008
+  },
+  {
+    "theater": "MENA_ARID",
+    "country": "Jordan",
+    "region": "Harrat al-Sham - Ruwayshid South-Central Kite Plain",
+    "zone_id": "MENAW9-JO-28",
+    "lat": 32.335152,
+    "lon": 38.010702,
+    "morphology": "desert_kite",
+    "diameter_or_length_m": 18.0,
+    "width_m": 18.0,
+    "relief_amplitude_cm": 15.3,
+    "mean_slope_deg": 0.32,
+    "patch_exg": -0.0485,
+    "canopy_occluded": false,
+    "data_sources": [
+      "Esri_z18_0.50m_Optical",
+      "Sentinel1_RTC_SAR",
+      "COP_DEM_GLO30"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 0.0,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 13.599,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 14.616,
+      "calibrated_log_bf": 1.5675,
+      "posterior_prob": 0.8274,
+      "radial_or_ortho_score": 0.786,
+      "snr_sigma": 10.69
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "candidate_id": "CHT-MENA-608",
+    "plate_path": "docs/plates/CHT-MENA-608.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-MENA-608.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.018,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 0.0,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": null,
+          "core_max_neg_m": 0.0,
+          "core_max_pos_m": 0.0,
+          "snr_sigma": 10.69,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.018
+  },
+  {
+    "theater": "MENA_ARID",
+    "country": "Jordan",
+    "region": "Harrat al-Sham - Qasr Burqu Far-North-East Harra",
+    "zone_id": "MENAW9-JO-30",
+    "lat": 32.710482,
+    "lon": 38.01184,
+    "morphology": "arid_stone_enclosure",
+    "diameter_or_length_m": 18.0,
+    "width_m": 18.0,
+    "relief_amplitude_cm": 11.3,
+    "mean_slope_deg": 0.89,
+    "patch_exg": -0.1135,
+    "canopy_occluded": false,
+    "data_sources": [
+      "Esri_z18_0.50m_Optical",
+      "Sentinel1_RTC_SAR",
+      "COP_DEM_GLO30"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 0.0,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 13.512,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 14.529,
+      "calibrated_log_bf": 1.554,
+      "posterior_prob": 0.8255,
+      "radial_or_ortho_score": 0.889,
+      "snr_sigma": 13.5
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "candidate_id": "CHT-MENA-609",
+    "plate_path": "docs/plates/CHT-MENA-609.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-MENA-609.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.0,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 0.0,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": null,
+          "core_max_neg_m": 0.0,
+          "core_max_pos_m": 0.0,
+          "snr_sigma": 13.5,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.0
+  },
+  {
+    "theater": "MENA_ARID",
+    "country": "Jordan",
+    "region": "Harrat al-Sham - Ruwayshid South-Central Kite Plain",
+    "zone_id": "MENAW9-JO-28",
+    "lat": 32.333203,
+    "lon": 38.013615,
+    "morphology": "arid_stone_enclosure",
+    "diameter_or_length_m": 28.0,
+    "width_m": 24.0,
+    "relief_amplitude_cm": 17.3,
+    "mean_slope_deg": 0.28,
+    "patch_exg": -0.0422,
+    "canopy_occluded": false,
+    "data_sources": [
+      "Esri_z18_0.50m_Optical",
+      "Sentinel1_RTC_SAR",
+      "COP_DEM_GLO30"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 0.0,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 13.357,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 14.374,
+      "calibrated_log_bf": 1.5303,
+      "posterior_prob": 0.822,
+      "radial_or_ortho_score": 0.679,
+      "snr_sigma": 12.03
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "candidate_id": "CHT-MENA-610",
+    "plate_path": "docs/plates/CHT-MENA-610.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-MENA-610.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.066,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 0.0,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": null,
+          "core_max_neg_m": 0.0,
+          "core_max_pos_m": 0.0,
+          "snr_sigma": 12.03,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.066
+  },
+  {
+    "theater": "MENA_ARID",
+    "country": "Jordan",
+    "region": "Harrat al-Sham - Qasr Burqu North-Central Kite & Wheel Plain",
+    "zone_id": "MENAW9-JO-02",
+    "lat": 32.725367,
+    "lon": 37.954317,
+    "morphology": "arid_stone_enclosure",
+    "diameter_or_length_m": 28.0,
+    "width_m": 24.0,
+    "relief_amplitude_cm": 7.6,
+    "mean_slope_deg": 1.31,
+    "patch_exg": -0.0977,
+    "canopy_occluded": false,
+    "data_sources": [
+      "Esri_z18_0.50m_Optical",
+      "Sentinel1_RTC_SAR",
+      "COP_DEM_GLO30"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 0.0,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 13.089,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 14.106,
+      "calibrated_log_bf": 1.489,
+      "posterior_prob": 0.8159,
+      "radial_or_ortho_score": 0.785,
+      "snr_sigma": 14.32
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "candidate_id": "CHT-MENA-611",
+    "plate_path": "docs/plates/CHT-MENA-611.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-MENA-611.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.051,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 0.0,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": null,
+          "core_max_neg_m": 0.0,
+          "core_max_pos_m": 0.0,
+          "snr_sigma": 14.32,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.051
+  },
+  {
+    "theater": "MENA_ARID",
+    "country": "Jordan",
+    "region": "Harrat al-Sham - Qasr Burqu West-Northwest Kite Field",
+    "zone_id": "MENAW9-JO-16",
+    "lat": 32.678615,
+    "lon": 37.823597,
+    "morphology": "arid_stone_enclosure",
+    "diameter_or_length_m": 28.0,
+    "width_m": 24.0,
+    "relief_amplitude_cm": 11.1,
+    "mean_slope_deg": 2.02,
+    "patch_exg": -0.0497,
+    "canopy_occluded": false,
+    "data_sources": [
+      "Esri_z18_0.50m_Optical",
+      "Sentinel1_RTC_SAR",
+      "COP_DEM_GLO30"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 0.0,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 13.05,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 14.067,
+      "calibrated_log_bf": 1.483,
+      "posterior_prob": 0.815,
+      "radial_or_ortho_score": 0.644,
+      "snr_sigma": 10.07
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "candidate_id": "CHT-MENA-612",
+    "plate_path": "docs/plates/CHT-MENA-612.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-MENA-612.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.021,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 0.0,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": null,
+          "core_max_neg_m": 0.0,
+          "core_max_pos_m": 0.0,
+          "snr_sigma": 10.07,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.021
+  },
+  {
+    "theater": "MENA_ARID",
+    "country": "Jordan",
+    "region": "Harrat al-Sham - Azraq East North-Central Harra Shelf",
+    "zone_id": "MENAW9-JO-12",
+    "lat": 31.882188,
+    "lon": 37.171659,
+    "morphology": "desert_kite",
+    "diameter_or_length_m": 42.0,
+    "width_m": 42.0,
+    "relief_amplitude_cm": 22.2,
+    "mean_slope_deg": 1.35,
+    "patch_exg": -0.0781,
+    "canopy_occluded": false,
+    "data_sources": [
+      "Esri_z18_0.51m_Optical",
+      "Sentinel1_RTC_SAR",
+      "COP_DEM_GLO30"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 0.0,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 13.0,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 14.017,
+      "calibrated_log_bf": 1.4753,
+      "posterior_prob": 0.8139,
+      "radial_or_ortho_score": 0.539,
+      "snr_sigma": 11.28
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "candidate_id": "CHT-MENA-613",
+    "plate_path": "docs/plates/CHT-MENA-613.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-MENA-613.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.062,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 0.0,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": null,
+          "core_max_neg_m": 0.0,
+          "core_max_pos_m": 0.0,
+          "snr_sigma": 11.28,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.062
+  },
+  {
+    "theater": "MENA_ARID",
+    "country": "Saudi Arabia",
+    "region": "AlUla North-East - Basalt Funerary & Kite Plain",
+    "zone_id": "MENAW9-SA-03",
+    "lat": 26.995031,
+    "lon": 38.171284,
+    "morphology": "arid_stone_enclosure",
+    "diameter_or_length_m": 28.0,
+    "width_m": 24.0,
+    "relief_amplitude_cm": 9.0,
+    "mean_slope_deg": 0.22,
+    "patch_exg": -0.05,
+    "canopy_occluded": false,
+    "data_sources": [
+      "Esri_z17_1.06m_Optical",
+      "Sentinel1_RTC_SAR",
+      "COP_DEM_GLO30"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 0.0,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 12.999,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 14.016,
+      "calibrated_log_bf": 1.4751,
+      "posterior_prob": 0.8138,
+      "radial_or_ortho_score": 0.645,
+      "snr_sigma": 11.61
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "candidate_id": "CHT-MENA-614",
+    "plate_path": "docs/plates/CHT-MENA-614.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-MENA-614.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.147,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 0.0,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": null,
+          "core_max_neg_m": 0.0,
+          "core_max_pos_m": 0.0,
+          "snr_sigma": 11.61,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.147
+  },
+  {
+    "theater": "MENA_ARID",
+    "country": "Jordan",
+    "region": "Harrat al-Sham - Ruwayshid Far-Southwest Harra Fringe",
+    "zone_id": "MENAW9-JO-14",
+    "lat": 32.394668,
+    "lon": 38.042245,
+    "morphology": "desert_kite",
+    "diameter_or_length_m": 18.0,
+    "width_m": 18.0,
+    "relief_amplitude_cm": 12.4,
+    "mean_slope_deg": 0.44,
+    "patch_exg": -0.0501,
+    "canopy_occluded": false,
+    "data_sources": [
+      "Esri_z18_0.50m_Optical",
+      "Sentinel1_RTC_SAR",
+      "COP_DEM_GLO30"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 0.0,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 12.878,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 13.895,
+      "calibrated_log_bf": 1.4566,
+      "posterior_prob": 0.811,
+      "radial_or_ortho_score": 0.77,
+      "snr_sigma": 10.7
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "candidate_id": "CHT-MENA-615",
+    "plate_path": "docs/plates/CHT-MENA-615.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-MENA-615.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.049,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 0.0,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": null,
+          "core_max_neg_m": 0.0,
+          "core_max_pos_m": 0.0,
+          "snr_sigma": 10.7,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.049
+  },
+  {
+    "theater": "MENA_ARID",
+    "country": "Jordan",
+    "region": "Harrat al-Sham - Qasr Burqu East-Southeast Basalt Harra",
+    "zone_id": "MENAW9-JO-09",
+    "lat": 32.579241,
+    "lon": 38.015772,
+    "morphology": "desert_kite",
+    "diameter_or_length_m": 18.0,
+    "width_m": 18.0,
+    "relief_amplitude_cm": 10.3,
+    "mean_slope_deg": 0.45,
+    "patch_exg": -0.0847,
+    "canopy_occluded": false,
+    "data_sources": [
+      "Esri_z18_0.50m_Optical",
+      "Sentinel1_RTC_SAR",
+      "COP_DEM_GLO30"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 0.0,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 12.813,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 13.83,
+      "calibrated_log_bf": 1.4465,
+      "posterior_prob": 0.8095,
+      "radial_or_ortho_score": 0.624,
+      "snr_sigma": 7.28
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "candidate_id": "CHT-MENA-616",
+    "plate_path": "docs/plates/CHT-MENA-616.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-MENA-616.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.0,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 0.0,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": null,
+          "core_max_neg_m": 0.0,
+          "core_max_pos_m": 0.0,
+          "snr_sigma": 7.28,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.0
+  },
+  {
+    "theater": "MENA_ARID",
+    "country": "Saudi Arabia",
+    "region": "Harrat Khaybar - North-West Mustatil & Kite Field",
+    "zone_id": "MENAW9-SA-01",
+    "lat": 26.008711,
+    "lon": 39.963053,
+    "morphology": "arid_stone_enclosure",
+    "diameter_or_length_m": 18.0,
+    "width_m": 18.0,
+    "relief_amplitude_cm": 27.1,
+    "mean_slope_deg": 1.66,
+    "patch_exg": -0.042,
+    "canopy_occluded": false,
+    "data_sources": [
+      "Esri_z17_1.07m_Optical",
+      "Sentinel1_RTC_SAR",
+      "COP_DEM_GLO30"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 0.0,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 12.76,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 13.777,
+      "calibrated_log_bf": 1.4384,
+      "posterior_prob": 0.8082,
+      "radial_or_ortho_score": 0.881,
+      "snr_sigma": 11.39
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "candidate_id": "CHT-MENA-617",
+    "plate_path": "docs/plates/CHT-MENA-617.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-MENA-617.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.001,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 0.0,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": null,
+          "core_max_neg_m": 0.0,
+          "core_max_pos_m": 0.0,
+          "snr_sigma": 11.39,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.001
+  },
+  {
+    "theater": "MENA_ARID",
+    "country": "Jordan",
+    "region": "Harrat al-Sham - Wisad Pools Far-North Basalt Wheel Field",
+    "zone_id": "MENAW9-JO-22",
+    "lat": 32.057634,
+    "lon": 37.529412,
+    "morphology": "desert_kite",
+    "diameter_or_length_m": 18.0,
+    "width_m": 18.0,
+    "relief_amplitude_cm": 22.9,
+    "mean_slope_deg": 1.5,
+    "patch_exg": -0.0519,
+    "canopy_occluded": false,
+    "data_sources": [
+      "Esri_z18_0.51m_Optical",
+      "Sentinel1_RTC_SAR",
+      "COP_DEM_GLO30"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 0.0,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 12.754,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 13.771,
+      "calibrated_log_bf": 1.4374,
+      "posterior_prob": 0.8081,
+      "radial_or_ortho_score": 0.686,
+      "snr_sigma": 8.57
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "candidate_id": "CHT-MENA-618",
+    "plate_path": "docs/plates/CHT-MENA-618.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-MENA-618.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.088,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 0.0,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": null,
+          "core_max_neg_m": 0.0,
+          "core_max_pos_m": 0.0,
+          "snr_sigma": 8.57,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.088
+  },
+  {
+    "theater": "MENA_ARID",
+    "country": "Saudi Arabia",
+    "region": "Harrat Khaybar - North-West Mustatil & Kite Field",
+    "zone_id": "MENAW9-SA-01",
+    "lat": 26.014362,
+    "lon": 39.963021,
+    "morphology": "arid_stone_enclosure",
+    "diameter_or_length_m": 18.0,
+    "width_m": 18.0,
+    "relief_amplitude_cm": 28.0,
+    "mean_slope_deg": 1.57,
+    "patch_exg": -0.0456,
+    "canopy_occluded": false,
+    "data_sources": [
+      "Esri_z17_1.07m_Optical",
+      "Sentinel1_RTC_SAR",
+      "COP_DEM_GLO30"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 0.0,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 12.694,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 13.711,
+      "calibrated_log_bf": 1.4282,
+      "posterior_prob": 0.8066,
+      "radial_or_ortho_score": 0.725,
+      "snr_sigma": 12.77
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "candidate_id": "CHT-MENA-619",
+    "plate_path": "docs/plates/CHT-MENA-619.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-MENA-619.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.003,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 0.0,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": null,
+          "core_max_neg_m": 0.0,
+          "core_max_pos_m": 0.0,
+          "snr_sigma": 12.77,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.003
+  },
+  {
+    "theater": "MENA_ARID",
+    "country": "Jordan",
+    "region": "Harrat al-Sham - Jabal Qurma North-East Basalt Wheel Plain",
+    "zone_id": "MENAW9-JO-04",
+    "lat": 31.804404,
+    "lon": 37.275541,
+    "morphology": "arid_stone_enclosure",
+    "diameter_or_length_m": 28.0,
+    "width_m": 24.0,
+    "relief_amplitude_cm": 5.2,
+    "mean_slope_deg": 0.7,
+    "patch_exg": -0.0345,
+    "canopy_occluded": false,
+    "data_sources": [
+      "Esri_z18_0.51m_Optical",
+      "Sentinel1_RTC_SAR",
+      "COP_DEM_GLO30"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 0.0,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 12.321,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 13.337,
+      "calibrated_log_bf": 1.3707,
+      "posterior_prob": 0.7975,
+      "radial_or_ortho_score": 0.69,
+      "snr_sigma": 9.48
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "candidate_id": "CHT-MENA-620",
+    "plate_path": "docs/plates/CHT-MENA-620.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-MENA-620.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.094,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 0.0,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": null,
+          "core_max_neg_m": 0.0,
+          "core_max_pos_m": 0.0,
+          "snr_sigma": 9.48,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.094
+  },
+  {
+    "theater": "MENA_ARID",
+    "country": "Jordan",
+    "region": "Harrat al-Sham - Wadi Qattafi North-West Lava Shelf",
+    "zone_id": "MENAW9-JO-10",
+    "lat": 31.935422,
+    "lon": 37.313146,
+    "morphology": "arid_stone_enclosure",
+    "diameter_or_length_m": 28.0,
+    "width_m": 24.0,
+    "relief_amplitude_cm": 4.0,
+    "mean_slope_deg": 0.51,
+    "patch_exg": -0.0724,
+    "canopy_occluded": false,
+    "data_sources": [
+      "Esri_z18_0.51m_Optical",
+      "Sentinel1_RTC_SAR",
+      "COP_DEM_GLO30"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 0.0,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 12.231,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 13.248,
+      "calibrated_log_bf": 1.3569,
+      "posterior_prob": 0.7953,
+      "radial_or_ortho_score": 0.81,
+      "snr_sigma": 8.4
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "candidate_id": "CHT-MENA-621",
+    "plate_path": "docs/plates/CHT-MENA-621.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-MENA-621.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.0,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 0.0,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": null,
+          "core_max_neg_m": 0.0,
+          "core_max_pos_m": 0.0,
+          "snr_sigma": 8.4,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.0
+  },
+  {
+    "theater": "MENA_ARID",
+    "country": "Jordan",
+    "region": "Harrat al-Sham - Qasr Burqu North-Central Kite & Wheel Plain",
+    "zone_id": "MENAW9-JO-02",
+    "lat": 32.727001,
+    "lon": 37.954424,
+    "morphology": "arid_stone_enclosure",
+    "diameter_or_length_m": 18.0,
+    "width_m": 18.0,
+    "relief_amplitude_cm": 9.3,
+    "mean_slope_deg": 1.16,
+    "patch_exg": -0.1006,
+    "canopy_occluded": false,
+    "data_sources": [
+      "Esri_z18_0.50m_Optical",
+      "Sentinel1_RTC_SAR",
+      "COP_DEM_GLO30"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 0.0,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 12.172,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 13.189,
+      "calibrated_log_bf": 1.3479,
+      "posterior_prob": 0.7938,
+      "radial_or_ortho_score": 0.712,
+      "snr_sigma": 12.79
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "candidate_id": "CHT-MENA-622",
+    "plate_path": "docs/plates/CHT-MENA-622.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-MENA-622.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.027,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 0.0,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": null,
+          "core_max_neg_m": 0.0,
+          "core_max_pos_m": 0.0,
+          "snr_sigma": 12.79,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.027
+  },
+  {
+    "theater": "MENA_ARID",
+    "country": "Jordan",
+    "region": "Harrat al-Sham - Wadi Qattafi South-West Basalt Terrace",
+    "zone_id": "MENAW9-JO-17",
+    "lat": 31.811479,
+    "lon": 37.35384,
+    "morphology": "desert_kite",
+    "diameter_or_length_m": 28.0,
+    "width_m": 28.0,
+    "relief_amplitude_cm": 19.9,
+    "mean_slope_deg": 1.15,
+    "patch_exg": -0.0307,
+    "canopy_occluded": false,
+    "data_sources": [
+      "Esri_z18_0.51m_Optical",
+      "Sentinel1_RTC_SAR",
+      "COP_DEM_GLO30"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 0.0,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 11.957,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 12.973,
+      "calibrated_log_bf": 1.3147,
+      "posterior_prob": 0.7883,
+      "radial_or_ortho_score": 0.746,
+      "snr_sigma": 7.09
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "candidate_id": "CHT-MENA-623",
+    "plate_path": "docs/plates/CHT-MENA-623.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-MENA-623.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.033,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 0.0,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": null,
+          "core_max_neg_m": 0.0,
+          "core_max_pos_m": 0.0,
+          "snr_sigma": 7.09,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.033
+  },
+  {
+    "theater": "MENA_ARID",
+    "country": "Saudi Arabia",
+    "region": "Harrat Rahat North-West - Basalt Kite & Pendant Field",
+    "zone_id": "MENAW9-SA-04",
+    "lat": 24.215055,
+    "lon": 39.817806,
+    "morphology": "desert_kite",
+    "diameter_or_length_m": 18.0,
+    "width_m": 18.0,
+    "relief_amplitude_cm": 17.4,
+    "mean_slope_deg": 1.53,
+    "patch_exg": -0.0589,
+    "canopy_occluded": false,
+    "data_sources": [
+      "Esri_z17_1.09m_Optical",
+      "Sentinel1_RTC_SAR",
+      "COP_DEM_GLO30"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 0.0,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 11.935,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 12.952,
+      "calibrated_log_bf": 1.3114,
+      "posterior_prob": 0.7877,
+      "radial_or_ortho_score": 0.794,
+      "snr_sigma": 6.29
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "PENDING",
+    "redteam_reason": "",
+    "candidate_id": "CHT-MENA-624",
+    "plate_path": "docs/plates/CHT-MENA-624.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-MENA-624.npz",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.005,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 0.0,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": null,
+          "core_max_neg_m": 0.0,
+          "core_max_pos_m": 0.0,
+          "snr_sigma": 6.29,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "optical_canopy_frac": 0.005
+  }
+]

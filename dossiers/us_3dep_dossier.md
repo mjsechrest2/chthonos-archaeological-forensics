@@ -1,7 +1,7 @@
 # Theater 4: United States — 1m USGS 3DEP Bare-Earth LiDAR Woodland & Mesa Survey
 
-**Pipeline:** CHTHONOS v3.0 (Operation Full-Spectrum) Multi-Modal Archaeological Forensics  
-**Generated (UTC):** 2026-12-14T02:47:39Z  
+**Pipeline:** CHTHONOS v3.1 (Operation New Horizons) Multi-Modal Archaeological Forensics  
+**Generated (UTC):** 2026-12-14T04:03:58Z  
 **Sensors:** USGS 3DEP 1m LiDAR DTM (Planetary Computer), Sentinel-2 L2A, Esri 0.3m–0.6m Optical  
 **Exclusion Registries:** NPS National Register of Historic Places (NRHP), Wikidata SPARQL, OSM Overpass  
 
@@ -17,6 +17,10 @@
 | Red-Team Falsified Kills | 45 (95.7% kill rate) |
 | Kills Breakdown (Modern / Natural / Known / Low-SNR) | 21 / 24 / 0 / 0 |
 
+### Theater Master Composite Evidence Plate
+
+![US_3DEP_LIDAR Master Plate](../docs/plates/theater_us_3dep_plate.jpg)
+
 ---
 
 ## 2. Ironclad Uncharted Candidate Catalog
@@ -24,7 +28,7 @@
 | Candidate ID | Region | WGS84 (Lat, Lon) | Morphology | Size (m) | Relief (cm) | Cal Log-BF | Platt P | Nearest Known | Verification |
 |---|---|---|---|---:|---:|---:|---:|---|---|
 | **CHT-US-024** | Alabama — Black Warrior River Wooded Terrace (Hale Co.) | `33.042228, -87.602188` | barrow mound | 22.0 × 22.0 | 118 | 1.70 | 0.845 | > 1,500 m | [Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=33.042228,-87.602188&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@33.042228,-87.602188,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=33.042228&mlon=-87.602188#map=17/33.042228/-87.602188) |
-| **CHT-US-019** | New Mexico — Chaco East / Torreon Bench (Sandoval Co.) | `35.935006, -107.485351` | rectilinear enclosure | 32.0 × 32.0 | 113 | 1.47 | 0.813 | > 1,500 m | [Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=35.935006,-107.485351&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@35.935006,-107.485351,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=35.935006&mlon=-107.485351#map=17/35.935006/-107.485351) |
+| **CHT-US-019** | New Mexico — Chaco East / Torreon Bench (Sandoval Co.) | `35.935006, -107.485351` | rectilinear enclosure | 35.0 × 35.0 | 113 | 1.47 | 0.813 | > 1,500 m | [Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=35.935006,-107.485351&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@35.935006,-107.485351,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=35.935006&mlon=-107.485351#map=17/35.935006/-107.485351) |
 
 ### Individual Candidate Forensic Profiles
 
@@ -38,7 +42,7 @@
 
 #### CHT-US-019 — Rectilinear Enclosure (New Mexico — Chaco East / Torreon Bench (Sandoval Co.))
 - **Coordinates:** `35.935006, -107.485351` ([Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=35.935006,-107.485351&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@35.935006,-107.485351,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=35.935006&mlon=-107.485351#map=17/35.935006/-107.485351))
-- **Dimensions & Relief:** 32.0 m × 32.0 m; relief amplitude `113.4 cm`; canopy occluded: `False`
+- **Dimensions & Relief:** 35.0 m × 35.0 m; relief amplitude `113.4 cm`; canopy occluded: `False`
 - **4-Family Evidence Log-BF:** A (LiDAR) `13.02` | B (S2 Cropmark) `0.27` | C (SAR/Optical) `0.00` | D (Context) `0.88` → Calibrated `1.47` (Platt `P = 0.813`)
 - **Visual Red-Team Justification:** Visual audit (3DEP VAT/SLRM/SVF/Optical): crisp ~35m×35m horseshoe/rectilinear rubble-mound enclosure (+45cm raised perimeter walls on W/N/SE enclosing a sunken -30cm circular central depression, Sym=0.78, SNR=13.8σ) on flat San Juan Basin sagebrush bench (Chaco East), isolated from washes/roads with zero NRHP/Wikidata/OSM record — classic Ancestral Puebloan small-house roomblock + kiva morphology.
 

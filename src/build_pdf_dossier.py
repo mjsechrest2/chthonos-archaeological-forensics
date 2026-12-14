@@ -113,6 +113,7 @@ THEATER_DISPLAY = {
     "ESTONIA_MAAAMET_1M": ("Estonia", "Maa-amet 1m LiDAR DTM"),
     "FRANCE_LIDAR_HD": ("France (IGN LiDAR HD)", "IGN LiDAR HD 0.5m DTM"),
     "GERMANY_BRANDENBURG_DGM": ("Germany (Brandenburg)", "LGB GeoBasis-BB 1m DGM1"),
+    "SCOTLAND_LIDAR_1M": ("Scotland (SRSP 1m LiDAR)", "SRSP 1m Bare-Earth DTM"),
 }
 
 MORPH_LABELS = {
@@ -254,7 +255,7 @@ def select_flagships(survivors: List[Dict[str, Any]], max_count: int = 10) -> Li
 class NumberedCanvas(canvas.Canvas):
     """Canvas with subtle editorial header/footer and Page X of Y numbering."""
 
-    def __init__(self, *args, version_label: str = "v3.0", codename: str = "Operation Full-Spectrum", **kwargs):
+    def __init__(self, *args, version_label: str = "v3.1", codename: str = "Operation New Horizons", **kwargs):
         super().__init__(*args, **kwargs)
         self._saved_page_states: List[dict] = []
         self._version_label = version_label

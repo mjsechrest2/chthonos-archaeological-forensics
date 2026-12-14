@@ -1,7 +1,7 @@
 # Theater 1: United Kingdom (England) — 1m Bare-Earth LiDAR Sub-Canopy Survey
 
-**Pipeline:** CHTHONOS v3.0 (Operation Full-Spectrum) Multi-Modal Archaeological Forensics  
-**Generated (UTC):** 2026-12-14T02:47:39Z  
+**Pipeline:** CHTHONOS v3.1 (Operation New Horizons) Multi-Modal Archaeological Forensics  
+**Generated (UTC):** 2026-12-14T04:03:58Z  
 **Sensors:** UK Environment Agency 1m LiDAR DTM (2022 Composite), Sentinel-2 L2A Multi-Season Cropmarks, Esri 0.3m–0.6m Optical  
 **Exclusion Registries:** Historic England NHLE (Scheduled Monuments & Listed Buildings), Wikidata SPARQL, OSM Overpass  
 
@@ -17,6 +17,10 @@
 | Red-Team Falsified Kills | 50 (90.9% kill rate) |
 | Kills Breakdown (Modern / Natural / Known / Low-SNR) | 38 / 12 / 0 / 0 |
 
+### Theater Master Composite Evidence Plate
+
+![UK_ENGLAND_LIDAR Master Plate](../docs/plates/theater_uk_england_plate.jpg)
+
 ---
 
 ## 2. Ironclad Uncharted Candidate Catalog
@@ -24,8 +28,8 @@
 | Candidate ID | Region | WGS84 (Lat, Lon) | Morphology | Size (m) | Relief (cm) | Cal Log-BF | Platt P | Nearest Known | Verification |
 |---|---|---|---|---:|---:|---:|---:|---|---|
 | **CHT-UK-034** | Hampshire - New Forest (Hatchet Moor / Beaulieu Heath) | `50.810713, -1.497348` | barrow mound | 34.0 × 34.0 | 82 | 1.70 | 0.845 | 378 m | [Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=50.810713,-1.497348&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@50.810713,-1.497348,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=50.810713&mlon=-1.497348#map=17/50.810713/-1.497348) · [NHLE Map](https://historicengland.org.uk/listing/the-list/map-search?clearresults=True) |
-| **CHT-UK-036** | Dorset - Hartland / Stoborough Heath | `50.669936, -2.079835` | barrow mound | 34.0 × 34.0 | 95 | 1.49 | 0.817 | > 1,500 m | [Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=50.669936,-2.079835&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@50.669936,-2.079835,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=50.669936&mlon=-2.079835#map=17/50.669936/-2.079835) · [NHLE Map](https://historicengland.org.uk/listing/the-list/map-search?clearresults=True) |
-| **CHT-UK-029** | Norfolk - Thetford Forest (Santon / Grimes Graves Fringe) | `52.453651, 0.676059` | rectilinear enclosure | 32.0 × 32.0 | 114 | 1.35 | 0.795 | 416 m | [Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=52.453651,0.676059&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@52.453651,0.676059,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=52.453651&mlon=0.676059#map=17/52.453651/0.676059) · [NHLE Map](https://historicengland.org.uk/listing/the-list/map-search?clearresults=True) |
+| **CHT-UK-036** | Dorset - Hartland / Stoborough Heath | `50.669936, -2.079835` | barrow mound | 22.0 × 22.0 | 95 | 1.49 | 0.817 | > 1,500 m | [Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=50.669936,-2.079835&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@50.669936,-2.079835,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=50.669936&mlon=-2.079835#map=17/50.669936/-2.079835) · [NHLE Map](https://historicengland.org.uk/listing/the-list/map-search?clearresults=True) |
+| **CHT-UK-029** | Norfolk - Thetford Forest (Santon / Grimes Graves Fringe) | `52.453651, 0.676059` | rectilinear enclosure | 60.0 × 45.0 | 114 | 1.35 | 0.795 | 416 m | [Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=52.453651,0.676059&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@52.453651,0.676059,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=52.453651&mlon=0.676059#map=17/52.453651/0.676059) · [NHLE Map](https://historicengland.org.uk/listing/the-list/map-search?clearresults=True) |
 
 ### Individual Candidate Forensic Profiles
 
@@ -39,7 +43,7 @@
 
 #### CHT-UK-036 — Barrow Mound (Dorset - Hartland / Stoborough Heath)
 - **Coordinates:** `50.669936, -2.079835` ([Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=50.669936,-2.079835&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@50.669936,-2.079835,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=50.669936&mlon=-2.079835#map=17/50.669936/-2.079835) · [NHLE Map](https://historicengland.org.uk/listing/the-list/map-search?clearresults=True))
-- **Dimensions & Relief:** 34.0 m × 34.0 m; relief amplitude `95.2 cm`; canopy occluded: `True`
+- **Dimensions & Relief:** 22.0 m × 22.0 m; relief amplitude `95.2 cm`; canopy occluded: `True`
 - **4-Family Evidence Log-BF:** A (LiDAR) `13.20` | B (S2 Cropmark) `0.00` | C (SAR/Optical) `1.10` | D (Context) `0.00` → Calibrated `1.49` (Platt `P = 0.817`)
 - **Visual Red-Team Justification:** Visual audit (EA 1m VAT/SLRM/SVF/Optical): crisp 22m circular positive barrow mound (+60cm dome, Sym=0.93, P=0.817) on Hartland/Stoborough Heath paired with a prominent 42m circular ring-barrow (+130cm rampart with central saucer) 60m due North, zero NHLE/Wikidata/OSM heritage record and zero modern buildings.
 
@@ -47,7 +51,7 @@
 
 #### CHT-UK-029 — Rectilinear Enclosure (Norfolk - Thetford Forest (Santon / Grimes Graves Fringe))
 - **Coordinates:** `52.453651, 0.676059` ([Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=52.453651,0.676059&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@52.453651,0.676059,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=52.453651&mlon=0.676059#map=17/52.453651/0.676059) · [NHLE Map](https://historicengland.org.uk/listing/the-list/map-search?clearresults=True))
-- **Dimensions & Relief:** 32.0 m × 32.0 m; relief amplitude `114.1 cm`; canopy occluded: `True`
+- **Dimensions & Relief:** 60.0 m × 45.0 m; relief amplitude `114.1 cm`; canopy occluded: `True`
 - **4-Family Evidence Log-BF:** A (LiDAR) `11.40` | B (S2 Cropmark) `0.00` | C (SAR/Optical) `1.10` | D (Context) `1.20` → Calibrated `1.35` (Platt `P = 0.795`)
 - **Visual Red-Team Justification:** Visual audit (EA 1m VAT/SLRM/SVF/Optical): crisp sub-canopy rectilinear double bank-and-ditch earthwork enclosure corner (+35..+55cm straight banks flanked by -35cm ditches, Sym=0.74, SNR=11.0σ) completely concealed beneath unbroken Thetford Forest canopy (zero tracks/roads in optical Panel 4, 416m from nearest NHLE monument — candidate ancient/medieval Breckland rectilinear enclosure or warren bank).
 

@@ -1,5 +1,5 @@
 """
-CHTHONOS v3.0 ("Operation Full-Spectrum") — Adversarial Red-Team Falsification Engine & Forensic Catalog Exporter.
+CHTHONOS v3.1 ("Operation New Horizons") — Adversarial Red-Team Falsification Engine & Forensic Catalog Exporter.
 
 Implements:
 1. Automated Mundane-Null Competition tests on real `.npz` multi-modal patches:
@@ -43,8 +43,11 @@ from .plate_generator import (
     render_theater_master_plate,
 )
 
+SURVIVOR_STATUSES = {"IRONCLAD_SURVIVOR", "VISUAL_PRIORITY_TIER2"}
+
 VALID_VERDICTS = {
     "IRONCLAD_SURVIVOR",
+    "VISUAL_PRIORITY_TIER2",
     "PROVISIONAL_HOLD",
     "KILLED_MODERN",
     "KILLED_NATURAL",
@@ -137,10 +140,17 @@ THEATER_META: Dict[str, Dict[str, str]] = {
         "sensors": "LGB GeoBasis-BB 1m DGM1 Bare-Earth LiDAR DTM (EPSG:25833), Sentinel-2 L2A, Esri 0.3m–0.6m Optical",
         "registries": "Wikidata SPARQL, OSM Overpass (historic/archaeological_site), Modern Infrastructure Exclusion",
     },
+    "SCOTLAND_LIDAR_1M": {
+        "slug": "scotland_lidar",
+        "dossier_file": "scotland_lidar_dossier.md",
+        "title": "Theater 13: Scotland — 1m Bare-Earth LiDAR DTM Survey (Borders, Lothian, Strathmore & Fife)",
+        "sensors": "Scottish Remote Sensing Portal (SRSP / Scottish Government) 1m Bare-Earth LiDAR DTM (EPSG:27700), Sentinel-2 L2A, Esri 0.3m–0.6m Optical",
+        "registries": "Wikidata SPARQL, OSM Overpass (historic/archaeological_site), Modern Infrastructure Exclusion (pending HES Trove/Canmore cross-check)",
+    },
     "NORTH_AFRICA_ARID": {
         "slug": "north_africa_arid",
         "dossier_file": "north_africa_arid_dossier.md",
-        "title": "Theater 13: North Africa (Arid Sahara / Atlas Margin) — High-Res Optical & C-Band SAR Survey",
+        "title": "Theater 14: North Africa (Arid Sahara / Atlas Margin) — High-Res Optical & C-Band SAR Survey",
         "sensors": "Esri World Imagery (0.3m–0.6m), Sentinel-1 RTC C-Band SAR (VV/VH), COP-DEM",
         "registries": "Wikidata SPARQL, Pleiades Gazetteer, OSM Overpass",
     },
@@ -681,7 +691,7 @@ def export_audit_and_catalogs(
         return float(s.get("calibrated_log_bf", s.get("raw_log_bf", 0.0)) or 0.0)
 
     all_sorted = sorted(audited_candidates, key=_bf_key, reverse=True)
-    survivors = [c for c in all_sorted if c.get("redteam_status") == "IRONCLAD_SURVIVOR"]
+    survivors = [c for c in all_sorted if c.get("redteam_status") in SURVIVOR_STATUSES]
     holds = [c for c in all_sorted if c.get("redteam_status") == "PROVISIONAL_HOLD"]
     kills = [c for c in all_sorted if str(c.get("redteam_status", "")).startswith("KILLED_")]
 
@@ -709,7 +719,7 @@ def export_audit_and_catalogs(
             },
         )
         d["total_audited"] += 1
-        if st == "IRONCLAD_SURVIVOR":
+        if st in SURVIVOR_STATUSES:
             d["ironclad_survivors"] += 1
         elif st == "PROVISIONAL_HOLD":
             d["provisional_holds"] += 1
@@ -815,6 +825,8 @@ def _verification_links(lat: float, lon: float, theater: str) -> str:
         extra = f" · [Géoportail IGN](https://www.geoportail.gouv.fr/carte)"
     elif theater == "GERMANY_BRANDENBURG_DGM":
         extra = f" · [Brandenburg Viewer (LGB)](https://bb-viewer.geobasis-bb.de/)"
+    elif theater == "SCOTLAND_LIDAR_1M":
+        extra = f" · [Trove.scot (HES/Canmore)](https://www.trove.scot/) · [Scottish Remote Sensing Portal](https://remotesensingdata.gov.scot/)"
     return f"{gm} · {ge} · {osm}{extra}"
 
 
@@ -835,7 +847,7 @@ def generate_theater_dossiers(
         th_recs = [r for r in records if r.get("theater") == theater]
         if not th_recs and theater == "NORTH_AFRICA_ARID":
             continue
-        th_surv = [r for r in th_recs if r.get("redteam_status") == "IRONCLAD_SURVIVOR"]
+        th_surv = [r for r in th_recs if r.get("redteam_status") in SURVIVOR_STATUSES]
         th_holds = [r for r in th_recs if r.get("redteam_status") == "PROVISIONAL_HOLD"]
         th_kills = [r for r in th_recs if str(r.get("redteam_status", "")).startswith("KILLED_")]
         st = by_th.get(theater, {})

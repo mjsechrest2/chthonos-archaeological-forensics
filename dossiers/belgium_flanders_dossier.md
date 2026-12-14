@@ -1,7 +1,7 @@
 # Theater 8: Belgium (Flanders / Kempen & Forests) — 1m DHMV II Bare-Earth LiDAR Survey
 
-**Pipeline:** CHTHONOS v3.0 (Operation Full-Spectrum) Multi-Modal Archaeological Forensics  
-**Generated (UTC):** 2026-12-14T02:47:39Z  
+**Pipeline:** CHTHONOS v3.1 (Operation New Horizons) Multi-Modal Archaeological Forensics  
+**Generated (UTC):** 2026-12-14T04:03:58Z  
 **Sensors:** Digitaal Vlaanderen DHMV II 1m Bare-Earth LiDAR DTM, Sentinel-2 L2A, Esri 0.3m–0.6m Optical  
 **Exclusion Registries:** Wikidata SPARQL, OSM Overpass (historic/archaeological_site), Modern Infrastructure Exclusion  
 
@@ -17,19 +17,23 @@
 | Red-Team Falsified Kills | 25 (92.6% kill rate) |
 | Kills Breakdown (Modern / Natural / Known / Low-SNR) | 16 / 9 / 0 / 0 |
 
+### Theater Master Composite Evidence Plate
+
+![BELGIUM_FLANDERS_DHMV Master Plate](../docs/plates/theater_belgium_flanders_plate.jpg)
+
 ---
 
 ## 2. Ironclad Uncharted Candidate Catalog
 
 | Candidate ID | Region | WGS84 (Lat, Lon) | Morphology | Size (m) | Relief (cm) | Cal Log-BF | Platt P | Nearest Known | Verification |
 |---|---|---|---|---:|---:|---:|---:|---|---|
-| **CHT-BE-008** | Ravels Wolfsdonk | `51.382134, 4.976413` | rectilinear enclosure | 96.0 × 96.0 | 134 | 1.14 | 0.758 | > 1,500 m | [Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=51.382134,4.976413&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@51.382134,4.976413,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=51.382134&mlon=4.976413#map=17/51.382134/4.976413) · [Geopunt Vlaanderen](https://www.geopunt.be/) |
+| **CHT-BE-008** | Ravels Wolfsdonk | `51.382134, 4.976413` | rectilinear enclosure | 96.0 × 80.0 | 134 | 1.14 | 0.758 | > 1,500 m | [Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=51.382134,4.976413&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@51.382134,4.976413,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=51.382134&mlon=4.976413#map=17/51.382134/4.976413) · [Geopunt Vlaanderen](https://www.geopunt.be/) |
 
 ### Individual Candidate Forensic Profiles
 
 #### CHT-BE-008 — Rectilinear Enclosure (Ravels Wolfsdonk)
 - **Coordinates:** `51.382134, 4.976413` ([Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=51.382134,4.976413&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@51.382134,4.976413,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=51.382134&mlon=4.976413#map=17/51.382134/4.976413) · [Geopunt Vlaanderen](https://www.geopunt.be/))
-- **Dimensions & Relief:** 96.0 m × 96.0 m; relief amplitude `134.1 cm`; canopy occluded: `True`
+- **Dimensions & Relief:** 96.0 m × 80.0 m; relief amplitude `134.1 cm`; canopy occluded: `True`
 - **4-Family Evidence Log-BF:** A (LiDAR) `10.84` | B (S2 Cropmark) `0.00` | C (SAR/Optical) `0.00` | D (Context) `1.20` → Calibrated `1.14` (Platt `P = 0.758`)
 - **Visual Red-Team Justification:** Visual audit (1m Flanders DHMV II VAT/SLRM/SVF + Optical): extraordinary ~96m x 80m sub-canopy rounded-corner ('playing-card') rectilinear/oval bank-and-ditch earthwork enclosure (+25cm rampart, -22cm continuous flanking ditch clearly symmetric in both E-W and N-S cross-sections, SNR=8.77sigma, Sym/Ortho=0.87, P=0.758) beneath unbroken Campine forest in Ravels Wolfsdonk, stratigraphically pre-dating straight modern forestry tracks and plantation ridges that cut across it; zero Wikidata/OSM overlap.
 

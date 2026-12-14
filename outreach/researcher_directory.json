@@ -1,5 +1,5 @@
 {
-  "project": "CHTHONOS v3.0 — Operation Full-Spectrum: Multi-Modal Archaeological Forensics",
+  "project": "CHTHONOS v3.1 — Operation New Horizons: Multi-Modal Archaeological Forensics",
   "investigator": "Michael Sechrest",
   "portal_url": "https://mjsechrest2.github.io/chthonos-archaeological-forensics/",
   "repository_url": "https://github.com/mjsechrest2/chthonos-archaeological-forensics",
@@ -645,6 +645,55 @@
           "secondary_email": "praehist@geschkult.fu-berlin.de",
           "portal_url": "https://www.geschkult.fu-berlin.de/e/praehist/",
           "verification_source": "fu-berlin.de"
+        }
+      ]
+    },
+    {
+      "theater_id": "SCOTLAND_LIDAR_1M",
+      "theater_name": "Scotland — Borders, East Lothian, Strathmore & Fife Bare-Earth LiDAR (SRSP 1m DTM)",
+      "contacts": [
+        {
+          "organization": "Historic Environment Scotland (HES) — National Record of the Historic Environment (Trove.scot / Canmore)",
+          "contact_name": "HES Archives & Trove/Canmore Team",
+          "role": "National archaeological archive (Trove.scot / legacy Canmore), Scheduled Monuments & HER enquiries",
+          "email": "archives@hes.scot",
+          "secondary_email": "trove@hes.scot",
+          "portal_url": "https://www.trove.scot/",
+          "verification_source": "historicenvironment.scot / hes.scot"
+        },
+        {
+          "organization": "Historic Environment Scotland (HES) — National Collection of Aerial Photography (NCAP) & Heritage Directorate",
+          "contact_name": "NCAP & Aerial Survey Team",
+          "role": "Aerial imagery, historic survey collections, and remote-sensing digital archives",
+          "email": "ncap@hes.scot",
+          "secondary_email": "HMEnquiries@hes.scot",
+          "portal_url": "https://www.historicenvironment.scot/",
+          "verification_source": "historicenvironment.scot"
+        },
+        {
+          "organization": "University of Glasgow — Archaeology (School of Humanities)",
+          "contact_name": "Dr. Tessa Poller & Prof. Michael Given",
+          "role": "LiDAR & 3D landscape visualization (SERF Hillforts Programme) and Professor of Landscape Archaeology",
+          "email": "Tessa.Poller@glasgow.ac.uk",
+          "secondary_email": "Michael.Given@glasgow.ac.uk",
+          "portal_url": "https://www.gla.ac.uk/schools/humanities/staff/",
+          "verification_source": "gla.ac.uk"
+        },
+        {
+          "organization": "University of Aberdeen — Department of Archaeology (School of Geosciences)",
+          "contact_name": "Prof. Gordon Noble",
+          "role": "Professor of Archaeology (Digital archaeology, landscape mapping, Neolithic/Bronze Age & Pictish monuments)",
+          "email": "g.noble@abdn.ac.uk",
+          "portal_url": "https://www.abdn.ac.uk/geosciences/people",
+          "verification_source": "abdn.ac.uk"
+        },
+        {
+          "organization": "University of Edinburgh — School of History, Classics and Archaeology",
+          "contact_name": "Prof. Ian Ralston",
+          "role": "Abercromby Professor of Later European Prehistory & Field Archaeology (Scottish hillforts & Iron Age enclosures)",
+          "email": "Ian.Ralston@ed.ac.uk",
+          "portal_url": "https://www.ed.ac.uk/history-classics-archaeology/",
+          "verification_source": "ed.ac.uk"
         }
       ]
     }

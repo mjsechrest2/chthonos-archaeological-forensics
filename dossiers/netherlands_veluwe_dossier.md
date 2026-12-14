@@ -1,7 +1,7 @@
 # Theater 2: Netherlands (Veluwe & Heuvelrug) — 0.5m AHN4 Bare-Earth LiDAR Survey
 
-**Pipeline:** CHTHONOS v3.0 (Operation Full-Spectrum) Multi-Modal Archaeological Forensics  
-**Generated (UTC):** 2026-12-14T02:47:39Z  
+**Pipeline:** CHTHONOS v3.1 (Operation New Horizons) Multi-Modal Archaeological Forensics  
+**Generated (UTC):** 2026-12-14T04:03:58Z  
 **Sensors:** PDOK AHN4 0.5m Bare-Earth LiDAR DTM, Sentinel-2 L2A, Esri 0.3m–0.6m Optical  
 **Exclusion Registries:** Wikidata SPARQL, OSM Overpass (historic/archaeological_site), Modern Infrastructure Exclusion  
 
@@ -17,6 +17,10 @@
 | Red-Team Falsified Kills | 55 (85.9% kill rate) |
 | Kills Breakdown (Modern / Natural / Known / Low-SNR) | 32 / 23 / 0 / 0 |
 
+### Theater Master Composite Evidence Plate
+
+![NETHERLANDS_AHN4 Master Plate](../docs/plates/theater_netherlands_veluwe_plate.jpg)
+
 ---
 
 ## 2. Ironclad Uncharted Candidate Catalog
@@ -24,11 +28,11 @@
 | Candidate ID | Region | WGS84 (Lat, Lon) | Morphology | Size (m) | Relief (cm) | Cal Log-BF | Platt P | Nearest Known | Verification |
 |---|---|---|---|---:|---:|---:|---:|---|---|
 | **CHT-NL-003** | Gelderland - Veluwe (Hoog Buurlo / Radio Kootwijk Woods) | `52.169540, 5.878102` | annular ringwork | 36.0 × 36.0 | 154 | 1.83 | 0.862 | > 1,500 m | [Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=52.169540,5.878102&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@52.169540,5.878102,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=52.169540&mlon=5.878102#map=17/52.169540/5.878102) · [AHN Viewer](https://www.ahn.nl/ahn-viewer) |
-| **CHT-NL-004** | Gelderland - Veluwezoom (Onzalige Bossen) | `52.047154, 6.038272` | barrow mound | 22.0 × 22.0 | 222 | 1.75 | 0.852 | > 1,500 m | [Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=52.047154,6.038272&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@52.047154,6.038272,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=52.047154&mlon=6.038272#map=17/52.047154/6.038272) · [AHN Viewer](https://www.ahn.nl/ahn-viewer) |
-| **CHT-NL-015** | Gelderland - Veluwe (Ede / Ginkelse Bos) | `52.050026, 5.747320` | barrow mound | 34.0 × 34.0 | 77 | 1.64 | 0.838 | > 1,500 m | [Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=52.050026,5.747320&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@52.050026,5.747320,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=52.050026&mlon=5.747320#map=17/52.050026/5.747320) · [AHN Viewer](https://www.ahn.nl/ahn-viewer) |
-| **CHT-NL-014** | Gelderland - Veluwe (Loenermark Woods) | `52.100082, 6.002935` | barrow mound | 52.0 × 52.0 | 60 | 1.57 | 0.828 | > 1,500 m | [Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=52.100082,6.002935&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@52.100082,6.002935,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=52.100082&mlon=6.002935#map=17/52.100082/6.002935) · [AHN Viewer](https://www.ahn.nl/ahn-viewer) |
+| **CHT-NL-004** | Gelderland - Veluwezoom (Onzalige Bossen) | `52.047154, 6.038272` | barrow mound | 24.0 × 24.0 | 222 | 1.75 | 0.852 | > 1,500 m | [Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=52.047154,6.038272&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@52.047154,6.038272,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=52.047154&mlon=6.038272#map=17/52.047154/6.038272) · [AHN Viewer](https://www.ahn.nl/ahn-viewer) |
+| **CHT-NL-015** | Gelderland - Veluwe (Ede / Ginkelse Bos) | `52.050026, 5.747320` | barrow mound | 65.0 × 34.0 | 77 | 1.64 | 0.838 | > 1,500 m | [Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=52.050026,5.747320&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@52.050026,5.747320,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=52.050026&mlon=5.747320#map=17/52.050026/5.747320) · [AHN Viewer](https://www.ahn.nl/ahn-viewer) |
+| **CHT-NL-014** | Gelderland - Veluwe (Loenermark Woods) | `52.100082, 6.002935` | barrow mound | 38.0 × 38.0 | 60 | 1.57 | 0.828 | > 1,500 m | [Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=52.100082,6.002935&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@52.100082,6.002935,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=52.100082&mlon=6.002935#map=17/52.100082/6.002935) · [AHN Viewer](https://www.ahn.nl/ahn-viewer) |
 | **CHT-NL-203** | Gelderland - Veluwe (Vierhouten East / Gortelse Bos) | `52.310742, 5.874354` | barrow mound | 22.0 × 22.0 | 93 | 1.52 | 0.820 | > 1,500 m | [Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=52.310742,5.874354&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@52.310742,5.874354,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=52.310742&mlon=5.874354#map=17/52.310742/5.874354) · [AHN Viewer](https://www.ahn.nl/ahn-viewer) |
-| **CHT-NL-112** | Gelderland - Veluwe (Wolfheze / Bilderberg Woods) | `52.009036, 5.801602` | barrow mound | 34.0 × 34.0 | 36 | 1.12 | 0.753 | > 1,500 m | [Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=52.009036,5.801602&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@52.009036,5.801602,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=52.009036&mlon=5.801602#map=17/52.009036/5.801602) · [AHN Viewer](https://www.ahn.nl/ahn-viewer) |
+| **CHT-NL-112** | Gelderland - Veluwe (Wolfheze / Bilderberg Woods) | `52.009036, 5.801602` | barrow mound | 30.0 × 30.0 | 36 | 1.12 | 0.753 | > 1,500 m | [Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=52.009036,5.801602&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@52.009036,5.801602,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=52.009036&mlon=5.801602#map=17/52.009036/5.801602) · [AHN Viewer](https://www.ahn.nl/ahn-viewer) |
 
 ### Individual Candidate Forensic Profiles
 
@@ -42,7 +46,7 @@
 
 #### CHT-NL-004 — Barrow Mound (Gelderland - Veluwezoom (Onzalige Bossen))
 - **Coordinates:** `52.047154, 6.038272` ([Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=52.047154,6.038272&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@52.047154,6.038272,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=52.047154&mlon=6.038272#map=17/52.047154/6.038272) · [AHN Viewer](https://www.ahn.nl/ahn-viewer))
-- **Dimensions & Relief:** 22.0 m × 22.0 m; relief amplitude `222.2 cm`; canopy occluded: `True`
+- **Dimensions & Relief:** 24.0 m × 24.0 m; relief amplitude `222.2 cm`; canopy occluded: `True`
 - **4-Family Evidence Log-BF:** A (LiDAR) `14.00` | B (S2 Cropmark) `0.00` | C (SAR/Optical) `1.10` | D (Context) `1.20` → Calibrated `1.75` (Platt `P = 0.852`)
 - **Visual Red-Team Justification:** Visual audit (0.5m AHN4 VAT/SLRM/SVF/Optical): textbook 24m sub-canopy Veluwe Bronze Age/Neolithic burial barrow (grafheuvel, +135cm dome) ringed by a crisp continuous -55cm circular ring-ditch, completely invisible beneath unbroken deciduous canopy with zero heritage record.
 
@@ -50,7 +54,7 @@
 
 #### CHT-NL-015 — Barrow Mound (Gelderland - Veluwe (Ede / Ginkelse Bos))
 - **Coordinates:** `52.050026, 5.747320` ([Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=52.050026,5.747320&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@52.050026,5.747320,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=52.050026&mlon=5.747320#map=17/52.050026/5.747320) · [AHN Viewer](https://www.ahn.nl/ahn-viewer))
-- **Dimensions & Relief:** 34.0 m × 34.0 m; relief amplitude `76.8 cm`; canopy occluded: `True`
+- **Dimensions & Relief:** 65.0 m × 34.0 m; relief amplitude `76.8 cm`; canopy occluded: `True`
 - **4-Family Evidence Log-BF:** A (LiDAR) `12.81` | B (S2 Cropmark) `0.72` | C (SAR/Optical) `1.10` | D (Context) `1.20` → Calibrated `1.64` (Platt `P = 0.838`)
 - **Visual Red-Team Justification:** Visual audit (0.5m AHN4 VAT/SLRM/SVF/Optical): extraordinary sub-canopy cluster of three crisp geometric earthworks (central 24m circular ring-bank +55cm, Sym=0.97; twin 24m circular ring-bank 45m N; 65m×20m elongated oval ring-bank/langbed 55m NW) completely invisible under unbroken Veluwe forest canopy (candidate prehistoric barrow/langbed vs historic military earthwork — pending RCE/Archis check).
 
@@ -58,7 +62,7 @@
 
 #### CHT-NL-014 — Barrow Mound (Gelderland - Veluwe (Loenermark Woods))
 - **Coordinates:** `52.100082, 6.002935` ([Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=52.100082,6.002935&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@52.100082,6.002935,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=52.100082&mlon=6.002935#map=17/52.100082/6.002935) · [AHN Viewer](https://www.ahn.nl/ahn-viewer))
-- **Dimensions & Relief:** 52.0 m × 52.0 m; relief amplitude `59.5 cm`; canopy occluded: `True`
+- **Dimensions & Relief:** 38.0 m × 38.0 m; relief amplitude `59.5 cm`; canopy occluded: `True`
 - **4-Family Evidence Log-BF:** A (LiDAR) `12.82` | B (S2 Cropmark) `0.00` | C (SAR/Optical) `1.10` | D (Context) `1.20` → Calibrated `1.57` (Platt `P = 0.828`)
 - **Visual Red-Team Justification:** Visual audit (0.5m AHN4 VAT/SLRM/SVF/Optical): unmistakable ~38m sub-canopy circular Veluwe burial barrow (grafheuvel, +45cm symmetrical dome with slight central pit, Sym=0.91, SNR=10.8σ) completely concealed beneath pine/oak canopy with zero Wikidata/OSM record.
 
@@ -74,7 +78,7 @@
 
 #### CHT-NL-112 — Barrow Mound (Gelderland - Veluwe (Wolfheze / Bilderberg Woods))
 - **Coordinates:** `52.009036, 5.801602` ([Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=52.009036,5.801602&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@52.009036,5.801602,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=52.009036&mlon=5.801602#map=17/52.009036/5.801602) · [AHN Viewer](https://www.ahn.nl/ahn-viewer))
-- **Dimensions & Relief:** 34.0 m × 34.0 m; relief amplitude `36.1 cm`; canopy occluded: `False`
+- **Dimensions & Relief:** 30.0 m × 30.0 m; relief amplitude `36.1 cm`; canopy occluded: `False`
 - **4-Family Evidence Log-BF:** A (LiDAR) `10.66` | B (S2 Cropmark) `0.00` | C (SAR/Optical) `0.00` | D (Context) `1.20` → Calibrated `1.12` (Platt `P = 0.753`)
 - **Visual Red-Team Justification:** Visual audit (0.5m AHN4 VAT/SLRM/SVF + Optical + S2): museum-textbook ~30m circular leveled burial barrow (+26cm symmetric dome in both E-W and N-S profiles, Sym=0.95, SNR=5.68sigma) encircled by a continuous -12cm circular ring-ditch (~45m outer diameter) in flat open Veluwe meadow near Wolfheze; zero Wikidata/OSM overlap.
 

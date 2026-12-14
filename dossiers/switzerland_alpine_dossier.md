@@ -1,7 +1,7 @@
 # Theater 3: Switzerland (Jura & Alpine Foreland) — 0.5m swissALTI3D LiDAR Survey
 
-**Pipeline:** CHTHONOS v3.0 (Operation Full-Spectrum) Multi-Modal Archaeological Forensics  
-**Generated (UTC):** 2026-12-14T02:47:39Z  
+**Pipeline:** CHTHONOS v3.1 (Operation New Horizons) Multi-Modal Archaeological Forensics  
+**Generated (UTC):** 2026-12-14T04:03:58Z  
 **Sensors:** swisstopo swissALTI3D 0.5m Bare-Earth LiDAR DTM, SWISSIMAGE 0.1m Orthophoto, Sentinel-2 L2A  
 **Exclusion Registries:** Wikidata SPARQL, OSM Overpass (historic/archaeological_site), Modern Infrastructure Exclusion  
 
@@ -17,21 +17,25 @@
 | Red-Team Falsified Kills | 32 (88.9% kill rate) |
 | Kills Breakdown (Modern / Natural / Known / Low-SNR) | 23 / 7 / 0 / 2 |
 
+### Theater Master Composite Evidence Plate
+
+![SWITZERLAND_ALTI3D Master Plate](../docs/plates/theater_switzerland_alpine_plate.jpg)
+
 ---
 
 ## 2. Ironclad Uncharted Candidate Catalog
 
 | Candidate ID | Region | WGS84 (Lat, Lon) | Morphology | Size (m) | Relief (cm) | Cal Log-BF | Platt P | Nearest Known | Verification |
 |---|---|---|---|---:|---:|---:|---:|---|---|
-| **CHT-CH-025** | Bern - Forst Central-North Flat Plateau | `46.924447, 7.308600` | barrow mound | 14.0 × 14.0 | 66 | 1.49 | 0.816 | > 1,500 m | [Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=46.924447,7.308600&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@46.924447,7.308600,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=46.924447&mlon=7.308600#map=17/46.924447/7.308600) · [swisstopo](https://map.geo.admin.ch/?lang=en&topic=ech&bgLayer=ch.swisstopo.swissimage) |
-| **CHT-CH-019** | Bern - Forst / Neuenegg West Flat Plateau | `46.912351, 7.306812` | barrow mound | 14.0 × 14.0 | 68 | 1.41 | 0.804 | > 1,500 m | [Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=46.912351,7.306812&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@46.912351,7.306812,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=46.912351&mlon=7.306812#map=17/46.912351/7.306812) · [swisstopo](https://map.geo.admin.ch/?lang=en&topic=ech&bgLayer=ch.swisstopo.swissimage) |
-| **CHT-CH-028** | Zurich - Hardwald Kloten-Dietlikon Interior | `47.436137, 8.602782` | barrow mound | 34.0 × 34.0 | 63 | 1.22 | 0.772 | 345 m | [Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=47.436137,8.602782&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@47.436137,8.602782,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=47.436137&mlon=8.602782#map=17/47.436137/8.602782) · [swisstopo](https://map.geo.admin.ch/?lang=en&topic=ech&bgLayer=ch.swisstopo.swissimage) |
+| **CHT-CH-025** | Bern - Forst Central-North Flat Plateau | `46.924447, 7.308600` | barrow mound | 16.0 × 16.0 | 66 | 1.49 | 0.816 | > 1,500 m | [Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=46.924447,7.308600&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@46.924447,7.308600,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=46.924447&mlon=7.308600#map=17/46.924447/7.308600) · [swisstopo](https://map.geo.admin.ch/?lang=en&topic=ech&bgLayer=ch.swisstopo.swissimage) |
+| **CHT-CH-019** | Bern - Forst / Neuenegg West Flat Plateau | `46.912351, 7.306812` | barrow mound | 20.0 × 20.0 | 68 | 1.41 | 0.804 | > 1,500 m | [Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=46.912351,7.306812&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@46.912351,7.306812,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=46.912351&mlon=7.306812#map=17/46.912351/7.306812) · [swisstopo](https://map.geo.admin.ch/?lang=en&topic=ech&bgLayer=ch.swisstopo.swissimage) |
+| **CHT-CH-028** | Zurich - Hardwald Kloten-Dietlikon Interior | `47.436137, 8.602782` | barrow mound | 24.0 × 24.0 | 63 | 1.22 | 0.772 | 345 m | [Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=47.436137,8.602782&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@47.436137,8.602782,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=47.436137&mlon=8.602782#map=17/47.436137/8.602782) · [swisstopo](https://map.geo.admin.ch/?lang=en&topic=ech&bgLayer=ch.swisstopo.swissimage) |
 
 ### Individual Candidate Forensic Profiles
 
 #### CHT-CH-025 — Barrow Mound (Bern - Forst Central-North Flat Plateau)
 - **Coordinates:** `46.924447, 7.308600` ([Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=46.924447,7.308600&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@46.924447,7.308600,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=46.924447&mlon=7.308600#map=17/46.924447/7.308600) · [swisstopo](https://map.geo.admin.ch/?lang=en&topic=ech&bgLayer=ch.swisstopo.swissimage))
-- **Dimensions & Relief:** 14.0 m × 14.0 m; relief amplitude `66.4 cm`; canopy occluded: `True`
+- **Dimensions & Relief:** 16.0 m × 16.0 m; relief amplitude `66.4 cm`; canopy occluded: `True`
 - **4-Family Evidence Log-BF:** A (LiDAR) `12.27` | B (S2 Cropmark) `0.00` | C (SAR/Optical) `1.10` | D (Context) `1.20` → Calibrated `1.49` (Platt `P = 0.816`)
 - **Visual Red-Team Justification:** Visual audit (0.5m swissALTI3D VAT/SLRM/SVF + 0.1m SWISSIMAGE): razor-sharp 16m sub-canopy circular burial barrow (Grabhügel, +45cm smooth symmetrical dome with faint -15cm ring-ditch, Sym=0.93, SNR=9.1σ, P=0.816) on dead-flat Bern Forst moraine plateau, completely invisible beneath dense canopy in 0.1m SWISSIMAGE with zero Wikidata/OSM heritage record.
 
@@ -39,7 +43,7 @@
 
 #### CHT-CH-019 — Barrow Mound (Bern - Forst / Neuenegg West Flat Plateau)
 - **Coordinates:** `46.912351, 7.306812` ([Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=46.912351,7.306812&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@46.912351,7.306812,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=46.912351&mlon=7.306812#map=17/46.912351/7.306812) · [swisstopo](https://map.geo.admin.ch/?lang=en&topic=ech&bgLayer=ch.swisstopo.swissimage))
-- **Dimensions & Relief:** 14.0 m × 14.0 m; relief amplitude `67.8 cm`; canopy occluded: `True`
+- **Dimensions & Relief:** 20.0 m × 20.0 m; relief amplitude `67.8 cm`; canopy occluded: `True`
 - **4-Family Evidence Log-BF:** A (LiDAR) `11.30` | B (S2 Cropmark) `0.72` | C (SAR/Optical) `1.10` | D (Context) `1.20` → Calibrated `1.41` (Platt `P = 0.804`)
 - **Visual Red-Team Justification:** Visual audit (0.5m swissALTI3D VAT/SLRM/SVF + 0.1m SWISSIMAGE): stunning pair of twin sub-canopy circular burial barrows (Grabhügel) on dead-flat Bern Forst moraine plateau (4.8° slope): dead-center 15m smooth circular dome (+55cm, Sym=0.96, P=0.804) paired with twin +75cm circular barrow 20m directly South, 100% concealed beneath unbroken dense forest canopy in 0.1m SWISSIMAGE with zero Wikidata/OSM record.
 
@@ -47,7 +51,7 @@
 
 #### CHT-CH-028 — Barrow Mound (Zurich - Hardwald Kloten-Dietlikon Interior)
 - **Coordinates:** `47.436137, 8.602782` ([Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=47.436137,8.602782&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@47.436137,8.602782,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=47.436137&mlon=8.602782#map=17/47.436137/8.602782) · [swisstopo](https://map.geo.admin.ch/?lang=en&topic=ech&bgLayer=ch.swisstopo.swissimage))
-- **Dimensions & Relief:** 34.0 m × 34.0 m; relief amplitude `63.3 cm`; canopy occluded: `True`
+- **Dimensions & Relief:** 24.0 m × 24.0 m; relief amplitude `63.3 cm`; canopy occluded: `True`
 - **4-Family Evidence Log-BF:** A (LiDAR) `10.93` | B (S2 Cropmark) `0.27` | C (SAR/Optical) `1.10` | D (Context) `0.41` → Calibrated `1.22` (Platt `P = 0.772`)
 - **Visual Red-Team Justification:** Visual audit (0.5m swissALTI3D VAT/SLRM/SVF + 0.1m SWISSIMAGE): crisp ~24m sub-canopy circular burial barrow (Grabhügel, +32cm smooth symmetrical dome on dead-flat 3.5° Hardwald glacial terrace, Sym=0.89, P=0.772), 345m from nearest Wikidata monument, completely invisible beneath unbroken canopy in 0.1m SWISSIMAGE.
 

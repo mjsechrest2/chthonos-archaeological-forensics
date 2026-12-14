@@ -1,7 +1,7 @@
 # Theater 7: Germany (North Rhine-Westphalia) — 1m DGM1 Bare-Earth LiDAR Limes & Heathland Survey
 
-**Pipeline:** CHTHONOS v3.0 (Operation Full-Spectrum) Multi-Modal Archaeological Forensics  
-**Generated (UTC):** 2026-12-14T02:47:39Z  
+**Pipeline:** CHTHONOS v3.1 (Operation New Horizons) Multi-Modal Archaeological Forensics  
+**Generated (UTC):** 2026-12-14T04:03:58Z  
 **Sensors:** Geobasis NRW 1m DGM1 Bare-Earth LiDAR DTM, Sentinel-2 L2A, Esri 0.3m–0.6m Optical  
 **Exclusion Registries:** Wikidata SPARQL, OSM Overpass (historic/archaeological_site), Modern Infrastructure Exclusion  
 
@@ -17,6 +17,10 @@
 | Red-Team Falsified Kills | 31 (93.9% kill rate) |
 | Kills Breakdown (Modern / Natural / Known / Low-SNR) | 27 / 4 / 0 / 0 |
 
+### Theater Master Composite Evidence Plate
+
+![GERMANY_NRW_DGM Master Plate](../docs/plates/theater_germany_nrw_plate.jpg)
+
 ---
 
 ## 2. Ironclad Uncharted Candidate Catalog
@@ -24,7 +28,7 @@
 | Candidate ID | Region | WGS84 (Lat, Lon) | Morphology | Size (m) | Relief (cm) | Cal Log-BF | Platt P | Nearest Known | Verification |
 |---|---|---|---|---:|---:|---:|---:|---|---|
 | **CHT-DE-013** | Senne Augustdorf / Oerlinghausen | `51.917568, 8.714343` | barrow mound | 34.0 × 34.0 | 198 | 1.78 | 0.855 | > 1,500 m | [Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=51.917568,8.714343&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@51.917568,8.714343,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=51.917568&mlon=8.714343#map=17/51.917568/8.714343) · [TIM-online NRW](https://www.tim-online.nrw.de/tim-online2/) |
-| **CHT-DE-204** | NRW - Wahner Heide (Telegraphenberg / Troisdorf Woods) | `50.824400, 7.172408` | barrow mound | 34.0 × 34.0 | 104 | 1.59 | 0.831 | 459 m | [Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=50.824400,7.172408&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@50.824400,7.172408,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=50.824400&mlon=7.172408#map=17/50.824400/7.172408) · [TIM-online NRW](https://www.tim-online.nrw.de/tim-online2/) |
+| **CHT-DE-204** | NRW - Wahner Heide (Telegraphenberg / Troisdorf Woods) | `50.824400, 7.172408` | barrow mound | 24.0 × 24.0 | 104 | 1.59 | 0.831 | 459 m | [Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=50.824400,7.172408&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@50.824400,7.172408,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=50.824400&mlon=7.172408#map=17/50.824400/7.172408) · [TIM-online NRW](https://www.tim-online.nrw.de/tim-online2/) |
 
 ### Individual Candidate Forensic Profiles
 
@@ -38,7 +42,7 @@
 
 #### CHT-DE-204 — Barrow Mound (NRW - Wahner Heide (Telegraphenberg / Troisdorf Woods))
 - **Coordinates:** `50.824400, 7.172408` ([Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=50.824400,7.172408&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@50.824400,7.172408,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=50.824400&mlon=7.172408#map=17/50.824400/7.172408) · [TIM-online NRW](https://www.tim-online.nrw.de/tim-online2/))
-- **Dimensions & Relief:** 34.0 m × 34.0 m; relief amplitude `104.5 cm`; canopy occluded: `True`
+- **Dimensions & Relief:** 24.0 m × 24.0 m; relief amplitude `104.5 cm`; canopy occluded: `True`
 - **4-Family Evidence Log-BF:** A (LiDAR) `12.48` | B (S2 Cropmark) `0.72` | C (SAR/Optical) `1.10` | D (Context) `1.20` → Calibrated `1.59` (Platt `P = 0.831`)
 - **Visual Red-Team Justification:** Visual inspection: twin pair of smooth, symmetric circular positive domes (~24m primary mound +55-104cm Gaussian profile in E-W/N-S cross-sections paired with ~36m circular tumulus 35m NE, SYM=0.93, SNR=7.87 sigma, P=0.831) typical of Rhineland Hallstatt/Bronze Age Hugelgraber in Wahner Heide; uncharted in Wikidata/OSM (nearest Wiki 459m; LVR Bodendenkmalpflege check recommended).
 

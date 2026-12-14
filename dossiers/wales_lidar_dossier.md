@@ -1,7 +1,7 @@
 # Theater 9: Wales (Uplands & Valleys) — 1m Bare-Earth LiDAR DTM Survey
 
-**Pipeline:** CHTHONOS v3.0 (Operation Full-Spectrum) Multi-Modal Archaeological Forensics  
-**Generated (UTC):** 2026-12-14T02:47:39Z  
+**Pipeline:** CHTHONOS v3.1 (Operation New Horizons) Multi-Modal Archaeological Forensics  
+**Generated (UTC):** 2026-12-14T04:03:58Z  
 **Sensors:** DataMapWales / NRW 1m Bare-Earth LiDAR DTM, Sentinel-2 L2A, Esri 0.3m–0.6m Optical  
 **Exclusion Registries:** Wikidata SPARQL, OSM Overpass (historic/archaeological_site), Modern Infrastructure Exclusion  
 
@@ -16,6 +16,10 @@
 | Provisional Holds | 0 |
 | Red-Team Falsified Kills | 20 (90.9% kill rate) |
 | Kills Breakdown (Modern / Natural / Known / Low-SNR) | 7 / 13 / 0 / 0 |
+
+### Theater Master Composite Evidence Plate
+
+![WALES_LIDAR_1M Master Plate](../docs/plates/theater_wales_lidar_plate.jpg)
 
 ---
 
