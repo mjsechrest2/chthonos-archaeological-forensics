@@ -168,7 +168,7 @@
     {
       "theater": "US_3DEP_LIDAR",
       "country": "United States",
-      "region": "Arkansas \u2014 Wattensaw Bayou Wooded Terrace (Prairie Co.)",
+      "region": "Arkansas — Wattensaw Bayou Wooded Terrace (Prairie Co.)",
       "zone_id": "US-AR-07",
       "lat": 34.86788,
       "lon": -91.503797,
@@ -262,9 +262,9 @@
       "candidate_id": "CHT-NL-301",
       "theater": "NETHERLANDS_AHN4",
       "country": "Netherlands",
-      "region": "Gelderland \u2014 Veluwe Kootwijk",
+      "region": "Gelderland — Veluwe Kootwijk",
       "zone_id": "NL323",
-      "corridor": "Veluwe \u2014 Kootwijk",
+      "corridor": "Veluwe — Kootwijk",
       "wave": "v2.3_wave6_goldmine",
       "lat": 52.175002,
       "lon": 5.755361,
@@ -337,9 +337,9 @@
       "candidate_id": "CHT-EE-201",
       "theater": "ESTONIA_MAAAMET_1M",
       "country": "Estonia",
-      "region": "L\u00e4\u00e4nemaa - Hanila / Salevere Alvar Ridge",
+      "region": "Läänemaa - Hanila / Salevere Alvar Ridge",
       "zone_id": "EE209",
-      "corridor": "L\u00e4\u00e4nemaa",
+      "corridor": "Läänemaa",
       "wave": "v2.1_wave5_deep_eu",
       "lat": 58.680076,
       "lon": 23.587032,
@@ -398,7 +398,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "PROVISIONAL_HOLD",
-      "redteam_reason": "Visual inspection: crisp ~34m circular bush-covered stone mound (+110-150cm relief, SYM=0.99, P=0.897) sitting directly on a straight boundary between two plowed arable fields near Hanila/Salevere, Laanemaa; could be a prehistoric stone-cist grave (kivikirstkalme) or agricultural field-clearance stone heap (kivihunnik) \u2014 held for Muinsuskaitseamet check.",
+      "redteam_reason": "Visual inspection: crisp ~34m circular bush-covered stone mound (+110-150cm relief, SYM=0.99, P=0.897) sitting directly on a straight boundary between two plowed arable fields near Hanila/Salevere, Laanemaa; could be a prehistoric stone-cist grave (kivikirstkalme) or agricultural field-clearance stone heap (kivihunnik) — held for Muinsuskaitseamet check.",
       "plate_path": "docs/plates/CHT-EE-201.jpg",
       "tile_npz_path": "data/processed/patches/CHT-EE-201.npz",
       "mundane_null_audit": {
@@ -457,9 +457,9 @@
       "candidate_id": "CHT-BB-501",
       "theater": "GERMANY_BRANDENBURG_DGM",
       "country": "Germany",
-      "region": "Brandenburg \u2014 Uckermark Lychen Woods",
+      "region": "Brandenburg — Uckermark Lychen Woods",
       "zone_id": "BB505",
-      "corridor": "Uckermark \u2014 Lychen/Feldberg",
+      "corridor": "Uckermark — Lychen/Feldberg",
       "wave": "v3.0_wave8",
       "lat": 53.228451,
       "lon": 13.361265,
@@ -714,7 +714,7 @@
     {
       "theater": "US_3DEP_LIDAR",
       "country": "United States",
-      "region": "Arkansas \u2014 Wattensaw Bayou Wooded Terrace (Prairie Co.)",
+      "region": "Arkansas — Wattensaw Bayou Wooded Terrace (Prairie Co.)",
       "zone_id": "US-AR-07",
       "lat": 34.866338,
       "lon": -91.503792,
@@ -807,7 +807,7 @@
     {
       "theater": "US_3DEP_LIDAR",
       "country": "United States",
-      "region": "Ohio \u2014 Little Miami / Todd Fork (Clinton Co.)",
+      "region": "Ohio — Little Miami / Todd Fork (Clinton Co.)",
       "zone_id": "US-OH-01",
       "lat": 39.382476,
       "lon": -83.913001,
@@ -966,7 +966,7 @@
         "auto_triage": "PASS_TO_VISUAL_AUDIT",
         "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
         "warnings": [
-          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=9.7x, \u03bb\u224815.57m) \u2014 inspect for plowing/drains"
+          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=9.7x, λ≈15.57m) — inspect for plowing/drains"
         ],
         "tests": {
           "H_known_registry": {
@@ -992,7 +992,7 @@
             "fft_stripe_ratio": 9.71,
             "dominant_wavelength_m": 15.57,
             "center_pivot_flag": false,
-            "reason": "Strong directional FFT stripe periodicity (anisotropy=9.7x, \u03bb\u224815.57m) \u2014 inspect for plowing/drains"
+            "reason": "Strong directional FFT stripe periodicity (anisotropy=9.7x, λ≈15.57m) — inspect for plowing/drains"
           },
           "H_geology_karst_slope": {
             "hypothesis": "H_geology_karst_slope",
@@ -1019,9 +1019,9 @@
       "candidate_id": "CHT-EE-202",
       "theater": "ESTONIA_MAAAMET_1M",
       "country": "Estonia",
-      "region": "L\u00e4\u00e4nemaa - Hanila / Salevere Alvar Ridge",
+      "region": "Läänemaa - Hanila / Salevere Alvar Ridge",
       "zone_id": "EE209",
-      "corridor": "L\u00e4\u00e4nemaa",
+      "corridor": "Läänemaa",
       "wave": "v2.1_wave5_deep_eu",
       "lat": 58.68093,
       "lon": 23.596022,
@@ -1138,7 +1138,7 @@
     {
       "theater": "US_3DEP_LIDAR",
       "country": "United States",
-      "region": "Ohio \u2014 Little Miami / Todd Fork (Clinton Co.)",
+      "region": "Ohio — Little Miami / Todd Fork (Clinton Co.)",
       "zone_id": "US-OH-01",
       "lat": 39.384711,
       "lon": -83.912978,
@@ -1297,7 +1297,7 @@
         "auto_triage": "PASS_TO_VISUAL_AUDIT",
         "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
         "warnings": [
-          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=48.6x, \u03bb\u224815.47m) \u2014 inspect for plowing/drains"
+          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=48.6x, λ≈15.47m) — inspect for plowing/drains"
         ],
         "tests": {
           "H_known_registry": {
@@ -1323,7 +1323,7 @@
             "fft_stripe_ratio": 48.63,
             "dominant_wavelength_m": 15.47,
             "center_pivot_flag": false,
-            "reason": "Strong directional FFT stripe periodicity (anisotropy=48.6x, \u03bb\u224815.47m) \u2014 inspect for plowing/drains"
+            "reason": "Strong directional FFT stripe periodicity (anisotropy=48.6x, λ≈15.47m) — inspect for plowing/drains"
           },
           "H_geology_karst_slope": {
             "hypothesis": "H_geology_karst_slope",
@@ -1443,7 +1443,7 @@
     {
       "theater": "US_3DEP_LIDAR",
       "country": "United States",
-      "region": "Ohio \u2014 Little Miami / Todd Fork (Clinton Co.)",
+      "region": "Ohio — Little Miami / Todd Fork (Clinton Co.)",
       "zone_id": "US-OH-01",
       "lat": 39.384123,
       "lon": -83.912338,
@@ -1712,7 +1712,7 @@
         "auto_triage": "PASS_TO_VISUAL_AUDIT",
         "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
         "warnings": [
-          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=12.7x, \u03bb\u224814.98m) \u2014 inspect for plowing/drains"
+          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=12.7x, λ≈14.98m) — inspect for plowing/drains"
         ],
         "tests": {
           "H_known_registry": {
@@ -1738,7 +1738,7 @@
             "fft_stripe_ratio": 12.65,
             "dominant_wavelength_m": 14.98,
             "center_pivot_flag": false,
-            "reason": "Strong directional FFT stripe periodicity (anisotropy=12.7x, \u03bb\u224814.98m) \u2014 inspect for plowing/drains"
+            "reason": "Strong directional FFT stripe periodicity (anisotropy=12.7x, λ≈14.98m) — inspect for plowing/drains"
           },
           "H_geology_karst_slope": {
             "hypothesis": "H_geology_karst_slope",
@@ -1765,9 +1765,9 @@
       "candidate_id": "CHT-NL-501",
       "theater": "NETHERLANDS_AHN4",
       "country": "Netherlands",
-      "region": "Drenthe \u2014 Boswachterij Gieten-Borger",
+      "region": "Drenthe — Boswachterij Gieten-Borger",
       "zone_id": "NL507",
-      "corridor": "Drenthe \u2014 Borger/Gieten",
+      "corridor": "Drenthe — Borger/Gieten",
       "wave": "v3.0_wave8",
       "lat": 52.966118,
       "lon": 6.75483,
@@ -1849,7 +1849,7 @@
         "auto_triage": "PASS_TO_VISUAL_AUDIT",
         "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
         "warnings": [
-          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=15.7x, \u03bb\u224813.05m) \u2014 inspect for plowing/drains"
+          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=15.7x, λ≈13.05m) — inspect for plowing/drains"
         ],
         "tests": {
           "H_known_registry": {
@@ -1875,7 +1875,7 @@
             "fft_stripe_ratio": 15.75,
             "dominant_wavelength_m": 13.05,
             "center_pivot_flag": false,
-            "reason": "Strong directional FFT stripe periodicity (anisotropy=15.7x, \u03bb\u224813.05m) \u2014 inspect for plowing/drains"
+            "reason": "Strong directional FFT stripe periodicity (anisotropy=15.7x, λ≈13.05m) — inspect for plowing/drains"
           },
           "H_geology_karst_slope": {
             "hypothesis": "H_geology_karst_slope",
@@ -1899,9 +1899,9 @@
       "candidate_id": "CHT-NL-303",
       "theater": "NETHERLANDS_AHN4",
       "country": "Netherlands",
-      "region": "Gelderland \u2014 Veluwe Uddel",
+      "region": "Gelderland — Veluwe Uddel",
       "zone_id": "NL320",
-      "corridor": "Veluwe \u2014 Uddel",
+      "corridor": "Veluwe — Uddel",
       "wave": "v2.3_wave6_goldmine",
       "lat": 52.238211,
       "lon": 5.794694,
@@ -1974,9 +1974,9 @@
       "candidate_id": "CHT-WA-501",
       "theater": "WALES_LIDAR_1M",
       "country": "Wales",
-      "region": "Wales \u2014 Gower Rhossili Down",
+      "region": "Wales — Gower Rhossili Down",
       "zone_id": "WA514",
-      "corridor": "Gower \u2014 Rhossili Down",
+      "corridor": "Gower — Rhossili Down",
       "wave": "v3.0_wave8",
       "lat": 51.596899,
       "lon": -4.259233,
@@ -2210,7 +2210,7 @@
     {
       "theater": "US_3DEP_LIDAR",
       "country": "United States",
-      "region": "Arkansas \u2014 Wattensaw Bayou Wooded Terrace (Prairie Co.)",
+      "region": "Arkansas — Wattensaw Bayou Wooded Terrace (Prairie Co.)",
       "zone_id": "US-AR-07",
       "lat": 34.869233,
       "lon": -91.50607,
@@ -2304,9 +2304,9 @@
       "candidate_id": "CHT-EE-501",
       "theater": "ESTONIA_MAAAMET_1M",
       "country": "Estonia",
-      "region": "Saaremaa \u2014 West Pine & Alvar",
+      "region": "Saaremaa — West Pine & Alvar",
       "zone_id": "EE503",
-      "corridor": "Saaremaa \u2014 Kihelkonna/L\u00fcmanda",
+      "corridor": "Saaremaa — Kihelkonna/Lümanda",
       "wave": "v3.0_wave8",
       "lat": 58.323711,
       "lon": 22.032011,
@@ -2428,7 +2428,7 @@
       "candidate_id": "CHT-EE-205",
       "theater": "ESTONIA_MAAAMET_1M",
       "country": "Estonia",
-      "region": "Saaremaa - Valjala / K\u00f5ljala Alvar Terrace",
+      "region": "Saaremaa - Valjala / Kõljala Alvar Terrace",
       "zone_id": "EE203",
       "corridor": "Saaremaa",
       "wave": "v2.1_wave5_deep_eu",
@@ -2547,7 +2547,7 @@
     {
       "theater": "US_3DEP_LIDAR",
       "country": "United States",
-      "region": "Arkansas \u2014 Bayou Bartholomew Wooded Levee (Ashley Co.)",
+      "region": "Arkansas — Bayou Bartholomew Wooded Levee (Ashley Co.)",
       "zone_id": "US-AR-05",
       "lat": 33.13676,
       "lon": -91.525033,
@@ -2590,7 +2590,7 @@
         "auto_triage": "PASS_TO_VISUAL_AUDIT",
         "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
         "warnings": [
-          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=10.9x, \u03bb\u224815.63m) \u2014 inspect for plowing/drains"
+          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=10.9x, λ≈15.63m) — inspect for plowing/drains"
         ],
         "tests": {
           "H_known_registry": {
@@ -2616,7 +2616,7 @@
             "fft_stripe_ratio": 10.85,
             "dominant_wavelength_m": 15.63,
             "center_pivot_flag": false,
-            "reason": "Strong directional FFT stripe periodicity (anisotropy=10.9x, \u03bb\u224815.63m) \u2014 inspect for plowing/drains"
+            "reason": "Strong directional FFT stripe periodicity (anisotropy=10.9x, λ≈15.63m) — inspect for plowing/drains"
           },
           "H_geology_karst_slope": {
             "hypothesis": "H_geology_karst_slope",
@@ -2643,9 +2643,9 @@
       "candidate_id": "CHT-UK-501",
       "theater": "UK_ENGLAND_LIDAR",
       "country": "United Kingdom",
-      "region": "England \u2014 Dorset Cranborne Downland",
+      "region": "England — Dorset Cranborne Downland",
       "zone_id": "UK512",
-      "corridor": "Dorset \u2014 Cranborne Chase",
+      "corridor": "Dorset — Cranborne Chase",
       "wave": "v3.0_wave8",
       "lat": 50.929995,
       "lon": -2.036056,
@@ -2999,7 +2999,7 @@
     {
       "theater": "US_3DEP_LIDAR",
       "country": "United States",
-      "region": "Arkansas \u2014 Bayou Bartholomew Wooded Levee (Ashley Co.)",
+      "region": "Arkansas — Bayou Bartholomew Wooded Levee (Ashley Co.)",
       "zone_id": "US-AR-05",
       "lat": 33.135842,
       "lon": -91.524426,
@@ -3206,9 +3206,9 @@
       "candidate_id": "CHT-EE-502",
       "theater": "ESTONIA_MAAAMET_1M",
       "country": "Estonia",
-      "region": "Saaremaa \u2014 West Pine & Alvar",
+      "region": "Saaremaa — West Pine & Alvar",
       "zone_id": "EE503",
-      "corridor": "Saaremaa \u2014 Kihelkonna/L\u00fcmanda",
+      "corridor": "Saaremaa — Kihelkonna/Lümanda",
       "wave": "v3.0_wave8",
       "lat": 58.323404,
       "lon": 22.034247,
@@ -3282,7 +3282,7 @@
         "auto_triage": "PASS_TO_VISUAL_AUDIT",
         "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
         "warnings": [
-          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=9.4x, \u03bb\u224815.02m) \u2014 inspect for plowing/drains"
+          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=9.4x, λ≈15.02m) — inspect for plowing/drains"
         ],
         "tests": {
           "H_known_registry": {
@@ -3308,7 +3308,7 @@
             "fft_stripe_ratio": 9.45,
             "dominant_wavelength_m": 15.02,
             "center_pivot_flag": false,
-            "reason": "Strong directional FFT stripe periodicity (anisotropy=9.4x, \u03bb\u224815.02m) \u2014 inspect for plowing/drains"
+            "reason": "Strong directional FFT stripe periodicity (anisotropy=9.4x, λ≈15.02m) — inspect for plowing/drains"
           },
           "H_geology_karst_slope": {
             "hypothesis": "H_geology_karst_slope",
@@ -3387,7 +3387,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "IRONCLAD_SURVIVOR",
-      "redteam_reason": "Visual audit (0.5m AHN4 VAT/SLRM/SVF/Optical): razor-sharp 36m sub-canopy circular ringwork (+60cm continuous earthen rampart enclosing flat -75cm interior, Sym=0.87, SNR=12.6\u03c3) completely concealed under Veluwe pine/birch woodland with zero modern infrastructure or Wikidata/OSM heritage record.",
+      "redteam_reason": "Visual audit (0.5m AHN4 VAT/SLRM/SVF/Optical): razor-sharp 36m sub-canopy circular ringwork (+60cm continuous earthen rampart enclosing flat -75cm interior, Sym=0.87, SNR=12.6σ) completely concealed under Veluwe pine/birch woodland with zero modern infrastructure or Wikidata/OSM heritage record.",
       "plate_path": "docs/plates/CHT-NL-003.jpg",
       "tile_npz_path": "data/processed/patches/CHT-NL-003.npz",
       "mundane_null_audit": {
@@ -3445,7 +3445,7 @@
       "candidate_id": "CHT-EE-203",
       "theater": "ESTONIA_MAAAMET_1M",
       "country": "Estonia",
-      "region": "Saaremaa - Kihelkonna / Tagam\u00f5isa Alvar Forest",
+      "region": "Saaremaa - Kihelkonna / Tagamõisa Alvar Forest",
       "zone_id": "EE201",
       "corridor": "Saaremaa",
       "wave": "v2.1_wave5_deep_eu",
@@ -3565,9 +3565,9 @@
       "candidate_id": "CHT-EE-503",
       "theater": "ESTONIA_MAAAMET_1M",
       "country": "Estonia",
-      "region": "Saaremaa \u2014 East Valjala Alvar",
+      "region": "Saaremaa — East Valjala Alvar",
       "zone_id": "EE508",
-      "corridor": "Saaremaa \u2014 Valjala/P\u00f6ide",
+      "corridor": "Saaremaa — Valjala/Pöide",
       "wave": "v3.0_wave8",
       "lat": 58.438301,
       "lon": 22.868187,
@@ -3809,7 +3809,7 @@
       "candidate_id": "CHT-NL-304",
       "theater": "NETHERLANDS_AHN4",
       "country": "Netherlands",
-      "region": "Utrecht \u2014 Utrechtse Heuvelrug",
+      "region": "Utrecht — Utrechtse Heuvelrug",
       "zone_id": "NL334",
       "corridor": "Utrechtse Heuvelrug",
       "wave": "v2.3_wave6_goldmine",
@@ -4005,9 +4005,9 @@
       "candidate_id": "CHT-NL-302",
       "theater": "NETHERLANDS_AHN4",
       "country": "Netherlands",
-      "region": "Gelderland \u2014 Veluwe Kootwijk",
+      "region": "Gelderland — Veluwe Kootwijk",
       "zone_id": "NL322",
-      "corridor": "Veluwe \u2014 Kootwijk",
+      "corridor": "Veluwe — Kootwijk",
       "wave": "v2.3_wave6_goldmine",
       "lat": 52.19585,
       "lon": 5.789633,
@@ -4080,7 +4080,7 @@
       "candidate_id": "CHT-EE-206",
       "theater": "ESTONIA_MAAAMET_1M",
       "country": "Estonia",
-      "region": "Muhu - Hellamaa / L\u00f5etsa Pine Alvar",
+      "region": "Muhu - Hellamaa / Lõetsa Pine Alvar",
       "zone_id": "EE205",
       "corridor": "Muhu",
       "wave": "v2.1_wave5_deep_eu",
@@ -4325,7 +4325,7 @@
     {
       "theater": "US_3DEP_LIDAR",
       "country": "United States",
-      "region": "New Mexico \u2014 Chaco East / Torreon Bench (Sandoval Co.)",
+      "region": "New Mexico — Chaco East / Torreon Bench (Sandoval Co.)",
       "zone_id": "US-NM-10",
       "lat": 35.932793,
       "lon": -107.485592,
@@ -4652,7 +4652,7 @@
     {
       "theater": "US_3DEP_LIDAR",
       "country": "United States",
-      "region": "Alabama \u2014 Black Warrior River Wooded Terrace (Hale Co.)",
+      "region": "Alabama — Black Warrior River Wooded Terrace (Hale Co.)",
       "zone_id": "US-AL-30",
       "lat": 33.042272,
       "lon": -87.609974,
@@ -4983,7 +4983,7 @@
     {
       "theater": "US_3DEP_LIDAR",
       "country": "United States",
-      "region": "New Mexico \u2014 Chaco East / Torreon Bench (Sandoval Co.)",
+      "region": "New Mexico — Chaco East / Torreon Bench (Sandoval Co.)",
       "zone_id": "US-NM-10",
       "lat": 35.933253,
       "lon": -107.488621,
@@ -5267,7 +5267,7 @@
         "auto_triage": "PASS_TO_VISUAL_AUDIT",
         "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
         "warnings": [
-          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=120.9x, \u03bb\u224815.47m) \u2014 inspect for plowing/drains"
+          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=120.9x, λ≈15.47m) — inspect for plowing/drains"
         ],
         "tests": {
           "H_known_registry": {
@@ -5293,7 +5293,7 @@
             "fft_stripe_ratio": 120.91,
             "dominant_wavelength_m": 15.47,
             "center_pivot_flag": false,
-            "reason": "Strong directional FFT stripe periodicity (anisotropy=120.9x, \u03bb\u224815.47m) \u2014 inspect for plowing/drains"
+            "reason": "Strong directional FFT stripe periodicity (anisotropy=120.9x, λ≈15.47m) — inspect for plowing/drains"
           },
           "H_geology_karst_slope": {
             "hypothesis": "H_geology_karst_slope",
@@ -5884,7 +5884,7 @@
       "candidate_id": "CHT-FR-001",
       "theater": "FRANCE_LIDAR_HD",
       "country": "France",
-      "region": "Alsace \u2014 For\u00eat de Haguenau (Gros-Ch\u00eane)",
+      "region": "Alsace — Forêt de Haguenau (Gros-Chêne)",
       "zone_id": "FR03",
       "corridor": "Rhine Plain Bronze/Iron Age Tumulus Forest",
       "lat": 48.841732,
@@ -5951,7 +5951,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "PROVISIONAL_HOLD",
-      "redteam_reason": "Visual inspection: ~48m sub-canopy D-shaped embanked basin (-40cm recessed interior, +45cm bank) abutting a meandering forest stream in For\u00eat de Haguenau; could be a medieval moated earthwork (maison forte) or historic woodland fishpond/mardelle \u2014 held for SRA Grand Est check.",
+      "redteam_reason": "Visual inspection: ~48m sub-canopy D-shaped embanked basin (-40cm recessed interior, +45cm bank) abutting a meandering forest stream in Forêt de Haguenau; could be a medieval moated earthwork (maison forte) or historic woodland fishpond/mardelle — held for SRA Grand Est check.",
       "plate_path": "docs/plates/CHT-FR-001.jpg",
       "tile_npz_path": "data/processed/patches/CHT-FR-001.npz",
       "mundane_null_audit": {
@@ -6235,7 +6235,7 @@
     {
       "theater": "US_3DEP_LIDAR",
       "country": "United States",
-      "region": "Alabama \u2014 Black Warrior River Wooded Terrace (Hale Co.)",
+      "region": "Alabama — Black Warrior River Wooded Terrace (Hale Co.)",
       "zone_id": "US-AL-30",
       "lat": 33.043215,
       "lon": -87.603405,
@@ -6667,7 +6667,7 @@
     {
       "theater": "US_3DEP_LIDAR",
       "country": "United States",
-      "region": "New Mexico \u2014 Chaco East Flat Mesa Bench (Sandoval Co.)",
+      "region": "New Mexico — Chaco East Flat Mesa Bench (Sandoval Co.)",
       "zone_id": "US-NM-34",
       "lat": 35.91158,
       "lon": -107.459954,
@@ -6874,9 +6874,9 @@
       "candidate_id": "CHT-DE-301",
       "theater": "GERMANY_NRW_DGM",
       "country": "Germany",
-      "region": "NRW \u2014 K\u00f6nigsforst",
+      "region": "NRW — Königsforst",
       "zone_id": "DE314",
-      "corridor": "K\u00f6nigsforst",
+      "corridor": "Königsforst",
       "wave": "v2.3_wave6_goldmine",
       "lat": 50.935673,
       "lon": 7.134003,
@@ -6935,7 +6935,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "KILLED_MODERN",
-      "redteam_reason": "Visual inspection: steep-sided flat-topped modern mound/bunker/spoil block (+100cm cliff) offset 25m W of crosshair in an open grassy clearing in K\u00f6nigsforst.",
+      "redteam_reason": "Visual inspection: steep-sided flat-topped modern mound/bunker/spoil block (+100cm cliff) offset 25m W of crosshair in an open grassy clearing in Königsforst.",
       "plate_path": "docs/plates/CHT-DE-301.jpg",
       "tile_npz_path": "data/processed/patches/CHT-DE-301.npz",
       "raw_log_bf": 15.645,
@@ -7075,7 +7075,7 @@
       "candidate_id": "CHT-CH-002",
       "theater": "SWITZERLAND_ALTI3D",
       "country": "Switzerland",
-      "region": "Z\u00fcrich - Irchel Plateau Forest",
+      "region": "Zürich - Irchel Plateau Forest",
       "zone_id": "CH-11",
       "corridor": "Rhine Limes / Irchel Roman watchtower & Hallstatt woods",
       "lat": 47.538414,
@@ -7188,9 +7188,9 @@
       "candidate_id": "CHT-NL-305",
       "theater": "NETHERLANDS_AHN4",
       "country": "Netherlands",
-      "region": "Gelderland \u2014 Veluwe Uddel",
+      "region": "Gelderland — Veluwe Uddel",
       "zone_id": "NL320",
-      "corridor": "Veluwe \u2014 Uddel",
+      "corridor": "Veluwe — Uddel",
       "wave": "v2.3_wave6_goldmine",
       "lat": 52.235834,
       "lon": 5.793311,
@@ -7609,9 +7609,9 @@
       "candidate_id": "CHT-EE-504",
       "theater": "ESTONIA_MAAAMET_1M",
       "country": "Estonia",
-      "region": "Saaremaa \u2014 S\u00f5rve Pine Forest",
+      "region": "Saaremaa — Sõrve Pine Forest",
       "zone_id": "EE512",
-      "corridor": "Saaremaa \u2014 S\u00f5rve Peninsula",
+      "corridor": "Saaremaa — Sõrve Peninsula",
       "wave": "v3.0_wave8",
       "lat": 58.074053,
       "lon": 22.120451,
@@ -7974,7 +7974,7 @@
       "candidate_id": "CHT-FR-005",
       "theater": "FRANCE_LIDAR_HD",
       "country": "France",
-      "region": "Alsace \u2014 For\u00eat de Haguenau (Soufflenheim)",
+      "region": "Alsace — Forêt de Haguenau (Soufflenheim)",
       "zone_id": "FR05",
       "corridor": "Rhine Plain Bronze/Iron Age Tumulus Forest",
       "lat": 48.869044,
@@ -8033,7 +8033,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "KILLED_NATURAL",
-      "redteam_reason": "Visual inspection: natural meandering woodland stream / palaeochannel bend in For\u00eat de Haguenau.",
+      "redteam_reason": "Visual inspection: natural meandering woodland stream / palaeochannel bend in Forêt de Haguenau.",
       "plate_path": "docs/plates/CHT-FR-005.jpg",
       "tile_npz_path": "data/processed/patches/CHT-FR-005.npz",
       "mundane_null_audit": {
@@ -8150,7 +8150,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "IRONCLAD_SURVIVOR",
-      "redteam_reason": "Visual audit (EA 1m VAT/SLRM/SVF/Optical): museum-textbook 34m Bronze Age bell/bowl barrow mound (+90cm smooth circular dome, Sym=0.96, SNR=12.8\u03c3, P=0.845) surrounded by a razor-sharp continuous circular ring-ditch (-18cm) and subtle outer berm on New Forest Hatchet Moor, 378m from nearest NHLE Scheduled Monument with zero modern infrastructure or Wikidata/OSM heritage record.",
+      "redteam_reason": "Visual audit (EA 1m VAT/SLRM/SVF/Optical): museum-textbook 34m Bronze Age bell/bowl barrow mound (+90cm smooth circular dome, Sym=0.96, SNR=12.8σ, P=0.845) surrounded by a razor-sharp continuous circular ring-ditch (-18cm) and subtle outer berm on New Forest Hatchet Moor, 378m from nearest NHLE Scheduled Monument with zero modern infrastructure or Wikidata/OSM heritage record.",
       "plate_path": "docs/plates/CHT-UK-034.jpg",
       "tile_npz_path": "data/processed/patches/CHT-UK-034.npz",
       "mundane_null_audit": {
@@ -8207,7 +8207,7 @@
     {
       "theater": "US_3DEP_LIDAR",
       "country": "United States",
-      "region": "Alabama \u2014 Black Warrior River Wooded Terrace (Hale Co.)",
+      "region": "Alabama — Black Warrior River Wooded Terrace (Hale Co.)",
       "zone_id": "US-AL-30",
       "lat": 33.042228,
       "lon": -87.602188,
@@ -8242,7 +8242,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "IRONCLAD_SURVIVOR",
-      "redteam_reason": "Visual audit (3DEP VAT/SLRM/SVF/Optical): razor-sharp ~22m sub-canopy conical mound (+78cm symmetrical smooth dome with shallow -25cm ring moat/borrow ditch, Sym=0.91, SNR=13.4\u03c3, P=0.845) on Black Warrior River wooded terrace (~5km N of Moundville), 100% invisible under unbroken forest canopy with zero NRHP/Wikidata/OSM record.",
+      "redteam_reason": "Visual audit (3DEP VAT/SLRM/SVF/Optical): razor-sharp ~22m sub-canopy conical mound (+78cm symmetrical smooth dome with shallow -25cm ring moat/borrow ditch, Sym=0.91, SNR=13.4σ, P=0.845) on Black Warrior River wooded terrace (~5km N of Moundville), 100% invisible under unbroken forest canopy with zero NRHP/Wikidata/OSM record.",
       "candidate_id": "CHT-US-024",
       "plate_path": "docs/plates/CHT-US-024.jpg",
       "tile_npz_path": "data/processed/patches/CHT-US-024.npz",
@@ -8590,7 +8590,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "PROVISIONAL_HOLD",
-      "redteam_reason": "Visual audit (VAT/SLRM/SVF/Optical): crisp 36m sub-canopy circular depression (-145cm) with continuous +45cm rim in Savernake Forest, but nearby cluster of small 8\u201312m craters creates ambiguity with historic chalk deneholes / WWII munition pits.",
+      "redteam_reason": "Visual audit (VAT/SLRM/SVF/Optical): crisp 36m sub-canopy circular depression (-145cm) with continuous +45cm rim in Savernake Forest, but nearby cluster of small 8–12m craters creates ambiguity with historic chalk deneholes / WWII munition pits.",
       "plate_path": "docs/plates/CHT-UK-012.jpg",
       "tile_npz_path": "data/processed/patches/CHT-UK-012.npz",
       "mundane_null_audit": {
@@ -8647,7 +8647,7 @@
     {
       "theater": "US_3DEP_LIDAR",
       "country": "United States",
-      "region": "New Mexico \u2014 Largo Canyon / Dinetah Mesa (Rio Arriba Co.)",
+      "region": "New Mexico — Largo Canyon / Dinetah Mesa (Rio Arriba Co.)",
       "zone_id": "US-NM-11",
       "lat": 36.520928,
       "lon": -107.519504,
@@ -8741,9 +8741,9 @@
       "candidate_id": "CHT-UK-502",
       "theater": "UK_ENGLAND_LIDAR",
       "country": "United Kingdom",
-      "region": "England \u2014 New Forest Beaulieu Heath",
+      "region": "England — New Forest Beaulieu Heath",
       "zone_id": "UK509",
-      "corridor": "New Forest \u2014 Beaulieu Heath",
+      "corridor": "New Forest — Beaulieu Heath",
       "wave": "v3.0_wave8",
       "lat": 50.801682,
       "lon": -1.518007,
@@ -8864,7 +8864,7 @@
     {
       "theater": "US_3DEP_LIDAR",
       "country": "United States",
-      "region": "Wisconsin \u2014 Crawfish River Wooded Terrace (Jefferson Co.)",
+      "region": "Wisconsin — Crawfish River Wooded Terrace (Jefferson Co.)",
       "zone_id": "US-WI-33",
       "lat": 43.090874,
       "lon": -88.83954,
@@ -9021,7 +9021,7 @@
         "auto_triage": "PASS_TO_VISUAL_AUDIT",
         "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
         "warnings": [
-          "H_forestry_track: Connected relief component spans 99% of tile edge-to-edge \u2014 inspect for forestry road/stream"
+          "H_forestry_track: Connected relief component spans 99% of tile edge-to-edge — inspect for forestry road/stream"
         ],
         "tests": {
           "H_known_registry": {
@@ -9062,7 +9062,7 @@
             "hypothesis": "H_forestry_track",
             "status": "WARN",
             "edge_continuity_frac": 0.994,
-            "reason": "Connected relief component spans 99% of tile edge-to-edge \u2014 inspect for forestry road/stream"
+            "reason": "Connected relief component spans 99% of tile edge-to-edge — inspect for forestry road/stream"
           }
         }
       },
@@ -9168,9 +9168,9 @@
       "candidate_id": "CHT-BB-502",
       "theater": "GERMANY_BRANDENBURG_DGM",
       "country": "Germany",
-      "region": "Brandenburg \u2014 Havelland West Pine",
+      "region": "Brandenburg — Havelland West Pine",
       "zone_id": "BB516",
-      "corridor": "Havelland \u2014 Rathenow/Nennhausen",
+      "corridor": "Havelland — Rathenow/Nennhausen",
       "wave": "v3.0_wave8",
       "lat": 52.601988,
       "lon": 12.489427,
@@ -9525,9 +9525,9 @@
       "candidate_id": "CHT-BE-501",
       "theater": "BELGIUM_FLANDERS_DHMV",
       "country": "Belgium",
-      "region": "Limburg \u2014 Bosland Pijnven Pine",
+      "region": "Limburg — Bosland Pijnven Pine",
       "zone_id": "BE502",
-      "corridor": "Campine \u2014 Bosland/Pijnven",
+      "corridor": "Campine — Bosland/Pijnven",
       "wave": "v3.0_wave8",
       "lat": 51.178602,
       "lon": 5.364997,
@@ -9743,7 +9743,7 @@
       "candidate_id": "CHT-FR-004",
       "theater": "FRANCE_LIDAR_HD",
       "country": "France",
-      "region": "Hauts-de-France \u2014 For\u00eat de Compi\u00e8gne (Central)",
+      "region": "Hauts-de-France — Forêt de Compiègne (Central)",
       "zone_id": "FR19",
       "corridor": "Oise Gallo-Roman & Celtic Royal Forest",
       "lat": 49.385314,
@@ -9802,7 +9802,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "KILLED_MODERN",
-      "redteam_reason": "Visual inspection: deep irregular extraction pit / bomb crater with jagged spoil rim amidst WWI/WWII pockmarked terrain in For\u00eat de Compi\u00e8gne.",
+      "redteam_reason": "Visual inspection: deep irregular extraction pit / bomb crater with jagged spoil rim amidst WWI/WWII pockmarked terrain in Forêt de Compiègne.",
       "plate_path": "docs/plates/CHT-FR-004.jpg",
       "tile_npz_path": "data/processed/patches/CHT-FR-004.npz",
       "mundane_null_audit": {
@@ -10093,7 +10093,7 @@
     {
       "theater": "US_3DEP_LIDAR",
       "country": "United States",
-      "region": "New Mexico \u2014 Chaco East Flat Mesa Bench (Sandoval Co.)",
+      "region": "New Mexico — Chaco East Flat Mesa Bench (Sandoval Co.)",
       "zone_id": "US-NM-34",
       "lat": 35.914051,
       "lon": -107.45684,
@@ -10187,9 +10187,9 @@
       "candidate_id": "CHT-BE-502",
       "theater": "BELGIUM_FLANDERS_DHMV",
       "country": "Belgium",
-      "region": "Limburg \u2014 Nationaal Park Hoge Kempen",
+      "region": "Limburg — Nationaal Park Hoge Kempen",
       "zone_id": "BE509",
-      "corridor": "Campine \u2014 Hoge Kempen",
+      "corridor": "Campine — Hoge Kempen",
       "wave": "v3.0_wave8",
       "lat": 50.97347,
       "lon": 5.602517,
@@ -10455,7 +10455,7 @@
         "auto_triage": "PASS_TO_VISUAL_AUDIT",
         "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
         "warnings": [
-          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=14.4x, \u03bb\u224814.17m) \u2014 inspect for plowing/drains"
+          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=14.4x, λ≈14.17m) — inspect for plowing/drains"
         ],
         "tests": {
           "H_known_registry": {
@@ -10481,7 +10481,7 @@
             "fft_stripe_ratio": 14.39,
             "dominant_wavelength_m": 14.17,
             "center_pivot_flag": false,
-            "reason": "Strong directional FFT stripe periodicity (anisotropy=14.4x, \u03bb\u224814.17m) \u2014 inspect for plowing/drains"
+            "reason": "Strong directional FFT stripe periodicity (anisotropy=14.4x, λ≈14.17m) — inspect for plowing/drains"
           },
           "H_geology_karst_slope": {
             "hypothesis": "H_geology_karst_slope",
@@ -10731,7 +10731,7 @@
       "country": "Estonia",
       "region": "Lahemaa Viitna Forest",
       "zone_id": "EE-06",
-      "corridor": "Lahemaa / L\u00e4\u00e4ne-Virumaa stone graves",
+      "corridor": "Lahemaa / Lääne-Virumaa stone graves",
       "lat": 59.453693,
       "lon": 25.984398,
       "morphology": "barrow_mound",
@@ -11015,7 +11015,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "IRONCLAD_SURVIVOR",
-      "redteam_reason": "Visual audit (0.5m AHN4 VAT/SLRM/SVF/Optical): extraordinary sub-canopy cluster of three crisp geometric earthworks (central 24m circular ring-bank +55cm, Sym=0.97; twin 24m circular ring-bank 45m N; 65m\u00d720m elongated oval ring-bank/langbed 55m NW) completely invisible under unbroken Veluwe forest canopy (candidate prehistoric barrow/langbed vs historic military earthwork \u2014 pending RCE/Archis check).",
+      "redteam_reason": "Visual audit (0.5m AHN4 VAT/SLRM/SVF/Optical): extraordinary sub-canopy cluster of three crisp geometric earthworks (central 24m circular ring-bank +55cm, Sym=0.97; twin 24m circular ring-bank 45m N; 65m×20m elongated oval ring-bank/langbed 55m NW) completely invisible under unbroken Veluwe forest canopy (candidate prehistoric barrow/langbed vs historic military earthwork — pending RCE/Archis check).",
       "plate_path": "docs/plates/CHT-NL-015.jpg",
       "tile_npz_path": "data/processed/patches/CHT-NL-015.npz",
       "mundane_null_audit": {
@@ -11368,7 +11368,7 @@
         "auto_triage": "PASS_TO_VISUAL_AUDIT",
         "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
         "warnings": [
-          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=38.1x, \u03bb\u224814.62m) \u2014 inspect for plowing/drains"
+          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=38.1x, λ≈14.62m) — inspect for plowing/drains"
         ],
         "tests": {
           "H_known_registry": {
@@ -11394,7 +11394,7 @@
             "fft_stripe_ratio": 38.13,
             "dominant_wavelength_m": 14.62,
             "center_pivot_flag": false,
-            "reason": "Strong directional FFT stripe periodicity (anisotropy=38.1x, \u03bb\u224814.62m) \u2014 inspect for plowing/drains"
+            "reason": "Strong directional FFT stripe periodicity (anisotropy=38.1x, λ≈14.62m) — inspect for plowing/drains"
           },
           "H_geology_karst_slope": {
             "hypothesis": "H_geology_karst_slope",
@@ -11421,7 +11421,7 @@
     {
       "theater": "US_3DEP_LIDAR",
       "country": "United States",
-      "region": "New Mexico \u2014 San Juan / Aztec-Animas Mesa Periphery (San Juan Co.)",
+      "region": "New Mexico — San Juan / Aztec-Animas Mesa Periphery (San Juan Co.)",
       "zone_id": "US-NM-09",
       "lat": 36.823541,
       "lon": -107.939887,
@@ -11570,7 +11570,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "KILLED_MODERN",
-      "redteam_reason": "Visual audit (VAT/SLRM/SVF): 45m asymmetric deep extraction pit (-110cm) with single-sided spoil bank (+100cm) \u2014 classic historic Savernake chalk/clay marl quarry.",
+      "redteam_reason": "Visual audit (VAT/SLRM/SVF): 45m asymmetric deep extraction pit (-110cm) with single-sided spoil bank (+100cm) — classic historic Savernake chalk/clay marl quarry.",
       "plate_path": "docs/plates/CHT-UK-009.jpg",
       "tile_npz_path": "data/processed/patches/CHT-UK-009.npz",
       "mundane_null_audit": {
@@ -11872,7 +11872,7 @@
       "candidate_id": "CHT-DE-302",
       "theater": "GERMANY_NRW_DGM",
       "country": "Germany",
-      "region": "NRW \u2014 Die Haard",
+      "region": "NRW — Die Haard",
       "zone_id": "DE323",
       "corridor": "Haard",
       "wave": "v2.3_wave6_goldmine",
@@ -11947,9 +11947,9 @@
       "candidate_id": "CHT-UK-503",
       "theater": "UK_ENGLAND_LIDAR",
       "country": "United Kingdom",
-      "region": "England \u2014 Dorset Purbeck Heath",
+      "region": "England — Dorset Purbeck Heath",
       "zone_id": "UK514",
-      "corridor": "Dorset \u2014 Purbeck Heath",
+      "corridor": "Dorset — Purbeck Heath",
       "wave": "v3.0_wave8",
       "lat": 50.667287,
       "lon": -2.03557,
@@ -12071,9 +12071,9 @@
       "candidate_id": "CHT-WA-502",
       "theater": "WALES_LIDAR_1M",
       "country": "Wales",
-      "region": "Wales \u2014 Gower Cefn Bryn Ridge",
+      "region": "Wales — Gower Cefn Bryn Ridge",
       "zone_id": "WA510",
-      "corridor": "Gower \u2014 Cefn Bryn",
+      "corridor": "Gower — Cefn Bryn",
       "wave": "v3.0_wave8",
       "lat": 51.591788,
       "lon": -4.168398,
@@ -12195,9 +12195,9 @@
       "candidate_id": "CHT-EE-505",
       "theater": "ESTONIA_MAAAMET_1M",
       "country": "Estonia",
-      "region": "Saaremaa \u2014 S\u00f5rve Pine Forest",
+      "region": "Saaremaa — Sõrve Pine Forest",
       "zone_id": "EE512",
-      "corridor": "Saaremaa \u2014 S\u00f5rve Peninsula",
+      "corridor": "Saaremaa — Sõrve Peninsula",
       "wave": "v3.0_wave8",
       "lat": 58.069957,
       "lon": 22.12104,
@@ -12413,7 +12413,7 @@
       "candidate_id": "CHT-NL-306",
       "theater": "NETHERLANDS_AHN4",
       "country": "Netherlands",
-      "region": "Utrecht \u2014 Utrechtse Heuvelrug",
+      "region": "Utrecht — Utrechtse Heuvelrug",
       "zone_id": "NL333",
       "corridor": "Utrechtse Heuvelrug",
       "wave": "v2.3_wave6_goldmine",
@@ -12495,7 +12495,7 @@
     {
       "theater": "US_3DEP_LIDAR",
       "country": "United States",
-      "region": "New Mexico \u2014 Chaco East Flat Mesa Bench (Sandoval Co.)",
+      "region": "New Mexico — Chaco East Flat Mesa Bench (Sandoval Co.)",
       "zone_id": "US-NM-34",
       "lat": 35.912332,
       "lon": -107.453196,
@@ -12589,7 +12589,7 @@
       "candidate_id": "CHT-FR-002",
       "theater": "FRANCE_LIDAR_HD",
       "country": "France",
-      "region": "\u00cele-de-France \u2014 For\u00eat de Fontainebleau (North)",
+      "region": "Île-de-France — Forêt de Fontainebleau (North)",
       "zone_id": "FR15",
       "corridor": "Paris Basin Ancient Royal Forests",
       "lat": 48.44466,
@@ -12656,7 +12656,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "KILLED_MODERN",
-      "redteam_reason": "Visual inspection: irregular multi-lobed historic sandstone quarry excavation (carri\u00e8re de gr\u00e8s) with spoil banks bisected by a straight forestry road in For\u00eat de Fontainebleau.",
+      "redteam_reason": "Visual inspection: irregular multi-lobed historic sandstone quarry excavation (carrière de grès) with spoil banks bisected by a straight forestry road in Forêt de Fontainebleau.",
       "plate_path": "docs/plates/CHT-FR-002.jpg",
       "tile_npz_path": "data/processed/patches/CHT-FR-002.npz",
       "mundane_null_audit": {
@@ -12955,7 +12955,7 @@
       "candidate_id": "CHT-FR-003",
       "theater": "FRANCE_LIDAR_HD",
       "country": "France",
-      "region": "\u00cele-de-France \u2014 For\u00eat de Fontainebleau (West)",
+      "region": "Île-de-France — Forêt de Fontainebleau (West)",
       "zone_id": "FR14",
       "corridor": "Paris Basin Ancient Royal Forests",
       "lat": 48.426892,
@@ -13081,9 +13081,9 @@
       "candidate_id": "CHT-NL-502",
       "theater": "NETHERLANDS_AHN4",
       "country": "Netherlands",
-      "region": "Drenthe \u2014 Dwingelderveld Fringe",
+      "region": "Drenthe — Dwingelderveld Fringe",
       "zone_id": "NL514",
-      "corridor": "Drenthe \u2014 Dwingelderveld",
+      "corridor": "Drenthe — Dwingelderveld",
       "wave": "v3.0_wave8",
       "lat": 52.824225,
       "lon": 6.400328,
@@ -13205,7 +13205,7 @@
       "candidate_id": "CHT-FR-006",
       "theater": "FRANCE_LIDAR_HD",
       "country": "France",
-      "region": "Alsace \u2014 For\u00eat de Haguenau (Oberhoffen)",
+      "region": "Alsace — Forêt de Haguenau (Oberhoffen)",
       "zone_id": "FR06",
       "corridor": "Rhine Plain Bronze/Iron Age Tumulus Forest",
       "lat": 48.828186,
@@ -13264,7 +13264,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "IRONCLAD_SURVIVOR",
-      "redteam_reason": "Visual inspection: textbook sub-canopy circular Hallstatt/Bronze Age tumulus (tertre fun\u00e9raire, ~28-34m diameter, +40-61cm smooth convex dome, SYM=0.90, SNR=9.59 sigma, P=0.834) isolated on dead-flat Rhine plain floor in For\u00eat de Haguenau beneath unbroken canopy; uncharted in Wikidata/OSM.",
+      "redteam_reason": "Visual inspection: textbook sub-canopy circular Hallstatt/Bronze Age tumulus (tertre funéraire, ~28-34m diameter, +40-61cm smooth convex dome, SYM=0.90, SNR=9.59 sigma, P=0.834) isolated on dead-flat Rhine plain floor in Forêt de Haguenau beneath unbroken canopy; uncharted in Wikidata/OSM.",
       "plate_path": "docs/plates/CHT-FR-006.jpg",
       "tile_npz_path": "data/processed/patches/CHT-FR-006.npz",
       "mundane_null_audit": {
@@ -13323,9 +13323,9 @@
       "candidate_id": "CHT-NL-503",
       "theater": "NETHERLANDS_AHN4",
       "country": "Netherlands",
-      "region": "Noord-Brabant \u2014 Loonse en Drunense Duinen",
+      "region": "Noord-Brabant — Loonse en Drunense Duinen",
       "zone_id": "NL516",
-      "corridor": "Noord-Brabant \u2014 Loonse Duinen",
+      "corridor": "Noord-Brabant — Loonse Duinen",
       "wave": "v3.0_wave8",
       "lat": 51.646514,
       "lon": 5.103457,
@@ -13512,7 +13512,7 @@
         "auto_triage": "PASS_TO_VISUAL_AUDIT",
         "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
         "warnings": [
-          "H_forestry_track: Connected relief component spans 99% of tile edge-to-edge \u2014 inspect for forestry road/stream"
+          "H_forestry_track: Connected relief component spans 99% of tile edge-to-edge — inspect for forestry road/stream"
         ],
         "tests": {
           "H_known_registry": {
@@ -13553,7 +13553,7 @@
             "hypothesis": "H_forestry_track",
             "status": "WARN",
             "edge_continuity_frac": 0.995,
-            "reason": "Connected relief component spans 99% of tile edge-to-edge \u2014 inspect for forestry road/stream"
+            "reason": "Connected relief component spans 99% of tile edge-to-edge — inspect for forestry road/stream"
           }
         }
       },
@@ -13567,7 +13567,7 @@
       "country": "Estonia",
       "region": "Kunda Forest (Laane-Virumaa)",
       "zone_id": "EE-11",
-      "corridor": "L\u00e4\u00e4ne-Virumaa tarand graves",
+      "corridor": "Lääne-Virumaa tarand graves",
       "lat": 59.459118,
       "lon": 26.468424,
       "morphology": "rectilinear_enclosure",
@@ -13879,9 +13879,9 @@
       "candidate_id": "CHT-NL-504",
       "theater": "NETHERLANDS_AHN4",
       "country": "Netherlands",
-      "region": "Drenthe \u2014 Boswachterij Gieten-Borger",
+      "region": "Drenthe — Boswachterij Gieten-Borger",
       "zone_id": "NL507",
-      "corridor": "Drenthe \u2014 Borger/Gieten",
+      "corridor": "Drenthe — Borger/Gieten",
       "wave": "v3.0_wave8",
       "lat": 52.964579,
       "lon": 6.754156,
@@ -14085,8 +14085,8 @@
         "auto_triage": "PASS_TO_VISUAL_AUDIT",
         "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
         "warnings": [
-          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=21.6x, \u03bb\u224814.84m) \u2014 inspect for plowing/drains",
-          "H_forestry_track: Connected relief component spans 99% of tile edge-to-edge \u2014 inspect for forestry road/stream"
+          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=21.6x, λ≈14.84m) — inspect for plowing/drains",
+          "H_forestry_track: Connected relief component spans 99% of tile edge-to-edge — inspect for forestry road/stream"
         ],
         "tests": {
           "H_known_registry": {
@@ -14112,7 +14112,7 @@
             "fft_stripe_ratio": 21.65,
             "dominant_wavelength_m": 14.84,
             "center_pivot_flag": false,
-            "reason": "Strong directional FFT stripe periodicity (anisotropy=21.6x, \u03bb\u224814.84m) \u2014 inspect for plowing/drains"
+            "reason": "Strong directional FFT stripe periodicity (anisotropy=21.6x, λ≈14.84m) — inspect for plowing/drains"
           },
           "H_geology_karst_slope": {
             "hypothesis": "H_geology_karst_slope",
@@ -14127,7 +14127,7 @@
             "hypothesis": "H_forestry_track",
             "status": "WARN",
             "edge_continuity_frac": 0.995,
-            "reason": "Connected relief component spans 99% of tile edge-to-edge \u2014 inspect for forestry road/stream"
+            "reason": "Connected relief component spans 99% of tile edge-to-edge — inspect for forestry road/stream"
           }
         }
       },
@@ -14324,7 +14324,7 @@
         "auto_triage": "PASS_TO_VISUAL_AUDIT",
         "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
         "warnings": [
-          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=9.4x, \u03bb\u224815.52m) \u2014 inspect for plowing/drains"
+          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=9.4x, λ≈15.52m) — inspect for plowing/drains"
         ],
         "tests": {
           "H_known_registry": {
@@ -14350,7 +14350,7 @@
             "fft_stripe_ratio": 9.4,
             "dominant_wavelength_m": 15.52,
             "center_pivot_flag": false,
-            "reason": "Strong directional FFT stripe periodicity (anisotropy=9.4x, \u03bb\u224815.52m) \u2014 inspect for plowing/drains"
+            "reason": "Strong directional FFT stripe periodicity (anisotropy=9.4x, λ≈15.52m) — inspect for plowing/drains"
           },
           "H_geology_karst_slope": {
             "hypothesis": "H_geology_karst_slope",
@@ -14497,7 +14497,7 @@
     {
       "theater": "US_3DEP_LIDAR",
       "country": "United States",
-      "region": "Arkansas \u2014 Overflow Creek / Ouachita Terrace (Ashley Co.)",
+      "region": "Arkansas — Overflow Creek / Ouachita Terrace (Ashley Co.)",
       "zone_id": "US-AR-06",
       "lat": 33.106363,
       "lon": -91.679964,
@@ -15177,7 +15177,7 @@
     {
       "theater": "US_3DEP_LIDAR",
       "country": "United States",
-      "region": "New Mexico \u2014 Largo Canyon / Dinetah Mesa (Rio Arriba Co.)",
+      "region": "New Mexico — Largo Canyon / Dinetah Mesa (Rio Arriba Co.)",
       "zone_id": "US-NM-11",
       "lat": 36.523144,
       "lon": -107.524277,
@@ -15271,7 +15271,7 @@
       "candidate_id": "CHT-CH-003",
       "theater": "SWITZERLAND_ALTI3D",
       "country": "Switzerland",
-      "region": "Z\u00fcrich - Irchel Plateau Forest",
+      "region": "Zürich - Irchel Plateau Forest",
       "zone_id": "CH-11",
       "corridor": "Rhine Limes / Irchel Roman watchtower & Hallstatt woods",
       "lat": 47.538263,
@@ -15384,7 +15384,7 @@
       "candidate_id": "CHT-DE-303",
       "theater": "GERMANY_NRW_DGM",
       "country": "Germany",
-      "region": "NRW \u2014 Die Haard",
+      "region": "NRW — Die Haard",
       "zone_id": "DE323",
       "corridor": "Haard",
       "wave": "v2.3_wave6_goldmine",
@@ -15459,9 +15459,9 @@
       "candidate_id": "CHT-EE-506",
       "theater": "ESTONIA_MAAAMET_1M",
       "country": "Estonia",
-      "region": "Saaremaa \u2014 East Valjala Alvar",
+      "region": "Saaremaa — East Valjala Alvar",
       "zone_id": "EE507",
-      "corridor": "Saaremaa \u2014 Valjala/P\u00f6ide",
+      "corridor": "Saaremaa — Valjala/Pöide",
       "wave": "v3.0_wave8",
       "lat": 58.424863,
       "lon": 22.84462,
@@ -15583,9 +15583,9 @@
       "candidate_id": "CHT-BE-503",
       "theater": "BELGIUM_FLANDERS_DHMV",
       "country": "Belgium",
-      "region": "Limburg \u2014 Bosland Pijnven Pine",
+      "region": "Limburg — Bosland Pijnven Pine",
       "zone_id": "BE501",
-      "corridor": "Campine \u2014 Bosland/Pijnven",
+      "corridor": "Campine — Bosland/Pijnven",
       "wave": "v3.0_wave8",
       "lat": 51.162303,
       "lon": 5.346835,
@@ -15706,7 +15706,7 @@
     {
       "theater": "MENA_ARID",
       "country": "Saudi Arabia",
-      "region": "Harrat Khaybar North-Central \u2014 Basalt Plateau",
+      "region": "Harrat Khaybar North-Central — Basalt Plateau",
       "zone_id": "MENA-SA-08",
       "lat": 25.927601,
       "lon": 40.061168,
@@ -15800,9 +15800,9 @@
       "candidate_id": "CHT-UK-504",
       "theater": "UK_ENGLAND_LIDAR",
       "country": "United Kingdom",
-      "region": "England \u2014 New Forest Beaulieu Heath",
+      "region": "England — New Forest Beaulieu Heath",
       "zone_id": "UK509",
-      "corridor": "New Forest \u2014 Beaulieu Heath",
+      "corridor": "New Forest — Beaulieu Heath",
       "wave": "v3.0_wave8",
       "lat": 50.804857,
       "lon": -1.509403,
@@ -15924,9 +15924,9 @@
       "candidate_id": "CHT-NL-505",
       "theater": "NETHERLANDS_AHN4",
       "country": "Netherlands",
-      "region": "Drenthe \u2014 Boswachterij Schoonloo",
+      "region": "Drenthe — Boswachterij Schoonloo",
       "zone_id": "NL511",
-      "corridor": "Drenthe \u2014 Schoonloo/Grolloo",
+      "corridor": "Drenthe — Schoonloo/Grolloo",
       "wave": "v3.0_wave8",
       "lat": 52.914427,
       "lon": 6.709675,
@@ -16000,7 +16000,7 @@
         "auto_triage": "PASS_TO_VISUAL_AUDIT",
         "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
         "warnings": [
-          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=15.7x, \u03bb\u224815.78m) \u2014 inspect for plowing/drains"
+          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=15.7x, λ≈15.78m) — inspect for plowing/drains"
         ],
         "tests": {
           "H_known_registry": {
@@ -16026,7 +16026,7 @@
             "fft_stripe_ratio": 15.71,
             "dominant_wavelength_m": 15.78,
             "center_pivot_flag": false,
-            "reason": "Strong directional FFT stripe periodicity (anisotropy=15.7x, \u03bb\u224815.78m) \u2014 inspect for plowing/drains"
+            "reason": "Strong directional FFT stripe periodicity (anisotropy=15.7x, λ≈15.78m) — inspect for plowing/drains"
           },
           "H_geology_karst_slope": {
             "hypothesis": "H_geology_karst_slope",
@@ -16050,9 +16050,9 @@
       "candidate_id": "CHT-BB-503",
       "theater": "GERMANY_BRANDENBURG_DGM",
       "country": "Germany",
-      "region": "Brandenburg \u2014 Havelland West Pine",
+      "region": "Brandenburg — Havelland West Pine",
       "zone_id": "BB516",
-      "corridor": "Havelland \u2014 Rathenow/Nennhausen",
+      "corridor": "Havelland — Rathenow/Nennhausen",
       "wave": "v3.0_wave8",
       "lat": 52.604268,
       "lon": 12.484541,
@@ -16350,7 +16350,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "IRONCLAD_SURVIVOR",
-      "redteam_reason": "Visual audit (0.5m AHN4 VAT/SLRM/SVF/Optical): unmistakable ~38m sub-canopy circular Veluwe burial barrow (grafheuvel, +45cm symmetrical dome with slight central pit, Sym=0.91, SNR=10.8\u03c3) completely concealed beneath pine/oak canopy with zero Wikidata/OSM record.",
+      "redteam_reason": "Visual audit (0.5m AHN4 VAT/SLRM/SVF/Optical): unmistakable ~38m sub-canopy circular Veluwe burial barrow (grafheuvel, +45cm symmetrical dome with slight central pit, Sym=0.91, SNR=10.8σ) completely concealed beneath pine/oak canopy with zero Wikidata/OSM record.",
       "plate_path": "docs/plates/CHT-NL-014.jpg",
       "tile_npz_path": "data/processed/patches/CHT-NL-014.npz",
       "mundane_null_audit": {
@@ -16450,7 +16450,7 @@
         "auto_triage": "PASS_TO_VISUAL_AUDIT",
         "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
         "warnings": [
-          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=73.6x, \u03bb\u224814.26m) \u2014 inspect for plowing/drains"
+          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=73.6x, λ≈14.26m) — inspect for plowing/drains"
         ],
         "tests": {
           "H_known_registry": {
@@ -16476,7 +16476,7 @@
             "fft_stripe_ratio": 73.59,
             "dominant_wavelength_m": 14.26,
             "center_pivot_flag": false,
-            "reason": "Strong directional FFT stripe periodicity (anisotropy=73.6x, \u03bb\u224814.26m) \u2014 inspect for plowing/drains"
+            "reason": "Strong directional FFT stripe periodicity (anisotropy=73.6x, λ≈14.26m) — inspect for plowing/drains"
           },
           "H_geology_karst_slope": {
             "hypothesis": "H_geology_karst_slope",
@@ -16504,7 +16504,7 @@
       "candidate_id": "CHT-FR-012",
       "theater": "FRANCE_LIDAR_HD",
       "country": "France",
-      "region": "Lorraine \u2014 For\u00eat de la Reine (West Wo\u00ebvre)",
+      "region": "Lorraine — Forêt de la Reine (West Woëvre)",
       "zone_id": "FR12",
       "corridor": "Lorraine Limestone Plateau Ancient Woods",
       "lat": 48.782804,
@@ -16571,15 +16571,15 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "KILLED_MODERN",
-      "redteam_reason": "Visual inspection: straight paved/gravel forest road with flanking drainage ditches and circular marl pits (mardelles) in For\u00eat de la Reine.",
+      "redteam_reason": "Visual inspection: straight paved/gravel forest road with flanking drainage ditches and circular marl pits (mardelles) in Forêt de la Reine.",
       "plate_path": "docs/plates/CHT-FR-012.jpg",
       "tile_npz_path": "data/processed/patches/CHT-FR-012.npz",
       "mundane_null_audit": {
         "auto_triage": "PASS_TO_VISUAL_AUDIT",
         "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
         "warnings": [
-          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=69.4x, \u03bb\u224814.71m) \u2014 inspect for plowing/drains",
-          "H_forestry_track: Connected relief component spans 100% of tile edge-to-edge \u2014 inspect for forestry road/stream"
+          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=69.4x, λ≈14.71m) — inspect for plowing/drains",
+          "H_forestry_track: Connected relief component spans 100% of tile edge-to-edge — inspect for forestry road/stream"
         ],
         "tests": {
           "H_known_registry": {
@@ -16605,7 +16605,7 @@
             "fft_stripe_ratio": 69.39,
             "dominant_wavelength_m": 14.71,
             "center_pivot_flag": false,
-            "reason": "Strong directional FFT stripe periodicity (anisotropy=69.4x, \u03bb\u224814.71m) \u2014 inspect for plowing/drains"
+            "reason": "Strong directional FFT stripe periodicity (anisotropy=69.4x, λ≈14.71m) — inspect for plowing/drains"
           },
           "H_geology_karst_slope": {
             "hypothesis": "H_geology_karst_slope",
@@ -16620,7 +16620,7 @@
             "hypothesis": "H_forestry_track",
             "status": "WARN",
             "edge_continuity_frac": 0.997,
-            "reason": "Connected relief component spans 100% of tile edge-to-edge \u2014 inspect for forestry road/stream"
+            "reason": "Connected relief component spans 100% of tile edge-to-edge — inspect for forestry road/stream"
           }
         }
       },
@@ -16727,9 +16727,9 @@
       "candidate_id": "CHT-UK-505",
       "theater": "UK_ENGLAND_LIDAR",
       "country": "United Kingdom",
-      "region": "England \u2014 New Forest Beaulieu Heath",
+      "region": "England — New Forest Beaulieu Heath",
       "zone_id": "UK508",
-      "corridor": "New Forest \u2014 Beaulieu Heath",
+      "corridor": "New Forest — Beaulieu Heath",
       "wave": "v3.0_wave8",
       "lat": 50.8239,
       "lon": -1.48176,
@@ -17432,9 +17432,9 @@
       "candidate_id": "CHT-BE-504",
       "theater": "BELGIUM_FLANDERS_DHMV",
       "country": "Belgium",
-      "region": "Limburg \u2014 Bosland Pijnven Pine",
+      "region": "Limburg — Bosland Pijnven Pine",
       "zone_id": "BE501",
-      "corridor": "Campine \u2014 Bosland/Pijnven",
+      "corridor": "Campine — Bosland/Pijnven",
       "wave": "v3.0_wave8",
       "lat": 51.164759,
       "lon": 5.346643,
@@ -17672,7 +17672,7 @@
       "candidate_id": "CHT-FR-014",
       "theater": "FRANCE_LIDAR_HD",
       "country": "France",
-      "region": "\u00cele-de-France \u2014 For\u00eat de Rambouillet (Poigny)",
+      "region": "Île-de-France — Forêt de Rambouillet (Poigny)",
       "zone_id": "FR18",
       "corridor": "Paris Basin Ancient Royal Forests",
       "lat": 48.643111,
@@ -17731,14 +17731,14 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "KILLED_MODERN",
-      "redteam_reason": "Visual inspection: forest-edge road bordering plowed farmland with orthogonal forestry drainage grid in For\u00eat de Rambouillet.",
+      "redteam_reason": "Visual inspection: forest-edge road bordering plowed farmland with orthogonal forestry drainage grid in Forêt de Rambouillet.",
       "plate_path": "docs/plates/CHT-FR-014.jpg",
       "tile_npz_path": "data/processed/patches/CHT-FR-014.npz",
       "mundane_null_audit": {
         "auto_triage": "PASS_TO_VISUAL_AUDIT",
         "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
         "warnings": [
-          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=13.6x, \u03bb\u224814.58m) \u2014 inspect for plowing/drains"
+          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=13.6x, λ≈14.58m) — inspect for plowing/drains"
         ],
         "tests": {
           "H_known_registry": {
@@ -17764,7 +17764,7 @@
             "fft_stripe_ratio": 13.6,
             "dominant_wavelength_m": 14.58,
             "center_pivot_flag": false,
-            "reason": "Strong directional FFT stripe periodicity (anisotropy=13.6x, \u03bb\u224814.58m) \u2014 inspect for plowing/drains"
+            "reason": "Strong directional FFT stripe periodicity (anisotropy=13.6x, λ≈14.58m) — inspect for plowing/drains"
           },
           "H_geology_karst_slope": {
             "hypothesis": "H_geology_karst_slope",
@@ -18026,7 +18026,7 @@
       "country": "Estonia",
       "region": "Lahemaa Viitna Forest",
       "zone_id": "EE-06",
-      "corridor": "Lahemaa / L\u00e4\u00e4ne-Virumaa stone graves",
+      "corridor": "Lahemaa / Lääne-Virumaa stone graves",
       "lat": 59.452494,
       "lon": 25.984082,
       "morphology": "barrow_mound",
@@ -18141,7 +18141,7 @@
     {
       "theater": "MENA_ARID",
       "country": "Saudi Arabia",
-      "region": "Harrat Khaybar \u2014 South-East Basalt Plateau",
+      "region": "Harrat Khaybar — South-East Basalt Plateau",
       "zone_id": "MENA-SA-29",
       "lat": 25.694175,
       "lon": 40.124286,
@@ -18351,9 +18351,9 @@
       "candidate_id": "CHT-BE-505",
       "theater": "BELGIUM_FLANDERS_DHMV",
       "country": "Belgium",
-      "region": "Antwerp \u2014 Postel Abbey Woods",
+      "region": "Antwerp — Postel Abbey Woods",
       "zone_id": "BE512",
-      "corridor": "Campine \u2014 Postel/Mol",
+      "corridor": "Campine — Postel/Mol",
       "wave": "v3.0_wave8",
       "lat": 51.275259,
       "lon": 5.204021,
@@ -18427,7 +18427,7 @@
         "auto_triage": "PASS_TO_VISUAL_AUDIT",
         "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
         "warnings": [
-          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=20.3x, \u03bb\u224811.72m) \u2014 inspect for plowing/drains"
+          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=20.3x, λ≈11.72m) — inspect for plowing/drains"
         ],
         "tests": {
           "H_known_registry": {
@@ -18453,7 +18453,7 @@
             "fft_stripe_ratio": 20.31,
             "dominant_wavelength_m": 11.72,
             "center_pivot_flag": false,
-            "reason": "Strong directional FFT stripe periodicity (anisotropy=20.3x, \u03bb\u224811.72m) \u2014 inspect for plowing/drains"
+            "reason": "Strong directional FFT stripe periodicity (anisotropy=20.3x, λ≈11.72m) — inspect for plowing/drains"
           },
           "H_geology_karst_slope": {
             "hypothesis": "H_geology_karst_slope",
@@ -18477,7 +18477,7 @@
       "candidate_id": "CHT-FR-008",
       "theater": "FRANCE_LIDAR_HD",
       "country": "France",
-      "region": "Lorraine \u2014 For\u00eat de la Reine (East Sanzey)",
+      "region": "Lorraine — Forêt de la Reine (East Sanzey)",
       "zone_id": "FR13",
       "corridor": "Lorraine Limestone Plateau Ancient Woods",
       "lat": 48.77389,
@@ -18536,7 +18536,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "KILLED_MODERN",
-      "redteam_reason": "Visual inspection: rectangular excavated pond/depression beside a meandering stream at a plowed field margin in For\u00eat de la Reine.",
+      "redteam_reason": "Visual inspection: rectangular excavated pond/depression beside a meandering stream at a plowed field margin in Forêt de la Reine.",
       "plate_path": "docs/plates/CHT-FR-008.jpg",
       "tile_npz_path": "data/processed/patches/CHT-FR-008.npz",
       "mundane_null_audit": {
@@ -18595,9 +18595,9 @@
       "candidate_id": "CHT-BB-504",
       "theater": "GERMANY_BRANDENBURG_DGM",
       "country": "Germany",
-      "region": "Brandenburg \u2014 Barnim Schorfheide",
+      "region": "Brandenburg — Barnim Schorfheide",
       "zone_id": "BB507",
-      "corridor": "Barnim \u2014 Schorfheide Core",
+      "corridor": "Barnim — Schorfheide Core",
       "wave": "v3.0_wave8",
       "lat": 52.952294,
       "lon": 13.665109,
@@ -18721,7 +18721,7 @@
       "country": "Estonia",
       "region": "Rannametsa (Parnumaa)",
       "zone_id": "EE-13",
-      "corridor": "P\u00e4rnumaa coastal-terrace graves",
+      "corridor": "Pärnumaa coastal-terrace graves",
       "lat": 58.131802,
       "lon": 24.539529,
       "morphology": "barrow_mound",
@@ -19057,9 +19057,9 @@
       "candidate_id": "CHT-FR-301",
       "theater": "FRANCE_LIDAR_HD",
       "country": "France",
-      "region": "Burgundy \u2014 For\u00eat de Ch\u00e2tillon",
+      "region": "Burgundy — Forêt de Châtillon",
       "zone_id": "FR321",
-      "corridor": "For\u00eat de Ch\u00e2tillon",
+      "corridor": "Forêt de Châtillon",
       "lat": 47.82385,
       "lon": 4.662236,
       "morphology": "rectilinear_enclosure",
@@ -19123,7 +19123,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "IRONCLAD_SURVIVOR",
-      "redteam_reason": "Visual inspection: unmistakable sub-canopy Gallo-Roman double-compartmented rectilinear walled enclosure (~90m x 80m outer masonry/earthwork perimeter, northern ~60m x 20m annex range, central ~18m x 18m masonry mound/shrine +40cm, eastern wall bastion; SNR=12.93 sigma, P=0.824) cut obliquely by a later forestry track under 100% unbroken forest canopy in For\u00eat de Ch\u00e2tillon; uncharted in Wikidata/OSM.",
+      "redteam_reason": "Visual inspection: unmistakable sub-canopy Gallo-Roman double-compartmented rectilinear walled enclosure (~90m x 80m outer masonry/earthwork perimeter, northern ~60m x 20m annex range, central ~18m x 18m masonry mound/shrine +40cm, eastern wall bastion; SNR=12.93 sigma, P=0.824) cut obliquely by a later forestry track under 100% unbroken forest canopy in Forêt de Châtillon; uncharted in Wikidata/OSM.",
       "plate_path": "docs/plates/CHT-FR-301.jpg",
       "tile_npz_path": "data/processed/patches/CHT-FR-301.npz",
       "wave": "v2.3_wave6_goldmine",
@@ -19133,16 +19133,16 @@
       "cleared_frozen_ironclad_gate": true,
       "cleared_provisional_gate": true,
       "tier": "TIER_1_IRONCLAD",
-      "tier_label": "Tier 1 \u00b7 Ironclad",
+      "tier_label": "Tier 1 · Ironclad",
       "visual_inspected": true
     },
     {
       "candidate_id": "CHT-BB-505",
       "theater": "GERMANY_BRANDENBURG_DGM",
       "country": "Germany",
-      "region": "Brandenburg \u2014 Havelland Kr\u00e4mer Forst",
+      "region": "Brandenburg — Havelland Krämer Forst",
       "zone_id": "BB513",
-      "corridor": "Havelland \u2014 D\u00f6beritz/Kr\u00e4mer",
+      "corridor": "Havelland — Döberitz/Krämer",
       "wave": "v3.0_wave8",
       "lat": 52.696807,
       "lon": 13.092059,
@@ -19271,7 +19271,7 @@
     {
       "theater": "US_3DEP_LIDAR",
       "country": "United States",
-      "region": "New Mexico \u2014 Largo Canyon / Dinetah Mesa (Rio Arriba Co.)",
+      "region": "New Mexico — Largo Canyon / Dinetah Mesa (Rio Arriba Co.)",
       "zone_id": "US-NM-11",
       "lat": 36.524105,
       "lon": -107.515018,
@@ -19365,9 +19365,9 @@
       "candidate_id": "CHT-EE-507",
       "theater": "ESTONIA_MAAAMET_1M",
       "country": "Estonia",
-      "region": "Saaremaa \u2014 East Valjala Alvar",
+      "region": "Saaremaa — East Valjala Alvar",
       "zone_id": "EE509",
-      "corridor": "Saaremaa \u2014 Valjala/P\u00f6ide",
+      "corridor": "Saaremaa — Valjala/Pöide",
       "wave": "v3.0_wave8",
       "lat": 58.40931,
       "lon": 22.824889,
@@ -19489,7 +19489,7 @@
       "candidate_id": "CHT-FR-010",
       "theater": "FRANCE_LIDAR_HD",
       "country": "France",
-      "region": "Alsace \u2014 For\u00eat de Haguenau (Oberhoffen)",
+      "region": "Alsace — Forêt de Haguenau (Oberhoffen)",
       "zone_id": "FR06",
       "corridor": "Rhine Plain Bronze/Iron Age Tumulus Forest",
       "lat": 48.827926,
@@ -19548,14 +19548,14 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "KILLED_MODERN",
-      "redteam_reason": "Visual inspection: straight forestry road/ditch verge with irregular spoil mounds in For\u00eat de Haguenau.",
+      "redteam_reason": "Visual inspection: straight forestry road/ditch verge with irregular spoil mounds in Forêt de Haguenau.",
       "plate_path": "docs/plates/CHT-FR-010.jpg",
       "tile_npz_path": "data/processed/patches/CHT-FR-010.npz",
       "mundane_null_audit": {
         "auto_triage": "PASS_TO_VISUAL_AUDIT",
         "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
         "warnings": [
-          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=10.8x, \u03bb\u224811.78m) \u2014 inspect for plowing/drains"
+          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=10.8x, λ≈11.78m) — inspect for plowing/drains"
         ],
         "tests": {
           "H_known_registry": {
@@ -19581,7 +19581,7 @@
             "fft_stripe_ratio": 10.84,
             "dominant_wavelength_m": 11.78,
             "center_pivot_flag": false,
-            "reason": "Strong directional FFT stripe periodicity (anisotropy=10.8x, \u03bb\u224811.78m) \u2014 inspect for plowing/drains"
+            "reason": "Strong directional FFT stripe periodicity (anisotropy=10.8x, λ≈11.78m) — inspect for plowing/drains"
           },
           "H_geology_karst_slope": {
             "hypothesis": "H_geology_karst_slope",
@@ -19609,9 +19609,9 @@
       "candidate_id": "CHT-BB-506",
       "theater": "GERMANY_BRANDENBURG_DGM",
       "country": "Germany",
-      "region": "Brandenburg \u2014 Barnim Schorfheide",
+      "region": "Brandenburg — Barnim Schorfheide",
       "zone_id": "BB508",
-      "corridor": "Barnim \u2014 Schorfheide Core",
+      "corridor": "Barnim — Schorfheide Core",
       "wave": "v3.0_wave8",
       "lat": 52.964684,
       "lon": 13.678992,
@@ -19685,7 +19685,7 @@
         "auto_triage": "PASS_TO_VISUAL_AUDIT",
         "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
         "warnings": [
-          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=14.7x, \u03bb\u224810.0m) \u2014 inspect for plowing/drains"
+          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=14.7x, λ≈10.0m) — inspect for plowing/drains"
         ],
         "tests": {
           "H_known_registry": {
@@ -19711,7 +19711,7 @@
             "fft_stripe_ratio": 14.65,
             "dominant_wavelength_m": 10.0,
             "center_pivot_flag": false,
-            "reason": "Strong directional FFT stripe periodicity (anisotropy=14.7x, \u03bb\u224810.0m) \u2014 inspect for plowing/drains"
+            "reason": "Strong directional FFT stripe periodicity (anisotropy=14.7x, λ≈10.0m) — inspect for plowing/drains"
           },
           "H_geology_karst_slope": {
             "hypothesis": "H_geology_karst_slope",
@@ -20107,7 +20107,7 @@
         "auto_triage": "PASS_TO_VISUAL_AUDIT",
         "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
         "warnings": [
-          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=61.8x, \u03bb\u224815.06m) \u2014 inspect for plowing/drains"
+          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=61.8x, λ≈15.06m) — inspect for plowing/drains"
         ],
         "tests": {
           "H_known_registry": {
@@ -20133,7 +20133,7 @@
             "fft_stripe_ratio": 61.76,
             "dominant_wavelength_m": 15.06,
             "center_pivot_flag": false,
-            "reason": "Strong directional FFT stripe periodicity (anisotropy=61.8x, \u03bb\u224815.06m) \u2014 inspect for plowing/drains"
+            "reason": "Strong directional FFT stripe periodicity (anisotropy=61.8x, λ≈15.06m) — inspect for plowing/drains"
           },
           "H_geology_karst_slope": {
             "hypothesis": "H_geology_karst_slope",
@@ -20464,7 +20464,7 @@
     {
       "theater": "SOUTH_AMERICA_ANDEAN",
       "country": "Peru",
-      "region": "Ancash \u2014 Casma South-West Pampa Margin",
+      "region": "Ancash — Casma South-West Pampa Margin",
       "zone_id": "SA-PE-35",
       "lat": -9.506371,
       "lon": -78.28123,
@@ -20928,7 +20928,7 @@
         "auto_triage": "PASS_TO_VISUAL_AUDIT",
         "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
         "warnings": [
-          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=14.9x, \u03bb\u224814.24m) \u2014 inspect for plowing/drains"
+          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=14.9x, λ≈14.24m) — inspect for plowing/drains"
         ],
         "tests": {
           "H_known_registry": {
@@ -20954,7 +20954,7 @@
             "fft_stripe_ratio": 14.93,
             "dominant_wavelength_m": 14.24,
             "center_pivot_flag": false,
-            "reason": "Strong directional FFT stripe periodicity (anisotropy=14.9x, \u03bb\u224814.24m) \u2014 inspect for plowing/drains"
+            "reason": "Strong directional FFT stripe periodicity (anisotropy=14.9x, λ≈14.24m) — inspect for plowing/drains"
           },
           "H_geology_karst_slope": {
             "hypothesis": "H_geology_karst_slope",
@@ -20982,9 +20982,9 @@
       "candidate_id": "CHT-FR-017",
       "theater": "FRANCE_LIDAR_HD",
       "country": "France",
-      "region": "Burgundy \u2014 For\u00eat de Ch\u00e2tillon (Saint-Broing)",
+      "region": "Burgundy — Forêt de Châtillon (Saint-Broing)",
       "zone_id": "FR09",
-      "corridor": "Ch\u00e2tillonnais Hallstatt & Gallo-Roman Plateau",
+      "corridor": "Châtillonnais Hallstatt & Gallo-Roman Plateau",
       "lat": 47.774421,
       "lon": 4.682614,
       "morphology": "barrow_mound",
@@ -21041,7 +21041,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "KILLED_MODERN",
-      "redteam_reason": "Visual inspection: crosshair falls directly on a straight diagonal forestry road verge in For\u00eat de Ch\u00e2tillon (separate rectangular enclosure sits off-target in SE quadrant).",
+      "redteam_reason": "Visual inspection: crosshair falls directly on a straight diagonal forestry road verge in Forêt de Châtillon (separate rectangular enclosure sits off-target in SE quadrant).",
       "plate_path": "docs/plates/CHT-FR-017.jpg",
       "tile_npz_path": "data/processed/patches/CHT-FR-017.npz",
       "mundane_null_audit": {
@@ -21100,9 +21100,9 @@
       "candidate_id": "CHT-EE-208",
       "theater": "ESTONIA_MAAAMET_1M",
       "country": "Estonia",
-      "region": "L\u00e4\u00e4nemaa - N\u00f5va / Perak\u00fcla Coastal Pine Forest",
+      "region": "Läänemaa - Nõva / Peraküla Coastal Pine Forest",
       "zone_id": "EE208",
-      "corridor": "L\u00e4\u00e4nemaa",
+      "corridor": "Läänemaa",
       "wave": "v2.1_wave5_deep_eu",
       "lat": 59.206037,
       "lon": 23.628172,
@@ -21168,7 +21168,7 @@
         "auto_triage": "PASS_TO_VISUAL_AUDIT",
         "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
         "warnings": [
-          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=23.4x, \u03bb\u224814.57m) \u2014 inspect for plowing/drains"
+          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=23.4x, λ≈14.57m) — inspect for plowing/drains"
         ],
         "tests": {
           "H_known_registry": {
@@ -21194,7 +21194,7 @@
             "fft_stripe_ratio": 23.4,
             "dominant_wavelength_m": 14.57,
             "center_pivot_flag": false,
-            "reason": "Strong directional FFT stripe periodicity (anisotropy=23.4x, \u03bb\u224814.57m) \u2014 inspect for plowing/drains"
+            "reason": "Strong directional FFT stripe periodicity (anisotropy=23.4x, λ≈14.57m) — inspect for plowing/drains"
           },
           "H_geology_karst_slope": {
             "hypothesis": "H_geology_karst_slope",
@@ -21222,9 +21222,9 @@
       "candidate_id": "CHT-NL-506",
       "theater": "NETHERLANDS_AHN4",
       "country": "Netherlands",
-      "region": "Drenthe \u2014 Boswachterij Schoonloo",
+      "region": "Drenthe — Boswachterij Schoonloo",
       "zone_id": "NL512",
-      "corridor": "Drenthe \u2014 Schoonloo/Grolloo",
+      "corridor": "Drenthe — Schoonloo/Grolloo",
       "wave": "v3.0_wave8",
       "lat": 52.895826,
       "lon": 6.678631,
@@ -21420,7 +21420,7 @@
         "auto_triage": "PASS_TO_VISUAL_AUDIT",
         "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
         "warnings": [
-          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=10.3x, \u03bb\u224815.6m) \u2014 inspect for plowing/drains"
+          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=10.3x, λ≈15.6m) — inspect for plowing/drains"
         ],
         "tests": {
           "H_known_registry": {
@@ -21446,7 +21446,7 @@
             "fft_stripe_ratio": 10.3,
             "dominant_wavelength_m": 15.6,
             "center_pivot_flag": false,
-            "reason": "Strong directional FFT stripe periodicity (anisotropy=10.3x, \u03bb\u224815.6m) \u2014 inspect for plowing/drains"
+            "reason": "Strong directional FFT stripe periodicity (anisotropy=10.3x, λ≈15.6m) — inspect for plowing/drains"
           },
           "H_geology_karst_slope": {
             "hypothesis": "H_geology_karst_slope",
@@ -21568,9 +21568,9 @@
       "candidate_id": "CHT-EE-508",
       "theater": "ESTONIA_MAAAMET_1M",
       "country": "Estonia",
-      "region": "Saaremaa \u2014 East Valjala Alvar",
+      "region": "Saaremaa — East Valjala Alvar",
       "zone_id": "EE508",
-      "corridor": "Saaremaa \u2014 Valjala/P\u00f6ide",
+      "corridor": "Saaremaa — Valjala/Pöide",
       "wave": "v3.0_wave8",
       "lat": 58.438454,
       "lon": 22.861161,
@@ -21785,7 +21785,7 @@
     {
       "theater": "SOUTH_AMERICA_ANDEAN",
       "country": "Peru",
-      "region": "Ancash \u2014 Casma South-West Pampa Margin",
+      "region": "Ancash — Casma South-West Pampa Margin",
       "zone_id": "SA-PE-35",
       "lat": -9.507101,
       "lon": -78.281123,
@@ -22127,7 +22127,7 @@
       "country": "Estonia",
       "region": "Kunda Forest (Laane-Virumaa)",
       "zone_id": "EE-11",
-      "corridor": "L\u00e4\u00e4ne-Virumaa tarand graves",
+      "corridor": "Lääne-Virumaa tarand graves",
       "lat": 59.459999,
       "lon": 26.473623,
       "morphology": "barrow_mound",
@@ -22243,7 +22243,7 @@
       "candidate_id": "CHT-DE-305",
       "theater": "GERMANY_NRW_DGM",
       "country": "Germany",
-      "region": "NRW \u2014 Kottenforst",
+      "region": "NRW — Kottenforst",
       "zone_id": "DE318",
       "corridor": "Kottenforst",
       "wave": "v2.3_wave6_goldmine",
@@ -22446,9 +22446,9 @@
       "candidate_id": "CHT-WA-503",
       "theater": "WALES_LIDAR_1M",
       "country": "Wales",
-      "region": "Wales \u2014 Gower Cefn Bryn Ridge",
+      "region": "Wales — Gower Cefn Bryn Ridge",
       "zone_id": "WA510",
-      "corridor": "Gower \u2014 Cefn Bryn",
+      "corridor": "Gower — Cefn Bryn",
       "wave": "v3.0_wave8",
       "lat": 51.596641,
       "lon": -4.164182,
@@ -22758,9 +22758,9 @@
       "candidate_id": "CHT-EE-509",
       "theater": "ESTONIA_MAAAMET_1M",
       "country": "Estonia",
-      "region": "Saaremaa \u2014 West Pine & Alvar",
+      "region": "Saaremaa — West Pine & Alvar",
       "zone_id": "EE502",
-      "corridor": "Saaremaa \u2014 Kihelkonna/L\u00fcmanda",
+      "corridor": "Saaremaa — Kihelkonna/Lümanda",
       "wave": "v3.0_wave8",
       "lat": 58.345157,
       "lon": 22.071746,
@@ -22881,7 +22881,7 @@
     {
       "theater": "US_3DEP_LIDAR",
       "country": "United States",
-      "region": "Arkansas \u2014 Overflow Creek / Ouachita Terrace (Ashley Co.)",
+      "region": "Arkansas — Overflow Creek / Ouachita Terrace (Ashley Co.)",
       "zone_id": "US-AR-06",
       "lat": 33.107657,
       "lon": -91.688015,
@@ -23219,9 +23219,9 @@
       "candidate_id": "CHT-WA-504",
       "theater": "WALES_LIDAR_1M",
       "country": "Wales",
-      "region": "Wales \u2014 Gower Rhossili Down",
+      "region": "Wales — Gower Rhossili Down",
       "zone_id": "WA513",
-      "corridor": "Gower \u2014 Rhossili Down",
+      "corridor": "Gower — Rhossili Down",
       "wave": "v3.0_wave8",
       "lat": 51.583421,
       "lon": -4.271715,
@@ -23342,7 +23342,7 @@
     {
       "theater": "US_3DEP_LIDAR",
       "country": "United States",
-      "region": "Kentucky \u2014 North Fork Licking River Ridge (Bracken/Mason Co.)",
+      "region": "Kentucky — North Fork Licking River Ridge (Bracken/Mason Co.)",
       "zone_id": "US-KY-04",
       "lat": 38.666822,
       "lon": -84.086036,
@@ -23530,9 +23530,9 @@
       "candidate_id": "CHT-NL-507",
       "theater": "NETHERLANDS_AHN4",
       "country": "Netherlands",
-      "region": "Drenthe \u2014 Boswachterij Schoonloo",
+      "region": "Drenthe — Boswachterij Schoonloo",
       "zone_id": "NL512",
-      "corridor": "Drenthe \u2014 Schoonloo/Grolloo",
+      "corridor": "Drenthe — Schoonloo/Grolloo",
       "wave": "v3.0_wave8",
       "lat": 52.894991,
       "lon": 6.676065,
@@ -23719,7 +23719,7 @@
         "auto_triage": "PASS_TO_VISUAL_AUDIT",
         "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
         "warnings": [
-          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=16.0x, \u03bb\u224812.45m) \u2014 inspect for plowing/drains"
+          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=16.0x, λ≈12.45m) — inspect for plowing/drains"
         ],
         "tests": {
           "H_known_registry": {
@@ -23745,7 +23745,7 @@
             "fft_stripe_ratio": 16.03,
             "dominant_wavelength_m": 12.45,
             "center_pivot_flag": false,
-            "reason": "Strong directional FFT stripe periodicity (anisotropy=16.0x, \u03bb\u224812.45m) \u2014 inspect for plowing/drains"
+            "reason": "Strong directional FFT stripe periodicity (anisotropy=16.0x, λ≈12.45m) — inspect for plowing/drains"
           },
           "H_geology_karst_slope": {
             "hypothesis": "H_geology_karst_slope",
@@ -23982,7 +23982,7 @@
       "candidate_id": "CHT-NL-307",
       "theater": "NETHERLANDS_AHN4",
       "country": "Netherlands",
-      "region": "Utrecht \u2014 Utrechtse Heuvelrug",
+      "region": "Utrecht — Utrechtse Heuvelrug",
       "zone_id": "NL333",
       "corridor": "Utrechtse Heuvelrug",
       "wave": "v2.3_wave6_goldmine",
@@ -24173,9 +24173,9 @@
       "candidate_id": "CHT-UK-506",
       "theater": "UK_ENGLAND_LIDAR",
       "country": "United Kingdom",
-      "region": "England \u2014 Salisbury Plain West Down",
+      "region": "England — Salisbury Plain West Down",
       "zone_id": "UK516",
-      "corridor": "Salisbury Plain \u2014 Imber/Tilshead",
+      "corridor": "Salisbury Plain — Imber/Tilshead",
       "wave": "v3.0_wave8",
       "lat": 51.23368,
       "lon": -2.019623,
@@ -24249,7 +24249,7 @@
         "auto_triage": "PASS_TO_VISUAL_AUDIT",
         "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
         "warnings": [
-          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=22.8x, \u03bb\u224815.84m) \u2014 inspect for plowing/drains"
+          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=22.8x, λ≈15.84m) — inspect for plowing/drains"
         ],
         "tests": {
           "H_known_registry": {
@@ -24275,7 +24275,7 @@
             "fft_stripe_ratio": 22.76,
             "dominant_wavelength_m": 15.84,
             "center_pivot_flag": false,
-            "reason": "Strong directional FFT stripe periodicity (anisotropy=22.8x, \u03bb\u224815.84m) \u2014 inspect for plowing/drains"
+            "reason": "Strong directional FFT stripe periodicity (anisotropy=22.8x, λ≈15.84m) — inspect for plowing/drains"
           },
           "H_geology_karst_slope": {
             "hypothesis": "H_geology_karst_slope",
@@ -24364,7 +24364,7 @@
         "auto_triage": "PASS_TO_VISUAL_AUDIT",
         "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
         "warnings": [
-          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=24.5x, \u03bb\u224813.27m) \u2014 inspect for plowing/drains"
+          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=24.5x, λ≈13.27m) — inspect for plowing/drains"
         ],
         "tests": {
           "H_known_registry": {
@@ -24390,7 +24390,7 @@
             "fft_stripe_ratio": 24.51,
             "dominant_wavelength_m": 13.27,
             "center_pivot_flag": false,
-            "reason": "Strong directional FFT stripe periodicity (anisotropy=24.5x, \u03bb\u224813.27m) \u2014 inspect for plowing/drains"
+            "reason": "Strong directional FFT stripe periodicity (anisotropy=24.5x, λ≈13.27m) — inspect for plowing/drains"
           },
           "H_geology_karst_slope": {
             "hypothesis": "H_geology_karst_slope",
@@ -24920,7 +24920,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "IRONCLAD_SURVIVOR",
-      "redteam_reason": "Visual audit (0.5m swissALTI3D VAT/SLRM/SVF + 0.1m SWISSIMAGE): razor-sharp 16m sub-canopy circular burial barrow (Grabh\u00fcgel, +45cm smooth symmetrical dome with faint -15cm ring-ditch, Sym=0.93, SNR=9.1\u03c3, P=0.816) on dead-flat Bern Forst moraine plateau, completely invisible beneath dense canopy in 0.1m SWISSIMAGE with zero Wikidata/OSM heritage record.",
+      "redteam_reason": "Visual audit (0.5m swissALTI3D VAT/SLRM/SVF + 0.1m SWISSIMAGE): razor-sharp 16m sub-canopy circular burial barrow (Grabhügel, +45cm smooth symmetrical dome with faint -15cm ring-ditch, Sym=0.93, SNR=9.1σ, P=0.816) on dead-flat Bern Forst moraine plateau, completely invisible beneath dense canopy in 0.1m SWISSIMAGE with zero Wikidata/OSM heritage record.",
       "plate_path": "docs/plates/CHT-CH-025.jpg",
       "tile_npz_path": "data/processed/patches/CHT-CH-025.npz",
       "mundane_null_audit": {
@@ -25095,7 +25095,7 @@
       "candidate_id": "CHT-FR-018",
       "theater": "FRANCE_LIDAR_HD",
       "country": "France",
-      "region": "Hauts-de-France \u2014 For\u00eat de Compi\u00e8gne (Pierrefonds)",
+      "region": "Hauts-de-France — Forêt de Compiègne (Pierrefonds)",
       "zone_id": "FR21",
       "corridor": "Oise Gallo-Roman & Celtic Royal Forest",
       "lat": 49.364575,
@@ -25154,14 +25154,14 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "KILLED_MODERN",
-      "redteam_reason": "Visual inspection: small rectangular foundation/pit sandwiched directly between two parallel modern forestry roads in For\u00eat de Compi\u00e8gne.",
+      "redteam_reason": "Visual inspection: small rectangular foundation/pit sandwiched directly between two parallel modern forestry roads in Forêt de Compiègne.",
       "plate_path": "docs/plates/CHT-FR-018.jpg",
       "tile_npz_path": "data/processed/patches/CHT-FR-018.npz",
       "mundane_null_audit": {
         "auto_triage": "PASS_TO_VISUAL_AUDIT",
         "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
         "warnings": [
-          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=8.7x, \u03bb\u224813.17m) \u2014 inspect for plowing/drains"
+          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=8.7x, λ≈13.17m) — inspect for plowing/drains"
         ],
         "tests": {
           "H_known_registry": {
@@ -25187,7 +25187,7 @@
             "fft_stripe_ratio": 8.74,
             "dominant_wavelength_m": 13.17,
             "center_pivot_flag": false,
-            "reason": "Strong directional FFT stripe periodicity (anisotropy=8.7x, \u03bb\u224813.17m) \u2014 inspect for plowing/drains"
+            "reason": "Strong directional FFT stripe periodicity (anisotropy=8.7x, λ≈13.17m) — inspect for plowing/drains"
           },
           "H_geology_karst_slope": {
             "hypothesis": "H_geology_karst_slope",
@@ -25215,7 +25215,7 @@
       "candidate_id": "CHT-FR-009",
       "theater": "FRANCE_LIDAR_HD",
       "country": "France",
-      "region": "Auvergne \u2014 For\u00eat de Tron\u00e7ais (Vitray North)",
+      "region": "Auvergne — Forêt de Tronçais (Vitray North)",
       "zone_id": "FR23",
       "corridor": "Bourbonnais Ancient Oak Forest",
       "lat": 46.663561,
@@ -25274,7 +25274,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "KILLED_MODERN",
-      "redteam_reason": "Visual inspection: straight modern forestry parcel drainage ditches and road margin in For\u00eat de Tron\u00e7ais.",
+      "redteam_reason": "Visual inspection: straight modern forestry parcel drainage ditches and road margin in Forêt de Tronçais.",
       "plate_path": "docs/plates/CHT-FR-009.jpg",
       "tile_npz_path": "data/processed/patches/CHT-FR-009.npz",
       "mundane_null_audit": {
@@ -25332,7 +25332,7 @@
     {
       "theater": "US_3DEP_LIDAR",
       "country": "United States",
-      "region": "New Mexico \u2014 San Juan / Aztec-Animas Mesa Periphery (San Juan Co.)",
+      "region": "New Mexico — San Juan / Aztec-Animas Mesa Periphery (San Juan Co.)",
       "zone_id": "US-NM-09",
       "lat": 36.827277,
       "lon": -107.948751,
@@ -25492,7 +25492,7 @@
         "auto_triage": "PASS_TO_VISUAL_AUDIT",
         "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
         "warnings": [
-          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=11.0x, \u03bb\u224813.27m) \u2014 inspect for plowing/drains"
+          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=11.0x, λ≈13.27m) — inspect for plowing/drains"
         ],
         "tests": {
           "H_known_registry": {
@@ -25518,7 +25518,7 @@
             "fft_stripe_ratio": 10.95,
             "dominant_wavelength_m": 13.27,
             "center_pivot_flag": false,
-            "reason": "Strong directional FFT stripe periodicity (anisotropy=11.0x, \u03bb\u224813.27m) \u2014 inspect for plowing/drains"
+            "reason": "Strong directional FFT stripe periodicity (anisotropy=11.0x, λ≈13.27m) — inspect for plowing/drains"
           },
           "H_geology_karst_slope": {
             "hypothesis": "H_geology_karst_slope",
@@ -25640,9 +25640,9 @@
       "candidate_id": "CHT-BE-506",
       "theater": "BELGIUM_FLANDERS_DHMV",
       "country": "Belgium",
-      "region": "Antwerp \u2014 Postel Abbey Woods",
+      "region": "Antwerp — Postel Abbey Woods",
       "zone_id": "BE511",
-      "corridor": "Campine \u2014 Postel/Mol",
+      "corridor": "Campine — Postel/Mol",
       "wave": "v3.0_wave8",
       "lat": 51.297937,
       "lon": 5.231699,
@@ -26144,9 +26144,9 @@
       "candidate_id": "CHT-BB-507",
       "theater": "GERMANY_BRANDENBURG_DGM",
       "country": "Germany",
-      "region": "Brandenburg \u2014 Barnim Schorfheide",
+      "region": "Brandenburg — Barnim Schorfheide",
       "zone_id": "BB508",
-      "corridor": "Barnim \u2014 Schorfheide Core",
+      "corridor": "Barnim — Schorfheide Core",
       "wave": "v3.0_wave8",
       "lat": 52.964472,
       "lon": 13.681723,
@@ -26757,7 +26757,7 @@
     {
       "theater": "US_3DEP_LIDAR",
       "country": "United States",
-      "region": "New Mexico \u2014 Chaco East / Torreon Bench (Sandoval Co.)",
+      "region": "New Mexico — Chaco East / Torreon Bench (Sandoval Co.)",
       "zone_id": "US-NM-10",
       "lat": 35.935006,
       "lon": -107.485351,
@@ -26792,7 +26792,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "IRONCLAD_SURVIVOR",
-      "redteam_reason": "Visual audit (3DEP VAT/SLRM/SVF/Optical): crisp ~35m\u00d735m horseshoe/rectilinear rubble-mound enclosure (+45cm raised perimeter walls on W/N/SE enclosing a sunken -30cm circular central depression, Sym=0.78, SNR=13.8\u03c3) on flat San Juan Basin sagebrush bench (Chaco East), isolated from washes/roads with zero NRHP/Wikidata/OSM record \u2014 classic Ancestral Puebloan small-house roomblock + kiva morphology.",
+      "redteam_reason": "Visual audit (3DEP VAT/SLRM/SVF/Optical): crisp ~35m×35m horseshoe/rectilinear rubble-mound enclosure (+45cm raised perimeter walls on W/N/SE enclosing a sunken -30cm circular central depression, Sym=0.78, SNR=13.8σ) on flat San Juan Basin sagebrush bench (Chaco East), isolated from washes/roads with zero NRHP/Wikidata/OSM record — classic Ancestral Puebloan small-house roomblock + kiva morphology.",
       "candidate_id": "CHT-US-019",
       "plate_path": "docs/plates/CHT-US-019.jpg",
       "tile_npz_path": "data/processed/patches/CHT-US-019.npz",
@@ -26850,7 +26850,7 @@
     {
       "theater": "SOUTH_AMERICA_ANDEAN",
       "country": "Peru",
-      "region": "Ancash \u2014 Casma South-West Pampa Margin",
+      "region": "Ancash — Casma South-West Pampa Margin",
       "zone_id": "SA-PE-35",
       "lat": -9.501831,
       "lon": -78.285146,
@@ -27130,7 +27130,7 @@
         "auto_triage": "PASS_TO_VISUAL_AUDIT",
         "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
         "warnings": [
-          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=14.2x, \u03bb\u224812.42m) \u2014 inspect for plowing/drains"
+          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=14.2x, λ≈12.42m) — inspect for plowing/drains"
         ],
         "tests": {
           "H_known_registry": {
@@ -27156,7 +27156,7 @@
             "fft_stripe_ratio": 14.23,
             "dominant_wavelength_m": 12.42,
             "center_pivot_flag": false,
-            "reason": "Strong directional FFT stripe periodicity (anisotropy=14.2x, \u03bb\u224812.42m) \u2014 inspect for plowing/drains"
+            "reason": "Strong directional FFT stripe periodicity (anisotropy=14.2x, λ≈12.42m) — inspect for plowing/drains"
           },
           "H_geology_karst_slope": {
             "hypothesis": "H_geology_karst_slope",
@@ -27184,9 +27184,9 @@
       "candidate_id": "CHT-FR-302",
       "theater": "FRANCE_LIDAR_HD",
       "country": "France",
-      "region": "Burgundy \u2014 For\u00eat de Ch\u00e2tillon",
+      "region": "Burgundy — Forêt de Châtillon",
       "zone_id": "FR321",
-      "corridor": "For\u00eat de Ch\u00e2tillon",
+      "corridor": "Forêt de Châtillon",
       "lat": 47.823644,
       "lon": 4.662831,
       "morphology": "barrow_mound",
@@ -27242,7 +27242,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "KILLED_KNOWN",
-      "redteam_reason": "Dedup kill (50m SE of CHT-FR-301): eastern masonry wall bastion belonging to the same CHT-FR-301 Gallo-Roman rectilinear enclosure complex in For\u00eat de Ch\u00e2tillon.",
+      "redteam_reason": "Dedup kill (50m SE of CHT-FR-301): eastern masonry wall bastion belonging to the same CHT-FR-301 Gallo-Roman rectilinear enclosure complex in Forêt de Châtillon.",
       "plate_path": "docs/plates/CHT-FR-302.jpg",
       "tile_npz_path": "data/processed/patches/CHT-FR-302.npz",
       "wave": "v2.3_wave6_goldmine",
@@ -27257,7 +27257,7 @@
       "candidate_id": "CHT-FR-007",
       "theater": "FRANCE_LIDAR_HD",
       "country": "France",
-      "region": "\u00cele-de-France \u2014 For\u00eat de Fontainebleau (North)",
+      "region": "Île-de-France — Forêt de Fontainebleau (North)",
       "zone_id": "FR15",
       "corridor": "Paris Basin Ancient Royal Forests",
       "lat": 48.444696,
@@ -27324,7 +27324,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "KILLED_MODERN",
-      "redteam_reason": "Visual inspection: large multi-basin historic sandstone quarry pit (carri\u00e8re de gr\u00e8s) with deeply excavated interior and spoil berms in For\u00eat de Fontainebleau.",
+      "redteam_reason": "Visual inspection: large multi-basin historic sandstone quarry pit (carrière de grès) with deeply excavated interior and spoil berms in Forêt de Fontainebleau.",
       "plate_path": "docs/plates/CHT-FR-007.jpg",
       "tile_npz_path": "data/processed/patches/CHT-FR-007.npz",
       "mundane_null_audit": {
@@ -27383,7 +27383,7 @@
       "candidate_id": "CHT-DE-304",
       "theater": "GERMANY_NRW_DGM",
       "country": "Germany",
-      "region": "NRW \u2014 Kottenforst",
+      "region": "NRW — Kottenforst",
       "zone_id": "DE316",
       "corridor": "Kottenforst",
       "wave": "v2.3_wave6_goldmine",
@@ -27540,7 +27540,7 @@
         "auto_triage": "PASS_TO_VISUAL_AUDIT",
         "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
         "warnings": [
-          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=38.7x, \u03bb\u224815.3m) \u2014 inspect for plowing/drains"
+          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=38.7x, λ≈15.3m) — inspect for plowing/drains"
         ],
         "tests": {
           "H_known_registry": {
@@ -27566,7 +27566,7 @@
             "fft_stripe_ratio": 38.74,
             "dominant_wavelength_m": 15.3,
             "center_pivot_flag": false,
-            "reason": "Strong directional FFT stripe periodicity (anisotropy=38.7x, \u03bb\u224815.3m) \u2014 inspect for plowing/drains"
+            "reason": "Strong directional FFT stripe periodicity (anisotropy=38.7x, λ≈15.3m) — inspect for plowing/drains"
           },
           "H_geology_karst_slope": {
             "hypothesis": "H_geology_karst_slope",
@@ -27720,9 +27720,9 @@
       "candidate_id": "CHT-BB-508",
       "theater": "GERMANY_BRANDENBURG_DGM",
       "country": "Germany",
-      "region": "Brandenburg \u2014 Barnim Schorfheide",
+      "region": "Brandenburg — Barnim Schorfheide",
       "zone_id": "BB509",
-      "corridor": "Barnim \u2014 Schorfheide Core",
+      "corridor": "Barnim — Schorfheide Core",
       "wave": "v3.0_wave8",
       "lat": 52.940941,
       "lon": 13.643866,
@@ -27961,7 +27961,7 @@
     {
       "theater": "US_3DEP_LIDAR",
       "country": "United States",
-      "region": "Arkansas \u2014 Overflow Creek / Ouachita Terrace (Ashley Co.)",
+      "region": "Arkansas — Overflow Creek / Ouachita Terrace (Ashley Co.)",
       "zone_id": "US-AR-06",
       "lat": 33.105576,
       "lon": -91.683973,
@@ -28055,9 +28055,9 @@
       "candidate_id": "CHT-DE-309",
       "theater": "GERMANY_NRW_DGM",
       "country": "Germany",
-      "region": "NRW \u2014 K\u00f6nigsforst",
+      "region": "NRW — Königsforst",
       "zone_id": "DE314",
-      "corridor": "K\u00f6nigsforst",
+      "corridor": "Königsforst",
       "wave": "v2.3_wave6_goldmine",
       "lat": 50.936549,
       "lon": 7.135377,
@@ -28124,7 +28124,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "KILLED_NATURAL",
-      "redteam_reason": "Visual inspection: natural dendritic branching woodland stream gully and drainage channel in K\u00f6nigsforst.",
+      "redteam_reason": "Visual inspection: natural dendritic branching woodland stream gully and drainage channel in Königsforst.",
       "plate_path": "docs/plates/CHT-DE-309.jpg",
       "tile_npz_path": "data/processed/patches/CHT-DE-309.npz",
       "raw_log_bf": 13.848,
@@ -28298,8 +28298,8 @@
         "auto_triage": "PASS_TO_VISUAL_AUDIT",
         "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
         "warnings": [
-          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=18.6x, \u03bb\u224815.54m) \u2014 inspect for plowing/drains",
-          "H_forestry_track: Connected relief component spans 100% of tile edge-to-edge \u2014 inspect for forestry road/stream"
+          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=18.6x, λ≈15.54m) — inspect for plowing/drains",
+          "H_forestry_track: Connected relief component spans 100% of tile edge-to-edge — inspect for forestry road/stream"
         ],
         "tests": {
           "H_known_registry": {
@@ -28325,7 +28325,7 @@
             "fft_stripe_ratio": 18.63,
             "dominant_wavelength_m": 15.54,
             "center_pivot_flag": false,
-            "reason": "Strong directional FFT stripe periodicity (anisotropy=18.6x, \u03bb\u224815.54m) \u2014 inspect for plowing/drains"
+            "reason": "Strong directional FFT stripe periodicity (anisotropy=18.6x, λ≈15.54m) — inspect for plowing/drains"
           },
           "H_geology_karst_slope": {
             "hypothesis": "H_geology_karst_slope",
@@ -28340,7 +28340,7 @@
             "hypothesis": "H_forestry_track",
             "status": "WARN",
             "edge_continuity_frac": 0.997,
-            "reason": "Connected relief component spans 100% of tile edge-to-edge \u2014 inspect for forestry road/stream"
+            "reason": "Connected relief component spans 100% of tile edge-to-edge — inspect for forestry road/stream"
           }
         }
       },
@@ -28353,7 +28353,7 @@
       "candidate_id": "CHT-FR-013",
       "theater": "FRANCE_LIDAR_HD",
       "country": "France",
-      "region": "Lorraine \u2014 For\u00eat de la Reine (East Sanzey)",
+      "region": "Lorraine — Forêt de la Reine (East Sanzey)",
       "zone_id": "FR13",
       "corridor": "Lorraine Limestone Plateau Ancient Woods",
       "lat": 48.776152,
@@ -28412,14 +28412,14 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "KILLED_NATURAL",
-      "redteam_reason": "Visual inspection: natural stream/ditch Y-junction in open pasture bordering For\u00eat de la Reine.",
+      "redteam_reason": "Visual inspection: natural stream/ditch Y-junction in open pasture bordering Forêt de la Reine.",
       "plate_path": "docs/plates/CHT-FR-013.jpg",
       "tile_npz_path": "data/processed/patches/CHT-FR-013.npz",
       "mundane_null_audit": {
         "auto_triage": "PASS_TO_VISUAL_AUDIT",
         "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
         "warnings": [
-          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=8.7x, \u03bb\u224812.03m) \u2014 inspect for plowing/drains"
+          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=8.7x, λ≈12.03m) — inspect for plowing/drains"
         ],
         "tests": {
           "H_known_registry": {
@@ -28445,7 +28445,7 @@
             "fft_stripe_ratio": 8.7,
             "dominant_wavelength_m": 12.03,
             "center_pivot_flag": false,
-            "reason": "Strong directional FFT stripe periodicity (anisotropy=8.7x, \u03bb\u224812.03m) \u2014 inspect for plowing/drains"
+            "reason": "Strong directional FFT stripe periodicity (anisotropy=8.7x, λ≈12.03m) — inspect for plowing/drains"
           },
           "H_geology_karst_slope": {
             "hypothesis": "H_geology_karst_slope",
@@ -28919,7 +28919,7 @@
       "candidate_id": "CHT-FR-016",
       "theater": "FRANCE_LIDAR_HD",
       "country": "France",
-      "region": "Hauts-de-France \u2014 For\u00eat de Compi\u00e8gne (Central)",
+      "region": "Hauts-de-France — Forêt de Compiègne (Central)",
       "zone_id": "FR19",
       "corridor": "Oise Gallo-Roman & Celtic Royal Forest",
       "lat": 49.3841,
@@ -28978,7 +28978,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "IRONCLAD_SURVIVOR",
-      "redteam_reason": "Visual inspection: crisp sub-canopy ring-ditched circular barrow/tumulus (~16m positive convex dome +25-42cm surrounded by continuous -12cm circular ring-ditch, SYM=0.93, SNR=8.85 sigma, P=0.807) completely concealed under unbroken canopy in For\u00eat de Compi\u00e8gne; uncharted in Wikidata/OSM.",
+      "redteam_reason": "Visual inspection: crisp sub-canopy ring-ditched circular barrow/tumulus (~16m positive convex dome +25-42cm surrounded by continuous -12cm circular ring-ditch, SYM=0.93, SNR=8.85 sigma, P=0.807) completely concealed under unbroken canopy in Forêt de Compiègne; uncharted in Wikidata/OSM.",
       "plate_path": "docs/plates/CHT-FR-016.jpg",
       "tile_npz_path": "data/processed/patches/CHT-FR-016.npz",
       "mundane_null_audit": {
@@ -29279,9 +29279,9 @@
       "candidate_id": "CHT-BB-509",
       "theater": "GERMANY_BRANDENBURG_DGM",
       "country": "Germany",
-      "region": "Brandenburg \u2014 Barnim Chorin Forest",
+      "region": "Brandenburg — Barnim Chorin Forest",
       "zone_id": "BB512",
-      "corridor": "Barnim \u2014 Chorin/Grumsin",
+      "corridor": "Barnim — Chorin/Grumsin",
       "wave": "v3.0_wave8",
       "lat": 52.901041,
       "lon": 13.843508,
@@ -29633,9 +29633,9 @@
       "candidate_id": "CHT-FR-303",
       "theater": "FRANCE_LIDAR_HD",
       "country": "France",
-      "region": "Alsace \u2014 For\u00eat de Haguenau East",
+      "region": "Alsace — Forêt de Haguenau East",
       "zone_id": "FR318",
-      "corridor": "For\u00eat de Haguenau",
+      "corridor": "Forêt de Haguenau",
       "lat": 48.831426,
       "lon": 7.922787,
       "morphology": "rectilinear_enclosure",
@@ -29699,7 +29699,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "KILLED_NATURAL",
-      "redteam_reason": "Visual inspection: natural meandering woodland stream channel crossed by a forestry track culvert in For\u00eat de Haguenau.",
+      "redteam_reason": "Visual inspection: natural meandering woodland stream channel crossed by a forestry track culvert in Forêt de Haguenau.",
       "plate_path": "docs/plates/CHT-FR-303.jpg",
       "tile_npz_path": "data/processed/patches/CHT-FR-303.npz",
       "wave": "v2.3_wave6_goldmine",
@@ -29714,9 +29714,9 @@
       "candidate_id": "CHT-FR-304",
       "theater": "FRANCE_LIDAR_HD",
       "country": "France",
-      "region": "Alsace \u2014 For\u00eat de Haguenau East",
+      "region": "Alsace — Forêt de Haguenau East",
       "zone_id": "FR319",
-      "corridor": "For\u00eat de Haguenau",
+      "corridor": "Forêt de Haguenau",
       "lat": 48.855103,
       "lon": 7.922343,
       "morphology": "barrow_mound",
@@ -29772,7 +29772,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "KILLED_NATURAL",
-      "redteam_reason": "Visual inspection: natural braided paleochannel and dendritic stream gully network in For\u00eat de Haguenau.",
+      "redteam_reason": "Visual inspection: natural braided paleochannel and dendritic stream gully network in Forêt de Haguenau.",
       "plate_path": "docs/plates/CHT-FR-304.jpg",
       "tile_npz_path": "data/processed/patches/CHT-FR-304.npz",
       "wave": "v2.3_wave6_goldmine",
@@ -30068,7 +30068,7 @@
     {
       "theater": "MENA_ARID",
       "country": "Jordan",
-      "region": "Harrat al-Sham \u2014 Safawi Northeast Kite Corridor",
+      "region": "Harrat al-Sham — Safawi Northeast Kite Corridor",
       "zone_id": "MENA-JO-26",
       "lat": 32.26661,
       "lon": 37.414654,
@@ -30382,7 +30382,7 @@
       "candidate_id": "CHT-CH-008",
       "theater": "SWITZERLAND_ALTI3D",
       "country": "Switzerland",
-      "region": "Fribourg / Vaud - Bois de Ch\u00e2tel / Broye Ridge",
+      "region": "Fribourg / Vaud - Bois de Châtel / Broye Ridge",
       "zone_id": "CH-10",
       "corridor": "Aventicum (Avenches) immediate wooded hills",
       "lat": 46.851922,
@@ -30495,7 +30495,7 @@
       "candidate_id": "CHT-FR-011",
       "theater": "FRANCE_LIDAR_HD",
       "country": "France",
-      "region": "Auvergne \u2014 For\u00eat de Tron\u00e7ais (Vitray North)",
+      "region": "Auvergne — Forêt de Tronçais (Vitray North)",
       "zone_id": "FR23",
       "corridor": "Bourbonnais Ancient Oak Forest",
       "lat": 46.665523,
@@ -30562,14 +30562,14 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "KILLED_MODERN",
-      "redteam_reason": "Visual inspection: straight modern forestry road and drainage ditch intersection in For\u00eat de Tron\u00e7ais.",
+      "redteam_reason": "Visual inspection: straight modern forestry road and drainage ditch intersection in Forêt de Tronçais.",
       "plate_path": "docs/plates/CHT-FR-011.jpg",
       "tile_npz_path": "data/processed/patches/CHT-FR-011.npz",
       "mundane_null_audit": {
         "auto_triage": "PASS_TO_VISUAL_AUDIT",
         "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
         "warnings": [
-          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=10.4x, \u03bb\u224815.62m) \u2014 inspect for plowing/drains"
+          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=10.4x, λ≈15.62m) — inspect for plowing/drains"
         ],
         "tests": {
           "H_known_registry": {
@@ -30595,7 +30595,7 @@
             "fft_stripe_ratio": 10.4,
             "dominant_wavelength_m": 15.62,
             "center_pivot_flag": false,
-            "reason": "Strong directional FFT stripe periodicity (anisotropy=10.4x, \u03bb\u224815.62m) \u2014 inspect for plowing/drains"
+            "reason": "Strong directional FFT stripe periodicity (anisotropy=10.4x, λ≈15.62m) — inspect for plowing/drains"
           },
           "H_geology_karst_slope": {
             "hypothesis": "H_geology_karst_slope",
@@ -30623,9 +30623,9 @@
       "candidate_id": "CHT-BE-507",
       "theater": "BELGIUM_FLANDERS_DHMV",
       "country": "Belgium",
-      "region": "Limburg \u2014 Bosland Pijnven Pine",
+      "region": "Limburg — Bosland Pijnven Pine",
       "zone_id": "BE503",
-      "corridor": "Campine \u2014 Bosland/Pijnven",
+      "corridor": "Campine — Bosland/Pijnven",
       "wave": "v3.0_wave8",
       "lat": 51.153712,
       "lon": 5.329045,
@@ -30912,7 +30912,7 @@
         "auto_triage": "PASS_TO_VISUAL_AUDIT",
         "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
         "warnings": [
-          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=13.9x, \u03bb\u224814.24m) \u2014 inspect for plowing/drains"
+          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=13.9x, λ≈14.24m) — inspect for plowing/drains"
         ],
         "tests": {
           "H_known_registry": {
@@ -30938,7 +30938,7 @@
             "fft_stripe_ratio": 13.85,
             "dominant_wavelength_m": 14.24,
             "center_pivot_flag": false,
-            "reason": "Strong directional FFT stripe periodicity (anisotropy=13.9x, \u03bb\u224814.24m) \u2014 inspect for plowing/drains"
+            "reason": "Strong directional FFT stripe periodicity (anisotropy=13.9x, λ≈14.24m) — inspect for plowing/drains"
           },
           "H_geology_karst_slope": {
             "hypothesis": "H_geology_karst_slope",
@@ -30965,7 +30965,7 @@
       "candidate_id": "CHT-DE-306",
       "theater": "GERMANY_NRW_DGM",
       "country": "Germany",
-      "region": "NRW \u2014 Kottenforst",
+      "region": "NRW — Kottenforst",
       "zone_id": "DE316",
       "corridor": "Kottenforst",
       "wave": "v2.3_wave6_goldmine",
@@ -31040,7 +31040,7 @@
       "candidate_id": "CHT-DE-308",
       "theater": "GERMANY_NRW_DGM",
       "country": "Germany",
-      "region": "NRW \u2014 Kottenforst",
+      "region": "NRW — Kottenforst",
       "zone_id": "DE320",
       "corridor": "Kottenforst",
       "wave": "v2.3_wave6_goldmine",
@@ -31275,7 +31275,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "IRONCLAD_SURVIVOR",
-      "redteam_reason": "Visual audit (0.5m swissALTI3D VAT/SLRM/SVF + 0.1m SWISSIMAGE): stunning pair of twin sub-canopy circular burial barrows (Grabh\u00fcgel) on dead-flat Bern Forst moraine plateau (4.8\u00b0 slope): dead-center 15m smooth circular dome (+55cm, Sym=0.96, P=0.804) paired with twin +75cm circular barrow 20m directly South, 100% concealed beneath unbroken dense forest canopy in 0.1m SWISSIMAGE with zero Wikidata/OSM record.",
+      "redteam_reason": "Visual audit (0.5m swissALTI3D VAT/SLRM/SVF + 0.1m SWISSIMAGE): stunning pair of twin sub-canopy circular burial barrows (Grabhügel) on dead-flat Bern Forst moraine plateau (4.8° slope): dead-center 15m smooth circular dome (+55cm, Sym=0.96, P=0.804) paired with twin +75cm circular barrow 20m directly South, 100% concealed beneath unbroken dense forest canopy in 0.1m SWISSIMAGE with zero Wikidata/OSM record.",
       "plate_path": "docs/plates/CHT-CH-019.jpg",
       "tile_npz_path": "data/processed/patches/CHT-CH-019.npz",
       "mundane_null_audit": {
@@ -31426,7 +31426,7 @@
     {
       "theater": "MENA_ARID",
       "country": "Jordan",
-      "region": "Harrat al-Sham \u2014 Burqu Southwest Basalt Margin",
+      "region": "Harrat al-Sham — Burqu Southwest Basalt Margin",
       "zone_id": "MENA-JO-05",
       "lat": 32.56399,
       "lon": 37.891036,
@@ -31461,7 +31461,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "IRONCLAD_SURVIVOR",
-      "redteam_reason": "Visual audit (0.50m Optical + S1-RTC SAR): unmistakable prehistoric basalt-walled multi-cellular stone wheel/compound enclosure ('Works of the Old Men', ~35m compound with crisp dark dry-stone walls & bright silt courts, bright S1 VV backscatter -7.5 dB, SNR=13.0\u03c3) in remote Burqu South Harrat al-Sham with zero modern tracks/buildings or Wikidata/OSM record.",
+      "redteam_reason": "Visual audit (0.50m Optical + S1-RTC SAR): unmistakable prehistoric basalt-walled multi-cellular stone wheel/compound enclosure ('Works of the Old Men', ~35m compound with crisp dark dry-stone walls & bright silt courts, bright S1 VV backscatter -7.5 dB, SNR=13.0σ) in remote Burqu South Harrat al-Sham with zero modern tracks/buildings or Wikidata/OSM record.",
       "candidate_id": "CHT-MENA-002",
       "plate_path": "docs/plates/CHT-MENA-002.jpg",
       "tile_npz_path": "data/processed/patches/CHT-MENA-002.npz",
@@ -31520,9 +31520,9 @@
       "candidate_id": "CHT-UK-507",
       "theater": "UK_ENGLAND_LIDAR",
       "country": "United Kingdom",
-      "region": "England \u2014 New Forest West Heath",
+      "region": "England — New Forest West Heath",
       "zone_id": "UK504",
-      "corridor": "New Forest \u2014 Burley/Wilverley",
+      "corridor": "New Forest — Burley/Wilverley",
       "wave": "v3.0_wave8",
       "lat": 50.815008,
       "lon": -1.680141,
@@ -31643,7 +31643,7 @@
     {
       "theater": "SOUTH_AMERICA_ANDEAN",
       "country": "Peru",
-      "region": "Ica \u2014 Pampa de Socos West Flat Mesa",
+      "region": "Ica — Pampa de Socos West Flat Mesa",
       "zone_id": "SA-PE-69",
       "lat": -14.842682,
       "lon": -75.083973,
@@ -31737,7 +31737,7 @@
       "candidate_id": "CHT-FR-015",
       "theater": "FRANCE_LIDAR_HD",
       "country": "France",
-      "region": "Lorraine \u2014 For\u00eat de la Reine (West Wo\u00ebvre)",
+      "region": "Lorraine — Forêt de la Reine (West Woëvre)",
       "zone_id": "FR12",
       "corridor": "Lorraine Limestone Plateau Ancient Woods",
       "lat": 48.783027,
@@ -31804,14 +31804,14 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "KILLED_MODERN",
-      "redteam_reason": "Visual inspection: deep triangular/D-shaped pond or marl pit immediately beside a straight modern forest road in For\u00eat de la Reine.",
+      "redteam_reason": "Visual inspection: deep triangular/D-shaped pond or marl pit immediately beside a straight modern forest road in Forêt de la Reine.",
       "plate_path": "docs/plates/CHT-FR-015.jpg",
       "tile_npz_path": "data/processed/patches/CHT-FR-015.npz",
       "mundane_null_audit": {
         "auto_triage": "PASS_TO_VISUAL_AUDIT",
         "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
         "warnings": [
-          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=28.4x, \u03bb\u224815.99m) \u2014 inspect for plowing/drains"
+          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=28.4x, λ≈15.99m) — inspect for plowing/drains"
         ],
         "tests": {
           "H_known_registry": {
@@ -31837,7 +31837,7 @@
             "fft_stripe_ratio": 28.44,
             "dominant_wavelength_m": 15.99,
             "center_pivot_flag": false,
-            "reason": "Strong directional FFT stripe periodicity (anisotropy=28.4x, \u03bb\u224815.99m) \u2014 inspect for plowing/drains"
+            "reason": "Strong directional FFT stripe periodicity (anisotropy=28.4x, λ≈15.99m) — inspect for plowing/drains"
           },
           "H_geology_karst_slope": {
             "hypothesis": "H_geology_karst_slope",
@@ -32072,9 +32072,9 @@
       "candidate_id": "CHT-DE-205",
       "theater": "GERMANY_NRW_DGM",
       "country": "Germany",
-      "region": "NRW - K\u00f6nigsforst (Forsbach / R\u00f6srath Interior Woods)",
+      "region": "NRW - Königsforst (Forsbach / Rösrath Interior Woods)",
       "zone_id": "DE205",
-      "corridor": "K\u00f6nigsforst",
+      "corridor": "Königsforst",
       "wave": "v2.1_wave5_deep_eu",
       "lat": 50.91592,
       "lon": 7.155337,
@@ -32266,7 +32266,7 @@
         "auto_triage": "PASS_TO_VISUAL_AUDIT",
         "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
         "warnings": [
-          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=10.8x, \u03bb\u224812.24m) \u2014 inspect for plowing/drains"
+          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=10.8x, λ≈12.24m) — inspect for plowing/drains"
         ],
         "tests": {
           "H_known_registry": {
@@ -32292,7 +32292,7 @@
             "fft_stripe_ratio": 10.77,
             "dominant_wavelength_m": 12.24,
             "center_pivot_flag": false,
-            "reason": "Strong directional FFT stripe periodicity (anisotropy=10.8x, \u03bb\u224812.24m) \u2014 inspect for plowing/drains"
+            "reason": "Strong directional FFT stripe periodicity (anisotropy=10.8x, λ≈12.24m) — inspect for plowing/drains"
           },
           "H_geology_karst_slope": {
             "hypothesis": "H_geology_karst_slope",
@@ -32319,7 +32319,7 @@
     {
       "theater": "MENA_ARID",
       "country": "Saudi Arabia",
-      "region": "Khaybar-Fayd \u2014 Eastern Lava Plain",
+      "region": "Khaybar-Fayd — Eastern Lava Plain",
       "zone_id": "MENA-SA-32",
       "lat": 26.144705,
       "lon": 40.195515,
@@ -32413,7 +32413,7 @@
       "candidate_id": "CHT-EE-209",
       "theater": "ESTONIA_MAAAMET_1M",
       "country": "Estonia",
-      "region": "Saaremaa - Kihelkonna / Tagam\u00f5isa Alvar Forest",
+      "region": "Saaremaa - Kihelkonna / Tagamõisa Alvar Forest",
       "zone_id": "EE201",
       "corridor": "Saaremaa",
       "wave": "v2.1_wave5_deep_eu",
@@ -32533,9 +32533,9 @@
       "candidate_id": "CHT-UK-508",
       "theater": "UK_ENGLAND_LIDAR",
       "country": "United Kingdom",
-      "region": "England \u2014 New Forest West Heath",
+      "region": "England — New Forest West Heath",
       "zone_id": "UK506",
-      "corridor": "New Forest \u2014 Burley/Wilverley",
+      "corridor": "New Forest — Burley/Wilverley",
       "wave": "v3.0_wave8",
       "lat": 50.80474,
       "lon": -1.700945,
@@ -32751,9 +32751,9 @@
       "candidate_id": "CHT-FR-305",
       "theater": "FRANCE_LIDAR_HD",
       "country": "France",
-      "region": "Lorraine \u2014 For\u00eat de Haye South",
+      "region": "Lorraine — Forêt de Haye South",
       "zone_id": "FR307",
-      "corridor": "For\u00eat de Haye",
+      "corridor": "Forêt de Haye",
       "lat": 48.657346,
       "lon": 6.087038,
       "morphology": "barrow_mound",
@@ -32809,7 +32809,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "KILLED_NATURAL",
-      "redteam_reason": "Visual inspection: ambiguous irregular positive knoll sitting inside a karstic dry-valley floor (vallon sec) among erosional lobes in For\u00eat de Haye; cannot rule out natural limestone hummock.",
+      "redteam_reason": "Visual inspection: ambiguous irregular positive knoll sitting inside a karstic dry-valley floor (vallon sec) among erosional lobes in Forêt de Haye; cannot rule out natural limestone hummock.",
       "plate_path": "docs/plates/CHT-FR-305.jpg",
       "tile_npz_path": "data/processed/patches/CHT-FR-305.npz",
       "wave": "v2.3_wave6_goldmine",
@@ -32918,9 +32918,9 @@
       "candidate_id": "CHT-FR-306",
       "theater": "FRANCE_LIDAR_HD",
       "country": "France",
-      "region": "Alsace \u2014 For\u00eat de Haguenau East",
+      "region": "Alsace — Forêt de Haguenau East",
       "zone_id": "FR318",
-      "corridor": "For\u00eat de Haguenau",
+      "corridor": "Forêt de Haguenau",
       "lat": 48.829696,
       "lon": 7.916659,
       "morphology": "rectilinear_enclosure",
@@ -32984,7 +32984,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "KILLED_NATURAL",
-      "redteam_reason": "Visual inspection: natural meandering woodland stream channel in For\u00eat de Haguenau.",
+      "redteam_reason": "Visual inspection: natural meandering woodland stream channel in Forêt de Haguenau.",
       "plate_path": "docs/plates/CHT-FR-306.jpg",
       "tile_npz_path": "data/processed/patches/CHT-FR-306.npz",
       "wave": "v2.3_wave6_goldmine",
@@ -33065,7 +33065,7 @@
         "auto_triage": "PASS_TO_VISUAL_AUDIT",
         "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
         "warnings": [
-          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=11.7x, \u03bb\u224813.56m) \u2014 inspect for plowing/drains"
+          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=11.7x, λ≈13.56m) — inspect for plowing/drains"
         ],
         "tests": {
           "H_known_registry": {
@@ -33091,7 +33091,7 @@
             "fft_stripe_ratio": 11.65,
             "dominant_wavelength_m": 13.56,
             "center_pivot_flag": false,
-            "reason": "Strong directional FFT stripe periodicity (anisotropy=11.7x, \u03bb\u224813.56m) \u2014 inspect for plowing/drains"
+            "reason": "Strong directional FFT stripe periodicity (anisotropy=11.7x, λ≈13.56m) — inspect for plowing/drains"
           },
           "H_geology_karst_slope": {
             "hypothesis": "H_geology_karst_slope",
@@ -33495,9 +33495,9 @@
       "candidate_id": "CHT-FR-307",
       "theater": "FRANCE_LIDAR_HD",
       "country": "France",
-      "region": "Alsace \u2014 For\u00eat de Haguenau",
+      "region": "Alsace — Forêt de Haguenau",
       "zone_id": "FR315",
-      "corridor": "For\u00eat de Haguenau",
+      "corridor": "Forêt de Haguenau",
       "lat": 48.844121,
       "lon": 7.890356,
       "morphology": "barrow_mound",
@@ -33553,7 +33553,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "KILLED_MODERN",
-      "redteam_reason": "Visual inspection: WWII crenulated zig-zag defensive trench line and foxhole network beside a forestry track in For\u00eat de Haguenau.",
+      "redteam_reason": "Visual inspection: WWII crenulated zig-zag defensive trench line and foxhole network beside a forestry track in Forêt de Haguenau.",
       "plate_path": "docs/plates/CHT-FR-307.jpg",
       "tile_npz_path": "data/processed/patches/CHT-FR-307.npz",
       "wave": "v2.3_wave6_goldmine",
@@ -33567,7 +33567,7 @@
     {
       "theater": "MENA_ARID",
       "country": "Saudi Arabia",
-      "region": "Harrat Khaybar \u2014 North-West Volcanic Shelf",
+      "region": "Harrat Khaybar — North-West Volcanic Shelf",
       "zone_id": "MENA-SA-27",
       "lat": 25.865803,
       "lon": 39.964995,
@@ -33823,7 +33823,7 @@
         "auto_triage": "PASS_TO_VISUAL_AUDIT",
         "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
         "warnings": [
-          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=9.1x, \u03bb\u224815.78m) \u2014 inspect for plowing/drains"
+          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=9.1x, λ≈15.78m) — inspect for plowing/drains"
         ],
         "tests": {
           "H_known_registry": {
@@ -33849,7 +33849,7 @@
             "fft_stripe_ratio": 9.09,
             "dominant_wavelength_m": 15.78,
             "center_pivot_flag": false,
-            "reason": "Strong directional FFT stripe periodicity (anisotropy=9.1x, \u03bb\u224815.78m) \u2014 inspect for plowing/drains"
+            "reason": "Strong directional FFT stripe periodicity (anisotropy=9.1x, λ≈15.78m) — inspect for plowing/drains"
           },
           "H_geology_karst_slope": {
             "hypothesis": "H_geology_karst_slope",
@@ -34085,9 +34085,9 @@
       "candidate_id": "CHT-FR-308",
       "theater": "FRANCE_LIDAR_HD",
       "country": "France",
-      "region": "Alsace \u2014 For\u00eat de Haguenau",
+      "region": "Alsace — Forêt de Haguenau",
       "zone_id": "FR314",
-      "corridor": "For\u00eat de Haguenau",
+      "corridor": "Forêt de Haguenau",
       "lat": 48.86612,
       "lon": 7.860636,
       "morphology": "rectilinear_enclosure",
@@ -34151,7 +34151,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "KILLED_MODERN",
-      "redteam_reason": "Visual inspection: forking forestry drainage ditch / stream Y-junction in For\u00eat de Haguenau.",
+      "redteam_reason": "Visual inspection: forking forestry drainage ditch / stream Y-junction in Forêt de Haguenau.",
       "plate_path": "docs/plates/CHT-FR-308.jpg",
       "tile_npz_path": "data/processed/patches/CHT-FR-308.npz",
       "wave": "v2.3_wave6_goldmine",
@@ -34557,7 +34557,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "IRONCLAD_SURVIVOR",
-      "redteam_reason": "Visual audit (EA 1m VAT/SLRM/SVF/Optical): crisp sub-canopy rectilinear double bank-and-ditch earthwork enclosure corner (+35..+55cm straight banks flanked by -35cm ditches, Sym=0.74, SNR=11.0\u03c3) completely concealed beneath unbroken Thetford Forest canopy (zero tracks/roads in optical Panel 4, 416m from nearest NHLE monument \u2014 candidate ancient/medieval Breckland rectilinear enclosure or warren bank).",
+      "redteam_reason": "Visual audit (EA 1m VAT/SLRM/SVF/Optical): crisp sub-canopy rectilinear double bank-and-ditch earthwork enclosure corner (+35..+55cm straight banks flanked by -35cm ditches, Sym=0.74, SNR=11.0σ) completely concealed beneath unbroken Thetford Forest canopy (zero tracks/roads in optical Panel 4, 416m from nearest NHLE monument — candidate ancient/medieval Breckland rectilinear enclosure or warren bank).",
       "plate_path": "docs/plates/CHT-UK-029.jpg",
       "tile_npz_path": "data/processed/patches/CHT-UK-029.npz",
       "mundane_null_audit": {
@@ -34743,7 +34743,7 @@
       "candidate_id": "CHT-FR-019",
       "theater": "FRANCE_LIDAR_HD",
       "country": "France",
-      "region": "Auvergne \u2014 For\u00eat de Tron\u00e7ais (Central)",
+      "region": "Auvergne — Forêt de Tronçais (Central)",
       "zone_id": "FR22",
       "corridor": "Bourbonnais Ancient Oak Forest",
       "lat": 46.634205,
@@ -34802,14 +34802,14 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "KILLED_MODERN",
-      "redteam_reason": "Visual inspection: parallel linear forestry road and ditch corridor with spoil berms in For\u00eat de Tron\u00e7ais.",
+      "redteam_reason": "Visual inspection: parallel linear forestry road and ditch corridor with spoil berms in Forêt de Tronçais.",
       "plate_path": "docs/plates/CHT-FR-019.jpg",
       "tile_npz_path": "data/processed/patches/CHT-FR-019.npz",
       "mundane_null_audit": {
         "auto_triage": "PASS_TO_VISUAL_AUDIT",
         "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
         "warnings": [
-          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=13.6x, \u03bb\u224813.54m) \u2014 inspect for plowing/drains"
+          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=13.6x, λ≈13.54m) — inspect for plowing/drains"
         ],
         "tests": {
           "H_known_registry": {
@@ -34835,7 +34835,7 @@
             "fft_stripe_ratio": 13.6,
             "dominant_wavelength_m": 13.54,
             "center_pivot_flag": false,
-            "reason": "Strong directional FFT stripe periodicity (anisotropy=13.6x, \u03bb\u224813.54m) \u2014 inspect for plowing/drains"
+            "reason": "Strong directional FFT stripe periodicity (anisotropy=13.6x, λ≈13.54m) — inspect for plowing/drains"
           },
           "H_geology_karst_slope": {
             "hypothesis": "H_geology_karst_slope",
@@ -34862,7 +34862,7 @@
     {
       "theater": "MENA_ARID",
       "country": "Saudi Arabia",
-      "region": "Khaybar-Fayd \u2014 Eastern Lava Plain",
+      "region": "Khaybar-Fayd — Eastern Lava Plain",
       "zone_id": "MENA-SA-32",
       "lat": 26.144724,
       "lon": 40.194699,
@@ -35050,9 +35050,9 @@
       "candidate_id": "CHT-BE-508",
       "theater": "BELGIUM_FLANDERS_DHMV",
       "country": "Belgium",
-      "region": "Antwerp \u2014 Postel Abbey Woods",
+      "region": "Antwerp — Postel Abbey Woods",
       "zone_id": "BE512",
-      "corridor": "Campine \u2014 Postel/Mol",
+      "corridor": "Campine — Postel/Mol",
       "wave": "v3.0_wave8",
       "lat": 51.271314,
       "lon": 5.196269,
@@ -35240,8 +35240,8 @@
         "auto_triage": "PASS_TO_VISUAL_AUDIT",
         "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
         "warnings": [
-          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=28.1x, \u03bb\u224815.78m) \u2014 inspect for plowing/drains",
-          "H_forestry_track: Connected relief component spans 99% of tile edge-to-edge \u2014 inspect for forestry road/stream"
+          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=28.1x, λ≈15.78m) — inspect for plowing/drains",
+          "H_forestry_track: Connected relief component spans 99% of tile edge-to-edge — inspect for forestry road/stream"
         ],
         "tests": {
           "H_known_registry": {
@@ -35267,7 +35267,7 @@
             "fft_stripe_ratio": 28.06,
             "dominant_wavelength_m": 15.78,
             "center_pivot_flag": false,
-            "reason": "Strong directional FFT stripe periodicity (anisotropy=28.1x, \u03bb\u224815.78m) \u2014 inspect for plowing/drains"
+            "reason": "Strong directional FFT stripe periodicity (anisotropy=28.1x, λ≈15.78m) — inspect for plowing/drains"
           },
           "H_geology_karst_slope": {
             "hypothesis": "H_geology_karst_slope",
@@ -35282,7 +35282,7 @@
             "hypothesis": "H_forestry_track",
             "status": "WARN",
             "edge_continuity_frac": 0.995,
-            "reason": "Connected relief component spans 99% of tile edge-to-edge \u2014 inspect for forestry road/stream"
+            "reason": "Connected relief component spans 99% of tile edge-to-edge — inspect for forestry road/stream"
           }
         }
       },
@@ -35389,9 +35389,9 @@
       "candidate_id": "CHT-BE-509",
       "theater": "BELGIUM_FLANDERS_DHMV",
       "country": "Belgium",
-      "region": "Antwerp \u2014 Postel Abbey Woods",
+      "region": "Antwerp — Postel Abbey Woods",
       "zone_id": "BE511",
-      "corridor": "Campine \u2014 Postel/Mol",
+      "corridor": "Campine — Postel/Mol",
       "wave": "v3.0_wave8",
       "lat": 51.29557,
       "lon": 5.235841,
@@ -35587,7 +35587,7 @@
         "auto_triage": "PASS_TO_VISUAL_AUDIT",
         "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
         "warnings": [
-          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=9.6x, \u03bb\u22487.81m) \u2014 inspect for plowing/drains"
+          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=9.6x, λ≈7.81m) — inspect for plowing/drains"
         ],
         "tests": {
           "H_known_registry": {
@@ -35613,7 +35613,7 @@
             "fft_stripe_ratio": 9.6,
             "dominant_wavelength_m": 7.81,
             "center_pivot_flag": false,
-            "reason": "Strong directional FFT stripe periodicity (anisotropy=9.6x, \u03bb\u22487.81m) \u2014 inspect for plowing/drains"
+            "reason": "Strong directional FFT stripe periodicity (anisotropy=9.6x, λ≈7.81m) — inspect for plowing/drains"
           },
           "H_geology_karst_slope": {
             "hypothesis": "H_geology_karst_slope",
@@ -35715,7 +35715,7 @@
         "auto_triage": "PASS_TO_VISUAL_AUDIT",
         "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
         "warnings": [
-          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=8.8x, \u03bb\u224812.02m) \u2014 inspect for plowing/drains"
+          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=8.8x, λ≈12.02m) — inspect for plowing/drains"
         ],
         "tests": {
           "H_known_registry": {
@@ -35741,7 +35741,7 @@
             "fft_stripe_ratio": 8.79,
             "dominant_wavelength_m": 12.02,
             "center_pivot_flag": false,
-            "reason": "Strong directional FFT stripe periodicity (anisotropy=8.8x, \u03bb\u224812.02m) \u2014 inspect for plowing/drains"
+            "reason": "Strong directional FFT stripe periodicity (anisotropy=8.8x, λ≈12.02m) — inspect for plowing/drains"
           },
           "H_geology_karst_slope": {
             "hypothesis": "H_geology_karst_slope",
@@ -35769,9 +35769,9 @@
       "candidate_id": "CHT-EE-211",
       "theater": "ESTONIA_MAAAMET_1M",
       "country": "Estonia",
-      "region": "L\u00e4\u00e4nemaa - N\u00f5va / Perak\u00fcla Coastal Pine Forest",
+      "region": "Läänemaa - Nõva / Peraküla Coastal Pine Forest",
       "zone_id": "EE208",
-      "corridor": "L\u00e4\u00e4nemaa",
+      "corridor": "Läänemaa",
       "wave": "v2.1_wave5_deep_eu",
       "lat": 59.21031,
       "lon": 23.63126,
@@ -35939,7 +35939,7 @@
         "auto_triage": "PASS_TO_VISUAL_AUDIT",
         "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
         "warnings": [
-          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=9.4x, \u03bb\u224813.36m) \u2014 inspect for plowing/drains"
+          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=9.4x, λ≈13.36m) — inspect for plowing/drains"
         ],
         "tests": {
           "H_known_registry": {
@@ -35965,7 +35965,7 @@
             "fft_stripe_ratio": 9.36,
             "dominant_wavelength_m": 13.36,
             "center_pivot_flag": false,
-            "reason": "Strong directional FFT stripe periodicity (anisotropy=9.4x, \u03bb\u224813.36m) \u2014 inspect for plowing/drains"
+            "reason": "Strong directional FFT stripe periodicity (anisotropy=9.4x, λ≈13.36m) — inspect for plowing/drains"
           },
           "H_geology_karst_slope": {
             "hypothesis": "H_geology_karst_slope",
@@ -35992,7 +35992,7 @@
     {
       "theater": "SOUTH_AMERICA_ANDEAN",
       "country": "Peru",
-      "region": "Ica \u2014 Pampa de Socos West Flat Mesa",
+      "region": "Ica — Pampa de Socos West Flat Mesa",
       "zone_id": "SA-PE-69",
       "lat": -14.842454,
       "lon": -75.084724,
@@ -36086,9 +36086,9 @@
       "candidate_id": "CHT-CH-013",
       "theater": "SWITZERLAND_ALTI3D",
       "country": "Switzerland",
-      "region": "Z\u00fcrich - Stadlerberg / Wehntal Forest",
+      "region": "Zürich - Stadlerberg / Wehntal Forest",
       "zone_id": "CH-12",
-      "corridor": "L\u00e4gern - Stadlerberg prehistoric hillfort & tumuli woods",
+      "corridor": "Lägern - Stadlerberg prehistoric hillfort & tumuli woods",
       "lat": 47.54161,
       "lon": 8.455806,
       "morphology": "barrow_mound",
@@ -36198,7 +36198,7 @@
     {
       "theater": "US_3DEP_LIDAR",
       "country": "United States",
-      "region": "Wisconsin \u2014 Crawfish River Wooded Terrace (Jefferson Co.)",
+      "region": "Wisconsin — Crawfish River Wooded Terrace (Jefferson Co.)",
       "zone_id": "US-WI-33",
       "lat": 43.096022,
       "lon": -88.843073,
@@ -36410,9 +36410,9 @@
       "candidate_id": "CHT-FR-309",
       "theater": "FRANCE_LIDAR_HD",
       "country": "France",
-      "region": "Alsace \u2014 For\u00eat de Haguenau",
+      "region": "Alsace — Forêt de Haguenau",
       "zone_id": "FR312",
-      "corridor": "For\u00eat de Haguenau",
+      "corridor": "Forêt de Haguenau",
       "lat": 48.864086,
       "lon": 7.890969,
       "morphology": "barrow_mound",
@@ -36468,7 +36468,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "KILLED_MODERN",
-      "redteam_reason": "Visual inspection: straight modern forestry road with flanking drainage ditches and roadside spoil in For\u00eat de Haguenau.",
+      "redteam_reason": "Visual inspection: straight modern forestry road with flanking drainage ditches and roadside spoil in Forêt de Haguenau.",
       "plate_path": "docs/plates/CHT-FR-309.jpg",
       "tile_npz_path": "data/processed/patches/CHT-FR-309.npz",
       "wave": "v2.3_wave6_goldmine",
@@ -36917,7 +36917,7 @@
       "candidate_id": "CHT-DE-207",
       "theater": "GERMANY_NRW_DGM",
       "country": "Germany",
-      "region": "NRW - Senne (H\u00f6velhof / Moosheide Pine Forest)",
+      "region": "NRW - Senne (Hövelhof / Moosheide Pine Forest)",
       "zone_id": "DE202",
       "corridor": "Senne",
       "wave": "v2.1_wave5_deep_eu",
@@ -37037,7 +37037,7 @@
       "candidate_id": "CHT-EE-213",
       "theater": "ESTONIA_MAAAMET_1M",
       "country": "Estonia",
-      "region": "Muhu - Hellamaa / L\u00f5etsa Pine Alvar",
+      "region": "Muhu - Hellamaa / Lõetsa Pine Alvar",
       "zone_id": "EE205",
       "corridor": "Muhu",
       "wave": "v2.1_wave5_deep_eu",
@@ -37157,7 +37157,7 @@
       "candidate_id": "CHT-DE-307",
       "theater": "GERMANY_NRW_DGM",
       "country": "Germany",
-      "region": "NRW \u2014 Kottenforst",
+      "region": "NRW — Kottenforst",
       "zone_id": "DE318",
       "corridor": "Kottenforst",
       "wave": "v2.3_wave6_goldmine",
@@ -37561,7 +37561,7 @@
     {
       "theater": "MENA_ARID",
       "country": "Jordan",
-      "region": "Harrat al-Sham \u2014 Safawi East Lava Field",
+      "region": "Harrat al-Sham — Safawi East Lava Field",
       "zone_id": "MENA-JO-04",
       "lat": 32.223081,
       "lon": 37.36425,
@@ -37771,9 +37771,9 @@
       "candidate_id": "CHT-FR-310",
       "theater": "FRANCE_LIDAR_HD",
       "country": "France",
-      "region": "Alsace \u2014 For\u00eat de Haguenau",
+      "region": "Alsace — Forêt de Haguenau",
       "zone_id": "FR313",
-      "corridor": "For\u00eat de Haguenau",
+      "corridor": "Forêt de Haguenau",
       "lat": 48.84622,
       "lon": 7.860559,
       "morphology": "barrow_mound",
@@ -37829,7 +37829,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "KILLED_NATURAL",
-      "redteam_reason": "Visual inspection: ambiguous forest-floor micro-hummock / windthrow noise in For\u00eat de Haguenau.",
+      "redteam_reason": "Visual inspection: ambiguous forest-floor micro-hummock / windthrow noise in Forêt de Haguenau.",
       "plate_path": "docs/plates/CHT-FR-310.jpg",
       "tile_npz_path": "data/processed/patches/CHT-FR-310.npz",
       "wave": "v2.3_wave6_goldmine",
@@ -38032,7 +38032,7 @@
       "candidate_id": "CHT-CH-007",
       "theater": "SWITZERLAND_ALTI3D",
       "country": "Switzerland",
-      "region": "Fribourg / Vaud - Bois de Ch\u00e2tel / Broye Ridge",
+      "region": "Fribourg / Vaud - Bois de Châtel / Broye Ridge",
       "zone_id": "CH-10",
       "corridor": "Aventicum (Avenches) immediate wooded hills",
       "lat": 46.851084,
@@ -38145,9 +38145,9 @@
       "candidate_id": "CHT-WA-505",
       "theater": "WALES_LIDAR_1M",
       "country": "Wales",
-      "region": "Wales \u2014 Anglesey South Ridge",
+      "region": "Wales — Anglesey South Ridge",
       "zone_id": "WA504",
-      "corridor": "Anglesey \u2014 Newborough/Malltraeth",
+      "corridor": "Anglesey — Newborough/Malltraeth",
       "wave": "v3.0_wave8",
       "lat": 53.177315,
       "lon": -4.356032,
@@ -38268,7 +38268,7 @@
     {
       "theater": "SOUTH_AMERICA_ANDEAN",
       "country": "Bolivia",
-      "region": "Oruro \u2014 Sabaya / Salar de Coipasa North Margin",
+      "region": "Oruro — Sabaya / Salar de Coipasa North Margin",
       "zone_id": "SA-BO-53",
       "lat": -19.018777,
       "lon": -68.348098,
@@ -38428,7 +38428,7 @@
         "auto_triage": "PASS_TO_VISUAL_AUDIT",
         "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
         "warnings": [
-          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=8.9x, \u03bb\u224814.4m) \u2014 inspect for plowing/drains"
+          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=8.9x, λ≈14.4m) — inspect for plowing/drains"
         ],
         "tests": {
           "H_known_registry": {
@@ -38454,7 +38454,7 @@
             "fft_stripe_ratio": 8.92,
             "dominant_wavelength_m": 14.4,
             "center_pivot_flag": false,
-            "reason": "Strong directional FFT stripe periodicity (anisotropy=8.9x, \u03bb\u224814.4m) \u2014 inspect for plowing/drains"
+            "reason": "Strong directional FFT stripe periodicity (anisotropy=8.9x, λ≈14.4m) — inspect for plowing/drains"
           },
           "H_geology_karst_slope": {
             "hypothesis": "H_geology_karst_slope",
@@ -38576,9 +38576,9 @@
       "candidate_id": "CHT-WA-506",
       "theater": "WALES_LIDAR_1M",
       "country": "Wales",
-      "region": "Wales \u2014 Anglesey South Ridge",
+      "region": "Wales — Anglesey South Ridge",
       "zone_id": "WA505",
-      "corridor": "Anglesey \u2014 Newborough/Malltraeth",
+      "corridor": "Anglesey — Newborough/Malltraeth",
       "wave": "v3.0_wave8",
       "lat": 53.185624,
       "lon": -4.34366,
@@ -38652,7 +38652,7 @@
         "auto_triage": "PASS_TO_VISUAL_AUDIT",
         "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
         "warnings": [
-          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=30.9x, \u03bb\u224815.32m) \u2014 inspect for plowing/drains"
+          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=30.9x, λ≈15.32m) — inspect for plowing/drains"
         ],
         "tests": {
           "H_known_registry": {
@@ -38678,7 +38678,7 @@
             "fft_stripe_ratio": 30.92,
             "dominant_wavelength_m": 15.32,
             "center_pivot_flag": false,
-            "reason": "Strong directional FFT stripe periodicity (anisotropy=30.9x, \u03bb\u224815.32m) \u2014 inspect for plowing/drains"
+            "reason": "Strong directional FFT stripe periodicity (anisotropy=30.9x, λ≈15.32m) — inspect for plowing/drains"
           },
           "H_geology_karst_slope": {
             "hypothesis": "H_geology_karst_slope",
@@ -38942,7 +38942,7 @@
       "candidate_id": "CHT-FR-020",
       "theater": "FRANCE_LIDAR_HD",
       "country": "France",
-      "region": "Lorraine \u2014 For\u00eat de Haye (Central Plateau)",
+      "region": "Lorraine — Forêt de Haye (Central Plateau)",
       "zone_id": "FR10",
       "corridor": "Lorraine Limestone Plateau Ancient Woods",
       "lat": 48.683675,
@@ -39001,7 +39001,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "IRONCLAD_SURVIVOR",
-      "redteam_reason": "Visual inspection: unmistakable sub-canopy Gallo-Roman multi-room rectilinear stone-walled enclosure/villa complex (~90m x 55m partitioned rectangular wall footings +20-40cm relief + adjoining northern enclosure wall, SYM=0.93, SNR=8.13 sigma, P=0.784) completely hidden beneath unbroken dense forest canopy in For\u00eat de Haye; uncharted in Wikidata/OSM.",
+      "redteam_reason": "Visual inspection: unmistakable sub-canopy Gallo-Roman multi-room rectilinear stone-walled enclosure/villa complex (~90m x 55m partitioned rectangular wall footings +20-40cm relief + adjoining northern enclosure wall, SYM=0.93, SNR=8.13 sigma, P=0.784) completely hidden beneath unbroken dense forest canopy in Forêt de Haye; uncharted in Wikidata/OSM.",
       "plate_path": "docs/plates/CHT-FR-020.jpg",
       "tile_npz_path": "data/processed/patches/CHT-FR-020.npz",
       "mundane_null_audit": {
@@ -39153,7 +39153,7 @@
     {
       "theater": "SOUTH_AMERICA_ANDEAN",
       "country": "Peru",
-      "region": "Ica \u2014 Palpa West Pampa Margin",
+      "region": "Ica — Palpa West Pampa Margin",
       "zone_id": "SA-PE-31",
       "lat": -14.54361,
       "lon": -75.17432,
@@ -39468,7 +39468,7 @@
     {
       "theater": "MENA_ARID",
       "country": "Jordan",
-      "region": "Harrat al-Sham \u2014 Central Azraq-Safawi Harra",
+      "region": "Harrat al-Sham — Central Azraq-Safawi Harra",
       "zone_id": "MENA-JO-06",
       "lat": 32.061933,
       "lon": 37.114171,
@@ -39824,7 +39824,7 @@
         "auto_triage": "PASS_TO_VISUAL_AUDIT",
         "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
         "warnings": [
-          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=38.8x, \u03bb\u224815.77m) \u2014 inspect for plowing/drains"
+          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=38.8x, λ≈15.77m) — inspect for plowing/drains"
         ],
         "tests": {
           "H_known_registry": {
@@ -39850,7 +39850,7 @@
             "fft_stripe_ratio": 38.77,
             "dominant_wavelength_m": 15.77,
             "center_pivot_flag": false,
-            "reason": "Strong directional FFT stripe periodicity (anisotropy=38.8x, \u03bb\u224815.77m) \u2014 inspect for plowing/drains"
+            "reason": "Strong directional FFT stripe periodicity (anisotropy=38.8x, λ≈15.77m) — inspect for plowing/drains"
           },
           "H_geology_karst_slope": {
             "hypothesis": "H_geology_karst_slope",
@@ -40244,7 +40244,7 @@
         "auto_triage": "PASS_TO_VISUAL_AUDIT",
         "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
         "warnings": [
-          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=11.4x, \u03bb\u224814.57m) \u2014 inspect for plowing/drains"
+          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=11.4x, λ≈14.57m) — inspect for plowing/drains"
         ],
         "tests": {
           "H_known_registry": {
@@ -40270,7 +40270,7 @@
             "fft_stripe_ratio": 11.41,
             "dominant_wavelength_m": 14.57,
             "center_pivot_flag": false,
-            "reason": "Strong directional FFT stripe periodicity (anisotropy=11.4x, \u03bb\u224814.57m) \u2014 inspect for plowing/drains"
+            "reason": "Strong directional FFT stripe periodicity (anisotropy=11.4x, λ≈14.57m) — inspect for plowing/drains"
           },
           "H_geology_karst_slope": {
             "hypothesis": "H_geology_karst_slope",
@@ -40296,7 +40296,7 @@
     {
       "theater": "MENA_ARID",
       "country": "Jordan",
-      "region": "Harrat al-Sham \u2014 Wadi al-Qattafi East Mesas",
+      "region": "Harrat al-Sham — Wadi al-Qattafi East Mesas",
       "zone_id": "MENA-JO-25",
       "lat": 31.893231,
       "lon": 37.443729,
@@ -40518,7 +40518,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "PROVISIONAL_HOLD",
-      "redteam_reason": "Visual inspection: ~55m horseshoe/annular pale-silt clearing around central dark basalt rise in Wisad Pools sector; lacks crisp built dry-stone wall courses at 0.5m optical \u2014 held for EAMENA archival check.",
+      "redteam_reason": "Visual inspection: ~55m horseshoe/annular pale-silt clearing around central dark basalt rise in Wisad Pools sector; lacks crisp built dry-stone wall courses at 0.5m optical — held for EAMENA archival check.",
       "candidate_id": "CHT-MENA-222",
       "plate_path": "docs/plates/CHT-MENA-222.jpg",
       "tile_npz_path": "data/processed/patches/CHT-MENA-222.npz",
@@ -40577,7 +40577,7 @@
     {
       "theater": "MENA_ARID",
       "country": "Saudi Arabia",
-      "region": "Khaybar-Fayd \u2014 Northeastern Harraat",
+      "region": "Khaybar-Fayd — Northeastern Harraat",
       "zone_id": "MENA-SA-12",
       "lat": 26.181509,
       "lon": 40.141806,
@@ -40670,7 +40670,7 @@
     {
       "theater": "MENA_ARID",
       "country": "Jordan",
-      "region": "Harrat al-Sham \u2014 Safawi East Lava Field",
+      "region": "Harrat al-Sham — Safawi East Lava Field",
       "zone_id": "MENA-JO-04",
       "lat": 32.221429,
       "lon": 37.363735,
@@ -40764,9 +40764,9 @@
       "candidate_id": "CHT-DE-310",
       "theater": "GERMANY_NRW_DGM",
       "country": "Germany",
-      "region": "NRW \u2014 K\u00f6nigsforst",
+      "region": "NRW — Königsforst",
       "zone_id": "DE315",
-      "corridor": "K\u00f6nigsforst",
+      "corridor": "Königsforst",
       "wave": "v2.3_wave6_goldmine",
       "lat": 50.911396,
       "lon": 7.169585,
@@ -40825,7 +40825,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "KILLED_MODERN",
-      "redteam_reason": "Visual inspection: ~26m sunken circular ring-bank with western breach adjacent to a major road embankment and nearby crater in K\u00f6nigsforst (east of Cologne); cannot exclude WWII Flak/searchlight emplacement.",
+      "redteam_reason": "Visual inspection: ~26m sunken circular ring-bank with western breach adjacent to a major road embankment and nearby crater in Königsforst (east of Cologne); cannot exclude WWII Flak/searchlight emplacement.",
       "plate_path": "docs/plates/CHT-DE-310.jpg",
       "tile_npz_path": "data/processed/patches/CHT-DE-310.npz",
       "raw_log_bf": 12.54,
@@ -40838,7 +40838,7 @@
     {
       "theater": "SOUTH_AMERICA_ANDEAN",
       "country": "Peru",
-      "region": "Tacna \u2014 Pampa de La Yarada / Sama Dry Desert",
+      "region": "Tacna — Pampa de La Yarada / Sama Dry Desert",
       "zone_id": "SA-PE-55",
       "lat": -17.855093,
       "lon": -70.484017,
@@ -40931,7 +40931,7 @@
     {
       "theater": "SOUTH_AMERICA_ANDEAN",
       "country": "Peru",
-      "region": "Ancash \u2014 Casma Valley South Rocky Spur",
+      "region": "Ancash — Casma Valley South Rocky Spur",
       "zone_id": "SA-PE-02",
       "lat": -9.513323,
       "lon": -78.262981,
@@ -41024,7 +41024,7 @@
     {
       "theater": "MENA_ARID",
       "country": "Saudi Arabia",
-      "region": "Harrat Khaybar \u2014 Central Kite & Mustatil Field",
+      "region": "Harrat Khaybar — Central Kite & Mustatil Field",
       "zone_id": "MENA-SA-28",
       "lat": 25.793472,
       "lon": 40.087518,
@@ -41059,7 +41059,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "IRONCLAD_SURVIVOR",
-      "redteam_reason": "Visual audit (1.08m Esri Optical + S1-RTC SAR): unmistakable prehistoric Saudi basalt desert kite / pendant structure (~28\u201330m dark-stone circular/polygonal head enclosure with a crisp >150m straight stone guide wall extending NE and converging SW arm, bright S1 VV backscatter) in remote Harrat Khaybar with zero modern roads/buildings or Wikidata/OSM record.",
+      "redteam_reason": "Visual audit (1.08m Esri Optical + S1-RTC SAR): unmistakable prehistoric Saudi basalt desert kite / pendant structure (~28–30m dark-stone circular/polygonal head enclosure with a crisp >150m straight stone guide wall extending NE and converging SW arm, bright S1 VV backscatter) in remote Harrat Khaybar with zero modern roads/buildings or Wikidata/OSM record.",
       "candidate_id": "CHT-MENA-027",
       "plate_path": "docs/plates/CHT-MENA-027.jpg",
       "tile_npz_path": "data/processed/patches/CHT-MENA-027.npz",
@@ -41423,7 +41423,7 @@
         "auto_triage": "PASS_TO_VISUAL_AUDIT",
         "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
         "warnings": [
-          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=14.7x, \u03bb\u224810.62m) \u2014 inspect for plowing/drains"
+          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=14.7x, λ≈10.62m) — inspect for plowing/drains"
         ],
         "tests": {
           "H_known_registry": {
@@ -41449,7 +41449,7 @@
             "fft_stripe_ratio": 14.66,
             "dominant_wavelength_m": 10.62,
             "center_pivot_flag": false,
-            "reason": "Strong directional FFT stripe periodicity (anisotropy=14.7x, \u03bb\u224810.62m) \u2014 inspect for plowing/drains"
+            "reason": "Strong directional FFT stripe periodicity (anisotropy=14.7x, λ≈10.62m) — inspect for plowing/drains"
           },
           "H_geology_karst_slope": {
             "hypothesis": "H_geology_karst_slope",
@@ -41570,7 +41570,7 @@
     {
       "theater": "MENA_ARID",
       "country": "Saudi Arabia",
-      "region": "Harrat Khaybar North \u2014 Volcanic Plateau",
+      "region": "Harrat Khaybar North — Volcanic Plateau",
       "zone_id": "MENA-SA-07",
       "lat": 25.816528,
       "lon": 40.021632,
@@ -42140,7 +42140,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "KILLED_LOW_SNR",
-      "redteam_reason": "Visual audit (0.5m VAT/SLRM): diffuse uneven forest floor rise next to straight drainage ditch (SNR 5.2\u03c3).",
+      "redteam_reason": "Visual audit (0.5m VAT/SLRM): diffuse uneven forest floor rise next to straight drainage ditch (SNR 5.2σ).",
       "plate_path": "docs/plates/CHT-CH-029.jpg",
       "tile_npz_path": "data/processed/patches/CHT-CH-029.npz",
       "mundane_null_audit": {
@@ -42256,7 +42256,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "KILLED_LOW_SNR",
-      "redteam_reason": "Visual audit (0.5m VAT/SLRM): diffuse low-relief (+15cm) uneven forest floor patch with low SNR (5.3\u03c3).",
+      "redteam_reason": "Visual audit (0.5m VAT/SLRM): diffuse low-relief (+15cm) uneven forest floor patch with low SNR (5.3σ).",
       "plate_path": "docs/plates/CHT-CH-027.jpg",
       "tile_npz_path": "data/processed/patches/CHT-CH-027.npz",
       "mundane_null_audit": {
@@ -42466,7 +42466,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "IRONCLAD_SURVIVOR",
-      "redteam_reason": "Visual audit (0.5m swissALTI3D VAT/SLRM/SVF + 0.1m SWISSIMAGE): crisp ~24m sub-canopy circular burial barrow (Grabh\u00fcgel, +32cm smooth symmetrical dome on dead-flat 3.5\u00b0 Hardwald glacial terrace, Sym=0.89, P=0.772), 345m from nearest Wikidata monument, completely invisible beneath unbroken canopy in 0.1m SWISSIMAGE.",
+      "redteam_reason": "Visual audit (0.5m swissALTI3D VAT/SLRM/SVF + 0.1m SWISSIMAGE): crisp ~24m sub-canopy circular burial barrow (Grabhügel, +32cm smooth symmetrical dome on dead-flat 3.5° Hardwald glacial terrace, Sym=0.89, P=0.772), 345m from nearest Wikidata monument, completely invisible beneath unbroken canopy in 0.1m SWISSIMAGE.",
       "plate_path": "docs/plates/CHT-CH-028.jpg",
       "tile_npz_path": "data/processed/patches/CHT-CH-028.npz",
       "mundane_null_audit": {
@@ -42651,7 +42651,7 @@
     {
       "theater": "SOUTH_AMERICA_ANDEAN",
       "country": "Peru",
-      "region": "Tacna \u2014 Pampa de La Yarada / Sama Dry Desert",
+      "region": "Tacna — Pampa de La Yarada / Sama Dry Desert",
       "zone_id": "SA-PE-55",
       "lat": -17.854276,
       "lon": -70.482697,
@@ -43431,7 +43431,7 @@
       "candidate_id": "CHT-DE-208",
       "theater": "GERMANY_NRW_DGM",
       "country": "Germany",
-      "region": "NRW - Hohe Mark (Rekener Berge / Gro\u00df Reken Forest)",
+      "region": "NRW - Hohe Mark (Rekener Berge / Groß Reken Forest)",
       "zone_id": "DE211",
       "corridor": "Hohe Mark",
       "wave": "v2.1_wave5_deep_eu",
@@ -43499,7 +43499,7 @@
         "auto_triage": "PASS_TO_VISUAL_AUDIT",
         "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
         "warnings": [
-          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=13.5x, \u03bb\u224812.63m) \u2014 inspect for plowing/drains"
+          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=13.5x, λ≈12.63m) — inspect for plowing/drains"
         ],
         "tests": {
           "H_known_registry": {
@@ -43525,7 +43525,7 @@
             "fft_stripe_ratio": 13.5,
             "dominant_wavelength_m": 12.63,
             "center_pivot_flag": false,
-            "reason": "Strong directional FFT stripe periodicity (anisotropy=13.5x, \u03bb\u224812.63m) \u2014 inspect for plowing/drains"
+            "reason": "Strong directional FFT stripe periodicity (anisotropy=13.5x, λ≈12.63m) — inspect for plowing/drains"
           },
           "H_geology_karst_slope": {
             "hypothesis": "H_geology_karst_slope",
@@ -43552,7 +43552,7 @@
     {
       "theater": "SOUTH_AMERICA_ANDEAN",
       "country": "Chile",
-      "region": "Tarapaca \u2014 Huara / Unita Dry Desert Pampa",
+      "region": "Tarapaca — Huara / Unita Dry Desert Pampa",
       "zone_id": "SA-CL-59",
       "lat": -19.938713,
       "lon": -69.631278,
@@ -43587,7 +43587,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "KILLED_NATURAL",
-      "redteam_reason": "Visual audit (1.12m Optical): natural low desert hillock/sand dune on Tarapac\u00e1 pampa.",
+      "redteam_reason": "Visual audit (1.12m Optical): natural low desert hillock/sand dune on Tarapacá pampa.",
       "candidate_id": "CHT-SA-039",
       "plate_path": "docs/plates/CHT-SA-039.jpg",
       "tile_npz_path": "data/processed/patches/CHT-SA-039.npz",
@@ -43645,7 +43645,7 @@
     {
       "theater": "MENA_ARID",
       "country": "Saudi Arabia",
-      "region": "AlUla East \u2014 Basalt Funerary Corridor",
+      "region": "AlUla East — Basalt Funerary Corridor",
       "zone_id": "MENA-SA-31",
       "lat": 26.817938,
       "lon": 38.186186,
@@ -43738,7 +43738,7 @@
     {
       "theater": "MENA_ARID",
       "country": "Saudi Arabia",
-      "region": "Khaybar-Fayd \u2014 Eastern Lava Plain",
+      "region": "Khaybar-Fayd — Eastern Lava Plain",
       "zone_id": "MENA-SA-32",
       "lat": 26.141517,
       "lon": 40.192156,
@@ -43831,7 +43831,7 @@
     {
       "theater": "MENA_ARID",
       "country": "Jordan",
-      "region": "Harrat al-Sham \u2014 Safawi East Lava Field",
+      "region": "Harrat al-Sham — Safawi East Lava Field",
       "zone_id": "MENA-JO-04",
       "lat": 32.222654,
       "lon": 37.364894,
@@ -43924,7 +43924,7 @@
     {
       "theater": "SOUTH_AMERICA_ANDEAN",
       "country": "Peru",
-      "region": "La Libertad \u2014 Chao Valley Dry Quebrada",
+      "region": "La Libertad — Chao Valley Dry Quebrada",
       "zone_id": "SA-PE-05",
       "lat": -8.54486,
       "lon": -78.641537,
@@ -44017,7 +44017,7 @@
     {
       "theater": "SOUTH_AMERICA_ANDEAN",
       "country": "Peru",
-      "region": "Arequipa \u2014 Acari Valley Lower Desert Bench",
+      "region": "Arequipa — Acari Valley Lower Desert Bench",
       "zone_id": "SA-PE-33",
       "lat": -15.444802,
       "lon": -74.645947,
@@ -44110,7 +44110,7 @@
     {
       "theater": "SOUTH_AMERICA_ANDEAN",
       "country": "Peru",
-      "region": "Tacna \u2014 Pampa de La Yarada / Sama Dry Desert",
+      "region": "Tacna — Pampa de La Yarada / Sama Dry Desert",
       "zone_id": "SA-PE-55",
       "lat": -17.853704,
       "lon": -70.481989,
@@ -44391,7 +44391,7 @@
     {
       "theater": "MENA_ARID",
       "country": "Saudi Arabia",
-      "region": "Khaybar-Fayd \u2014 Northeastern Harraat",
+      "region": "Khaybar-Fayd — Northeastern Harraat",
       "zone_id": "MENA-SA-12",
       "lat": 26.183868,
       "lon": 40.143684,
@@ -44578,7 +44578,7 @@
     {
       "theater": "SOUTH_AMERICA_ANDEAN",
       "country": "Bolivia",
-      "region": "Oruro \u2014 Sabaya / Salar de Coipasa North Margin",
+      "region": "Oruro — Sabaya / Salar de Coipasa North Margin",
       "zone_id": "SA-BO-53",
       "lat": -19.012123,
       "lon": -68.34533,
@@ -44730,7 +44730,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "PROVISIONAL_HOLD",
-      "redteam_reason": "Visual audit (0.5m swissALTI3D VAT/SLRM/SVF + 0.1m SWISSIMAGE): crisp dead-straight ~8m-wide raised cambered linear earthwork causeway/agger (+30\u201340cm bank flanked by shallow ditches) running >250m SW\u2013NE beneath unbroken Bremgartenwald canopy (near Roman Brenodor/Engehalbinsel road network), zero OSM road/heritage record; held pending Kantonsarch\u00e4ologie Bern check vs historic forestry causeway.",
+      "redteam_reason": "Visual audit (0.5m swissALTI3D VAT/SLRM/SVF + 0.1m SWISSIMAGE): crisp dead-straight ~8m-wide raised cambered linear earthwork causeway/agger (+30–40cm bank flanked by shallow ditches) running >250m SW–NE beneath unbroken Bremgartenwald canopy (near Roman Brenodor/Engehalbinsel road network), zero OSM road/heritage record; held pending Kantonsarchäologie Bern check vs historic forestry causeway.",
       "plate_path": "docs/plates/CHT-CH-024.jpg",
       "tile_npz_path": "data/processed/patches/CHT-CH-024.npz",
       "mundane_null_audit": {
@@ -44903,7 +44903,7 @@
     {
       "theater": "MENA_ARID",
       "country": "Jordan",
-      "region": "Harrat al-Sham \u2014 Wadi al-Qattafi Basalt Mesas",
+      "region": "Harrat al-Sham — Wadi al-Qattafi Basalt Mesas",
       "zone_id": "MENA-JO-02",
       "lat": 31.873235,
       "lon": 37.390696,
@@ -45184,7 +45184,7 @@
     {
       "theater": "MENA_ARID",
       "country": "Jordan",
-      "region": "Harrat al-Sham \u2014 Burqu West Harra Plain",
+      "region": "Harrat al-Sham — Burqu West Harra Plain",
       "zone_id": "MENA-JO-24",
       "lat": 32.591935,
       "lon": 37.846414,
@@ -45320,7 +45320,7 @@
         "auto_triage": "PASS_TO_VISUAL_AUDIT",
         "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
         "warnings": [
-          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=50.7x, \u03bb\u224814.12m) \u2014 inspect for plowing/drains"
+          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=50.7x, λ≈14.12m) — inspect for plowing/drains"
         ],
         "tests": {
           "H_known_registry": {
@@ -45346,7 +45346,7 @@
             "fft_stripe_ratio": 50.72,
             "dominant_wavelength_m": 14.12,
             "center_pivot_flag": false,
-            "reason": "Strong directional FFT stripe periodicity (anisotropy=50.7x, \u03bb\u224814.12m) \u2014 inspect for plowing/drains"
+            "reason": "Strong directional FFT stripe periodicity (anisotropy=50.7x, λ≈14.12m) — inspect for plowing/drains"
           },
           "H_geology_karst_slope": {
             "hypothesis": "H_geology_karst_slope",
@@ -45373,7 +45373,7 @@
     {
       "theater": "MENA_ARID",
       "country": "Jordan",
-      "region": "Harrat al-Sham \u2014 Jabal Qurma Periphery",
+      "region": "Harrat al-Sham — Jabal Qurma Periphery",
       "zone_id": "MENA-JO-03",
       "lat": 31.773149,
       "lon": 37.174907,
@@ -45751,8 +45751,8 @@
         "auto_triage": "PASS_TO_VISUAL_AUDIT",
         "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
         "warnings": [
-          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=90.6x, \u03bb\u224815.57m) \u2014 inspect for plowing/drains",
-          "H_forestry_track: Connected relief component spans 100% of tile edge-to-edge \u2014 inspect for forestry road/stream"
+          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=90.6x, λ≈15.57m) — inspect for plowing/drains",
+          "H_forestry_track: Connected relief component spans 100% of tile edge-to-edge — inspect for forestry road/stream"
         ],
         "tests": {
           "H_known_registry": {
@@ -45778,7 +45778,7 @@
             "fft_stripe_ratio": 90.61,
             "dominant_wavelength_m": 15.57,
             "center_pivot_flag": false,
-            "reason": "Strong directional FFT stripe periodicity (anisotropy=90.6x, \u03bb\u224815.57m) \u2014 inspect for plowing/drains"
+            "reason": "Strong directional FFT stripe periodicity (anisotropy=90.6x, λ≈15.57m) — inspect for plowing/drains"
           },
           "H_geology_karst_slope": {
             "hypothesis": "H_geology_karst_slope",
@@ -45793,7 +45793,7 @@
             "hypothesis": "H_forestry_track",
             "status": "WARN",
             "edge_continuity_frac": 0.997,
-            "reason": "Connected relief component spans 100% of tile edge-to-edge \u2014 inspect for forestry road/stream"
+            "reason": "Connected relief component spans 100% of tile edge-to-edge — inspect for forestry road/stream"
           }
         }
       },
@@ -45805,7 +45805,7 @@
     {
       "theater": "MENA_ARID",
       "country": "Jordan",
-      "region": "Harrat al-Sham \u2014 Wadi al-Qattafi East Mesas",
+      "region": "Harrat al-Sham — Wadi al-Qattafi East Mesas",
       "zone_id": "MENA-JO-25",
       "lat": 31.896911,
       "lon": 37.449115,
@@ -46154,7 +46154,7 @@
     {
       "theater": "SOUTH_AMERICA_ANDEAN",
       "country": "Chile",
-      "region": "Arica \u2014 Azapa Valley Dry Pampa Rim",
+      "region": "Arica — Azapa Valley Dry Pampa Rim",
       "zone_id": "SA-CL-34",
       "lat": -18.543098,
       "lon": -70.022408,
@@ -46247,7 +46247,7 @@
     {
       "theater": "SOUTH_AMERICA_ANDEAN",
       "country": "Bolivia",
-      "region": "Oruro \u2014 Sajama / Curahuara Arid Altiplano Pampa",
+      "region": "Oruro — Sajama / Curahuara Arid Altiplano Pampa",
       "zone_id": "SA-BO-51",
       "lat": -18.081431,
       "lon": -68.785223,
@@ -46410,7 +46410,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "PROVISIONAL_HOLD",
-      "redteam_reason": "Visual inspection: crisp ~42m x 30m sub-canopy oval raised-bank enclosure (+38cm ring-bank) adjacent to a straight forestry track in Uddel, Veluwe; possible historic sheepfold (schaapskooi), schans, or wildlife pond dike \u2014 held for RCE Archis / Erfgoed Gezocht check.",
+      "redteam_reason": "Visual inspection: crisp ~42m x 30m sub-canopy oval raised-bank enclosure (+38cm ring-bank) adjacent to a straight forestry track in Uddel, Veluwe; possible historic sheepfold (schaapskooi), schans, or wildlife pond dike — held for RCE Archis / Erfgoed Gezocht check.",
       "plate_path": "docs/plates/CHT-NL-215.jpg",
       "tile_npz_path": "data/processed/patches/CHT-NL-215.npz",
       "mundane_null_audit": {
@@ -46468,7 +46468,7 @@
     {
       "theater": "MENA_ARID",
       "country": "Saudi Arabia",
-      "region": "Harrat Khaybar North-Central \u2014 Basalt Plateau",
+      "region": "Harrat Khaybar North-Central — Basalt Plateau",
       "zone_id": "MENA-SA-08",
       "lat": 25.928306,
       "lon": 40.064805,
@@ -46636,7 +46636,7 @@
         "auto_triage": "PASS_TO_VISUAL_AUDIT",
         "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
         "warnings": [
-          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=12.1x, \u03bb\u224813.57m) \u2014 inspect for plowing/drains"
+          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=12.1x, λ≈13.57m) — inspect for plowing/drains"
         ],
         "tests": {
           "H_known_registry": {
@@ -46662,7 +46662,7 @@
             "fft_stripe_ratio": 12.12,
             "dominant_wavelength_m": 13.57,
             "center_pivot_flag": false,
-            "reason": "Strong directional FFT stripe periodicity (anisotropy=12.1x, \u03bb\u224813.57m) \u2014 inspect for plowing/drains"
+            "reason": "Strong directional FFT stripe periodicity (anisotropy=12.1x, λ≈13.57m) — inspect for plowing/drains"
           },
           "H_geology_karst_slope": {
             "hypothesis": "H_geology_karst_slope",
@@ -46689,7 +46689,7 @@
     {
       "theater": "MENA_ARID",
       "country": "Saudi Arabia",
-      "region": "AlUla Periphery \u2014 Harrat Uwayrid North",
+      "region": "AlUla Periphery — Harrat Uwayrid North",
       "zone_id": "MENA-SA-10",
       "lat": 26.687367,
       "lon": 37.681158,
@@ -46782,7 +46782,7 @@
     {
       "theater": "MENA_ARID",
       "country": "Jordan",
-      "region": "Harrat al-Sham \u2014 Wisad Pools East Basalt Plateau",
+      "region": "Harrat al-Sham — Wisad Pools East Basalt Plateau",
       "zone_id": "MENA-JO-01",
       "lat": 31.945266,
       "lon": 37.547831,
@@ -46817,7 +46817,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "IRONCLAD_SURVIVOR",
-      "redteam_reason": "Visual audit (0.51m Optical + S1-RTC SAR): unmistakable ~45\u201355m prehistoric multi-chambered basalt 'Wheel' stone enclosure ('Works of the Old Men') with radial spoke walls and bright cleared petal-like courts in remote Wisad Pools Harrat al-Sham, zero modern roads/buildings or Wikidata/OSM record.",
+      "redteam_reason": "Visual audit (0.51m Optical + S1-RTC SAR): unmistakable ~45–55m prehistoric multi-chambered basalt 'Wheel' stone enclosure ('Works of the Old Men') with radial spoke walls and bright cleared petal-like courts in remote Wisad Pools Harrat al-Sham, zero modern roads/buildings or Wikidata/OSM record.",
       "candidate_id": "CHT-MENA-014",
       "plate_path": "docs/plates/CHT-MENA-014.jpg",
       "tile_npz_path": "data/processed/patches/CHT-MENA-014.npz",
@@ -46875,7 +46875,7 @@
     {
       "theater": "SOUTH_AMERICA_ANDEAN",
       "country": "Peru",
-      "region": "Ica \u2014 Nazca Eastern Pampa Bench",
+      "region": "Ica — Nazca Eastern Pampa Bench",
       "zone_id": "SA-PE-36",
       "lat": -14.81444,
       "lon": -74.911904,
@@ -46968,7 +46968,7 @@
     {
       "theater": "SOUTH_AMERICA_ANDEAN",
       "country": "Bolivia",
-      "region": "Oruro \u2014 Turco / Carangas Arid Stone Corral Pampa",
+      "region": "Oruro — Turco / Carangas Arid Stone Corral Pampa",
       "zone_id": "SA-BO-52",
       "lat": -18.217066,
       "lon": -68.181651,
@@ -47061,7 +47061,7 @@
     {
       "theater": "MENA_ARID",
       "country": "Jordan",
-      "region": "Harrat al-Sham \u2014 Burqu West Harra Plain",
+      "region": "Harrat al-Sham — Burqu West Harra Plain",
       "zone_id": "MENA-JO-24",
       "lat": 32.592433,
       "lon": 37.848721,
@@ -47325,7 +47325,7 @@
         "auto_triage": "PASS_TO_VISUAL_AUDIT",
         "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
         "warnings": [
-          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=32.3x, \u03bb\u224813.54m) \u2014 inspect for plowing/drains"
+          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=32.3x, λ≈13.54m) — inspect for plowing/drains"
         ],
         "tests": {
           "H_known_registry": {
@@ -47351,7 +47351,7 @@
             "fft_stripe_ratio": 32.31,
             "dominant_wavelength_m": 13.54,
             "center_pivot_flag": false,
-            "reason": "Strong directional FFT stripe periodicity (anisotropy=32.3x, \u03bb\u224813.54m) \u2014 inspect for plowing/drains"
+            "reason": "Strong directional FFT stripe periodicity (anisotropy=32.3x, λ≈13.54m) — inspect for plowing/drains"
           },
           "H_geology_karst_slope": {
             "hypothesis": "H_geology_karst_slope",
@@ -47378,7 +47378,7 @@
     {
       "theater": "MENA_ARID",
       "country": "Jordan",
-      "region": "Harrat al-Sham \u2014 Wisad Pools Southeast Lava Bench",
+      "region": "Harrat al-Sham — Wisad Pools Southeast Lava Bench",
       "zone_id": "MENA-JO-22",
       "lat": 31.918023,
       "lon": 37.574396,
@@ -47471,7 +47471,7 @@
     {
       "theater": "MENA_ARID",
       "country": "Jordan",
-      "region": "Harrat al-Sham \u2014 Wadi al-Qattafi Basalt Mesas",
+      "region": "Harrat al-Sham — Wadi al-Qattafi Basalt Mesas",
       "zone_id": "MENA-JO-02",
       "lat": 31.878,
       "lon": 37.397295,
@@ -47565,9 +47565,9 @@
       "candidate_id": "CHT-CH-014",
       "theater": "SWITZERLAND_ALTI3D",
       "country": "Switzerland",
-      "region": "Aargau - Cheisacher / B\u00f6zberg Jura Woods",
+      "region": "Aargau - Cheisacher / Bözberg Jura Woods",
       "zone_id": "CH-01",
-      "corridor": "Vindonissa - Augusta Raurica Roman B\u00f6zberg pass woods",
+      "corridor": "Vindonissa - Augusta Raurica Roman Bözberg pass woods",
       "lat": 47.512382,
       "lon": 8.132428,
       "morphology": "rectilinear_enclosure",
@@ -47678,7 +47678,7 @@
     {
       "theater": "SOUTH_AMERICA_ANDEAN",
       "country": "Chile",
-      "region": "Arica \u2014 Azapa Valley Dry Pampa Rim",
+      "region": "Arica — Azapa Valley Dry Pampa Rim",
       "zone_id": "SA-CL-34",
       "lat": -18.546852,
       "lon": -70.023449,
@@ -47771,7 +47771,7 @@
     {
       "theater": "SOUTH_AMERICA_ANDEAN",
       "country": "Peru",
-      "region": "Ica \u2014 Pampa de Socos West Flat Mesa",
+      "region": "Ica — Pampa de Socos West Flat Mesa",
       "zone_id": "SA-PE-69",
       "lat": -14.842464,
       "lon": -75.08747,
@@ -47930,7 +47930,7 @@
         "auto_triage": "PASS_TO_VISUAL_AUDIT",
         "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
         "warnings": [
-          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=14.4x, \u03bb\u224814.62m) \u2014 inspect for plowing/drains"
+          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=14.4x, λ≈14.62m) — inspect for plowing/drains"
         ],
         "tests": {
           "H_known_registry": {
@@ -47956,7 +47956,7 @@
             "fft_stripe_ratio": 14.44,
             "dominant_wavelength_m": 14.62,
             "center_pivot_flag": false,
-            "reason": "Strong directional FFT stripe periodicity (anisotropy=14.4x, \u03bb\u224814.62m) \u2014 inspect for plowing/drains"
+            "reason": "Strong directional FFT stripe periodicity (anisotropy=14.4x, λ≈14.62m) — inspect for plowing/drains"
           },
           "H_geology_karst_slope": {
             "hypothesis": "H_geology_karst_slope",
@@ -47982,7 +47982,7 @@
     {
       "theater": "MENA_ARID",
       "country": "Jordan",
-      "region": "Harrat al-Sham \u2014 Wadi al-Qattafi East Mesas",
+      "region": "Harrat al-Sham — Wadi al-Qattafi East Mesas",
       "zone_id": "MENA-JO-25",
       "lat": 31.892466,
       "lon": 37.448718,
@@ -48169,7 +48169,7 @@
     {
       "theater": "MENA_ARID",
       "country": "Jordan",
-      "region": "Harrat al-Sham \u2014 Wisad Pools North Basalt Plateau",
+      "region": "Harrat al-Sham — Wisad Pools North Basalt Plateau",
       "zone_id": "MENA-JO-21",
       "lat": 31.974631,
       "lon": 37.538154,
@@ -48262,7 +48262,7 @@
     {
       "theater": "SOUTH_AMERICA_ANDEAN",
       "country": "Peru",
-      "region": "Ancash \u2014 Nepena Valley Dry Alluvial Terrace",
+      "region": "Ancash — Nepena Valley Dry Alluvial Terrace",
       "zone_id": "SA-PE-03",
       "lat": -9.192487,
       "lon": -78.318889,
@@ -48355,7 +48355,7 @@
     {
       "theater": "US_3DEP_LIDAR",
       "country": "United States",
-      "region": "Indiana \u2014 Killbuck / White River Woods (Madison Co.)",
+      "region": "Indiana — Killbuck / White River Woods (Madison Co.)",
       "zone_id": "US-IN-22",
       "lat": 40.071641,
       "lon": -85.675265,
@@ -48491,7 +48491,7 @@
         "auto_triage": "PASS_TO_VISUAL_AUDIT",
         "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
         "warnings": [
-          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=12.8x, \u03bb\u22489.49m) \u2014 inspect for plowing/drains"
+          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=12.8x, λ≈9.49m) — inspect for plowing/drains"
         ],
         "tests": {
           "H_known_registry": {
@@ -48517,7 +48517,7 @@
             "fft_stripe_ratio": 12.84,
             "dominant_wavelength_m": 9.49,
             "center_pivot_flag": false,
-            "reason": "Strong directional FFT stripe periodicity (anisotropy=12.8x, \u03bb\u22489.49m) \u2014 inspect for plowing/drains"
+            "reason": "Strong directional FFT stripe periodicity (anisotropy=12.8x, λ≈9.49m) — inspect for plowing/drains"
           },
           "H_geology_karst_slope": {
             "hypothesis": "H_geology_karst_slope",
@@ -48544,7 +48544,7 @@
     {
       "theater": "MENA_ARID",
       "country": "Saudi Arabia",
-      "region": "AlUla East \u2014 Basalt Plain Fringe",
+      "region": "AlUla East — Basalt Plain Fringe",
       "zone_id": "MENA-SA-11",
       "lat": 26.843261,
       "lon": 38.245345,
@@ -48637,7 +48637,7 @@
     {
       "theater": "MENA_ARID",
       "country": "Saudi Arabia",
-      "region": "Khaybar-Fayd \u2014 Northeastern Harraat",
+      "region": "Khaybar-Fayd — Northeastern Harraat",
       "zone_id": "MENA-SA-12",
       "lat": 26.183203,
       "lon": 40.140991,
@@ -48824,7 +48824,7 @@
     {
       "theater": "US_3DEP_LIDAR",
       "country": "United States",
-      "region": "Wisconsin \u2014 Crawfish River Wooded Terrace (Jefferson Co.)",
+      "region": "Wisconsin — Crawfish River Wooded Terrace (Jefferson Co.)",
       "zone_id": "US-WI-33",
       "lat": 43.097595,
       "lon": -88.84043,
@@ -49011,7 +49011,7 @@
     {
       "theater": "SOUTH_AMERICA_ANDEAN",
       "country": "Peru",
-      "region": "Ancash \u2014 Nepena Valley Dry Alluvial Terrace",
+      "region": "Ancash — Nepena Valley Dry Alluvial Terrace",
       "zone_id": "SA-PE-03",
       "lat": -9.193843,
       "lon": -78.318341,
@@ -49420,7 +49420,7 @@
     {
       "theater": "SOUTH_AMERICA_ANDEAN",
       "country": "Peru",
-      "region": "Ancash \u2014 Casma Valley South Rocky Spur",
+      "region": "Ancash — Casma Valley South Rocky Spur",
       "zone_id": "SA-PE-02",
       "lat": -9.515026,
       "lon": -78.262702,
@@ -49629,7 +49629,7 @@
     {
       "theater": "SOUTH_AMERICA_ANDEAN",
       "country": "Chile",
-      "region": "Tarapaca \u2014 Huara / Unita Dry Desert Pampa",
+      "region": "Tarapaca — Huara / Unita Dry Desert Pampa",
       "zone_id": "SA-CL-59",
       "lat": -19.935657,
       "lon": -69.634539,
@@ -49664,7 +49664,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "KILLED_MODERN",
-      "redteam_reason": "Visual audit (1.12m Optical): straight modern desert vehicle track/pipeline scar in Tarapac\u00e1.",
+      "redteam_reason": "Visual audit (1.12m Optical): straight modern desert vehicle track/pipeline scar in Tarapacá.",
       "candidate_id": "CHT-SA-045",
       "plate_path": "docs/plates/CHT-SA-045.jpg",
       "tile_npz_path": "data/processed/patches/CHT-SA-045.npz",
@@ -49722,7 +49722,7 @@
     {
       "theater": "SOUTH_AMERICA_ANDEAN",
       "country": "Bolivia",
-      "region": "Oruro \u2014 Sabaya / Salar de Coipasa North Margin",
+      "region": "Oruro — Sabaya / Salar de Coipasa North Margin",
       "zone_id": "SA-BO-53",
       "lat": -19.017438,
       "lon": -68.346403,
@@ -49815,7 +49815,7 @@
     {
       "theater": "SOUTH_AMERICA_ANDEAN",
       "country": "Bolivia",
-      "region": "Oruro \u2014 Sajama / Curahuara Arid Altiplano Pampa",
+      "region": "Oruro — Sajama / Curahuara Arid Altiplano Pampa",
       "zone_id": "SA-BO-51",
       "lat": -18.086378,
       "lon": -68.786296,
@@ -49908,7 +49908,7 @@
     {
       "theater": "MENA_ARID",
       "country": "Saudi Arabia",
-      "region": "AlUla East \u2014 Basalt Plain Fringe",
+      "region": "AlUla East — Basalt Plain Fringe",
       "zone_id": "MENA-SA-11",
       "lat": 26.843519,
       "lon": 38.243532,
@@ -50001,7 +50001,7 @@
     {
       "theater": "MENA_ARID",
       "country": "Jordan",
-      "region": "Harrat al-Sham \u2014 Central Azraq-Safawi Harra",
+      "region": "Harrat al-Sham — Central Azraq-Safawi Harra",
       "zone_id": "MENA-JO-06",
       "lat": 32.065806,
       "lon": 37.118484,
@@ -50094,7 +50094,7 @@
     {
       "theater": "SOUTH_AMERICA_ANDEAN",
       "country": "Peru",
-      "region": "Ancash \u2014 Casma Valley North Dry Foothills",
+      "region": "Ancash — Casma Valley North Dry Foothills",
       "zone_id": "SA-PE-01",
       "lat": -9.41666,
       "lon": -78.223359,
@@ -50313,7 +50313,7 @@
     {
       "theater": "MENA_ARID",
       "country": "Jordan",
-      "region": "Harrat al-Sham \u2014 Jabal Qurma Periphery",
+      "region": "Harrat al-Sham — Jabal Qurma Periphery",
       "zone_id": "MENA-JO-03",
       "lat": 31.777272,
       "lon": 37.178416,
@@ -50406,7 +50406,7 @@
     {
       "theater": "SOUTH_AMERICA_ANDEAN",
       "country": "Bolivia",
-      "region": "Oruro \u2014 Turco South Altiplano Stone Plain",
+      "region": "Oruro — Turco South Altiplano Stone Plain",
       "zone_id": "SA-BO-66",
       "lat": -18.264102,
       "lon": -68.123984,
@@ -50499,7 +50499,7 @@
     {
       "theater": "SOUTH_AMERICA_ANDEAN",
       "country": "Bolivia",
-      "region": "Oruro \u2014 Turco / Carangas Arid Stone Corral Pampa",
+      "region": "Oruro — Turco / Carangas Arid Stone Corral Pampa",
       "zone_id": "SA-BO-52",
       "lat": -18.213245,
       "lon": -68.185878,
@@ -50592,7 +50592,7 @@
     {
       "theater": "SOUTH_AMERICA_ANDEAN",
       "country": "Chile",
-      "region": "Arica \u2014 Azapa Valley Dry Pampa Rim",
+      "region": "Arica — Azapa Valley Dry Pampa Rim",
       "zone_id": "SA-CL-34",
       "lat": -18.546709,
       "lon": -70.024232,
@@ -50779,7 +50779,7 @@
     {
       "theater": "SOUTH_AMERICA_ANDEAN",
       "country": "Peru",
-      "region": "Ica \u2014 Pampa de Socos / Taruga Dry Mesa",
+      "region": "Ica — Pampa de Socos / Taruga Dry Mesa",
       "zone_id": "SA-PE-43",
       "lat": -14.877515,
       "lon": -75.045499,
@@ -50814,7 +50814,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "PROVISIONAL_HOLD",
-      "redteam_reason": "Visual audit (1.15m Optical + S1 SAR): two razor-sharp parallel bright cleared desert lines running SW\u2013NE across oxidized desert pavement of Pampa de Socos/Taruga (southern Nasca pampa margin, zero Wikidata/OSM record); held pending high-res (<0.3m) verification to distinguish prehistoric Nasca linear geoglyphs from modern utility/mining tracks.",
+      "redteam_reason": "Visual audit (1.15m Optical + S1 SAR): two razor-sharp parallel bright cleared desert lines running SW–NE across oxidized desert pavement of Pampa de Socos/Taruga (southern Nasca pampa margin, zero Wikidata/OSM record); held pending high-res (<0.3m) verification to distinguish prehistoric Nasca linear geoglyphs from modern utility/mining tracks.",
       "candidate_id": "CHT-SA-050",
       "plate_path": "docs/plates/CHT-SA-050.jpg",
       "tile_npz_path": "data/processed/patches/CHT-SA-050.npz",
@@ -50949,7 +50949,7 @@
         "auto_triage": "PASS_TO_VISUAL_AUDIT",
         "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
         "warnings": [
-          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=24.6x, \u03bb\u224814.36m) \u2014 inspect for plowing/drains"
+          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=24.6x, λ≈14.36m) — inspect for plowing/drains"
         ],
         "tests": {
           "H_known_registry": {
@@ -50975,7 +50975,7 @@
             "fft_stripe_ratio": 24.57,
             "dominant_wavelength_m": 14.36,
             "center_pivot_flag": false,
-            "reason": "Strong directional FFT stripe periodicity (anisotropy=24.6x, \u03bb\u224814.36m) \u2014 inspect for plowing/drains"
+            "reason": "Strong directional FFT stripe periodicity (anisotropy=24.6x, λ≈14.36m) — inspect for plowing/drains"
           },
           "H_geology_karst_slope": {
             "hypothesis": "H_geology_karst_slope",
@@ -51002,7 +51002,7 @@
     {
       "theater": "SOUTH_AMERICA_ANDEAN",
       "country": "Chile",
-      "region": "Tarapaca \u2014 Huara / Unita Dry Desert Pampa",
+      "region": "Tarapaca — Huara / Unita Dry Desert Pampa",
       "zone_id": "SA-CL-59",
       "lat": -19.931633,
       "lon": -69.634314,
@@ -51037,7 +51037,7 @@
         "novelty_status": "UNCHARTED_CANDIDATE"
       },
       "redteam_status": "KILLED_NATURAL",
-      "redteam_reason": "Visual audit (1.12m Optical): natural shallow desert rill and faint vehicle track on Tarapac\u00e1 pampa.",
+      "redteam_reason": "Visual audit (1.12m Optical): natural shallow desert rill and faint vehicle track on Tarapacá pampa.",
       "candidate_id": "CHT-SA-051",
       "plate_path": "docs/plates/CHT-SA-051.jpg",
       "tile_npz_path": "data/processed/patches/CHT-SA-051.npz",
@@ -51095,7 +51095,7 @@
     {
       "theater": "MENA_ARID",
       "country": "Jordan",
-      "region": "Harrat al-Sham \u2014 Safawi Northeast Kite Corridor",
+      "region": "Harrat al-Sham — Safawi Northeast Kite Corridor",
       "zone_id": "MENA-JO-26",
       "lat": 32.261302,
       "lon": 37.417207,
@@ -51188,7 +51188,7 @@
     {
       "theater": "MENA_ARID",
       "country": "Saudi Arabia",
-      "region": "Harrat Khaybar \u2014 Central Kite & Mustatil Field",
+      "region": "Harrat Khaybar — Central Kite & Mustatil Field",
       "zone_id": "MENA-SA-28",
       "lat": 25.796225,
       "lon": 40.081821,
@@ -51281,7 +51281,7 @@
     {
       "theater": "MENA_ARID",
       "country": "Saudi Arabia",
-      "region": "Harrat Khaybar \u2014 Central Kite & Mustatil Field",
+      "region": "Harrat Khaybar — Central Kite & Mustatil Field",
       "zone_id": "MENA-SA-28",
       "lat": 25.791492,
       "lon": 40.086638,
@@ -51374,7 +51374,7 @@
     {
       "theater": "SOUTH_AMERICA_ANDEAN",
       "country": "Peru",
-      "region": "Ica \u2014 Ingenio Valley Upper Foothills",
+      "region": "Ica — Ingenio Valley Upper Foothills",
       "zone_id": "SA-PE-09",
       "lat": -14.655304,
       "lon": -75.066474,
@@ -51467,7 +51467,7 @@
     {
       "theater": "SOUTH_AMERICA_ANDEAN",
       "country": "Peru",
-      "region": "Ancash \u2014 Casma Valley South Rocky Spur",
+      "region": "Ancash — Casma Valley South Rocky Spur",
       "zone_id": "SA-PE-02",
       "lat": -9.514857,
       "lon": -78.264998,
@@ -51560,7 +51560,7 @@
     {
       "theater": "SOUTH_AMERICA_ANDEAN",
       "country": "Peru",
-      "region": "Ica \u2014 Palpa Northeast Foothills",
+      "region": "Ica — Palpa Northeast Foothills",
       "zone_id": "SA-PE-07",
       "lat": -14.502003,
       "lon": -75.156918,
@@ -51653,7 +51653,7 @@
     {
       "theater": "SOUTH_AMERICA_ANDEAN",
       "country": "Peru",
-      "region": "Ica \u2014 Ingenio Valley Upper Foothills",
+      "region": "Ica — Ingenio Valley Upper Foothills",
       "zone_id": "SA-PE-09",
       "lat": -14.653,
       "lon": -75.063116,
@@ -51746,7 +51746,7 @@
     {
       "theater": "SOUTH_AMERICA_ANDEAN",
       "country": "Chile",
-      "region": "Arica \u2014 Azapa East Dry Quebrada Rim",
+      "region": "Arica — Azapa East Dry Quebrada Rim",
       "zone_id": "SA-CL-11",
       "lat": -18.531227,
       "lon": -69.96193,
@@ -51839,7 +51839,7 @@
     {
       "theater": "SOUTH_AMERICA_ANDEAN",
       "country": "Peru",
-      "region": "Lima \u2014 Supe Valley Lower Dry Terrace",
+      "region": "Lima — Supe Valley Lower Dry Terrace",
       "zone_id": "SA-PE-29",
       "lat": -10.898795,
       "lon": -77.548397,
@@ -51932,7 +51932,7 @@
     {
       "theater": "SOUTH_AMERICA_ANDEAN",
       "country": "Chile",
-      "region": "Arica \u2014 Azapa East Dry Quebrada Rim",
+      "region": "Arica — Azapa East Dry Quebrada Rim",
       "zone_id": "SA-CL-11",
       "lat": -18.536069,
       "lon": -69.967788,
@@ -52194,7 +52194,7 @@
         "auto_triage": "PASS_TO_VISUAL_AUDIT",
         "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
         "warnings": [
-          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=49.6x, \u03bb\u224813.07m) \u2014 inspect for plowing/drains"
+          "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=49.6x, λ≈13.07m) — inspect for plowing/drains"
         ],
         "tests": {
           "H_known_registry": {
@@ -52220,7 +52220,7 @@
             "fft_stripe_ratio": 49.62,
             "dominant_wavelength_m": 13.07,
             "center_pivot_flag": false,
-            "reason": "Strong directional FFT stripe periodicity (anisotropy=49.6x, \u03bb\u224813.07m) \u2014 inspect for plowing/drains"
+            "reason": "Strong directional FFT stripe periodicity (anisotropy=49.6x, λ≈13.07m) — inspect for plowing/drains"
           },
           "H_geology_karst_slope": {
             "hypothesis": "H_geology_karst_slope",
@@ -52247,7 +52247,7 @@
     {
       "theater": "SOUTH_AMERICA_ANDEAN",
       "country": "Chile",
-      "region": "Arica \u2014 Azapa East Dry Quebrada Rim",
+      "region": "Arica — Azapa East Dry Quebrada Rim",
       "zone_id": "SA-CL-11",
       "lat": -18.53613,
       "lon": -69.964526,
@@ -52340,7 +52340,7 @@
     {
       "theater": "SOUTH_AMERICA_ANDEAN",
       "country": "Peru",
-      "region": "Ancash \u2014 Casma Valley North Dry Foothills",
+      "region": "Ancash — Casma Valley North Dry Foothills",
       "zone_id": "SA-PE-01",
       "lat": -9.420618,
       "lon": -78.227114,
@@ -52433,7 +52433,7 @@
     {
       "theater": "SOUTH_AMERICA_ANDEAN",
       "country": "Peru",
-      "region": "Ancash \u2014 Santa Valley North Dry Desert Margin",
+      "region": "Ancash — Santa Valley North Dry Desert Margin",
       "zone_id": "SA-PE-04",
       "lat": -8.841784,
       "lon": -78.535987,
@@ -52526,7 +52526,7 @@
     {
       "theater": "SOUTH_AMERICA_ANDEAN",
       "country": "Peru",
-      "region": "La Libertad \u2014 Chao Valley Dry Quebrada",
+      "region": "La Libertad — Chao Valley Dry Quebrada",
       "zone_id": "SA-PE-05",
       "lat": -8.542525,
       "lon": -78.64335,
@@ -52619,7 +52619,7 @@
     {
       "theater": "US_3DEP_LIDAR",
       "country": "United States",
-      "region": "Indiana \u2014 Killbuck / White River Woods (Madison Co.)",
+      "region": "Indiana — Killbuck / White River Woods (Madison Co.)",
       "zone_id": "US-IN-22",
       "lat": 40.074368,
       "lon": -85.669489,
@@ -52712,7 +52712,7 @@
     {
       "theater": "SOUTH_AMERICA_ANDEAN",
       "country": "Peru",
-      "region": "Lima \u2014 Supe Valley Lower Dry Terrace",
+      "region": "Lima — Supe Valley Lower Dry Terrace",
       "zone_id": "SA-PE-29",
       "lat": -10.89869,
       "lon": -77.545361,
@@ -52805,7 +52805,7 @@
     {
       "theater": "SOUTH_AMERICA_ANDEAN",
       "country": "Peru",
-      "region": "Lima \u2014 Supe Valley Upper Dry Bench",
+      "region": "Lima — Supe Valley Upper Dry Bench",
       "zone_id": "SA-PE-30",
       "lat": -10.835419,
       "lon": -77.45702,
@@ -52898,7 +52898,7 @@
     {
       "theater": "SOUTH_AMERICA_ANDEAN",
       "country": "Peru",
-      "region": "Ancash \u2014 Nepena Valley Dry Alluvial Terrace",
+      "region": "Ancash — Nepena Valley Dry Alluvial Terrace",
       "zone_id": "SA-PE-03",
       "lat": -9.193144,
       "lon": -78.318642,
@@ -52991,7 +52991,7 @@
     {
       "theater": "SOUTH_AMERICA_ANDEAN",
       "country": "Peru",
-      "region": "Ica \u2014 Palpa Northeast Foothills",
+      "region": "Ica — Palpa Northeast Foothills",
       "zone_id": "SA-PE-07",
       "lat": -14.503624,
       "lon": -75.158924,
@@ -53084,7 +53084,7 @@
     {
       "theater": "SOUTH_AMERICA_ANDEAN",
       "country": "Peru",
-      "region": "La Libertad \u2014 Chao Valley Dry Quebrada",
+      "region": "La Libertad — Chao Valley Dry Quebrada",
       "zone_id": "SA-PE-05",
       "lat": -8.548287,
       "lon": -78.645163,
@@ -53177,7 +53177,7 @@
     {
       "theater": "SOUTH_AMERICA_ANDEAN",
       "country": "Peru",
-      "region": "Ancash \u2014 Casma Valley North Dry Foothills",
+      "region": "Ancash — Casma Valley North Dry Foothills",
       "zone_id": "SA-PE-01",
       "lat": -9.417517,
       "lon": -78.223853,
@@ -53270,7 +53270,7 @@
     {
       "theater": "SOUTH_AMERICA_ANDEAN",
       "country": "Peru",
-      "region": "Ica \u2014 Nazca Eastern Pampa Bench",
+      "region": "Ica — Nazca Eastern Pampa Bench",
       "zone_id": "SA-PE-36",
       "lat": -14.812428,
       "lon": -74.918405,
