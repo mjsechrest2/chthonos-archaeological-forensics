@@ -141,6 +141,7 @@ def aggregate_sweep_stats() -> Tuple[Dict[str, Any], Dict[str, Dict[str, Any]]]:
         ("v21_deep_eu", DATA_PROC / "v21_deep_eu_stats.json"),
         ("v21_deep_mena_us", DATA_PROC / "v21_deep_mena_us_stats.json"),
         ("v23_goldmine", DATA_PROC / "v23_goldmine_stats.json"),
+        ("v24_france", DATA_PROC / "v24_france_stats.json"),
     ]
 
     total_area = 0.0

@@ -1,0 +1,11 @@
+{
+  "wave": "v2.4_wave7_france_roman",
+  "generated_utc": "2026-12-14T01:09:08Z",
+  "theater": "FRANCE_LIDAR_HD",
+  "tiles_screened": 24,
+  "total_area_km2": 8.654,
+  "raw_detections": 459,
+  "modern_auto_kills": 13,
+  "known_auto_kills": 0,
+  "candidates_forwarded": 12
+}
