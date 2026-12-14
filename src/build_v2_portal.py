@@ -140,6 +140,7 @@ def aggregate_sweep_stats() -> Tuple[Dict[str, Any], Dict[str, Dict[str, Any]]]:
         ("v21_france", DATA_PROC / "v21_france_stats.json"),
         ("v21_deep_eu", DATA_PROC / "v21_deep_eu_stats.json"),
         ("v21_deep_mena_us", DATA_PROC / "v21_deep_mena_us_stats.json"),
+        ("v23_goldmine", DATA_PROC / "v23_goldmine_stats.json"),
     ]
 
     total_area = 0.0
@@ -170,16 +171,16 @@ def aggregate_sweep_stats() -> Tuple[Dict[str, Any], Dict[str, Dict[str, Any]]]:
             for th_k, tv in t_dict.items():
                 if not isinstance(tv, dict):
                     continue
-                tiles = int(tv.get("tiles_screened") or tv.get("zones_succeeded") or 0)
-                area = float(tv.get("total_area_km2") or tv.get("area_screened_km2") or 0.0)
-                raw = int(tv.get("raw_detections") or tv.get("raw_detections_total") or 0)
+                tiles = int(tv.get("tiles_screened") or tv.get("zones_succeeded") or tv.get("tiles_ok") or 0)
+                area = float(tv.get("total_area_km2") or tv.get("area_screened_km2") or tv.get("area_km2") or 0.0)
+                raw = int(tv.get("raw_detections") or tv.get("raw_detections_total") or tv.get("stage1_dets") or tv.get("final_ironclad_candidates") or 0)
                 add_theater(th_k, tiles, area, raw)
                 sum_tiles += tiles
                 sum_area += area
                 sum_raw += raw
             totals = d.get("totals") or {}
-            total_area += float(totals.get("total_area_km2") or totals.get("area_screened_km2") or sum_area)
-            total_tiles += int(totals.get("tiles_screened") or totals.get("zones_succeeded") or sum_tiles)
+            total_area += float(totals.get("total_area_km2") or totals.get("area_screened_km2") or d.get("total_area_km2") or sum_area)
+            total_tiles += int(totals.get("tiles_screened") or totals.get("zones_succeeded") or d.get("total_tiles_ok") or sum_tiles)
             total_raw += int(totals.get("raw_detections") or totals.get("raw_detections_total") or sum_raw)
             continue
 
@@ -425,7 +426,7 @@ def write_kml(survivors: List[Dict[str, Any]], path: Path) -> None:
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<kml xmlns="http://www.opengis.net/kml/2.2">',
         "<Document>",
-        "<name>CHTHONOS v2.1 — Ironclad Uncharted Archaeological Candidates</name>",
+        "<name>CHTHONOS v2.3 — Ironclad Uncharted Archaeological Candidates</name>",
         "<description>Candidate uncharted archaeological structures surviving frozen-gate multi-modal forensics and 100% visual Red-Team falsification. Research by Michael Sechrest.</description>",
         '<Style id="ironcladPin"><IconStyle><color>ff6e760f</color><scale>1.1</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/ylw-circle.png</href></Icon></IconStyle></Style>',
     ]
@@ -482,7 +483,7 @@ def discover_master_plates(survivors: List[Dict[str, Any]]) -> List[Dict[str, An
             {
                 "theater": "GLOBAL",
                 "path": "docs/plates/chthonos_global_master_plate.jpg",
-                "title": "CHTHONOS v2.1 Global Discovery Showcase",
+                "title": "CHTHONOS v2.3 Global Discovery Showcase",
                 "subtitle": f"{len(survivors)} Ironclad Uncharted Candidates across {active_n} active discovery theaters ({sum(canopy_counts.values())} canopy-occluded)",
             }
         )
@@ -618,12 +619,13 @@ def build_portal_data() -> Dict[str, Any]:
         for a in audit_non_survivors
     ]
 
+    has_v23 = (DATA_PROC / "v23_goldmine_stats.json").exists()
     has_v21 = any(
         (DATA_PROC / fn).exists()
         for fn in ("v21_france_stats.json", "v21_deep_eu_stats.json", "v21_deep_mena_us_stats.json")
     )
-    version_str = "2.1" if has_v21 else "2.0"
-    codename_str = "Operation Deep Field" if has_v21 else "Operation Stratigraphy"
+    version_str = "2.3" if has_v23 else ("2.1" if has_v21 else "2.0")
+    codename_str = "Operation Deep Field" if (has_v23 or has_v21) else "Operation Stratigraphy"
 
     portal_data: Dict[str, Any] = {
         "version": version_str,
@@ -705,8 +707,8 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CHTHONOS v2.1 ("Operation Deep Field") — Multi-Modal Archaeological Forensics | Michael Sechrest</title>
-  <meta name="description" content="CHTHONOS v2.1 (Operation Deep Field): Open-source multi-modal bare-earth LiDAR and orbital archaeological discovery portal across 11 global theaters (including France IGN LiDAR HD 0.5m) with 100% visual Red-Team falsification. Research by Michael Sechrest." />
+  <title>CHTHONOS v2.3 ("Operation Deep Field") — Multi-Modal Archaeological Forensics | Michael Sechrest</title>
+  <meta name="description" content="CHTHONOS v2.3 (Operation Deep Field): Open-source multi-modal bare-earth LiDAR and orbital archaeological discovery portal across 11 global theaters (including France IGN LiDAR HD 0.5m) with 100% visual Red-Team falsification. Research by Michael Sechrest." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -791,7 +793,7 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
       <div class="flex items-baseline gap-3">
         <a href="#top" class="flex items-baseline gap-2.5 text-[#0f2236] hover:no-underline">
           <span class="font-serif-editorial font-bold text-2xl tracking-tight">CHTHONOS</span>
-          <span class="text-xs font-mono-data font-semibold px-2 py-0.5 rounded bg-teal-50 text-teal-800 border border-teal-200">v2.1</span>
+          <span class="text-xs font-mono-data font-semibold px-2 py-0.5 rounded bg-teal-50 text-teal-800 border border-teal-200">v2.3</span>
         </a>
         <span class="hidden lg:inline text-xs text-slate-500 font-medium">Operation Deep Field · Multi-Modal Archaeological Forensics · Michael Sechrest</span>
       </div>
@@ -832,7 +834,7 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
           <span class="text-[11px] font-bold uppercase tracking-widest px-2.5 py-1 rounded bg-[#102a43] text-white">Open Forensic Discovery Trilogy</span>
           <a href="https://mjsechrest2.github.io/pelagos-shipwreck-forensics/" target="_blank" rel="noopener" class="text-[11px] font-semibold px-2.5 py-1 rounded bg-slate-100 text-slate-700 border border-slate-200 hover:bg-slate-200 transition">PELAGOS (Sea) ↗</a>
           <a href="https://mjsechrest2.github.io/ouranos-celestial-forensics/" target="_blank" rel="noopener" class="text-[11px] font-semibold px-2.5 py-1 rounded bg-slate-100 text-slate-700 border border-slate-200 hover:bg-slate-200 transition">OURANOS (Sky) ↗</a>
-          <span class="text-[11px] font-bold px-2.5 py-1 rounded bg-amber-50 text-amber-900 border border-amber-300">CHTHONOS v2.1 (Earth)</span>
+          <span class="text-[11px] font-bold px-2.5 py-1 rounded bg-amber-50 text-amber-900 border border-amber-300">CHTHONOS v2.3 (Earth)</span>
         </div>
         <span class="text-xs font-medium text-amber-900 bg-amber-50 border border-amber-200 px-3 py-1 rounded-full">
           Scientific Status: Candidate Uncharted Structures Pending Field &amp; Local HER Verification
@@ -843,7 +845,7 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
         Operation Deep Field: Finding Hidden Ancient Earthworks Beneath Forests &amp; Deserts
       </h1>
       <p class="mt-3 text-sm sm:text-base text-slate-700 leading-relaxed max-w-4xl">
-        <strong>CHTHONOS v2.1</strong> combines open national bare-earth LiDAR (0.5m–1.0m, now including <strong>France IGN LiDAR HD 0.5m</strong>), multi-season Sentinel-2 cropmarks, Sentinel-1 radar, and 0.1m–0.6m orbital imagery across <strong>11 global theaters</strong> — screening every anomaly against 5 international heritage registries and <strong>100% manual visual Red-Team falsification</strong>.
+        <strong>CHTHONOS v2.3</strong> combines open national bare-earth LiDAR (0.5m–1.0m, now including <strong>France IGN LiDAR HD 0.5m</strong>), multi-season Sentinel-2 cropmarks, Sentinel-1 radar, and 0.1m–0.6m orbital imagery across <strong>11 global theaters</strong> — screening every anomaly against 5 international heritage registries and <strong>100% manual visual Red-Team falsification</strong>.
       </p>
 
       <!-- Live 6-Card KPI Strip -->
@@ -1670,14 +1672,14 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
         {
           title: 'Total Land Scanned',
           cur: `${fmtNum(m.total_area_km2, 1)} km²`,
-          sub: `v1.0: ${fmtNum(b.total_area_km2, 1)} → v2.0: ${fmtNum(b20.total_area_km2, 1)} → v2.2: ${fmtNum(m.total_area_km2, 1)} (${deltaStr(m.total_area_km2, b.total_area_km2, ' km² since v1.0', 1)})`,
+          sub: `v1.0: ${fmtNum(b.total_area_km2, 1)} → v2.0: ${fmtNum(b20.total_area_km2, 1)} → v2.3: ${fmtNum(m.total_area_km2, 1)} (${deltaStr(m.total_area_km2, b.total_area_km2, ' km² since v1.0', 1)})`,
           pct: 100,
           bar: 'bg-[#102a43]'
         },
         {
           title: 'Global Theaters Explored',
           cur: `${m.theaters_count || 11} Theaters`,
-          sub: `v1.0: ${b.theaters_count} → v2.0: ${b20.theaters_count} → v2.2: ${m.theaters_count || 11} (${deltaStr(m.theaters_count || 11, b.theaters_count, ' added since v1.0')})`,
+          sub: `v1.0: ${b.theaters_count} → v2.0: ${b20.theaters_count} → v2.3: ${m.theaters_count || 11} (${deltaStr(m.theaters_count || 11, b.theaters_count, ' added since v1.0')})`,
           pct: 100,
           bar: 'bg-teal-700'
         },
@@ -2427,7 +2429,7 @@ def build_index_html(portal_data: Dict[str, Any]) -> Path:
 
 
 def run_integrity_assertions(portal_data: Dict[str, Any], pdf_path: Path) -> None:
-    print("Running CHTHONOS v2.1 Portal / Data / Asset Integrity Assertions...")
+    print("Running CHTHONOS v2.3 Portal / Data / Asset Integrity Assertions...")
 
     survivors = portal_data["survivors"]
     assert len(survivors) >= 21, f"Expected >= 21 survivors, got {len(survivors)}"

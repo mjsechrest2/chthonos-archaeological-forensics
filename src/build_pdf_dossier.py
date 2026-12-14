@@ -253,7 +253,7 @@ def select_flagships(survivors: List[Dict[str, Any]], max_count: int = 10) -> Li
 class NumberedCanvas(canvas.Canvas):
     """Canvas with subtle editorial header/footer and Page X of Y numbering."""
 
-    def __init__(self, *args, version_label: str = "v2.1", codename: str = "Operation Deep Field", **kwargs):
+    def __init__(self, *args, version_label: str = "v2.3", codename: str = "Operation Deep Field", **kwargs):
         super().__init__(*args, **kwargs)
         self._saved_page_states: List[dict] = []
         self._version_label = version_label

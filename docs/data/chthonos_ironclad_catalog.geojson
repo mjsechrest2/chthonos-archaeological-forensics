@@ -370,6 +370,39 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          4.662236,
+          47.82385
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-FR-301",
+        "tier": "TIER_1_IRONCLAD",
+        "tier_label": "Tier 1 · Ironclad",
+        "cleared_frozen_ironclad_gate": true,
+        "theater": "FRANCE_LIDAR_HD",
+        "country": "France",
+        "region": "Burgundy — Forêt de Châtillon",
+        "morphology": "rectilinear_enclosure",
+        "diameter_or_length_m": 90.0,
+        "width_m": 80.0,
+        "detector_template_m": 90.0,
+        "relief_amplitude_cm": 80.7,
+        "canopy_occluded": true,
+        "raw_log_bf": 14.447,
+        "calibrated_log_bf": 1.5416,
+        "posterior_prob": 0.8237,
+        "snr_sigma": 12.93,
+        "novelty_status": "UNCHARTED_CANDIDATE",
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "redteam_reason": "Visual inspection: unmistakable sub-canopy Gallo-Roman double-compartmented rectilinear walled enclosure (~90m x 80m outer masonry/earthwork perimeter, northern ~60m x 20m annex range, central ~18m x 18m masonry mound/shrine +40cm, eastern wall bastion; SNR=12.93 sigma, P=0.824) cut obliquely by a later forestry track under 100% unbroken forest canopy in Forêt de Châtillon; uncharted in Wikidata/OSM.",
+        "plate_path": "docs/plates/CHT-FR-301.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           5.874354,
           52.310742
         ]

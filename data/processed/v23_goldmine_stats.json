@@ -1,0 +1,44 @@
+{
+  "version": "v2.3_wave6_goldmine",
+  "generated_utc": "2026-12-14T00:29:30Z",
+  "total_tiles_ok": 66,
+  "total_area_km2": 35.23,
+  "total_ironclad_candidates": 27,
+  "elapsed_s": 1176.7,
+  "theaters": {
+    "NETHERLANDS_AHN4": {
+      "theater": "NETHERLANDS_AHN4",
+      "tiles_requested": 16,
+      "tiles_ok": 16,
+      "area_km2": 5.76,
+      "final_ironclad_candidates": 7
+    },
+    "GERMANY_NRW_DGM": {
+      "theater": "GERMANY_NRW_DGM",
+      "tiles_requested": 12,
+      "tiles_ok": 12,
+      "area_km2": 7.68,
+      "final_ironclad_candidates": 10
+    },
+    "FRANCE_LIDAR_HD": {
+      "theater": "FRANCE_LIDAR_HD",
+      "tiles_requested": 20,
+      "tiles_ok": 20,
+      "area_km2": 7.21,
+      "stage1_dets": 61,
+      "stage2_ironclad_pass": 12,
+      "final_ironclad_candidates": 10,
+      "elapsed_s": 78.6
+    },
+    "MENA_ARID": {
+      "theater": "MENA_ARID",
+      "tiles_requested": 18,
+      "tiles_ok": 18,
+      "area_km2": 14.58,
+      "stage1_dets": 180,
+      "stage2_ironclad_pass": 0,
+      "final_ironclad_candidates": 0,
+      "elapsed_s": 1098.0
+    }
+  }
+}
