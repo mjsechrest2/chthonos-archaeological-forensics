@@ -1,7 +1,7 @@
 # Theater 8: Belgium (Flanders / Kempen & Forests) — 1m DHMV II Bare-Earth LiDAR Survey
 
-**Pipeline:** CHTHONOS v3.1 (Operation New Horizons) Multi-Modal Archaeological Forensics  
-**Generated (UTC):** 2026-12-14T04:03:58Z  
+**Pipeline:** CHTHONOS v3.2 (Operation Meridian) Multi-Modal Archaeological Forensics  
+**Generated (UTC):** 2026-12-14T12:43:15Z  
 **Sensors:** Digitaal Vlaanderen DHMV II 1m Bare-Earth LiDAR DTM, Sentinel-2 L2A, Esri 0.3m–0.6m Optical  
 **Exclusion Registries:** Wikidata SPARQL, OSM Overpass (historic/archaeological_site), Modern Infrastructure Exclusion  
 
@@ -16,10 +16,6 @@
 | Provisional Holds | 1 |
 | Red-Team Falsified Kills | 25 (92.6% kill rate) |
 | Kills Breakdown (Modern / Natural / Known / Low-SNR) | 16 / 9 / 0 / 0 |
-
-### Theater Master Composite Evidence Plate
-
-![BELGIUM_FLANDERS_DHMV Master Plate](../docs/plates/theater_belgium_flanders_plate.jpg)
 
 ---
 

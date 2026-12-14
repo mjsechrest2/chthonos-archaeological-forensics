@@ -1,7 +1,7 @@
 # Theater 4: United States — 1m USGS 3DEP Bare-Earth LiDAR Woodland & Mesa Survey
 
-**Pipeline:** CHTHONOS v3.1 (Operation New Horizons) Multi-Modal Archaeological Forensics  
-**Generated (UTC):** 2026-12-14T04:03:58Z  
+**Pipeline:** CHTHONOS v3.2 (Operation Meridian) Multi-Modal Archaeological Forensics  
+**Generated (UTC):** 2026-12-14T12:43:15Z  
 **Sensors:** USGS 3DEP 1m LiDAR DTM (Planetary Computer), Sentinel-2 L2A, Esri 0.3m–0.6m Optical  
 **Exclusion Registries:** NPS National Register of Historic Places (NRHP), Wikidata SPARQL, OSM Overpass  
 
@@ -16,10 +16,6 @@
 | Provisional Holds | 0 |
 | Red-Team Falsified Kills | 45 (95.7% kill rate) |
 | Kills Breakdown (Modern / Natural / Known / Low-SNR) | 21 / 24 / 0 / 0 |
-
-### Theater Master Composite Evidence Plate
-
-![US_3DEP_LIDAR Master Plate](../docs/plates/theater_us_3dep_plate.jpg)
 
 ---
 

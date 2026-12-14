@@ -139,6 +139,39 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          5.793227,
+          52.074135
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-NL-701",
+        "tier": "TIER_1_IRONCLAD",
+        "tier_label": "Tier-1 Ironclad",
+        "cleared_frozen_ironclad_gate": true,
+        "theater": "NETHERLANDS_AHN4",
+        "country": "Netherlands",
+        "region": "Gelderland — Veluwe (Planken Wambuis / Otterlo)",
+        "morphology": "barrow_mound",
+        "diameter_or_length_m": 16.0,
+        "width_m": 15.0,
+        "detector_template_m": 14.0,
+        "relief_amplitude_cm": 64.9,
+        "canopy_occluded": true,
+        "raw_log_bf": 15.644,
+        "calibrated_log_bf": 1.7257,
+        "posterior_prob": 0.8489,
+        "snr_sigma": 11.86,
+        "novelty_status": "UNCHARTED_CANDIDATE",
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "redteam_reason": "Visual audit (PDOK AHN4 0.5m VAT/SLRM/SVF): textbook prehistoric Veluwe barrow alignment (3 discrete circular mounds along woodland-heath margin in Planken Wambuis; primary mound 16.0x15.0m, +64.9cm symmetric Gaussian relief, sym=0.95, SNR=11.86s, BF=15.64, P=0.849).",
+        "plate_path": "docs/plates/CHT-NL-701.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -2.518478,
           55.473036
         ]
@@ -330,6 +363,39 @@
         "redteam_status": "IRONCLAD_SURVIVOR",
         "redteam_reason": "Visual inspection: textbook sub-canopy circular Hallstatt/Bronze Age tumulus (tertre funéraire, ~28-34m diameter, +40-61cm smooth convex dome, SYM=0.90, SNR=9.59 sigma, P=0.834) isolated on dead-flat Rhine plain floor in Forêt de Haguenau beneath unbroken canopy; uncharted in Wikidata/OSM.",
         "plate_path": "docs/plates/CHT-FR-006.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.990661,
+          32.424776
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-MENA-703",
+        "tier": "TIER_1_IRONCLAD",
+        "tier_label": "Tier-1 Ironclad",
+        "cleared_frozen_ironclad_gate": true,
+        "theater": "MENA_ARID",
+        "country": "Jordan",
+        "region": "Harrat al-Sham - Ruwayshid West-Central Harra Fringe",
+        "morphology": "arid_stone_enclosure",
+        "diameter_or_length_m": 18.0,
+        "width_m": 16.0,
+        "detector_template_m": 18.0,
+        "relief_amplitude_cm": 33.2,
+        "canopy_occluded": false,
+        "raw_log_bf": 14.802,
+        "calibrated_log_bf": 1.5962,
+        "posterior_prob": 0.8315,
+        "snr_sigma": 17.14,
+        "novelty_status": "UNCHARTED_CANDIDATE",
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "redteam_reason": "Visual audit (Esri z18 0.50m + S1 RTC SAR): unmistakable thick-walled basalt dry-stone ring enclosure (18.0x16.0m, ~3m rubble wall enclosing sunken central courtyard) with abutting secondary cellular rooms to N/W in pristine Jordanian Ruwayshid harra (BF=14.80, P=0.832, SNR=17.14s, sym=0.80).",
+        "plate_path": "docs/plates/CHT-MENA-703.jpg"
       }
     },
     {
@@ -726,6 +792,72 @@
         "redteam_status": "IRONCLAD_SURVIVOR",
         "redteam_reason": "Razor-sharp solitary thick-walled basalt dry-stone ring enclosure (16m x 14m, ~2.5m-wide stacked dark basalt wall enclosing bright flat silt interior) dead-center in completely undisturbed Ruwayshid harra pavement; zero modern tracks, fencing, or vehicles.",
         "plate_path": "docs/plates/CHT-MENA-615.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.985549,
+          32.423644
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-MENA-710",
+        "tier": "TIER_1_IRONCLAD",
+        "tier_label": "Tier-1 Ironclad",
+        "cleared_frozen_ironclad_gate": true,
+        "theater": "MENA_ARID",
+        "country": "Jordan",
+        "region": "Harrat al-Sham - Ruwayshid West-Central Harra Fringe",
+        "morphology": "arid_stone_enclosure",
+        "diameter_or_length_m": 48.0,
+        "width_m": 36.0,
+        "detector_template_m": 18.0,
+        "relief_amplitude_cm": 23.5,
+        "canopy_occluded": false,
+        "raw_log_bf": 13.886,
+        "calibrated_log_bf": 1.4552,
+        "posterior_prob": 0.8108,
+        "snr_sigma": 10.82,
+        "novelty_status": "UNCHARTED_CANDIDATE",
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "redteam_reason": "Visual audit (Esri z18 0.50m + S1 RTC SAR): textbook multi-cellular basalt dry-stone compound (48.0x36.0m footprint, ~8-10 dark stone-walled chambers/pens around pale interior courtyards) in pristine Jordanian Ruwayshid harra (BF=13.89, P=0.811, SNR=10.82s, sym=0.76).",
+        "plate_path": "docs/plates/CHT-MENA-710.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          40.156226,
+          25.837533
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-MENA-711",
+        "tier": "TIER_1_IRONCLAD",
+        "tier_label": "Tier-1 Ironclad",
+        "cleared_frozen_ironclad_gate": true,
+        "theater": "MENA_ARID",
+        "country": "Saudi Arabia",
+        "region": "Harrat Khaybar - Central-East Kite & Mustatil Plain",
+        "morphology": "desert_kite",
+        "diameter_or_length_m": 82.0,
+        "width_m": 36.0,
+        "detector_template_m": 28.0,
+        "relief_amplitude_cm": 44.1,
+        "canopy_occluded": false,
+        "raw_log_bf": 13.885,
+        "calibrated_log_bf": 1.4551,
+        "posterior_prob": 0.8108,
+        "snr_sigma": 11.93,
+        "novelty_status": "UNCHARTED_CANDIDATE",
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "redteam_reason": "Visual audit (Esri z17 1.07m + Optical Wall-Edge Gradient): first Saudi Arabian Tier-1 discovery — monumental basalt funerary pendant / keyhole-tailed enclosure (82.0x36.0m total length, triangular cleared head with integrated ~16m circular basalt ring-cairn chamber and dead-straight ~65m southern stone tail/avenue) in Harrat Khaybar (BF=13.88, P=0.811, SNR=11.93s, sym=0.69).",
+        "plate_path": "docs/plates/CHT-MENA-711.jpg"
       }
     },
     {

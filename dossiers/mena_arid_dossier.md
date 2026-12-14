@@ -1,7 +1,7 @@
 # Theater 5: Arid MENA (Black Desert / Harraat) — High-Res Optical & C-Band SAR Survey
 
-**Pipeline:** CHTHONOS v3.1 (Operation New Horizons) Multi-Modal Archaeological Forensics  
-**Generated (UTC):** 2026-12-14T04:03:58Z  
+**Pipeline:** CHTHONOS v3.2 (Operation Meridian) Multi-Modal Archaeological Forensics  
+**Generated (UTC):** 2026-12-14T12:43:15Z  
 **Sensors:** Esri World Imagery (0.3m–0.6m), Sentinel-1 RTC C-Band SAR (VV/VH), COP-DEM  
 **Exclusion Registries:** Wikidata SPARQL, Pleiades Gazetteer, OSM Overpass  
 
@@ -11,15 +11,11 @@
 
 | Metric | Value |
 |---|---|
-| Candidates Audited (Automated + Visual Red-Team) | **102** |
-| **Ironclad Uncharted Survivors** | **10** |
+| Candidates Audited (Automated + Visual Red-Team) | **120** |
+| **Ironclad Uncharted Survivors** | **13** |
 | Provisional Holds | 6 |
-| Red-Team Falsified Kills | 86 (84.3% kill rate) |
-| Kills Breakdown (Modern / Natural / Known / Low-SNR) | 12 / 65 / 0 / 9 |
-
-### Theater Master Composite Evidence Plate
-
-![MENA_ARID Master Plate](../docs/plates/theater_mena_arid_plate.jpg)
+| Red-Team Falsified Kills | 101 (84.2% kill rate) |
+| Kills Breakdown (Modern / Natural / Known / Low-SNR) | 12 / 80 / 0 / 9 |
 
 ---
 
@@ -28,10 +24,13 @@
 | Candidate ID | Region | WGS84 (Lat, Lon) | Morphology | Size (m) | Relief (cm) | Cal Log-BF | Platt P | Nearest Known | Verification |
 |---|---|---|---|---:|---:|---:|---:|---|---|
 | **CHT-MENA-605** | Harrat al-Sham - Ruwayshid West-South Basalt Kite Corridor | `32.456014, 37.940659` | arid stone enclosure | 84.0 × 62.0 | 14 | 1.62 | 0.835 | > 1,500 m | [Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=32.456014,37.940659&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@32.456014,37.940659,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=32.456014&mlon=37.940659#map=17/32.456014/37.940659) |
+| **CHT-MENA-703** | Harrat al-Sham - Ruwayshid West-Central Harra Fringe | `32.424776, 37.990661` | arid stone enclosure | 18.0 × 16.0 | 33 | 1.60 | 0.832 | > 1,500 m | [Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=32.424776,37.990661&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@32.424776,37.990661,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=32.424776&mlon=37.990661#map=17/32.424776/37.990661) |
 | **CHT-MENA-202** | Harrat al-Sham - Wisad Pools Northwest Wheel Plain | `31.990104, 37.468167` | arid stone enclosure | 48.0 × 42.0 | 36 | 1.57 | 0.828 | > 1,500 m | [Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=31.990104,37.468167&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@31.990104,37.468167,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=31.990104&mlon=37.468167#map=17/31.990104/37.468167) |
 | **CHT-MENA-610** | Harrat al-Sham - Ruwayshid South-Central Kite Plain | `32.333203, 38.013615` | arid stone enclosure | 64.0 × 48.0 | 17 | 1.53 | 0.822 | > 1,500 m | [Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=32.333203,38.013615&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@32.333203,38.013615,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=32.333203&mlon=38.013615#map=17/32.333203/38.013615) |
 | **CHT-MENA-612** | Harrat al-Sham - Qasr Burqu West-Northwest Kite Field | `32.678615, 37.823597` | arid stone enclosure | 110.0 × 68.0 | 11 | 1.48 | 0.815 | > 1,500 m | [Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=32.678615,37.823597&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@32.678615,37.823597,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=32.678615&mlon=37.823597#map=17/32.678615/37.823597) |
 | **CHT-MENA-615** | Harrat al-Sham - Ruwayshid Far-Southwest Harra Fringe | `32.394668, 38.042245` | arid stone enclosure | 16.0 × 14.0 | 12 | 1.46 | 0.811 | > 1,500 m | [Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=32.394668,38.042245&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@32.394668,38.042245,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=32.394668&mlon=38.042245#map=17/32.394668/38.042245) |
+| **CHT-MENA-710** | Harrat al-Sham - Ruwayshid West-Central Harra Fringe | `32.423644, 37.985549` | arid stone enclosure | 48.0 × 36.0 | 24 | 1.46 | 0.811 | > 1,500 m | [Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=32.423644,37.985549&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@32.423644,37.985549,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=32.423644&mlon=37.985549#map=17/32.423644/37.985549) |
+| **CHT-MENA-711** | Harrat Khaybar - Central-East Kite & Mustatil Plain | `25.837533, 40.156226` | desert kite | 82.0 × 36.0 | 44 | 1.46 | 0.811 | > 1,500 m | [Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=25.837533,40.156226&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@25.837533,40.156226,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=25.837533&mlon=40.156226#map=17/25.837533/40.156226) |
 | **CHT-MENA-002** | Harrat al-Sham — Burqu Southwest Basalt Margin | `32.563990, 37.891036` | desert kite | 45.0 × 38.0 | 34 | 1.41 | 0.803 | > 1,500 m | [Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=32.563990,37.891036&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@32.563990,37.891036,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=32.563990&mlon=37.891036#map=17/32.563990/37.891036) |
 | **CHT-MENA-104** | Harrat al-Sham - Burqu North Basalt Plain | `32.635406, 37.914862` | arid stone enclosure | 42.0 × 22.0 | 16 | 1.39 | 0.800 | > 1,500 m | [Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=32.635406,37.914862&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@32.635406,37.914862,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=32.635406&mlon=37.914862#map=17/32.635406/37.914862) |
 | **CHT-MENA-215** | Harrat al-Sham - Wisad Pools Far-East Basalt Plain | `31.956416, 37.612738` | arid stone enclosure | 24.0 × 22.0 | 17 | 1.38 | 0.798 | > 1,500 m | [Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=31.956416,37.612738&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@31.956416,37.612738,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=31.956416&mlon=37.612738#map=17/31.956416/37.612738) |
@@ -47,6 +46,14 @@
 - **Visual Red-Team Justification:** Unmistakable prehistoric multi-cellular basalt dry-stone compound (84m x 62m core, ~14-16 interlocking chambers with pale silt floors and thick stacked-basalt walls) with two long diverging stone guiding walls extending >150m WSW and E; strong S1 SAR VV backscatter, zero modern disturbance.
 
 ![CHT-MENA-605 Evidence Plate](../docs/plates/CHT-MENA-605.jpg)
+
+#### CHT-MENA-703 — Arid Stone Enclosure (Harrat al-Sham - Ruwayshid West-Central Harra Fringe)
+- **Coordinates:** `32.424776, 37.990661` ([Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=32.424776,37.990661&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@32.424776,37.990661,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=32.424776&mlon=37.990661#map=17/32.424776/37.990661))
+- **Dimensions & Relief:** 18.0 m × 16.0 m; relief amplitude `33.2 cm`; canopy occluded: `False`
+- **4-Family Evidence Log-BF:** A (LiDAR) `0.00` | B (S2 Cropmark) `0.00` | C (SAR/Optical) `13.79` | D (Context) `1.20` → Calibrated `1.60` (Platt `P = 0.832`)
+- **Visual Red-Team Justification:** Visual audit (Esri z18 0.50m + S1 RTC SAR): unmistakable thick-walled basalt dry-stone ring enclosure (18.0x16.0m, ~3m rubble wall enclosing sunken central courtyard) with abutting secondary cellular rooms to N/W in pristine Jordanian Ruwayshid harra (BF=14.80, P=0.832, SNR=17.14s, sym=0.80).
+
+![CHT-MENA-703 Evidence Plate](../docs/plates/CHT-MENA-703.jpg)
 
 #### CHT-MENA-202 — Arid Stone Enclosure (Harrat al-Sham - Wisad Pools Northwest Wheel Plain)
 - **Coordinates:** `31.990104, 37.468167` ([Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=31.990104,37.468167&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@31.990104,37.468167,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=31.990104&mlon=37.468167#map=17/31.990104/37.468167))
@@ -79,6 +86,22 @@
 - **Visual Red-Team Justification:** Razor-sharp solitary thick-walled basalt dry-stone ring enclosure (16m x 14m, ~2.5m-wide stacked dark basalt wall enclosing bright flat silt interior) dead-center in completely undisturbed Ruwayshid harra pavement; zero modern tracks, fencing, or vehicles.
 
 ![CHT-MENA-615 Evidence Plate](../docs/plates/CHT-MENA-615.jpg)
+
+#### CHT-MENA-710 — Arid Stone Enclosure (Harrat al-Sham - Ruwayshid West-Central Harra Fringe)
+- **Coordinates:** `32.423644, 37.985549` ([Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=32.423644,37.985549&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@32.423644,37.985549,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=32.423644&mlon=37.985549#map=17/32.423644/37.985549))
+- **Dimensions & Relief:** 48.0 m × 36.0 m; relief amplitude `23.5 cm`; canopy occluded: `False`
+- **4-Family Evidence Log-BF:** A (LiDAR) `0.00` | B (S2 Cropmark) `0.00` | C (SAR/Optical) `12.87` | D (Context) `1.20` → Calibrated `1.46` (Platt `P = 0.811`)
+- **Visual Red-Team Justification:** Visual audit (Esri z18 0.50m + S1 RTC SAR): textbook multi-cellular basalt dry-stone compound (48.0x36.0m footprint, ~8-10 dark stone-walled chambers/pens around pale interior courtyards) in pristine Jordanian Ruwayshid harra (BF=13.89, P=0.811, SNR=10.82s, sym=0.76).
+
+![CHT-MENA-710 Evidence Plate](../docs/plates/CHT-MENA-710.jpg)
+
+#### CHT-MENA-711 — Desert Kite (Harrat Khaybar - Central-East Kite & Mustatil Plain)
+- **Coordinates:** `25.837533, 40.156226` ([Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=25.837533,40.156226&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@25.837533,40.156226,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=25.837533&mlon=40.156226#map=17/25.837533/40.156226))
+- **Dimensions & Relief:** 82.0 m × 36.0 m; relief amplitude `44.1 cm`; canopy occluded: `False`
+- **4-Family Evidence Log-BF:** A (LiDAR) `0.00` | B (S2 Cropmark) `0.00` | C (SAR/Optical) `12.87` | D (Context) `1.20` → Calibrated `1.46` (Platt `P = 0.811`)
+- **Visual Red-Team Justification:** Visual audit (Esri z17 1.07m + Optical Wall-Edge Gradient): first Saudi Arabian Tier-1 discovery — monumental basalt funerary pendant / keyhole-tailed enclosure (82.0x36.0m total length, triangular cleared head with integrated ~16m circular basalt ring-cairn chamber and dead-straight ~65m southern stone tail/avenue) in Harrat Khaybar (BF=13.88, P=0.811, SNR=11.93s, sym=0.69).
+
+![CHT-MENA-711 Evidence Plate](../docs/plates/CHT-MENA-711.jpg)
 
 #### CHT-MENA-002 — Desert Kite (Harrat al-Sham — Burqu Southwest Basalt Margin)
 - **Coordinates:** `32.563990, 37.891036` ([Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=32.563990,37.891036&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@32.563990,37.891036,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=32.563990&mlon=37.891036#map=17/32.563990/37.891036))
@@ -129,36 +152,48 @@ High kill rates are an intentional hallmark of CHTHONOS scientific rigor: every 
 | Candidate ID | WGS84 (Lat, Lon) | Morphology | Verdict | Falsification Reason |
 |---|---|---|---|---|
 | CHT-MENA-601 | `31.88067, 37.16758` | desert kite | **KILLED_MODERN** | Natural basalt outcrop adjacent to modern bulldozed desert road/track crossing SE corner of tile; no coherent archaeological masonry walls. |
+| CHT-MENA-701 | `31.93499, 37.45828` | desert kite | **KILLED_NATURAL** | Visual audit (Esri z18 0.50m + S1 SAR): natural pale qa' mudflat/playa lobe with irregular organic margins in basalt harra; no dry-stone enclosure walls. |
 | CHT-MENA-201 | `32.60466, 38.04445` | desert kite | **KILLED_NATURAL** | Visual inspection: irregular bright silt playa/qa mudflat depression in dark basalt harra; no built stone walls. |
 | CHT-MENA-602 | `23.81129, 39.98143` | arid stone enclosure | **KILLED_NATURAL** | Natural volcanic lava-flow fingers and pale aeolian sand pockets on Harrat Rahat basalt plateau; no deliberate stone walling. |
 | CHT-MENA-603 | `32.45322, 37.94414` | arid stone enclosure | **KILLED_NATURAL** | Natural linear basalt ridge and talus scree slope in Harrat al-Sham; irregular geological margin. |
 | CHT-MENA-604 | `32.71362, 38.01231` | arid stone enclosure | **KILLED_MODERN** | Modern straight unpaved desert track / linear grading berm cutting NNW-SSE across dark basalt pavement. |
+| CHT-MENA-702 | `26.72584, 38.39452` | desert kite | **KILLED_NATURAL** | Visual audit (Esri z17 1.07m + S1 SAR): natural sandstone/basalt wadi bend and dark scree apron east-southeast of AlUla. |
 | CHT-MENA-101 | `31.91557, 37.38604` | desert kite | **KILLED_NATURAL** | Visual audit (0.5m Esri Optical + S1 SAR): natural irregular pale limestone/marl outcrop margin against dark basalt flow; no geometric enclosure walls. |
+| CHT-MENA-704 | `32.68731, 38.04333` | desert kite | **KILLED_NATURAL** | Visual audit (Esri z18 0.50m + S1 SAR): natural dark basalt scree streaks mottling pale limestone/silt near Qasr Burqu; no coherent masonry geometry. |
 | CHT-MENA-607 | `26.08170, 40.14592` | arid stone enclosure | **KILLED_NATURAL** | Natural circular pale mudflat (qa' playa pan) surrounded by dark Harrat Khaybar basalt lava flows. |
 | CHT-MENA-001 | `25.92760, 40.06117` | arid stone enclosure | **KILLED_LOW_SNR** | Visual audit: Esri zoom=18 grey 'Map data not yet available' placeholder tile (98.1% placeholder pixels). |
 | CHT-MENA-608 | `32.33515, 38.01070` | desert kite | **KILLED_NATURAL** | Crosshair falls on natural braided wadi and basalt scree (small stone enclosure sits at far W edge of tile, outside detection center). |
 | CHT-MENA-102 | `25.83761, 39.91633` | desert kite | **KILLED_NATURAL** | Visual audit (Esri Optical + S1 SAR): natural curved pale sand/playa lobe bordered by dark lava flow edge in Harrat Khaybar. |
 | CHT-MENA-609 | `32.71048, 38.01184` | arid stone enclosure | **KILLED_NATURAL** | Natural wind-scoured basalt pavement islands and pale sand streaks; no anthropogenic wall geometry. |
 | CHT-MENA-021 | `25.69418, 40.12429` | desert kite | **KILLED_MODERN** | Visual audit (Optical): desert dirt-track junction and disturbed bright silt clearing. |
+| CHT-MENA-705 | `26.72479, 38.39526` | desert kite | **KILLED_NATURAL** | Visual audit (Esri z17 1.07m + S1 SAR): natural narrow canyon/wadi headcut eroded into AlUla sandstone plateau. |
 | CHT-MENA-203 | `32.69106, 37.92714` | arid stone enclosure | **KILLED_NATURAL** | Visual inspection: natural alluvial fan and braided wadi outflow onto bright silt; no anthropogenic masonry. |
+| CHT-MENA-706 | `26.04331, 40.04285` | arid stone enclosure | **KILLED_NATURAL** | Visual audit (Esri z17 1.07m + S1 SAR): irregular triangular pale silt pocket (qa') in Harrat Khaybar lava field; full-plate zoom shows no discrete stone enclosure walls. |
 | CHT-MENA-204 | `32.51820, 37.87939` | arid stone enclosure | **KILLED_NATURAL** | Visual inspection: irregular natural dark basalt outcrop bordering bright sand sheet. |
 | CHT-MENA-205 | `25.84655, 40.13661` | arid stone enclosure | **KILLED_NATURAL** | Visual inspection: natural dendritic sand pockets trapped between fractured basalt lava flows in Harrat Khaybar. |
 | CHT-MENA-206 | `32.64552, 37.85078` | desert kite | **KILLED_NATURAL** | Visual inspection: small irregular white silt pocket between natural basalt lava tongues. |
 | CHT-MENA-207 | `32.51875, 37.87850` | arid stone enclosure | **KILLED_NATURAL** | Visual inspection: diffuse mottled basalt scree and rocky outcrop bordering desert sand; no coherent walls. |
+| CHT-MENA-707 | `31.76373, 37.35665` | desert kite | **KILLED_NATURAL** | Visual audit (Esri z18 0.50m + S1 SAR): natural vegetated braided desert wadi channel in Jabal Qurma. |
+| CHT-MENA-708 | `26.04397, 40.04191` | arid stone enclosure | **KILLED_NATURAL** | Visual audit (Esri z17 1.07m + S1 SAR): bright oval natural silt pan (qa') inside Harrat Khaybar lava depression; full-plate zoom shows no masonry walls. |
 | CHT-MENA-611 | `32.72537, 37.95432` | arid stone enclosure | **KILLED_NATURAL** | Natural parallel desert runoff rills and sparse wadi-line scrub streaks; no stone masonry. |
+| CHT-MENA-709 | `25.74480, 39.91642` | arid stone enclosure | **KILLED_NATURAL** | Visual audit (Esri z17 1.07m + S1 SAR): natural oval pale qa' playa depression surrounded by dark Harrat Khaybar basalt flow. |
 | CHT-MENA-613 | `31.88219, 37.17166` | desert kite | **KILLED_MODERN** | Modern bulldozed quarry/borrow-pit earthmoving lobes adjacent to braided desert vehicle tracks. |
 | CHT-MENA-614 | `26.99503, 38.17128` | arid stone enclosure | **KILLED_NATURAL** | Natural rocky basaltic hillock/outcrop in AlUla periphery with irregular talus apron. |
+| CHT-MENA-712 | `31.76102, 37.35565` | desert kite | **KILLED_NATURAL** | Visual audit (Esri z18 0.50m + S1 SAR): natural vegetated braided wadi channel with desert scrub in Jabal Qurma. |
 | CHT-MENA-616 | `32.57924, 38.01577` | desert kite | **KILLED_NATURAL** | Natural pale marl/playa wash streaks on dark basaltic slope; no coherent enclosure walls. |
 | CHT-MENA-617 | `26.00871, 39.96305` | arid stone enclosure | **KILLED_NATURAL** | Natural irregular Harrat Khaybar volcanic lava-flow lobes and pale wind-blown sand pockets. |
 | CHT-MENA-619 | `26.01436, 39.96302` | arid stone enclosure | **KILLED_NATURAL** | Natural sinuous basalt lava-flow margin and pale sand embayment in Harrat Khaybar. |
 | CHT-MENA-208 | `31.95288, 37.36219` | arid stone enclosure | **KILLED_NATURAL** | Visual inspection: natural terraced wadi shoreline bank bordering a bright qa mudflat. |
 | CHT-MENA-022 | `32.26661, 37.41465` | desert kite | **KILLED_NATURAL** | Visual audit (Optical): natural sandy alluvial pockets amidst basalt scree. |
+| CHT-MENA-713 | `31.93120, 37.46104` | desert kite | **KILLED_NATURAL** | Visual audit (Esri z18 0.50m + S1 SAR): natural pale qa' silt patch and basalt talus margin near Wisad Pools without discrete stone enclosure walls. |
 | CHT-MENA-209 | `26.04331, 40.08663` | desert kite | **KILLED_NATURAL** | Visual inspection: natural dendritic wadi confluence filled with bright alluvial silt in Harrat Khaybar. |
 | CHT-MENA-210 | `25.67724, 40.01749` | desert kite | **KILLED_NATURAL** | Visual inspection: natural dendritic volcanic ridge and erosional drainage texture in Harrat Khaybar. |
+| CHT-MENA-714 | `32.68785, 38.04202` | arid stone enclosure | **KILLED_NATURAL** | Visual audit (Esri z18 0.50m + S1 SAR): natural dark basalt scree lobes resting on pale silt near Qasr Burqu. |
 | CHT-MENA-211 | `25.84469, 40.13847` | arid stone enclosure | **KILLED_NATURAL** | Visual inspection: irregular bright alluvial wadi channel and windblown sand sheet in Harrat Khaybar. |
 | CHT-MENA-103 | `26.52207, 13.06109` | arid stone enclosure | **KILLED_MODERN** | Visual audit (Esri Optical + S1 SAR): modern urban residential town block with white courtyard buildings and paved street grid in Fezzan. |
 | CHT-MENA-023 | `26.14470, 40.19552` | arid stone enclosure | **KILLED_NATURAL** | Visual audit (Optical): natural bright silt mudflat (qa'a) pockets in basalt lava field. |
 | CHT-MENA-212 | `31.88866, 37.31661` | arid stone enclosure | **KILLED_NATURAL** | Visual inspection: irregular mottled basalt and sand deflation patch lacking any coherent built wall geometry. |
+| CHT-MENA-715 | `31.78577, 37.38794` | arid stone enclosure | **KILLED_NATURAL** | Visual audit (Esri z18 0.50m + S1 SAR): natural basalt boulder outcrop and scrub cluster along pale Wadi Qattafi margin. |
 | CHT-MENA-213 | `32.64141, 37.84750` | desert kite | **KILLED_MODERN** | Visual inspection: straight modern graded desert vehicle road and track intersection. |
 | CHT-MENA-214 | `31.83373, 37.41600` | desert kite | **KILLED_MODERN** | Auto-triage + visual inspection: modern bulldozed desert water-harvesting basin/dam (mahafir) with fresh spoil berms. |
 | CHT-MENA-024 | `25.86580, 39.96500` | desert kite | **KILLED_NATURAL** | Visual audit (Optical): natural winding sandy desert wash in basalt plain. |
@@ -175,8 +210,10 @@ High kill rates are an intentional hallmark of CHTHONOS scientific rigor: every 
 | CHT-MENA-218 | `26.55779, 37.62920` | arid stone enclosure | **KILLED_NATURAL** | Visual inspection: natural cluster of dark desert shrubs/trees or scattered boulders on flat sand. |
 | CHT-MENA-107 | `26.91543, 38.12933` | arid stone enclosure | **KILLED_NATURAL** | Visual audit (Esri Optical + S1 SAR): natural sandstone boulder talus slope meeting flat red sand sheet north of AlUla. |
 | CHT-MENA-219 | `32.65646, 37.96027` | desert kite | **KILLED_NATURAL** | Visual inspection: parallel wind-scoured bedrock strata and yardang grooves. |
+| CHT-MENA-716 | `31.89714, 37.28838` | arid stone enclosure | **KILLED_NATURAL** | Visual audit (Esri z18 0.50m + S1 SAR): natural pale silt pockets in Wadi Qattafi basalt lava field without coherent stone walls. |
 | CHT-MENA-004 | `32.06193, 37.11417` | desert kite | **KILLED_MODERN** | Visual audit (Optical): modern unpaved desert vehicle tracks crisscrossing braided natural wadi. |
 | CHT-MENA-220 | `26.78509, 38.29450` | arid stone enclosure | **KILLED_NATURAL** | Visual inspection: natural elongated volcanic/sandstone yardang mesas casting dark shadows. |
+| CHT-MENA-717 | `32.56165, 38.07335` | arid stone enclosure | **KILLED_NATURAL** | Visual audit (Esri z18 0.50m + S1 SAR): faint natural pale qa' drainage streak and unimproved desert track in Ruwayshid North. |
 | CHT-MENA-026 | `31.89323, 37.44373` | arid stone enclosure | **KILLED_NATURAL** | Visual audit (Optical): natural dark basalt outcrop at crosshair center (note: several uncatalogued small stone circles visible on outer tile margins ~90m away). |
 | CHT-MENA-221 | `31.84418, 37.14298` | arid stone enclosure | **KILLED_NATURAL** | Visual inspection: natural braided wadi channel junction enclosing a small alluvial sand bar. |
 | CHT-MENA-005 | `26.18151, 40.14181` | desert kite | **KILLED_LOW_SNR** | Visual audit: Esri zoom=18 grey 'Map data not yet available' placeholder tile (98.1% placeholder pixels). |
@@ -186,6 +223,7 @@ High kill rates are an intentional hallmark of CHTHONOS scientific rigor: every 
 | CHT-MENA-108 | `25.64622, 40.06713` | arid stone enclosure | **KILLED_NATURAL** | Visual audit (1.08m Esri Optical + S1 SAR): dark basalt lava surface crossed by curved modern desert dirt vehicle tracks; no closed stone structure. |
 | CHT-MENA-224 | `25.76830, 39.94222` | arid stone enclosure | **KILLED_NATURAL** | Visual inspection: natural volcanic cinder cone crater rim (~100m diameter) with bright silt floor in Harrat Khaybar. |
 | CHT-MENA-109 | `31.91306, 37.38942` | arid stone enclosure | **KILLED_NATURAL** | Visual audit (Esri Optical + S1 SAR): natural bright limestone/marl basin patch surrounded by dark basalt harra. |
+| CHT-MENA-718 | `31.92579, 37.12477` | arid stone enclosure | **KILLED_NATURAL** | Visual audit (Esri z18 0.50m + S1 SAR): natural curving dark basalt escarpment rim east of Azraq. |
 | CHT-MENA-028 | `26.81794, 38.18619` | arid stone enclosure | **KILLED_NATURAL** | Visual audit (Optical): natural dark basalt rock scree patch next to faint desert tracks. |
 | CHT-MENA-029 | `26.14152, 40.19216` | arid stone enclosure | **KILLED_NATURAL** | Visual audit (Optical): natural crescentic silt playa pocket in basalt lava field. |
 | CHT-MENA-110 | `26.61397, 37.65274` | arid stone enclosure | **KILLED_NATURAL** | Visual audit (Esri Optical + S1 SAR): natural irregular dark lava outcrop and pale sediment patches on Harrat Uwayrid. |

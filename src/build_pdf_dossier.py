@@ -8,7 +8,7 @@ Reads:
   - docs/plates/*.jpg
 
 Writes:
-  - docs/data/CHTHONOS_v3_1_Discovery_Dossier.pdf
+  - docs/data/CHTHONOS_v3_2_Discovery_Dossier.pdf
 
 Uses ReportLab + Pillow to produce a museum-grade, multi-page illustrated report
 suitable for both non-technical readers (plain-English executive summary, progress
@@ -48,7 +48,7 @@ from reportlab.platypus import (
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 PORTAL_DATA_PATH = PROJECT_ROOT / "docs" / "data" / "chthonos_portal_data.json"
 DIRECTORY_PATH = PROJECT_ROOT / "outreach" / "researcher_directory.json"
-OUTPUT_PDF_PATH = PROJECT_ROOT / "docs" / "data" / "CHTHONOS_v3_1_Discovery_Dossier.pdf"
+OUTPUT_PDF_PATH = PROJECT_ROOT / "docs" / "data" / "CHTHONOS_v3_2_Discovery_Dossier.pdf"
 
 # Editorial palette matching docs/index.html
 NAVY = colors.HexColor("#102A43")
@@ -255,7 +255,7 @@ def select_flagships(survivors: List[Dict[str, Any]], max_count: int = 10) -> Li
 class NumberedCanvas(canvas.Canvas):
     """Canvas with subtle editorial header/footer and Page X of Y numbering."""
 
-    def __init__(self, *args, version_label: str = "v3.1", codename: str = "Operation New Horizons", **kwargs):
+    def __init__(self, *args, version_label: str = "v3.2", codename: str = "Operation Meridian", **kwargs):
         super().__init__(*args, **kwargs)
         self._saved_page_states: List[dict] = []
         self._version_label = version_label
@@ -1034,18 +1034,19 @@ def build_pdf(
         story.append(PageBreak())
 
     # =========================================================================
-    # SECTION 04: 120-SITE 10-THEATER FROZEN-GATE BLIND VALIDATION SUMMARY
+    # SECTION 04: 140-SITE 12-THEATER FROZEN-GATE BLIND VALIDATION SUMMARY
     # =========================================================================
     story.append(Paragraph("SECTION 04 · EMPIRICAL CALIBRATION &amp; OUT-OF-SAMPLE BLIND VALIDATION", styles["kicker"]))
-    story.append(Paragraph("120-Site 10-Theater Frozen-Gate Blind Control Benchmark", styles["h1"]))
+    story.append(Paragraph("140-Site 12-Theater Frozen-Gate Blind Control Benchmark", styles["h1"]))
     story.append(
         Paragraph(
             "All scoring weights and Platt logistic calibration parameters were frozen on the original 70-site blind control "
             "suite (5 theaters: UK, Netherlands, Switzerland, USA, MENA; ROC-AUC 0.8856, 0.0% [0/26] modern-trap FPR). "
-            "In v3.0, we evaluated the exact unchanged frozen gate (log BF ≥ 12.0855, P ≥ 76.5%, ZERO parameter tuning) "
-            "out-of-sample on 50 new real-coordinate controls across the 5 European LiDAR expansion theaters (Germany NRW, "
-            "Belgium Flanders, Wales, Estonia, France IGN LiDAR HD), achieving OOS ROC-AUC <b>0.9040</b> (France &amp; Wales "
-            "AUC = 1.0000) and a combined 120-site 10-theater ROC-AUC of <b>0.8886</b>.",
+            "Evaluating the exact unchanged frozen gate (log BF ≥ 12.0855, P ≥ 76.5%, ZERO parameter tuning) out-of-sample "
+            "on 70 new real-coordinate controls across 7 European LiDAR expansion theaters — 50 v3.0 controls (DE-NRW, BE, "
+            "Wales, EE, FR; AUC 0.9040) plus 20 new v3.2 controls (Scotland SRSP 1m &amp; Germany Brandenburg DGM1; "
+            "v3.2 OOS ROC-AUC <b>0.9700</b>, <b>0.0% FPR</b>, Scotland AUC = 1.0000) — yields a combined 70-site OOS ROC-AUC "
+            "of <b>0.9200</b> and a combined 140-site 12-theater ROC-AUC of <b>0.8979</b>.",
             styles["body"],
         )
     )
@@ -1060,20 +1061,23 @@ def build_pdf(
     mfpr = float(val.get("modern_infrastructure_fpr") or 0.0) * 100.0
     gate_bf = float(val.get("frozen_threshold_bf") or 12.0855)
     gate_p = float(val.get("frozen_min_prob") or 0.7646) * 100.0
-    oos_m = (val.get("out_of_sample_50") or {}).get("overall_metrics") or {}
-    oos_fg = oos_m.get("frozen_gate_performance") or {}
+    oos70_m = (val.get("oos_70_total") or val.get("out_of_sample_50") or {}).get("overall_metrics") or {}
+    oos70_fg = oos70_m.get("frozen_gate_performance") or {}
+    oos20_m = (val.get("oos_20_v32") or {}).get("overall_metrics") or {}
+    oos20_fg = oos20_m.get("frozen_gate_performance") or {}
     orig_m = (val.get("original_70") or {}).get("overall_metrics") or {}
     orig_fg = orig_m.get("frozen_gate_performance") or {}
 
     val_summary_rows = [
         [Paragraph("Benchmark Metric", styles["cell_hdr"]), Paragraph("Locked Result", styles["cell_hdr"]), Paragraph("Interpretation", styles["cell_hdr"])],
-        [Paragraph("Combined 120-Site ROC-AUC (95% CI)", styles["cell_bold"]), Paragraph(f"<b>{auc:.4f}</b> [{ci[0]:.4f}, {ci[1]:.4f}]", styles["cell"]), Paragraph("10 global theaters (59 Pos / 61 Neg); Brier 0.1316, ECE 0.0439", styles["cell"])],
-        [Paragraph("v3.0 50-Site Out-of-Sample ROC-AUC", styles["cell_bold"]), Paragraph(f"<b>{float(oos_m.get('roc_auc', 0.904)):.4f}</b> (TP={oos_fg.get('tp',15)}/25, FP={oos_fg.get('fp',2)}/25)", styles["cell"]), Paragraph("Zero-tuning OOS across DE-NRW, BE, Wales, EE, FR (FR &amp; WA AUC=1.000)", styles["cell"])],
+        [Paragraph("Combined 140-Site ROC-AUC (95% CI)", styles["cell_bold"]), Paragraph(f"<b>{auc:.4f}</b> [{ci[0]:.4f}, {ci[1]:.4f}]", styles["cell"]), Paragraph(f"12 global theaters ({val.get('n_positives', 69)} Pos / {val.get('n_negatives', 71)} Neg); Brier {brier:.4f}, ECE {ece:.4f}", styles["cell"])],
+        [Paragraph("v3.2 20-Site OOS ROC-AUC (SC + BB)", styles["cell_bold"]), Paragraph(f"<b>{float(oos20_m.get('roc_auc', 0.97)):.4f}</b> (TP={oos20_fg.get('tp',5)}/10, FP={oos20_fg.get('fp',0)}/10)", styles["cell"]), Paragraph("Zero-tuning OOS in Scotland (AUC=1.000) &amp; Brandenburg (AUC=0.960); 0.0% FPR", styles["cell"])],
+        [Paragraph("Combined 70-Site OOS ROC-AUC (7 EU)", styles["cell_bold"]), Paragraph(f"<b>{float(oos70_m.get('roc_auc', 0.92)):.4f}</b> (TP={oos70_fg.get('tp',20)}/35, FP={oos70_fg.get('fp',2)}/35)", styles["cell"]), Paragraph("Zero-tuning OOS across DE-NRW, BE, Wales, EE, FR, Scotland, Brandenburg", styles["cell"])],
         [Paragraph("Original 70-Site Calibration ROC-AUC", styles["cell_bold"]), Paragraph(f"{float(orig_m.get('roc_auc', 0.8856)):.4f} (TP={orig_fg.get('tp',20)}/34, FP={orig_fg.get('fp',2)}/36)", styles["cell"]), Paragraph("Locked calibration split (UK, NL, CH, US, MENA); 0.0% modern FPR", styles["cell"])],
-        [Paragraph("Locked Ironclad Gate", styles["cell_bold"]), Paragraph(f"log BF ≥ {gate_bf:.2f} (P ≥ {gate_p:.1f}%)", styles["cell"]), Paragraph("Platt a=0.1539, b=-0.6820; untouched across v1.0–v3.0", styles["cell"])],
-        [Paragraph("Modern Infrastructure Trap FPR", styles["cell_bold"]), Paragraph(f"<b>{mfpr:.1f}%</b> ({val.get('modern_infrastructure_fp', 1)}/{val.get('modern_infrastructure_total', 41)})", styles["cell"]), Paragraph("40/41 modern traps rejected; 1 unmapped quarry spoil mound in EE", styles["cell"])],
-        [Paragraph("Overall Empirical Null Floor (FPR)", styles["cell_bold"]), Paragraph(f"{fpr:.1f}% ({val.get('fp', 4)}/{val.get('n_negatives', 61)})", styles["cell"]), Paragraph("3 natural landforms + 1 unmapped quarry leaked; caught by visual audit", styles["cell"])],
-        [Paragraph("Combined Blind Recall / Precision", styles["cell_bold"]), Paragraph(f"{rec:.1f}% ({val.get('tp', 35)}/{val.get('n_positives', 59)}) / {prec:.1f}%", styles["cell"]), Paragraph("Conservative high-precision gate (F1=0.7143) minimizing false discoveries", styles["cell"])],
+        [Paragraph("Locked Ironclad Gate", styles["cell_bold"]), Paragraph(f"log BF ≥ {gate_bf:.2f} (P ≥ {gate_p:.1f}%)", styles["cell"]), Paragraph("Platt a=0.1539, b=-0.6820; untouched across v1.0–v3.2", styles["cell"])],
+        [Paragraph("Modern Infrastructure Trap FPR", styles["cell_bold"]), Paragraph(f"<b>{mfpr:.1f}%</b> ({val.get('modern_infrastructure_fp', 1)}/{val.get('modern_infrastructure_total', 48)})", styles["cell"]), Paragraph("47/48 modern traps rejected; 1 unmapped quarry spoil mound in EE", styles["cell"])],
+        [Paragraph("Overall Empirical Null Floor (FPR)", styles["cell_bold"]), Paragraph(f"{fpr:.1f}% ({val.get('fp', 4)}/{val.get('n_negatives', 71)})", styles["cell"]), Paragraph("3 natural landforms + 1 unmapped quarry leaked; caught by visual audit", styles["cell"])],
+        [Paragraph("Combined Blind Recall / Precision", styles["cell_bold"]), Paragraph(f"{rec:.1f}% ({val.get('tp', 40)}/{val.get('n_positives', 69)}) / {prec:.1f}%", styles["cell"]), Paragraph("Conservative high-precision gate (F1=0.7080) minimizing false discoveries", styles["cell"])],
     ]
     v_tbl = Table(val_summary_rows, colWidths=[2.35 * inch, 1.85 * inch, 3.0 * inch])
     v_tbl.setStyle(

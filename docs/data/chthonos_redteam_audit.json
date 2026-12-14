@@ -1,5 +1,128 @@
 [
   {
+    "candidate_id": "CHT-SC-701",
+    "theater": "SCOTLAND_LIDAR_1M",
+    "country": "Scotland (UK)",
+    "region": "Scottish Borders",
+    "zone_id": "W10-SC05",
+    "corridor": "Tweed Valley - Coldstream / Swinton coastal plain",
+    "wave": "v3.2_meridian_wave10",
+    "lat": 55.684165,
+    "lon": -2.286079,
+    "morphology": "barrow_mound",
+    "archetype": "barrow_mound",
+    "diameter_or_length_m": 14.0,
+    "diameter_m": 14.0,
+    "width_m": 14.0,
+    "relief_amplitude_cm": 93.8,
+    "snr_sigma": 17.11,
+    "radial_or_ortho_score": 0.955,
+    "mean_slope_deg": 7.4,
+    "tile_mad_cm": 5.35,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.376,
+    "data_sources": [
+      "SCOTLAND_LIDAR_1m",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 14.64,
+      "family_b_cropmark_bf": 4.602,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 20.137,
+      "calibrated_log_bf": 2.4172,
+      "posterior_prob": 0.9181,
+      "radial_or_ortho_score": 0.955,
+      "snr_sigma": 17.11
+    },
+    "raw_log_bf": 20.137,
+    "posterior_prob": 0.9181,
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 40.1,
+      "azimuth_coverage": 1.0,
+      "compactness": 0.989,
+      "plow_fft_score": 0.0,
+      "mean_slope_deg": 7.4,
+      "tile_mad_cm": 5.35,
+      "from_rect_v2": false,
+      "full_window_canopy_fraction": 0.277,
+      "s2_features": {
+        "delta_ndvi_z": 5.589,
+        "ndre_z": 7.179,
+        "swir_soil_z": 0.81,
+        "persistence": 1.0,
+        "ndvi_dry_local": 0.481,
+        "ndvi_dry_tile_p90": 0.451
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "KILLED_MODERN",
+    "redteam_reason": "Visual audit (SRSP 1m VAT/SLRM + Esri optical): straight forestry road and field-boundary dike intersection in Scottish Borders conifer plantation.",
+    "plate_path": "docs/plates/CHT-SC-701.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-SC-701.npz",
+    "patch_path": "data/processed/patches/CHT-SC-701.npz",
+    "detector_template_m": 14.0,
+    "visual_inspected": true,
+    "visual_audit_timestamp": "2026-12-14T12:42:32Z",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.383,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 6.9,
+          "dominant_wavelength_m": 15.57,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 3.23,
+          "core_max_neg_m": 0.32,
+          "core_max_pos_m": 0.48,
+          "snr_sigma": 17.11,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    }
+  },
+  {
     "theater": "US_3DEP_LIDAR",
     "country": "United States",
     "region": "Arkansas — Wattensaw Bayou Wooded Terrace (Prairie Co.)",
@@ -968,6 +1091,131 @@
     "dedup_hit": null,
     "visual_audit_timestamp": "2026-12-13T23:06:07Z",
     "visual_inspected": true
+  },
+  {
+    "candidate_id": "CHT-SC-702",
+    "theater": "SCOTLAND_LIDAR_1M",
+    "country": "Scotland (UK)",
+    "region": "Scottish Borders",
+    "zone_id": "W10-SC03",
+    "corridor": "Tweed Valley - Melrose / Newstead Roman hinterland",
+    "wave": "v3.2_meridian_wave10",
+    "lat": 55.59521,
+    "lon": -2.683754,
+    "morphology": "barrow_mound",
+    "archetype": "barrow_mound",
+    "diameter_or_length_m": 22.0,
+    "diameter_m": 22.0,
+    "width_m": 22.0,
+    "relief_amplitude_cm": 95.1,
+    "snr_sigma": 10.84,
+    "radial_or_ortho_score": 0.894,
+    "mean_slope_deg": 7.27,
+    "tile_mad_cm": 7.41,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.471,
+    "data_sources": [
+      "SCOTLAND_LIDAR_1m",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 12.492,
+      "family_b_cropmark_bf": 3.827,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 17.332,
+      "calibrated_log_bf": 1.9855,
+      "posterior_prob": 0.8793,
+      "radial_or_ortho_score": 0.894,
+      "snr_sigma": 10.84
+    },
+    "raw_log_bf": 17.332,
+    "posterior_prob": 0.8793,
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 25.8,
+      "azimuth_coverage": 1.0,
+      "compactness": 0.973,
+      "plow_fft_score": 0.0,
+      "mean_slope_deg": 7.27,
+      "tile_mad_cm": 7.41,
+      "from_rect_v2": false,
+      "full_window_canopy_fraction": 0.235,
+      "s2_features": {
+        "delta_ndvi_z": 3.131,
+        "ndre_z": 5.249,
+        "swir_soil_z": 0.805,
+        "persistence": 1.0,
+        "ndvi_dry_local": 0.514,
+        "ndvi_dry_tile_p90": 0.584
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": 226.0,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "KILLED_MODERN",
+    "redteam_reason": "Visual audit (SRSP 1m VAT/SLRM + Esri optical): right-angle modern field wall and forestry track corner in Scottish Borders.",
+    "plate_path": "docs/plates/CHT-SC-702.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-SC-702.npz",
+    "patch_path": "data/processed/patches/CHT-SC-702.npz",
+    "detector_template_m": 22.0,
+    "visual_inspected": true,
+    "visual_audit_timestamp": "2026-12-14T12:42:32Z",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [
+        "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=11.8x, λ≈15.38m) — inspect for plowing/drains"
+      ],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": "wikidata_nearest_m",
+          "nearest_m": 226.0,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.964,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "WARN",
+          "fft_stripe_ratio": 11.79,
+          "dominant_wavelength_m": 15.38,
+          "center_pivot_flag": false,
+          "reason": "Strong directional FFT stripe periodicity (anisotropy=11.8x, λ≈15.38m) — inspect for plowing/drains"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 5.35,
+          "core_max_neg_m": 0.3,
+          "core_max_pos_m": 0.71,
+          "snr_sigma": 10.84,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    }
   },
   {
     "theater": "US_3DEP_LIDAR",
@@ -2716,6 +2964,129 @@
     "dedup_hit": null,
     "visual_audit_timestamp": "2026-12-13T23:06:07Z",
     "visual_inspected": true
+  },
+  {
+    "candidate_id": "CHT-SC-703",
+    "theater": "SCOTLAND_LIDAR_1M",
+    "country": "Scotland (UK)",
+    "region": "Aberdeenshire",
+    "zone_id": "W10-SC21",
+    "corridor": "Deeside - Kincardine O'Neil / Torphins woods",
+    "wave": "v3.2_meridian_wave10",
+    "lat": 57.106869,
+    "lon": -2.640388,
+    "morphology": "barrow_mound",
+    "archetype": "barrow_mound",
+    "diameter_or_length_m": 14.0,
+    "diameter_m": 14.0,
+    "width_m": 14.0,
+    "relief_amplitude_cm": 90.2,
+    "snr_sigma": 14.65,
+    "radial_or_ortho_score": 0.921,
+    "mean_slope_deg": 8.28,
+    "tile_mad_cm": 8.05,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.997,
+    "data_sources": [
+      "SCOTLAND_LIDAR_1m",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 13.886,
+      "family_b_cropmark_bf": 1.17,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 16.478,
+      "calibrated_log_bf": 1.8541,
+      "posterior_prob": 0.8646,
+      "radial_or_ortho_score": 0.921,
+      "snr_sigma": 14.65
+    },
+    "raw_log_bf": 16.478,
+    "posterior_prob": 0.8646,
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 36.1,
+      "azimuth_coverage": 1.0,
+      "compactness": 0.98,
+      "plow_fft_score": 0.0,
+      "mean_slope_deg": 8.28,
+      "tile_mad_cm": 8.05,
+      "from_rect_v2": false,
+      "full_window_canopy_fraction": 0.97,
+      "s2_features": {
+        "delta_ndvi_z": 0.438,
+        "ndre_z": -0.303,
+        "swir_soil_z": -0.165,
+        "persistence": 1.0,
+        "ndvi_dry_local": 0.487,
+        "ndvi_dry_tile_p90": 0.648
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "KILLED_MODERN",
+    "redteam_reason": "Visual audit (SRSP 1m VAT/SLRM + Esri optical): modern woodland boundary wall and curved road embankment in Aberdeenshire.",
+    "plate_path": "docs/plates/CHT-SC-703.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-SC-703.npz",
+    "patch_path": "data/processed/patches/CHT-SC-703.npz",
+    "detector_template_m": 14.0,
+    "visual_inspected": true,
+    "visual_audit_timestamp": "2026-12-14T12:42:32Z",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.995,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 5.79,
+          "dominant_wavelength_m": 15.81,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 3.31,
+          "core_max_neg_m": 0.42,
+          "core_max_pos_m": 0.58,
+          "snr_sigma": 14.65,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    }
   },
   {
     "candidate_id": "CHT-UK-007",
@@ -7183,6 +7554,133 @@
     "visual_inspected": true
   },
   {
+    "candidate_id": "CHT-NL-701",
+    "theater": "NETHERLANDS_AHN4",
+    "country": "Netherlands",
+    "region": "Gelderland — Veluwe (Planken Wambuis / Otterlo)",
+    "zone_id": "W10-NL09",
+    "corridor": "Veluwe Deep Beech & Pine",
+    "wave": "v3.2_meridian_wave10",
+    "lat": 52.074135,
+    "lon": 5.793227,
+    "morphology": "barrow_mound",
+    "archetype": "barrow_mound",
+    "diameter_or_length_m": 16.0,
+    "diameter_m": 14.0,
+    "width_m": 15.0,
+    "relief_amplitude_cm": 64.9,
+    "snr_sigma": 11.86,
+    "radial_or_ortho_score": 0.946,
+    "mean_slope_deg": 5.4,
+    "tile_mad_cm": 8.45,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.4,
+    "data_sources": [
+      "PDOK_AHN4_0.5m_DTM",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 13.266,
+      "family_b_cropmark_bf": 0.849,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 15.644,
+      "calibrated_log_bf": 1.7257,
+      "posterior_prob": 0.8489,
+      "radial_or_ortho_score": 0.946,
+      "snr_sigma": 11.86
+    },
+    "raw_log_bf": 15.644,
+    "posterior_prob": 0.8489,
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 32.5,
+      "azimuth_coverage": 1.0,
+      "compactness": 0.986,
+      "plow_fft_score": 0.0,
+      "mean_slope_deg": 5.4,
+      "tile_mad_cm": 8.45,
+      "from_rect_v2": false,
+      "full_window_canopy_fraction": 0.46,
+      "s2_features": {
+        "delta_ndvi_z": 2.034,
+        "ndre_z": -0.088,
+        "swir_soil_z": 0.606,
+        "persistence": 0.0,
+        "ndvi_dry_local": 0.37,
+        "ndvi_dry_tile_p90": 0.467
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "IRONCLAD_SURVIVOR",
+    "redteam_reason": "Visual audit (PDOK AHN4 0.5m VAT/SLRM/SVF): textbook prehistoric Veluwe barrow alignment (3 discrete circular mounds along woodland-heath margin in Planken Wambuis; primary mound 16.0x15.0m, +64.9cm symmetric Gaussian relief, sym=0.95, SNR=11.86s, BF=15.64, P=0.849).",
+    "plate_path": "docs/plates/CHT-NL-701.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-NL-701.npz",
+    "patch_path": "data/processed/patches/CHT-NL-701.npz",
+    "detector_template_m": 14.0,
+    "visual_inspected": true,
+    "visual_audit_timestamp": "2026-12-14T12:42:32Z",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0001,
+          "optical_canopy_frac": 0.073,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 6.4,
+          "dominant_wavelength_m": 5.59,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 0.68,
+          "core_max_neg_m": 0.23,
+          "core_max_pos_m": 0.41,
+          "snr_sigma": 11.86,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "cleared_frozen_ironclad_gate": true,
+    "cleared_provisional_gate": true,
+    "tier": "TIER_1_IRONCLAD",
+    "tier_label": "Tier-1 Ironclad"
+  },
+  {
     "candidate_id": "CHT-DE-001",
     "theater": "GERMANY_NRW_DGM",
     "country": "Germany",
@@ -7608,6 +8106,129 @@
     "optical_canopy_frac": 0.945,
     "visual_audit_timestamp": "2026-12-13T17:26:43Z",
     "visual_inspected": true
+  },
+  {
+    "candidate_id": "CHT-SC-704",
+    "theater": "SCOTLAND_LIDAR_1M",
+    "country": "Scotland (UK)",
+    "region": "Aberdeenshire",
+    "zone_id": "W10-SC19",
+    "corridor": "Donside - Alford / Keig gentle terrace",
+    "wave": "v3.2_meridian_wave10",
+    "lat": 57.23904,
+    "lon": -2.677918,
+    "morphology": "barrow_mound",
+    "archetype": "barrow_mound",
+    "diameter_or_length_m": 14.0,
+    "diameter_m": 14.0,
+    "width_m": 14.0,
+    "relief_amplitude_cm": 89.5,
+    "snr_sigma": 13.0,
+    "radial_or_ortho_score": 0.92,
+    "mean_slope_deg": 6.62,
+    "tile_mad_cm": 6.23,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.924,
+    "data_sources": [
+      "SCOTLAND_LIDAR_1m",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 13.567,
+      "family_b_cropmark_bf": 0.27,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 15.568,
+      "calibrated_log_bf": 1.714,
+      "posterior_prob": 0.8474,
+      "radial_or_ortho_score": 0.92,
+      "snr_sigma": 13.0
+    },
+    "raw_log_bf": 15.568,
+    "posterior_prob": 0.8474,
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 37.7,
+      "azimuth_coverage": 1.0,
+      "compactness": 0.98,
+      "plow_fft_score": 0.0,
+      "mean_slope_deg": 6.62,
+      "tile_mad_cm": 6.23,
+      "from_rect_v2": false,
+      "full_window_canopy_fraction": 0.913,
+      "s2_features": {
+        "delta_ndvi_z": 0.218,
+        "ndre_z": 0.25,
+        "swir_soil_z": 0.053,
+        "persistence": 0.5,
+        "ndvi_dry_local": 0.536,
+        "ndvi_dry_tile_p90": 0.634
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "KILLED_NATURAL",
+    "redteam_reason": "Visual audit (SRSP 1m VAT/SLRM): natural rugged rocky knolls and glacial hummocks inside Aberdeenshire woodland; no isolated barrow.",
+    "plate_path": "docs/plates/CHT-SC-704.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-SC-704.npz",
+    "patch_path": "data/processed/patches/CHT-SC-704.npz",
+    "detector_template_m": 14.0,
+    "visual_inspected": true,
+    "visual_audit_timestamp": "2026-12-14T12:42:32Z",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.912,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 3.29,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 1.47,
+          "core_max_neg_m": 0.33,
+          "core_max_pos_m": 0.47,
+          "snr_sigma": 13.0,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    }
   },
   {
     "candidate_id": "CHT-BE-203",
@@ -8455,6 +9076,129 @@
     "dedup_hit": null,
     "visual_audit_timestamp": "2026-12-13T23:06:07Z",
     "visual_inspected": true
+  },
+  {
+    "candidate_id": "CHT-SC-705",
+    "theater": "SCOTLAND_LIDAR_1M",
+    "country": "Scotland (UK)",
+    "region": "Scottish Borders",
+    "zone_id": "W10-SC02",
+    "corridor": "Dere Street - Hounam / Oxnam upland plateau",
+    "wave": "v3.2_meridian_wave10",
+    "lat": 55.493282,
+    "lon": -2.445179,
+    "morphology": "barrow_mound",
+    "archetype": "barrow_mound",
+    "diameter_or_length_m": 14.0,
+    "diameter_m": 14.0,
+    "width_m": 14.0,
+    "relief_amplitude_cm": 88.4,
+    "snr_sigma": 12.63,
+    "radial_or_ortho_score": 0.872,
+    "mean_slope_deg": 8.43,
+    "tile_mad_cm": 8.43,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.499,
+    "data_sources": [
+      "SCOTLAND_LIDAR_1m",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 12.882,
+      "family_b_cropmark_bf": 1.17,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 15.473,
+      "calibrated_log_bf": 1.6994,
+      "posterior_prob": 0.8455,
+      "radial_or_ortho_score": 0.872,
+      "snr_sigma": 12.63
+    },
+    "raw_log_bf": 15.473,
+    "posterior_prob": 0.8455,
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 26.8,
+      "azimuth_coverage": 1.0,
+      "compactness": 0.968,
+      "plow_fft_score": 0.0,
+      "mean_slope_deg": 8.43,
+      "tile_mad_cm": 8.43,
+      "from_rect_v2": false,
+      "full_window_canopy_fraction": 0.547,
+      "s2_features": {
+        "delta_ndvi_z": -0.544,
+        "ndre_z": -0.685,
+        "swir_soil_z": -1.175,
+        "persistence": 1.0,
+        "ndvi_dry_local": 0.435,
+        "ndvi_dry_tile_p90": 0.56
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "KILLED_MODERN",
+    "redteam_reason": "Visual audit (SRSP 1m VAT/SLRM + Esri optical): full-plate zoom confirms modern gravel forestry track and straight drainage ditch junction spoil heap in Scottish Borders.",
+    "plate_path": "docs/plates/CHT-SC-705.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-SC-705.npz",
+    "patch_path": "data/processed/patches/CHT-SC-705.npz",
+    "detector_template_m": 14.0,
+    "visual_inspected": true,
+    "visual_audit_timestamp": "2026-12-14T12:42:32Z",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.566,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 7.87,
+          "dominant_wavelength_m": 11.76,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 4.4,
+          "core_max_neg_m": 0.43,
+          "core_max_pos_m": 0.32,
+          "snr_sigma": 12.63,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    }
   },
   {
     "candidate_id": "CHT-UK-034",
@@ -10709,6 +11453,110 @@
     "visual_inspected": true
   },
   {
+    "theater": "MENA_ARID",
+    "country": "Jordan",
+    "region": "Harrat al-Sham - Wisad Pools West-Southwest Basalt Shelf",
+    "zone_id": "W10-JO-31",
+    "corridor": "Harrat al-Sham - Wisad Pools West-Southwest Basalt Shelf",
+    "wave": "v3.2_meridian_wave10",
+    "lat": 31.93499,
+    "lon": 37.458285,
+    "morphology": "desert_kite",
+    "archetype": "desert_kite",
+    "diameter_or_length_m": 42.0,
+    "diameter_m": 42.0,
+    "width_m": 42.0,
+    "relief_amplitude_cm": 24.5,
+    "snr_sigma": 8.61,
+    "radial_or_ortho_score": 0.575,
+    "mean_slope_deg": 0.56,
+    "patch_exg": -0.0206,
+    "canopy_occluded": false,
+    "data_sources": [
+      "Esri_z18_0.51m_Optical",
+      "Sentinel1_RTC_SAR",
+      "COP_DEM_GLO30"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 0.0,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 14.175,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 15.192,
+      "calibrated_log_bf": 1.6562,
+      "posterior_prob": 0.8397,
+      "radial_or_ortho_score": 0.575,
+      "snr_sigma": 8.61
+    },
+    "raw_log_bf": 15.192,
+    "posterior_prob": 0.8397,
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "KILLED_NATURAL",
+    "redteam_reason": "Visual audit (Esri z18 0.50m + S1 SAR): natural pale qa' mudflat/playa lobe with irregular organic margins in basalt harra; no dry-stone enclosure walls.",
+    "candidate_id": "CHT-MENA-701",
+    "plate_path": "docs/plates/CHT-MENA-701.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-MENA-701.npz",
+    "patch_path": "data/processed/patches/CHT-MENA-701.npz",
+    "detector_template_m": 42.0,
+    "visual_inspected": true,
+    "visual_audit_timestamp": "2026-12-14T12:42:32Z",
+    "mundane_null_audit": {
+      "auto_triage": "AUTO_KILL_MODERN",
+      "auto_reason": "Arid green vegetation disk detected (likely modern center-pivot irrigation)",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.27,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "KILL",
+          "fft_stripe_ratio": 0.0,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": true,
+          "reason": "Arid green vegetation disk detected (likely modern center-pivot irrigation)"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": null,
+          "core_max_neg_m": 0.0,
+          "core_max_pos_m": 0.0,
+          "snr_sigma": 8.61,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    }
+  },
+  {
     "candidate_id": "CHT-DE-202",
     "theater": "GERMANY_NRW_DGM",
     "country": "Germany",
@@ -10920,6 +11768,129 @@
     "optical_canopy_frac": 0.065,
     "visual_audit_timestamp": "2026-12-13T17:26:43Z",
     "visual_inspected": true
+  },
+  {
+    "candidate_id": "CHT-SC-706",
+    "theater": "SCOTLAND_LIDAR_1M",
+    "country": "Scotland (UK)",
+    "region": "East Lothian",
+    "zone_id": "W10-SC13",
+    "corridor": "Tyne Valley - Tyninghame / Whitekirk woodland",
+    "wave": "v3.2_meridian_wave10",
+    "lat": 56.017028,
+    "lon": -2.638865,
+    "morphology": "barrow_mound",
+    "archetype": "barrow_mound",
+    "diameter_or_length_m": 22.0,
+    "diameter_m": 22.0,
+    "width_m": 22.0,
+    "relief_amplitude_cm": 138.5,
+    "snr_sigma": 10.99,
+    "radial_or_ortho_score": 0.968,
+    "mean_slope_deg": 8.64,
+    "tile_mad_cm": 9.19,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.983,
+    "data_sources": [
+      "SCOTLAND_LIDAR_1m",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 13.353,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 15.179,
+      "calibrated_log_bf": 1.6542,
+      "posterior_prob": 0.8395,
+      "radial_or_ortho_score": 0.968,
+      "snr_sigma": 10.99
+    },
+    "raw_log_bf": 15.179,
+    "posterior_prob": 0.8395,
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 39.5,
+      "azimuth_coverage": 1.0,
+      "compactness": 0.992,
+      "plow_fft_score": 0.0,
+      "mean_slope_deg": 8.64,
+      "tile_mad_cm": 9.19,
+      "from_rect_v2": false,
+      "full_window_canopy_fraction": 0.99,
+      "s2_features": {
+        "delta_ndvi_z": -1.042,
+        "ndre_z": -0.042,
+        "swir_soil_z": 0.01,
+        "persistence": 0.0,
+        "ndvi_dry_local": 0.541,
+        "ndvi_dry_tile_p90": 0.617
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "KILLED_NATURAL",
+    "redteam_reason": "Visual audit (SRSP 1m VAT/SLRM): natural rugged rocky woodland slope with irregular glacial hummocks and forestry plow furrows in East Lothian.",
+    "plate_path": "docs/plates/CHT-SC-706.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-SC-706.npz",
+    "patch_path": "data/processed/patches/CHT-SC-706.npz",
+    "detector_template_m": 22.0,
+    "visual_inspected": true,
+    "visual_audit_timestamp": "2026-12-14T12:42:32Z",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.951,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 1.95,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 3.17,
+          "core_max_neg_m": 0.26,
+          "core_max_pos_m": 0.88,
+          "snr_sigma": 10.99,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    }
   },
   {
     "candidate_id": "CHT-BE-502",
@@ -14803,6 +15774,110 @@
     "visual_inspected": true
   },
   {
+    "theater": "MENA_ARID",
+    "country": "Saudi Arabia",
+    "region": "AlUla East-Southeast - Basalt Enclosure Shelf",
+    "zone_id": "W10-SA-15",
+    "corridor": "AlUla East-Southeast - Basalt Enclosure Shelf",
+    "wave": "v3.2_meridian_wave10",
+    "lat": 26.725838,
+    "lon": 38.394518,
+    "morphology": "desert_kite",
+    "archetype": "desert_kite",
+    "diameter_or_length_m": 62.0,
+    "diameter_m": 62.0,
+    "width_m": 62.0,
+    "relief_amplitude_cm": 12.1,
+    "snr_sigma": 9.21,
+    "radial_or_ortho_score": 0.601,
+    "mean_slope_deg": 4.96,
+    "patch_exg": -0.1525,
+    "canopy_occluded": false,
+    "data_sources": [
+      "Esri_z17_1.07m_Optical",
+      "Sentinel1_RTC_SAR",
+      "COP_DEM_GLO30"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 0.0,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 13.857,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 14.873,
+      "calibrated_log_bf": 1.6071,
+      "posterior_prob": 0.833,
+      "radial_or_ortho_score": 0.601,
+      "snr_sigma": 9.21
+    },
+    "raw_log_bf": 14.873,
+    "posterior_prob": 0.833,
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "KILLED_NATURAL",
+    "redteam_reason": "Visual audit (Esri z17 1.07m + S1 SAR): natural sandstone/basalt wadi bend and dark scree apron east-southeast of AlUla.",
+    "candidate_id": "CHT-MENA-702",
+    "plate_path": "docs/plates/CHT-MENA-702.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-MENA-702.npz",
+    "patch_path": "data/processed/patches/CHT-MENA-702.npz",
+    "detector_template_m": 62.0,
+    "visual_inspected": true,
+    "visual_audit_timestamp": "2026-12-14T12:42:32Z",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 100.8,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.255,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 0.0,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": null,
+          "core_max_neg_m": 0.0,
+          "core_max_pos_m": 0.0,
+          "snr_sigma": 9.21,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    }
+  },
+  {
     "candidate_id": "CHT-SC-008",
     "theater": "SCOTLAND_LIDAR_1M",
     "country": "Scotland (UK)",
@@ -15874,6 +16949,218 @@
     "dedup_hit": null,
     "visual_audit_timestamp": "2026-12-13T22:01:01Z",
     "visual_inspected": true
+  },
+  {
+    "theater": "MENA_ARID",
+    "country": "Jordan",
+    "region": "Harrat al-Sham - Ruwayshid West-Central Harra Fringe",
+    "zone_id": "W10-JO-07",
+    "corridor": "Harrat al-Sham - Ruwayshid West-Central Harra Fringe",
+    "wave": "v3.2_meridian_wave10",
+    "lat": 32.424776,
+    "lon": 37.990661,
+    "morphology": "arid_stone_enclosure",
+    "archetype": "arid_stone_enclosure",
+    "diameter_or_length_m": 18.0,
+    "diameter_m": 18.0,
+    "width_m": 16.0,
+    "relief_amplitude_cm": 33.2,
+    "snr_sigma": 17.14,
+    "radial_or_ortho_score": 0.804,
+    "mean_slope_deg": 0.24,
+    "patch_exg": -0.0564,
+    "canopy_occluded": false,
+    "data_sources": [
+      "Esri_z18_0.50m_Optical",
+      "Sentinel1_RTC_SAR",
+      "COP_DEM_GLO30"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 0.0,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 13.785,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 14.802,
+      "calibrated_log_bf": 1.5962,
+      "posterior_prob": 0.8315,
+      "radial_or_ortho_score": 0.804,
+      "snr_sigma": 17.14
+    },
+    "raw_log_bf": 14.802,
+    "posterior_prob": 0.8315,
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "IRONCLAD_SURVIVOR",
+    "redteam_reason": "Visual audit (Esri z18 0.50m + S1 RTC SAR): unmistakable thick-walled basalt dry-stone ring enclosure (18.0x16.0m, ~3m rubble wall enclosing sunken central courtyard) with abutting secondary cellular rooms to N/W in pristine Jordanian Ruwayshid harra (BF=14.80, P=0.832, SNR=17.14s, sym=0.80).",
+    "candidate_id": "CHT-MENA-703",
+    "plate_path": "docs/plates/CHT-MENA-703.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-MENA-703.npz",
+    "patch_path": "data/processed/patches/CHT-MENA-703.npz",
+    "detector_template_m": 18.0,
+    "visual_inspected": true,
+    "visual_audit_timestamp": "2026-12-14T12:42:32Z",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.092,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 0.0,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": null,
+          "core_max_neg_m": 0.0,
+          "core_max_pos_m": 0.0,
+          "snr_sigma": 17.14,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "cleared_frozen_ironclad_gate": true,
+    "cleared_provisional_gate": true,
+    "tier": "TIER_1_IRONCLAD",
+    "tier_label": "Tier-1 Ironclad"
+  },
+  {
+    "theater": "MENA_ARID",
+    "country": "Jordan",
+    "region": "Harrat al-Sham - Qasr Burqu East-Northeast Basalt Plain",
+    "zone_id": "W10-JO-33",
+    "corridor": "Harrat al-Sham - Qasr Burqu East-Northeast Basalt Plain",
+    "wave": "v3.2_meridian_wave10",
+    "lat": 32.687311,
+    "lon": 38.043334,
+    "morphology": "desert_kite",
+    "archetype": "desert_kite",
+    "diameter_or_length_m": 18.0,
+    "diameter_m": 18.0,
+    "width_m": 18.0,
+    "relief_amplitude_cm": 10.5,
+    "snr_sigma": 12.13,
+    "radial_or_ortho_score": 0.884,
+    "mean_slope_deg": 0.62,
+    "patch_exg": -0.1183,
+    "canopy_occluded": false,
+    "data_sources": [
+      "Esri_z18_0.50m_Optical",
+      "Sentinel1_RTC_SAR",
+      "COP_DEM_GLO30"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 0.0,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 13.783,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 14.8,
+      "calibrated_log_bf": 1.5959,
+      "posterior_prob": 0.8314,
+      "radial_or_ortho_score": 0.884,
+      "snr_sigma": 12.13
+    },
+    "raw_log_bf": 14.8,
+    "posterior_prob": 0.8314,
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "KILLED_NATURAL",
+    "redteam_reason": "Visual audit (Esri z18 0.50m + S1 SAR): natural dark basalt scree streaks mottling pale limestone/silt near Qasr Burqu; no coherent masonry geometry.",
+    "candidate_id": "CHT-MENA-704",
+    "plate_path": "docs/plates/CHT-MENA-704.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-MENA-704.npz",
+    "patch_path": "data/processed/patches/CHT-MENA-704.npz",
+    "detector_template_m": 18.0,
+    "visual_inspected": true,
+    "visual_audit_timestamp": "2026-12-14T12:42:32Z",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.005,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 0.0,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": null,
+          "core_max_neg_m": 0.0,
+          "core_max_pos_m": 0.0,
+          "snr_sigma": 12.13,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    }
   },
   {
     "candidate_id": "CHT-DE-014",
@@ -20770,6 +22057,110 @@
     "visual_inspected": true
   },
   {
+    "theater": "MENA_ARID",
+    "country": "Saudi Arabia",
+    "region": "AlUla East-Southeast - Basalt Enclosure Shelf",
+    "zone_id": "W10-SA-15",
+    "corridor": "AlUla East-Southeast - Basalt Enclosure Shelf",
+    "wave": "v3.2_meridian_wave10",
+    "lat": 26.724794,
+    "lon": 38.395259,
+    "morphology": "desert_kite",
+    "archetype": "desert_kite",
+    "diameter_or_length_m": 42.0,
+    "diameter_m": 42.0,
+    "width_m": 42.0,
+    "relief_amplitude_cm": 6.9,
+    "snr_sigma": 6.67,
+    "radial_or_ortho_score": 0.566,
+    "mean_slope_deg": 5.7,
+    "patch_exg": -0.1816,
+    "canopy_occluded": false,
+    "data_sources": [
+      "Esri_z17_1.07m_Optical",
+      "Sentinel1_RTC_SAR",
+      "COP_DEM_GLO30"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 0.0,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 13.44,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 14.456,
+      "calibrated_log_bf": 1.5429,
+      "posterior_prob": 0.8239,
+      "radial_or_ortho_score": 0.566,
+      "snr_sigma": 6.67
+    },
+    "raw_log_bf": 14.456,
+    "posterior_prob": 0.8239,
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "KILLED_NATURAL",
+    "redteam_reason": "Visual audit (Esri z17 1.07m + S1 SAR): natural narrow canyon/wadi headcut eroded into AlUla sandstone plateau.",
+    "candidate_id": "CHT-MENA-705",
+    "plate_path": "docs/plates/CHT-MENA-705.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-MENA-705.npz",
+    "patch_path": "data/processed/patches/CHT-MENA-705.npz",
+    "detector_template_m": 42.0,
+    "visual_inspected": true,
+    "visual_audit_timestamp": "2026-12-14T12:42:32Z",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.038,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 0.0,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": null,
+          "core_max_neg_m": 0.0,
+          "core_max_pos_m": 0.0,
+          "snr_sigma": 6.67,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    }
+  },
+  {
     "candidate_id": "CHT-BB-504",
     "theater": "GERMANY_BRANDENBURG_DGM",
     "country": "Germany",
@@ -22030,6 +23421,110 @@
     "visual_inspected": true
   },
   {
+    "theater": "MENA_ARID",
+    "country": "Saudi Arabia",
+    "region": "Harrat Khaybar - North-Central Basalt Pendant Field",
+    "zone_id": "W10-SA-04",
+    "corridor": "Harrat Khaybar - North-Central Basalt Pendant Field",
+    "wave": "v3.2_meridian_wave10",
+    "lat": 26.043313,
+    "lon": 40.042854,
+    "morphology": "arid_stone_enclosure",
+    "archetype": "arid_stone_enclosure",
+    "diameter_or_length_m": 18.0,
+    "diameter_m": 18.0,
+    "width_m": 18.0,
+    "relief_amplitude_cm": 12.8,
+    "snr_sigma": 10.01,
+    "radial_or_ortho_score": 0.682,
+    "mean_slope_deg": 1.66,
+    "patch_exg": -0.0008,
+    "canopy_occluded": false,
+    "data_sources": [
+      "Esri_z17_1.07m_Optical",
+      "Sentinel1_RTC_SAR",
+      "COP_DEM_GLO30"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 0.0,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 13.391,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 14.408,
+      "calibrated_log_bf": 1.5355,
+      "posterior_prob": 0.8228,
+      "radial_or_ortho_score": 0.682,
+      "snr_sigma": 10.01
+    },
+    "raw_log_bf": 14.408,
+    "posterior_prob": 0.8228,
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "KILLED_NATURAL",
+    "redteam_reason": "Visual audit (Esri z17 1.07m + S1 SAR): irregular triangular pale silt pocket (qa') in Harrat Khaybar lava field; full-plate zoom shows no discrete stone enclosure walls.",
+    "candidate_id": "CHT-MENA-706",
+    "plate_path": "docs/plates/CHT-MENA-706.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-MENA-706.npz",
+    "patch_path": "data/processed/patches/CHT-MENA-706.npz",
+    "detector_template_m": 18.0,
+    "visual_inspected": true,
+    "visual_audit_timestamp": "2026-12-14T12:42:32Z",
+    "mundane_null_audit": {
+      "auto_triage": "AUTO_KILL_MODERN",
+      "auto_reason": "Arid green vegetation disk detected (likely modern center-pivot irrigation)",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.456,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "KILL",
+          "fft_stripe_ratio": 0.0,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": true,
+          "reason": "Arid green vegetation disk detected (likely modern center-pivot irrigation)"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": null,
+          "core_max_neg_m": 0.0,
+          "core_max_pos_m": 0.0,
+          "snr_sigma": 10.01,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    }
+  },
+  {
     "candidate_id": "CHT-UK-101",
     "theater": "UK_ENGLAND_LIDAR",
     "country": "United Kingdom",
@@ -22544,6 +24039,129 @@
     "optical_canopy_frac": 0.98,
     "visual_audit_timestamp": "2026-12-13T17:26:43Z",
     "visual_inspected": true
+  },
+  {
+    "candidate_id": "CHT-FR-701",
+    "theater": "FRANCE_LIDAR_HD",
+    "country": "France",
+    "region": "Alsace — Foret de Haguenau Far-Northeast (Betschdorf)",
+    "zone_id": "W10-FR09",
+    "corridor": "Haguenau Alluvial Terrace",
+    "wave": "v3.2_meridian_wave10",
+    "lat": 48.885035,
+    "lon": 7.926727,
+    "morphology": "rectilinear_enclosure",
+    "archetype": "rectilinear_enclosure",
+    "diameter_or_length_m": 66.0,
+    "diameter_m": 66.0,
+    "width_m": 47.0,
+    "relief_amplitude_cm": 82.7,
+    "snr_sigma": 11.15,
+    "radial_or_ortho_score": 0.763,
+    "mean_slope_deg": 2.88,
+    "tile_mad_cm": 6.18,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.998,
+    "data_sources": [
+      "FR_IGN_LIDAR_HD_05m",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 11.318,
+      "family_b_cropmark_bf": 1.732,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 14.383,
+      "calibrated_log_bf": 1.5316,
+      "posterior_prob": 0.8222,
+      "radial_or_ortho_score": 0.763,
+      "snr_sigma": 11.15
+    },
+    "raw_log_bf": 14.383,
+    "posterior_prob": 0.8222,
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 23.7,
+      "azimuth_coverage": 0.75,
+      "compactness": 0.712,
+      "plow_fft_score": 0.0,
+      "mean_slope_deg": 2.88,
+      "tile_mad_cm": 6.18,
+      "from_rect_v2": true,
+      "full_window_canopy_fraction": 0.998,
+      "s2_features": {
+        "delta_ndvi_z": 1.342,
+        "ndre_z": 1.801,
+        "swir_soil_z": 0.06,
+        "persistence": 1.0,
+        "ndvi_dry_local": 0.629,
+        "ndvi_dry_tile_p90": 0.576
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "KILLED_MODERN",
+    "redteam_reason": "Visual audit (IGN LiDAR HD 0.5m): modern forestry compartment grid with parallel drainage ditches and woodland tracks in Foret de Haguenau.",
+    "plate_path": "docs/plates/CHT-FR-701.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-FR-701.npz",
+    "patch_path": "data/processed/patches/CHT-FR-701.npz",
+    "detector_template_m": 66.0,
+    "visual_inspected": true,
+    "visual_audit_timestamp": "2026-12-14T12:42:32Z",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 104.4,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.997,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 2.07,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 1.89,
+          "core_max_neg_m": 0.37,
+          "core_max_pos_m": 0.33,
+          "snr_sigma": 11.15,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    }
   },
   {
     "theater": "US_3DEP_LIDAR",
@@ -23257,6 +24875,129 @@
     "visual_inspected": true
   },
   {
+    "candidate_id": "CHT-SC-707",
+    "theater": "SCOTLAND_LIDAR_1M",
+    "country": "Scotland (UK)",
+    "region": "Fife",
+    "zone_id": "W10-SC26",
+    "corridor": "East Neuk - St Andrews / Cameron upland plain",
+    "wave": "v3.2_meridian_wave10",
+    "lat": 56.306909,
+    "lon": -2.810685,
+    "morphology": "rectilinear_enclosure",
+    "archetype": "rectilinear_enclosure",
+    "diameter_or_length_m": 44.0,
+    "diameter_m": 44.0,
+    "width_m": 31.0,
+    "relief_amplitude_cm": 142.7,
+    "snr_sigma": 19.44,
+    "radial_or_ortho_score": 0.573,
+    "mean_slope_deg": 6.25,
+    "tile_mad_cm": 6.64,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.627,
+    "data_sources": [
+      "SCOTLAND_LIDAR_1m",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 11.759,
+      "family_b_cropmark_bf": 1.17,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 14.35,
+      "calibrated_log_bf": 1.5266,
+      "posterior_prob": 0.8215,
+      "radial_or_ortho_score": 0.573,
+      "snr_sigma": 19.44
+    },
+    "raw_log_bf": 14.35,
+    "posterior_prob": 0.8215,
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 22.4,
+      "azimuth_coverage": 0.75,
+      "compactness": 0.705,
+      "plow_fft_score": 0.248,
+      "mean_slope_deg": 6.25,
+      "tile_mad_cm": 6.64,
+      "from_rect_v2": true,
+      "full_window_canopy_fraction": 0.722,
+      "s2_features": {
+        "delta_ndvi_z": -0.17,
+        "ndre_z": 0.741,
+        "swir_soil_z": 0.008,
+        "persistence": 1.0,
+        "ndvi_dry_local": 0.284,
+        "ndvi_dry_tile_p90": 0.446
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": 348.0,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "KILLED_MODERN",
+    "redteam_reason": "Visual audit (SRSP 1m VAT/SLRM + Esri optical): modern road/stream embankment and agricultural field corner in Fife.",
+    "plate_path": "docs/plates/CHT-SC-707.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-SC-707.npz",
+    "patch_path": "data/processed/patches/CHT-SC-707.npz",
+    "detector_template_m": 44.0,
+    "visual_inspected": true,
+    "visual_audit_timestamp": "2026-12-14T12:42:32Z",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": "wikidata_nearest_m",
+          "nearest_m": 348.0,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.432,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 6.79,
+          "dominant_wavelength_m": 15.78,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 5.4,
+          "core_max_neg_m": 1.72,
+          "core_max_pos_m": 0.79,
+          "snr_sigma": 19.44,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    }
+  },
+  {
     "candidate_id": "CHT-FR-017",
     "theater": "FRANCE_LIDAR_HD",
     "country": "France",
@@ -23621,6 +25362,129 @@
     }
   },
   {
+    "candidate_id": "CHT-SC-708",
+    "theater": "SCOTLAND_LIDAR_1M",
+    "country": "Scotland (UK)",
+    "region": "East Lothian",
+    "zone_id": "W10-SC13",
+    "corridor": "Tyne Valley - Tyninghame / Whitekirk woodland",
+    "wave": "v3.2_meridian_wave10",
+    "lat": 56.014812,
+    "lon": -2.634642,
+    "morphology": "barrow_mound",
+    "archetype": "barrow_mound",
+    "diameter_or_length_m": 22.0,
+    "diameter_m": 22.0,
+    "width_m": 22.0,
+    "relief_amplitude_cm": 96.2,
+    "snr_sigma": 9.99,
+    "radial_or_ortho_score": 0.955,
+    "mean_slope_deg": 5.26,
+    "tile_mad_cm": 9.19,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.994,
+    "data_sources": [
+      "SCOTLAND_LIDAR_1m",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 12.511,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 14.337,
+      "calibrated_log_bf": 1.5246,
+      "posterior_prob": 0.8212,
+      "radial_or_ortho_score": 0.955,
+      "snr_sigma": 9.99
+    },
+    "raw_log_bf": 14.337,
+    "posterior_prob": 0.8212,
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 24.6,
+      "azimuth_coverage": 1.0,
+      "compactness": 0.989,
+      "plow_fft_score": 0.011,
+      "mean_slope_deg": 5.26,
+      "tile_mad_cm": 9.19,
+      "from_rect_v2": false,
+      "full_window_canopy_fraction": 0.99,
+      "s2_features": {
+        "delta_ndvi_z": 0.552,
+        "ndre_z": -0.435,
+        "swir_soil_z": -0.486,
+        "persistence": 0.333,
+        "ndvi_dry_local": 0.533,
+        "ndvi_dry_tile_p90": 0.617
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": 409.0,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "KILLED_NATURAL",
+    "redteam_reason": "Visual audit (SRSP 1m VAT/SLRM): natural rugged rocky woodland slope with irregular hummocks under canopy in East Lothian.",
+    "plate_path": "docs/plates/CHT-SC-708.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-SC-708.npz",
+    "patch_path": "data/processed/patches/CHT-SC-708.npz",
+    "detector_template_m": 22.0,
+    "visual_inspected": true,
+    "visual_audit_timestamp": "2026-12-14T12:42:32Z",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": "wikidata_nearest_m",
+          "nearest_m": 409.0,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.947,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 3.64,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 2.23,
+          "core_max_neg_m": 0.45,
+          "core_max_pos_m": 0.4,
+          "snr_sigma": 9.99,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    }
+  },
+  {
     "candidate_id": "CHT-WA-001",
     "theater": "WALES_LIDAR_1M",
     "country": "United Kingdom (Wales)",
@@ -23747,6 +25611,130 @@
     "dedup_hit": null,
     "visual_audit_timestamp": "2026-12-13T22:01:01Z",
     "visual_inspected": true
+  },
+  {
+    "candidate_id": "CHT-SC-709",
+    "theater": "SCOTLAND_LIDAR_1M",
+    "country": "Scotland (UK)",
+    "region": "Dumfries & Galloway",
+    "zone_id": "W10-SC15",
+    "corridor": "Annandale - Moffat / Beattock Roman corridor",
+    "wave": "v3.2_meridian_wave10",
+    "lat": 55.313427,
+    "lon": -3.432643,
+    "morphology": "barrow_mound",
+    "archetype": "barrow_mound",
+    "diameter_or_length_m": 14.0,
+    "diameter_m": 14.0,
+    "width_m": 14.0,
+    "relief_amplitude_cm": 123.4,
+    "snr_sigma": 10.56,
+    "radial_or_ortho_score": 0.901,
+    "mean_slope_deg": 8.26,
+    "tile_mad_cm": 10.18,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.744,
+    "data_sources": [
+      "SCOTLAND_LIDAR_1m",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 13.261,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 0.178,
+      "raw_log_bf": 14.324,
+      "calibrated_log_bf": 1.5226,
+      "posterior_prob": 0.8209,
+      "radial_or_ortho_score": 0.901,
+      "snr_sigma": 10.56
+    },
+    "raw_log_bf": 14.324,
+    "posterior_prob": 0.8209,
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 55.2,
+      "azimuth_coverage": 1.0,
+      "compactness": 0.975,
+      "plow_fft_score": 0.0,
+      "mean_slope_deg": 8.26,
+      "tile_mad_cm": 10.18,
+      "from_rect_v2": false,
+      "full_window_canopy_fraction": 0.734,
+      "s2_features": {
+        "delta_ndvi_z": 0.0,
+        "ndre_z": 0.0,
+        "swir_soil_z": 0.0,
+        "persistence": 0.0,
+        "ndvi_dry_local": 0.0,
+        "ndvi_dry_tile_p90": 0.0
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "KILLED_MODERN",
+    "redteam_reason": "Visual audit (SRSP 1m VAT/SLRM + Esri optical): modern farmstead buildings, access lane, and agricultural yard embankment in Dumfries & Galloway.",
+    "plate_path": "docs/plates/CHT-SC-709.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-SC-709.npz",
+    "patch_path": "data/processed/patches/CHT-SC-709.npz",
+    "detector_template_m": 14.0,
+    "visual_inspected": true,
+    "visual_audit_timestamp": "2026-12-14T12:42:32Z",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [
+        "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=14.0x, λ≈9.65m) — inspect for plowing/drains"
+      ],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.728,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "WARN",
+          "fft_stripe_ratio": 14.02,
+          "dominant_wavelength_m": 9.65,
+          "center_pivot_flag": false,
+          "reason": "Strong directional FFT stripe periodicity (anisotropy=14.0x, λ≈9.65m) — inspect for plowing/drains"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 1.91,
+          "core_max_neg_m": 0.66,
+          "core_max_pos_m": 1.29,
+          "snr_sigma": 10.56,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    }
   },
   {
     "theater": "MENA_ARID",
@@ -26052,6 +28040,110 @@
     "visual_inspected": true
   },
   {
+    "theater": "MENA_ARID",
+    "country": "Jordan",
+    "region": "Harrat al-Sham - Jabal Qurma East-Central Wheel Field",
+    "zone_id": "W10-JO-23",
+    "corridor": "Harrat al-Sham - Jabal Qurma East-Central Wheel Field",
+    "wave": "v3.2_meridian_wave10",
+    "lat": 31.763734,
+    "lon": 37.356646,
+    "morphology": "desert_kite",
+    "archetype": "desert_kite",
+    "diameter_or_length_m": 18.0,
+    "diameter_m": 18.0,
+    "width_m": 18.0,
+    "relief_amplitude_cm": 5.7,
+    "snr_sigma": 9.14,
+    "radial_or_ortho_score": 0.784,
+    "mean_slope_deg": 0.96,
+    "patch_exg": -0.0537,
+    "canopy_occluded": false,
+    "data_sources": [
+      "Esri_z18_0.51m_Optical",
+      "Sentinel1_RTC_SAR",
+      "COP_DEM_GLO30"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 0.0,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 13.132,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 14.149,
+      "calibrated_log_bf": 1.4956,
+      "posterior_prob": 0.8169,
+      "radial_or_ortho_score": 0.784,
+      "snr_sigma": 9.14
+    },
+    "raw_log_bf": 14.149,
+    "posterior_prob": 0.8169,
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "KILLED_NATURAL",
+    "redteam_reason": "Visual audit (Esri z18 0.50m + S1 SAR): natural vegetated braided desert wadi channel in Jabal Qurma.",
+    "candidate_id": "CHT-MENA-707",
+    "plate_path": "docs/plates/CHT-MENA-707.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-MENA-707.npz",
+    "patch_path": "data/processed/patches/CHT-MENA-707.npz",
+    "detector_template_m": 18.0,
+    "visual_inspected": true,
+    "visual_audit_timestamp": "2026-12-14T12:42:32Z",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.0,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 0.0,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": null,
+          "core_max_neg_m": 0.0,
+          "core_max_pos_m": 0.0,
+          "snr_sigma": 9.14,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    }
+  },
+  {
     "candidate_id": "CHT-NL-102",
     "theater": "NETHERLANDS_AHN4",
     "country": "Netherlands",
@@ -26572,6 +28664,110 @@
           "core_max_neg_m": 0.47,
           "core_max_pos_m": 0.15,
           "snr_sigma": 9.1,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    }
+  },
+  {
+    "theater": "MENA_ARID",
+    "country": "Saudi Arabia",
+    "region": "Harrat Khaybar - North-Central Basalt Pendant Field",
+    "zone_id": "W10-SA-04",
+    "corridor": "Harrat Khaybar - North-Central Basalt Pendant Field",
+    "wave": "v3.2_meridian_wave10",
+    "lat": 26.043968,
+    "lon": 40.04191,
+    "morphology": "arid_stone_enclosure",
+    "archetype": "arid_stone_enclosure",
+    "diameter_or_length_m": 18.0,
+    "diameter_m": 18.0,
+    "width_m": 18.0,
+    "relief_amplitude_cm": 26.3,
+    "snr_sigma": 11.7,
+    "radial_or_ortho_score": 0.85,
+    "mean_slope_deg": 2.26,
+    "patch_exg": 0.0015,
+    "canopy_occluded": false,
+    "data_sources": [
+      "Esri_z17_1.07m_Optical",
+      "Sentinel1_RTC_SAR",
+      "COP_DEM_GLO30"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 0.0,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 13.109,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 14.126,
+      "calibrated_log_bf": 1.4921,
+      "posterior_prob": 0.8164,
+      "radial_or_ortho_score": 0.85,
+      "snr_sigma": 11.7
+    },
+    "raw_log_bf": 14.126,
+    "posterior_prob": 0.8164,
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "KILLED_NATURAL",
+    "redteam_reason": "Visual audit (Esri z17 1.07m + S1 SAR): bright oval natural silt pan (qa') inside Harrat Khaybar lava depression; full-plate zoom shows no masonry walls.",
+    "candidate_id": "CHT-MENA-708",
+    "plate_path": "docs/plates/CHT-MENA-708.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-MENA-708.npz",
+    "patch_path": "data/processed/patches/CHT-MENA-708.npz",
+    "detector_template_m": 18.0,
+    "visual_inspected": true,
+    "visual_audit_timestamp": "2026-12-14T12:42:32Z",
+    "mundane_null_audit": {
+      "auto_triage": "AUTO_KILL_MODERN",
+      "auto_reason": "Arid green vegetation disk detected (likely modern center-pivot irrigation)",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.724,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "KILL",
+          "fft_stripe_ratio": 0.0,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": true,
+          "reason": "Arid green vegetation disk detected (likely modern center-pivot irrigation)"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": null,
+          "core_max_neg_m": 0.0,
+          "core_max_pos_m": 0.0,
+          "snr_sigma": 11.7,
           "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
         },
         "H_forestry_track": {
@@ -28129,6 +30325,233 @@
     "cleared_provisional_gate": true,
     "visual_audit_timestamp": "2026-12-14T04:03:13Z",
     "visual_inspected": true
+  },
+  {
+    "candidate_id": "CHT-FR-702",
+    "theater": "FRANCE_LIDAR_HD",
+    "country": "France",
+    "region": "Burgundy — Chatillonais Plateau (Leuglay Woods)",
+    "zone_id": "W10-FR17",
+    "corridor": "Chatillonais Limestone Plateau",
+    "wave": "v3.2_meridian_wave10",
+    "lat": 47.803467,
+    "lon": 4.844134,
+    "morphology": "rectilinear_enclosure",
+    "archetype": "rectilinear_enclosure",
+    "diameter_or_length_m": 44.0,
+    "diameter_m": 44.0,
+    "width_m": 31.0,
+    "relief_amplitude_cm": 58.8,
+    "snr_sigma": 9.96,
+    "radial_or_ortho_score": 0.89,
+    "mean_slope_deg": 3.38,
+    "tile_mad_cm": 4.13,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.99,
+    "data_sources": [
+      "FR_IGN_LIDAR_HD_05m",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 11.474,
+      "family_b_cropmark_bf": 1.17,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 14.066,
+      "calibrated_log_bf": 1.4828,
+      "posterior_prob": 0.815,
+      "radial_or_ortho_score": 0.89,
+      "snr_sigma": 9.96
+    },
+    "raw_log_bf": 14.066,
+    "posterior_prob": 0.815,
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 10.0,
+      "azimuth_coverage": 1.0,
+      "compactness": 0.705,
+      "plow_fft_score": 0.0,
+      "mean_slope_deg": 3.38,
+      "tile_mad_cm": 4.13,
+      "from_rect_v2": true,
+      "full_window_canopy_fraction": 0.992,
+      "s2_features": {
+        "delta_ndvi_z": -0.398,
+        "ndre_z": -0.764,
+        "swir_soil_z": -0.24,
+        "persistence": 1.0,
+        "ndvi_dry_local": 0.543,
+        "ndvi_dry_tile_p90": 0.613
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "KILLED_MODERN",
+    "redteam_reason": "Visual audit (IGN LiDAR HD 0.5m): straight parallel forestry tracks and woodland parcel boundary walls on Chatillonais Plateau.",
+    "plate_path": "docs/plates/CHT-FR-702.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-FR-702.npz",
+    "patch_path": "data/processed/patches/CHT-FR-702.npz",
+    "detector_template_m": 44.0,
+    "visual_inspected": true,
+    "visual_audit_timestamp": "2026-12-14T12:42:32Z",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.983,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 7.25,
+          "dominant_wavelength_m": 14.24,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 1.65,
+          "core_max_neg_m": 0.24,
+          "core_max_pos_m": 0.32,
+          "snr_sigma": 9.96,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    }
+  },
+  {
+    "theater": "MENA_ARID",
+    "country": "Saudi Arabia",
+    "region": "Harrat Khaybar - West-Southwest Basalt Harra",
+    "zone_id": "W10-SA-10",
+    "corridor": "Harrat Khaybar - West-Southwest Basalt Harra",
+    "wave": "v3.2_meridian_wave10",
+    "lat": 25.744796,
+    "lon": 39.916415,
+    "morphology": "arid_stone_enclosure",
+    "archetype": "arid_stone_enclosure",
+    "diameter_or_length_m": 28.0,
+    "diameter_m": 28.0,
+    "width_m": 28.0,
+    "relief_amplitude_cm": 11.6,
+    "snr_sigma": 7.28,
+    "radial_or_ortho_score": 0.753,
+    "mean_slope_deg": 3.03,
+    "patch_exg": -0.0119,
+    "canopy_occluded": false,
+    "data_sources": [
+      "Esri_z17_1.08m_Optical",
+      "Sentinel1_RTC_SAR",
+      "COP_DEM_GLO30"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 0.0,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 13.045,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 14.062,
+      "calibrated_log_bf": 1.4822,
+      "posterior_prob": 0.8149,
+      "radial_or_ortho_score": 0.753,
+      "snr_sigma": 7.28
+    },
+    "raw_log_bf": 14.062,
+    "posterior_prob": 0.8149,
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "KILLED_NATURAL",
+    "redteam_reason": "Visual audit (Esri z17 1.07m + S1 SAR): natural oval pale qa' playa depression surrounded by dark Harrat Khaybar basalt flow.",
+    "candidate_id": "CHT-MENA-709",
+    "plate_path": "docs/plates/CHT-MENA-709.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-MENA-709.npz",
+    "patch_path": "data/processed/patches/CHT-MENA-709.npz",
+    "detector_template_m": 28.0,
+    "visual_inspected": true,
+    "visual_audit_timestamp": "2026-12-14T12:42:32Z",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.041,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 0.0,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": null,
+          "core_max_neg_m": 0.0,
+          "core_max_pos_m": 0.0,
+          "snr_sigma": 7.28,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    }
   },
   {
     "candidate_id": "CHT-BE-506",
@@ -29945,6 +32368,129 @@
     "visual_inspected": true
   },
   {
+    "candidate_id": "CHT-SC-710",
+    "theater": "SCOTLAND_LIDAR_1M",
+    "country": "Scotland (UK)",
+    "region": "Aberdeenshire",
+    "zone_id": "W10-SC21",
+    "corridor": "Deeside - Kincardine O'Neil / Torphins woods",
+    "wave": "v3.2_meridian_wave10",
+    "lat": 57.104463,
+    "lon": -2.633066,
+    "morphology": "barrow_mound",
+    "archetype": "barrow_mound",
+    "diameter_or_length_m": 14.0,
+    "diameter_m": 14.0,
+    "width_m": 14.0,
+    "relief_amplitude_cm": 71.0,
+    "snr_sigma": 13.48,
+    "radial_or_ortho_score": 0.835,
+    "mean_slope_deg": 6.58,
+    "tile_mad_cm": 8.05,
+    "canopy_occluded": false,
+    "canopy_fraction": 0.917,
+    "data_sources": [
+      "SCOTLAND_LIDAR_1m",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 12.854,
+      "family_b_cropmark_bf": 0.071,
+      "family_c_sar_optical_bf": 0.0,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 13.923,
+      "calibrated_log_bf": 1.4609,
+      "posterior_prob": 0.8117,
+      "radial_or_ortho_score": 0.835,
+      "snr_sigma": 13.48
+    },
+    "raw_log_bf": 13.923,
+    "posterior_prob": 0.8117,
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 25.9,
+      "azimuth_coverage": 1.0,
+      "compactness": 0.959,
+      "plow_fft_score": 0.0,
+      "mean_slope_deg": 6.58,
+      "tile_mad_cm": 8.05,
+      "from_rect_v2": false,
+      "full_window_canopy_fraction": 0.964,
+      "s2_features": {
+        "delta_ndvi_z": -1.252,
+        "ndre_z": -0.044,
+        "swir_soil_z": 0.403,
+        "persistence": 0.333,
+        "ndvi_dry_local": 0.502,
+        "ndvi_dry_tile_p90": 0.648
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "KILLED_MODERN",
+    "redteam_reason": "Visual audit (SRSP 1m VAT/SLRM + Esri optical): modern agricultural dry-stone field boundary dike and treeline embankment in Aberdeenshire.",
+    "plate_path": "docs/plates/CHT-SC-710.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-SC-710.npz",
+    "patch_path": "data/processed/patches/CHT-SC-710.npz",
+    "detector_template_m": 14.0,
+    "visual_inspected": true,
+    "visual_audit_timestamp": "2026-12-14T12:42:32Z",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.96,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 6.42,
+          "dominant_wavelength_m": 13.97,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 1.33,
+          "core_max_neg_m": 0.18,
+          "core_max_pos_m": 0.37,
+          "snr_sigma": 13.48,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    }
+  },
+  {
     "candidate_id": "CHT-FR-007",
     "theater": "FRANCE_LIDAR_HD",
     "country": "France",
@@ -30382,6 +32928,221 @@
     "visual_inspected": true
   },
   {
+    "theater": "MENA_ARID",
+    "country": "Jordan",
+    "region": "Harrat al-Sham - Ruwayshid West-Central Harra Fringe",
+    "zone_id": "W10-JO-07",
+    "corridor": "Harrat al-Sham - Ruwayshid West-Central Harra Fringe",
+    "wave": "v3.2_meridian_wave10",
+    "lat": 32.423644,
+    "lon": 37.985549,
+    "morphology": "arid_stone_enclosure",
+    "archetype": "desert_kite",
+    "diameter_or_length_m": 48.0,
+    "diameter_m": 18.0,
+    "width_m": 36.0,
+    "relief_amplitude_cm": 23.5,
+    "snr_sigma": 10.82,
+    "radial_or_ortho_score": 0.76,
+    "mean_slope_deg": 0.37,
+    "patch_exg": -0.0011,
+    "canopy_occluded": false,
+    "data_sources": [
+      "Esri_z18_0.50m_Optical",
+      "Sentinel1_RTC_SAR",
+      "COP_DEM_GLO30"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 0.0,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 12.869,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 13.886,
+      "calibrated_log_bf": 1.4552,
+      "posterior_prob": 0.8108,
+      "radial_or_ortho_score": 0.76,
+      "snr_sigma": 10.82
+    },
+    "raw_log_bf": 13.886,
+    "posterior_prob": 0.8108,
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "IRONCLAD_SURVIVOR",
+    "redteam_reason": "Visual audit (Esri z18 0.50m + S1 RTC SAR): textbook multi-cellular basalt dry-stone compound (48.0x36.0m footprint, ~8-10 dark stone-walled chambers/pens around pale interior courtyards) in pristine Jordanian Ruwayshid harra (BF=13.89, P=0.811, SNR=10.82s, sym=0.76).",
+    "candidate_id": "CHT-MENA-710",
+    "plate_path": "docs/plates/CHT-MENA-710.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-MENA-710.npz",
+    "patch_path": "data/processed/patches/CHT-MENA-710.npz",
+    "detector_template_m": 18.0,
+    "visual_inspected": true,
+    "visual_audit_timestamp": "2026-12-14T12:42:32Z",
+    "mundane_null_audit": {
+      "auto_triage": "AUTO_KILL_MODERN",
+      "auto_reason": "Arid green vegetation disk detected (likely modern center-pivot irrigation)",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.487,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "KILL",
+          "fft_stripe_ratio": 0.0,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": true,
+          "reason": "Arid green vegetation disk detected (likely modern center-pivot irrigation)"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": null,
+          "core_max_neg_m": 0.0,
+          "core_max_pos_m": 0.0,
+          "snr_sigma": 10.82,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "cleared_frozen_ironclad_gate": true,
+    "cleared_provisional_gate": true,
+    "tier": "TIER_1_IRONCLAD",
+    "tier_label": "Tier-1 Ironclad"
+  },
+  {
+    "theater": "MENA_ARID",
+    "country": "Saudi Arabia",
+    "region": "Harrat Khaybar - Central-East Kite & Mustatil Plain",
+    "zone_id": "W10-SA-01",
+    "corridor": "Harrat Khaybar - Central-East Kite & Mustatil Plain",
+    "wave": "v3.2_meridian_wave10",
+    "lat": 25.837533,
+    "lon": 40.156226,
+    "morphology": "desert_kite",
+    "archetype": "desert_kite",
+    "diameter_or_length_m": 82.0,
+    "diameter_m": 28.0,
+    "width_m": 36.0,
+    "relief_amplitude_cm": 44.1,
+    "snr_sigma": 11.93,
+    "radial_or_ortho_score": 0.69,
+    "mean_slope_deg": 2.49,
+    "patch_exg": -0.0345,
+    "canopy_occluded": false,
+    "data_sources": [
+      "Esri_z17_1.07m_Optical",
+      "COP_DEM_GLO30"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 0.0,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 12.869,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 13.885,
+      "calibrated_log_bf": 1.4551,
+      "posterior_prob": 0.8108,
+      "radial_or_ortho_score": 0.69,
+      "snr_sigma": 11.93
+    },
+    "raw_log_bf": 13.885,
+    "posterior_prob": 0.8108,
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "IRONCLAD_SURVIVOR",
+    "redteam_reason": "Visual audit (Esri z17 1.07m + Optical Wall-Edge Gradient): first Saudi Arabian Tier-1 discovery — monumental basalt funerary pendant / keyhole-tailed enclosure (82.0x36.0m total length, triangular cleared head with integrated ~16m circular basalt ring-cairn chamber and dead-straight ~65m southern stone tail/avenue) in Harrat Khaybar (BF=13.88, P=0.811, SNR=11.93s, sym=0.69).",
+    "candidate_id": "CHT-MENA-711",
+    "plate_path": "docs/plates/CHT-MENA-711.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-MENA-711.npz",
+    "patch_path": "data/processed/patches/CHT-MENA-711.npz",
+    "detector_template_m": 28.0,
+    "visual_inspected": true,
+    "visual_audit_timestamp": "2026-12-14T12:42:32Z",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.004,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 0.0,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": null,
+          "core_max_neg_m": 0.0,
+          "core_max_pos_m": 0.0,
+          "snr_sigma": 11.93,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    },
+    "cleared_frozen_ironclad_gate": true,
+    "cleared_provisional_gate": true,
+    "tier": "TIER_1_IRONCLAD",
+    "tier_label": "Tier-1 Ironclad"
+  },
+  {
     "candidate_id": "CHT-DE-010",
     "theater": "GERMANY_NRW_DGM",
     "country": "Germany",
@@ -30506,6 +33267,110 @@
     "dedup_hit": null,
     "visual_audit_timestamp": "2026-12-13T22:01:01Z",
     "visual_inspected": true
+  },
+  {
+    "theater": "MENA_ARID",
+    "country": "Jordan",
+    "region": "Harrat al-Sham - Jabal Qurma East-Central Wheel Field",
+    "zone_id": "W10-JO-23",
+    "corridor": "Harrat al-Sham - Jabal Qurma East-Central Wheel Field",
+    "wave": "v3.2_meridian_wave10",
+    "lat": 31.76102,
+    "lon": 37.355653,
+    "morphology": "desert_kite",
+    "archetype": "desert_kite",
+    "diameter_or_length_m": 18.0,
+    "diameter_m": 18.0,
+    "width_m": 18.0,
+    "relief_amplitude_cm": 5.3,
+    "snr_sigma": 8.31,
+    "radial_or_ortho_score": 0.814,
+    "mean_slope_deg": 1.02,
+    "patch_exg": -0.051,
+    "canopy_occluded": false,
+    "data_sources": [
+      "Esri_z18_0.51m_Optical",
+      "Sentinel1_RTC_SAR",
+      "COP_DEM_GLO30"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 0.0,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 12.862,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 13.879,
+      "calibrated_log_bf": 1.4541,
+      "posterior_prob": 0.8106,
+      "radial_or_ortho_score": 0.814,
+      "snr_sigma": 8.31
+    },
+    "raw_log_bf": 13.879,
+    "posterior_prob": 0.8106,
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "KILLED_NATURAL",
+    "redteam_reason": "Visual audit (Esri z18 0.50m + S1 SAR): natural vegetated braided wadi channel with desert scrub in Jabal Qurma.",
+    "candidate_id": "CHT-MENA-712",
+    "plate_path": "docs/plates/CHT-MENA-712.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-MENA-712.npz",
+    "patch_path": "data/processed/patches/CHT-MENA-712.npz",
+    "detector_template_m": 18.0,
+    "visual_inspected": true,
+    "visual_audit_timestamp": "2026-12-14T12:42:32Z",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.005,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 0.0,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": null,
+          "core_max_neg_m": 0.0,
+          "core_max_pos_m": 0.0,
+          "snr_sigma": 8.31,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    }
   },
   {
     "candidate_id": "CHT-BB-508",
@@ -31663,6 +34528,129 @@
     "visual_inspected": true
   },
   {
+    "candidate_id": "CHT-FR-703",
+    "theater": "FRANCE_LIDAR_HD",
+    "country": "France",
+    "region": "Alsace — Foret de Haguenau Far-East (Soufflenheim)",
+    "zone_id": "W10-FR03",
+    "corridor": "Haguenau Alluvial Terrace",
+    "wave": "v3.2_meridian_wave10",
+    "lat": 48.854174,
+    "lon": 7.952788,
+    "morphology": "rectilinear_enclosure",
+    "archetype": "rectilinear_enclosure",
+    "diameter_or_length_m": 44.0,
+    "diameter_m": 44.0,
+    "width_m": 31.0,
+    "relief_amplitude_cm": 84.0,
+    "snr_sigma": 12.1,
+    "radial_or_ortho_score": 0.727,
+    "mean_slope_deg": 3.41,
+    "tile_mad_cm": 7.81,
+    "canopy_occluded": true,
+    "canopy_fraction": 1.0,
+    "data_sources": [
+      "FR_IGN_LIDAR_HD_05m",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 11.183,
+      "family_b_cropmark_bf": 1.17,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 13.774,
+      "calibrated_log_bf": 1.438,
+      "posterior_prob": 0.8081,
+      "radial_or_ortho_score": 0.727,
+      "snr_sigma": 12.1
+    },
+    "raw_log_bf": 13.774,
+    "posterior_prob": 0.8081,
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 18.9,
+      "azimuth_coverage": 0.75,
+      "compactness": 0.705,
+      "plow_fft_score": 0.09,
+      "mean_slope_deg": 3.41,
+      "tile_mad_cm": 7.81,
+      "from_rect_v2": true,
+      "full_window_canopy_fraction": 1.0,
+      "s2_features": {
+        "delta_ndvi_z": 0.918,
+        "ndre_z": 0.653,
+        "swir_soil_z": 0.681,
+        "persistence": 1.0,
+        "ndvi_dry_local": 0.55,
+        "ndvi_dry_tile_p90": 0.553
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "KILLED_MODERN",
+    "redteam_reason": "Visual audit (IGN LiDAR HD 0.5m): textbook straight forestry road X-intersection in Foret de Haguenau.",
+    "plate_path": "docs/plates/CHT-FR-703.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-FR-703.npz",
+    "patch_path": "data/processed/patches/CHT-FR-703.npz",
+    "detector_template_m": 44.0,
+    "visual_inspected": true,
+    "visual_audit_timestamp": "2026-12-14T12:42:32Z",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.994,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 4.13,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 0.9,
+          "core_max_neg_m": 0.62,
+          "core_max_pos_m": 0.47,
+          "snr_sigma": 12.1,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    }
+  },
+  {
     "theater": "MENA_ARID",
     "country": "Jordan",
     "region": "Harrat al-Sham - Wisad Pools Far-North Basalt Wheel Field",
@@ -32243,6 +35231,129 @@
     "cleared_provisional_gate": true,
     "tier": "TIER_1_IRONCLAD",
     "tier_label": "Tier 1 · Ironclad"
+  },
+  {
+    "candidate_id": "CHT-FR-704",
+    "theater": "FRANCE_LIDAR_HD",
+    "country": "France",
+    "region": "Alsace — Foret de Haguenau North-Central-West",
+    "zone_id": "W10-FR26",
+    "corridor": "Haguenau Alluvial Terrace",
+    "wave": "v3.2_meridian_wave10",
+    "lat": 48.867059,
+    "lon": 7.789618,
+    "morphology": "rectilinear_enclosure",
+    "archetype": "rectilinear_enclosure",
+    "diameter_or_length_m": 44.0,
+    "diameter_m": 44.0,
+    "width_m": 31.0,
+    "relief_amplitude_cm": 126.9,
+    "snr_sigma": 13.47,
+    "radial_or_ortho_score": 0.709,
+    "mean_slope_deg": 2.85,
+    "tile_mad_cm": 6.14,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.971,
+    "data_sources": [
+      "FR_IGN_LIDAR_HD_05m",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 11.45,
+      "family_b_cropmark_bf": 0.72,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 13.743,
+      "calibrated_log_bf": 1.4332,
+      "posterior_prob": 0.8074,
+      "radial_or_ortho_score": 0.709,
+      "snr_sigma": 13.47
+    },
+    "raw_log_bf": 13.743,
+    "posterior_prob": 0.8074,
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 19.7,
+      "azimuth_coverage": 0.75,
+      "compactness": 0.705,
+      "plow_fft_score": 0.0,
+      "mean_slope_deg": 2.85,
+      "tile_mad_cm": 6.14,
+      "from_rect_v2": true,
+      "full_window_canopy_fraction": 0.98,
+      "s2_features": {
+        "delta_ndvi_z": 0.83,
+        "ndre_z": 0.65,
+        "swir_soil_z": 0.295,
+        "persistence": 0.75,
+        "ndvi_dry_local": 0.594,
+        "ndvi_dry_tile_p90": 0.601
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "KILLED_MODERN",
+    "redteam_reason": "Visual audit (IGN LiDAR HD 0.5m): textbook right-angle forestry road and drainage canal T-junction in Foret de Haguenau.",
+    "plate_path": "docs/plates/CHT-FR-704.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-FR-704.npz",
+    "patch_path": "data/processed/patches/CHT-FR-704.npz",
+    "detector_template_m": 44.0,
+    "visual_inspected": true,
+    "visual_audit_timestamp": "2026-12-14T12:42:32Z",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.943,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 7.05,
+          "dominant_wavelength_m": 8.23,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 2.35,
+          "core_max_neg_m": 0.82,
+          "core_max_pos_m": 0.74,
+          "snr_sigma": 13.47,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    }
   },
   {
     "candidate_id": "CHT-CH-017",
@@ -33466,6 +36577,110 @@
     "visual_inspected": true
   },
   {
+    "theater": "MENA_ARID",
+    "country": "Jordan",
+    "region": "Harrat al-Sham - Wisad Pools West-Southwest Basalt Shelf",
+    "zone_id": "W10-JO-31",
+    "corridor": "Harrat al-Sham - Wisad Pools West-Southwest Basalt Shelf",
+    "wave": "v3.2_meridian_wave10",
+    "lat": 31.931197,
+    "lon": 37.461037,
+    "morphology": "desert_kite",
+    "archetype": "desert_kite",
+    "diameter_or_length_m": 18.0,
+    "diameter_m": 18.0,
+    "width_m": 18.0,
+    "relief_amplitude_cm": 15.8,
+    "snr_sigma": 6.96,
+    "radial_or_ortho_score": 0.657,
+    "mean_slope_deg": 0.43,
+    "patch_exg": -0.0553,
+    "canopy_occluded": false,
+    "data_sources": [
+      "Esri_z18_0.51m_Optical",
+      "Sentinel1_RTC_SAR",
+      "COP_DEM_GLO30"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 0.0,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 12.636,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 13.653,
+      "calibrated_log_bf": 1.4193,
+      "posterior_prob": 0.8052,
+      "radial_or_ortho_score": 0.657,
+      "snr_sigma": 6.96
+    },
+    "raw_log_bf": 13.653,
+    "posterior_prob": 0.8052,
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "KILLED_NATURAL",
+    "redteam_reason": "Visual audit (Esri z18 0.50m + S1 SAR): natural pale qa' silt patch and basalt talus margin near Wisad Pools without discrete stone enclosure walls.",
+    "candidate_id": "CHT-MENA-713",
+    "plate_path": "docs/plates/CHT-MENA-713.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-MENA-713.npz",
+    "patch_path": "data/processed/patches/CHT-MENA-713.npz",
+    "detector_template_m": 18.0,
+    "visual_inspected": true,
+    "visual_audit_timestamp": "2026-12-14T12:42:32Z",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.002,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 0.0,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": null,
+          "core_max_neg_m": 0.0,
+          "core_max_pos_m": 0.0,
+          "snr_sigma": 6.96,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    }
+  },
+  {
     "candidate_id": "CHT-WA-005",
     "theater": "WALES_LIDAR_1M",
     "country": "United Kingdom (Wales)",
@@ -34643,6 +37858,110 @@
   },
   {
     "theater": "MENA_ARID",
+    "country": "Jordan",
+    "region": "Harrat al-Sham - Qasr Burqu East-Northeast Basalt Plain",
+    "zone_id": "W10-JO-33",
+    "corridor": "Harrat al-Sham - Qasr Burqu East-Northeast Basalt Plain",
+    "wave": "v3.2_meridian_wave10",
+    "lat": 32.687848,
+    "lon": 38.04202,
+    "morphology": "arid_stone_enclosure",
+    "archetype": "arid_stone_enclosure",
+    "diameter_or_length_m": 28.0,
+    "diameter_m": 28.0,
+    "width_m": 24.0,
+    "relief_amplitude_cm": 13.5,
+    "snr_sigma": 14.13,
+    "radial_or_ortho_score": 0.676,
+    "mean_slope_deg": 1.11,
+    "patch_exg": -0.1304,
+    "canopy_occluded": false,
+    "data_sources": [
+      "Esri_z18_0.50m_Optical",
+      "Sentinel1_RTC_SAR",
+      "COP_DEM_GLO30"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 0.0,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 12.572,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 13.589,
+      "calibrated_log_bf": 1.4095,
+      "posterior_prob": 0.8037,
+      "radial_or_ortho_score": 0.676,
+      "snr_sigma": 14.13
+    },
+    "raw_log_bf": 13.589,
+    "posterior_prob": 0.8037,
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "KILLED_NATURAL",
+    "redteam_reason": "Visual audit (Esri z18 0.50m + S1 SAR): natural dark basalt scree lobes resting on pale silt near Qasr Burqu.",
+    "candidate_id": "CHT-MENA-714",
+    "plate_path": "docs/plates/CHT-MENA-714.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-MENA-714.npz",
+    "patch_path": "data/processed/patches/CHT-MENA-714.npz",
+    "detector_template_m": 28.0,
+    "visual_inspected": true,
+    "visual_audit_timestamp": "2026-12-14T12:42:32Z",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.013,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 0.0,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": null,
+          "core_max_neg_m": 0.0,
+          "core_max_pos_m": 0.0,
+          "snr_sigma": 14.13,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    }
+  },
+  {
+    "theater": "MENA_ARID",
     "country": "Saudi Arabia",
     "region": "Harrat Khaybar - Central-East Lava Kite Field",
     "zone_id": "MENAW5-SA-02",
@@ -35177,6 +38496,131 @@
     "dedup_hit": null,
     "visual_audit_timestamp": "2026-12-13T23:06:07Z",
     "visual_inspected": true
+  },
+  {
+    "candidate_id": "CHT-SC-711",
+    "theater": "SCOTLAND_LIDAR_1M",
+    "country": "Scotland (UK)",
+    "region": "Fife",
+    "zone_id": "W10-SC26",
+    "corridor": "East Neuk - St Andrews / Cameron upland plain",
+    "wave": "v3.2_meridian_wave10",
+    "lat": 56.304995,
+    "lon": -2.816156,
+    "morphology": "rectilinear_enclosure",
+    "archetype": "rectilinear_enclosure",
+    "diameter_or_length_m": 68.0,
+    "diameter_m": 68.0,
+    "width_m": 68.0,
+    "relief_amplitude_cm": 165.4,
+    "snr_sigma": 13.47,
+    "radial_or_ortho_score": 0.681,
+    "mean_slope_deg": 5.31,
+    "tile_mad_cm": 6.64,
+    "canopy_occluded": false,
+    "canopy_fraction": 0.234,
+    "data_sources": [
+      "SCOTLAND_LIDAR_1m",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 11.661,
+      "family_b_cropmark_bf": 1.17,
+      "family_c_sar_optical_bf": 0.0,
+      "family_d_context_bf": 1.162,
+      "raw_log_bf": 13.507,
+      "calibrated_log_bf": 1.3968,
+      "posterior_prob": 0.8017,
+      "radial_or_ortho_score": 0.681,
+      "snr_sigma": 13.47
+    },
+    "raw_log_bf": 13.507,
+    "posterior_prob": 0.8017,
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 29.0,
+      "azimuth_coverage": 0.75,
+      "compactness": 1.0,
+      "plow_fft_score": 0.246,
+      "mean_slope_deg": 5.31,
+      "tile_mad_cm": 6.64,
+      "from_rect_v2": true,
+      "full_window_canopy_fraction": 0.339,
+      "s2_features": {
+        "delta_ndvi_z": -0.002,
+        "ndre_z": 0.807,
+        "swir_soil_z": 0.489,
+        "persistence": 1.0,
+        "ndvi_dry_local": 0.236,
+        "ndvi_dry_tile_p90": 0.446
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": 170.0,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "KILLED_MODERN",
+    "redteam_reason": "Visual audit (SRSP 1m VAT/SLRM + Esri optical): straight modern farm trackway and field-boundary bank across Fife pasture.",
+    "plate_path": "docs/plates/CHT-SC-711.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-SC-711.npz",
+    "patch_path": "data/processed/patches/CHT-SC-711.npz",
+    "detector_template_m": 68.0,
+    "visual_inspected": true,
+    "visual_audit_timestamp": "2026-12-14T12:42:32Z",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [
+        "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=35.2x, λ≈13.07m) — inspect for plowing/drains"
+      ],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": "wikidata_nearest_m",
+          "nearest_m": 170.0,
+          "exclusion_radius_m": 106.2,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.322,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "WARN",
+          "fft_stripe_ratio": 35.18,
+          "dominant_wavelength_m": 13.07,
+          "center_pivot_flag": false,
+          "reason": "Strong directional FFT stripe periodicity (anisotropy=35.2x, λ≈13.07m) — inspect for plowing/drains"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 4.14,
+          "core_max_neg_m": 0.86,
+          "core_max_pos_m": 0.38,
+          "snr_sigma": 13.47,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    }
   },
   {
     "candidate_id": "CHT-CH-005",
@@ -35725,6 +39169,128 @@
     "optical_canopy_frac": 0.007,
     "visual_audit_timestamp": "2026-12-13T17:26:43Z",
     "visual_inspected": true
+  },
+  {
+    "candidate_id": "CHT-SC-712",
+    "theater": "SCOTLAND_LIDAR_1M",
+    "country": "Scotland (UK)",
+    "region": "Fife",
+    "zone_id": "W10-SC24",
+    "corridor": "Eden Valley - Ceres / Peat Inn gentle plateau",
+    "wave": "v3.2_meridian_wave10",
+    "lat": 56.287993,
+    "lon": -2.936015,
+    "morphology": "stepped_platform",
+    "archetype": "stepped_platform",
+    "diameter_or_length_m": 32.0,
+    "diameter_m": 32.0,
+    "width_m": 32.0,
+    "relief_amplitude_cm": 164.1,
+    "snr_sigma": 16.77,
+    "radial_or_ortho_score": 0.76,
+    "mean_slope_deg": 4.35,
+    "tile_mad_cm": 6.63,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.477,
+    "data_sources": [
+      "SCOTLAND_LIDAR_1m",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 11.644,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 13.47,
+      "calibrated_log_bf": 1.3911,
+      "posterior_prob": 0.8008,
+      "radial_or_ortho_score": 0.76,
+      "snr_sigma": 16.77
+    },
+    "raw_log_bf": 13.47,
+    "posterior_prob": 0.8008,
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 14.8,
+      "azimuth_coverage": 0.75,
+      "compactness": 1.0,
+      "plow_fft_score": 0.122,
+      "mean_slope_deg": 4.35,
+      "tile_mad_cm": 6.63,
+      "from_rect_v2": true,
+      "full_window_canopy_fraction": 0.495,
+      "s2_features": {
+        "delta_ndvi_z": 0.0,
+        "ndre_z": 0.0,
+        "swir_soil_z": 0.0,
+        "persistence": 0.0,
+        "ndvi_dry_local": 0.0,
+        "ndvi_dry_tile_p90": 0.0
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "KILLED_MODERN",
+    "redteam_reason": "Visual audit (SRSP 1m VAT/SLRM + Esri optical): straight modern road and drainage channel embankment along woodland margin in Fife.",
+    "plate_path": "docs/plates/CHT-SC-712.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-SC-712.npz",
+    "patch_path": "data/processed/patches/CHT-SC-712.npz",
+    "detector_template_m": 32.0,
+    "visual_inspected": true,
+    "visual_audit_timestamp": "2026-12-14T12:42:32Z",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.542,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 2.89,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 4.84,
+          "core_max_neg_m": 0.99,
+          "core_max_pos_m": 0.71,
+          "snr_sigma": 16.77,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    }
   },
   {
     "candidate_id": "CHT-EE-209",
@@ -36436,6 +40002,110 @@
     "dedup_hit": null,
     "visual_audit_timestamp": "2026-12-13T22:01:01Z",
     "visual_inspected": true
+  },
+  {
+    "theater": "MENA_ARID",
+    "country": "Jordan",
+    "region": "Harrat al-Sham - Wadi Qattafi Far-South Basalt Mesa",
+    "zone_id": "W10-JO-22",
+    "corridor": "Harrat al-Sham - Wadi Qattafi Far-South Basalt Mesa",
+    "wave": "v3.2_meridian_wave10",
+    "lat": 31.785774,
+    "lon": 37.387942,
+    "morphology": "arid_stone_enclosure",
+    "archetype": "arid_stone_enclosure",
+    "diameter_or_length_m": 18.0,
+    "diameter_m": 18.0,
+    "width_m": 18.0,
+    "relief_amplitude_cm": 13.9,
+    "snr_sigma": 10.25,
+    "radial_or_ortho_score": 0.71,
+    "mean_slope_deg": 0.32,
+    "patch_exg": -0.0905,
+    "canopy_occluded": false,
+    "data_sources": [
+      "Esri_z18_0.51m_Optical",
+      "Sentinel1_RTC_SAR",
+      "COP_DEM_GLO30"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 0.0,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 12.386,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 13.403,
+      "calibrated_log_bf": 1.3808,
+      "posterior_prob": 0.7991,
+      "radial_or_ortho_score": 0.71,
+      "snr_sigma": 10.25
+    },
+    "raw_log_bf": 13.403,
+    "posterior_prob": 0.7991,
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "KILLED_NATURAL",
+    "redteam_reason": "Visual audit (Esri z18 0.50m + S1 SAR): natural basalt boulder outcrop and scrub cluster along pale Wadi Qattafi margin.",
+    "candidate_id": "CHT-MENA-715",
+    "plate_path": "docs/plates/CHT-MENA-715.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-MENA-715.npz",
+    "patch_path": "data/processed/patches/CHT-MENA-715.npz",
+    "detector_template_m": 18.0,
+    "visual_inspected": true,
+    "visual_audit_timestamp": "2026-12-14T12:42:32Z",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.0,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 0.0,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": null,
+          "core_max_neg_m": 0.0,
+          "core_max_pos_m": 0.0,
+          "snr_sigma": 10.25,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    }
   },
   {
     "theater": "MENA_ARID",
@@ -40027,6 +43697,129 @@
     "visual_inspected": true
   },
   {
+    "candidate_id": "CHT-FR-705",
+    "theater": "FRANCE_LIDAR_HD",
+    "country": "France",
+    "region": "Alsace — Foret de Haguenau Far-Northeast (Betschdorf)",
+    "zone_id": "W10-FR09",
+    "corridor": "Haguenau Alluvial Terrace",
+    "wave": "v3.2_meridian_wave10",
+    "lat": 48.885666,
+    "lon": 7.924109,
+    "morphology": "rectilinear_enclosure",
+    "archetype": "rectilinear_enclosure",
+    "diameter_or_length_m": 48.0,
+    "diameter_m": 48.0,
+    "width_m": 48.0,
+    "relief_amplitude_cm": 60.3,
+    "snr_sigma": 10.38,
+    "radial_or_ortho_score": 0.756,
+    "mean_slope_deg": 3.17,
+    "tile_mad_cm": 6.18,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.995,
+    "data_sources": [
+      "FR_IGN_LIDAR_HD_05m",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 10.694,
+      "family_b_cropmark_bf": 0.828,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 13.057,
+      "calibrated_log_bf": 1.3276,
+      "posterior_prob": 0.7904,
+      "radial_or_ortho_score": 0.756,
+      "snr_sigma": 10.38
+    },
+    "raw_log_bf": 13.057,
+    "posterior_prob": 0.7904,
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 15.3,
+      "azimuth_coverage": 0.75,
+      "compactness": 1.0,
+      "plow_fft_score": 0.0,
+      "mean_slope_deg": 3.17,
+      "tile_mad_cm": 6.18,
+      "from_rect_v2": true,
+      "full_window_canopy_fraction": 0.997,
+      "s2_features": {
+        "delta_ndvi_z": 1.28,
+        "ndre_z": 0.747,
+        "swir_soil_z": 0.348,
+        "persistence": 0.75,
+        "ndvi_dry_local": 0.583,
+        "ndvi_dry_tile_p90": 0.576
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": 313.0,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "KILLED_MODERN",
+    "redteam_reason": "Visual audit (IGN LiDAR HD 0.5m): straight forestry road and drainage ditch junction in Foret de Haguenau.",
+    "plate_path": "docs/plates/CHT-FR-705.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-FR-705.npz",
+    "patch_path": "data/processed/patches/CHT-FR-705.npz",
+    "detector_template_m": 48.0,
+    "visual_inspected": true,
+    "visual_audit_timestamp": "2026-12-14T12:42:32Z",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": "wikidata_nearest_m",
+          "nearest_m": 313.0,
+          "exclusion_radius_m": 88.2,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 1.0,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 3.07,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 2.08,
+          "core_max_neg_m": 0.42,
+          "core_max_pos_m": 0.34,
+          "snr_sigma": 10.38,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    }
+  },
+  {
     "candidate_id": "CHT-FR-309",
     "theater": "FRANCE_LIDAR_HD",
     "country": "France",
@@ -41260,6 +45053,128 @@
     "visual_inspected": true
   },
   {
+    "candidate_id": "CHT-NL-702",
+    "theater": "NETHERLANDS_AHN4",
+    "country": "Netherlands",
+    "region": "Drenthe — Boswachterij Hooghalen / Westerbork",
+    "zone_id": "W10-NL02",
+    "corridor": "Drenthe Glacial Plateau",
+    "wave": "v3.2_meridian_wave10",
+    "lat": 52.916376,
+    "lon": 6.577472,
+    "morphology": "rectilinear_enclosure",
+    "archetype": "rectilinear_enclosure",
+    "diameter_or_length_m": 68.0,
+    "diameter_m": 68.0,
+    "width_m": 68.0,
+    "relief_amplitude_cm": 48.4,
+    "snr_sigma": 7.94,
+    "radial_or_ortho_score": 0.963,
+    "mean_slope_deg": 2.88,
+    "tile_mad_cm": 5.32,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.823,
+    "data_sources": [
+      "PDOK_AHN4_0.5m_DTM",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 11.12,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 12.946,
+      "calibrated_log_bf": 1.3105,
+      "posterior_prob": 0.7876,
+      "radial_or_ortho_score": 0.963,
+      "snr_sigma": 7.94
+    },
+    "raw_log_bf": 12.946,
+    "posterior_prob": 0.7876,
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 9.7,
+      "azimuth_coverage": 1.0,
+      "compactness": 1.0,
+      "plow_fft_score": 0.0,
+      "mean_slope_deg": 2.88,
+      "tile_mad_cm": 5.32,
+      "from_rect_v2": true,
+      "full_window_canopy_fraction": 0.798,
+      "s2_features": {
+        "delta_ndvi_z": 0.0,
+        "ndre_z": 0.0,
+        "swir_soil_z": 0.0,
+        "persistence": 0.0,
+        "ndvi_dry_local": 0.0,
+        "ndvi_dry_tile_p90": 0.0
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "KILLED_MODERN",
+    "redteam_reason": "Visual audit (PDOK AHN4 0.5m): modern forestry plantation plow-furrows and compartment ditches in Boswachterij Hooghalen.",
+    "plate_path": "docs/plates/CHT-NL-702.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-NL-702.npz",
+    "patch_path": "data/processed/patches/CHT-NL-702.npz",
+    "detector_template_m": 68.0,
+    "visual_inspected": true,
+    "visual_audit_timestamp": "2026-12-14T12:42:32Z",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 106.2,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0002,
+          "optical_canopy_frac": 0.542,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 5.72,
+          "dominant_wavelength_m": 12.65,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 0.76,
+          "core_max_neg_m": 0.23,
+          "core_max_pos_m": 0.27,
+          "snr_sigma": 7.94,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    }
+  },
+  {
     "candidate_id": "CHT-CH-021",
     "theater": "SWITZERLAND_ALTI3D",
     "country": "Switzerland",
@@ -42390,6 +46305,131 @@
     "visual_inspected": true
   },
   {
+    "candidate_id": "CHT-NL-703",
+    "theater": "NETHERLANDS_AHN4",
+    "country": "Netherlands",
+    "region": "Drenthe — Boswachterij Sleenerzand",
+    "zone_id": "W10-NL18",
+    "corridor": "Drenthe Glacial Plateau",
+    "wave": "v3.2_meridian_wave10",
+    "lat": 52.815778,
+    "lon": 6.766104,
+    "morphology": "rectilinear_enclosure",
+    "archetype": "rectilinear_enclosure",
+    "diameter_or_length_m": 44.0,
+    "diameter_m": 44.0,
+    "width_m": 31.0,
+    "relief_amplitude_cm": 109.3,
+    "snr_sigma": 10.43,
+    "radial_or_ortho_score": 0.686,
+    "mean_slope_deg": 4.24,
+    "tile_mad_cm": 8.07,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.916,
+    "data_sources": [
+      "PDOK_AHN4_0.5m_DTM",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 11.032,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 12.857,
+      "calibrated_log_bf": 1.2968,
+      "posterior_prob": 0.7853,
+      "radial_or_ortho_score": 0.686,
+      "snr_sigma": 10.43
+    },
+    "raw_log_bf": 12.857,
+    "posterior_prob": 0.7853,
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 32.9,
+      "azimuth_coverage": 0.75,
+      "compactness": 0.705,
+      "plow_fft_score": 0.033,
+      "mean_slope_deg": 4.24,
+      "tile_mad_cm": 8.07,
+      "from_rect_v2": true,
+      "full_window_canopy_fraction": 0.824,
+      "s2_features": {
+        "delta_ndvi_z": 0.272,
+        "ndre_z": 0.184,
+        "swir_soil_z": -0.04,
+        "persistence": 0.0,
+        "ndvi_dry_local": 0.505,
+        "ndvi_dry_tile_p90": 0.608
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": 354.9,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "KILLED_MODERN",
+    "redteam_reason": "Visual audit (PDOK AHN4 0.5m): straight modern forestry road and drainage ditch grid in Boswachterij Sleen.",
+    "plate_path": "docs/plates/CHT-NL-703.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-NL-703.npz",
+    "patch_path": "data/processed/patches/CHT-NL-703.npz",
+    "detector_template_m": 44.0,
+    "visual_inspected": true,
+    "visual_audit_timestamp": "2026-12-14T12:42:32Z",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [
+        "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=19.9x, λ≈12.64m) — inspect for plowing/drains"
+      ],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": "osm_historic_nearest_m",
+          "nearest_m": 354.9,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.558,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "WARN",
+          "fft_stripe_ratio": 19.88,
+          "dominant_wavelength_m": 12.64,
+          "center_pivot_flag": false,
+          "reason": "Strong directional FFT stripe periodicity (anisotropy=19.9x, λ≈12.64m) — inspect for plowing/drains"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 0.66,
+          "core_max_neg_m": 0.85,
+          "core_max_pos_m": 0.38,
+          "snr_sigma": 10.43,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    }
+  },
+  {
     "candidate_id": "CHT-WA-506",
     "theater": "WALES_LIDAR_1M",
     "country": "Wales",
@@ -43290,6 +47330,110 @@
   {
     "theater": "MENA_ARID",
     "country": "Jordan",
+    "region": "Harrat al-Sham - Wadi Qattafi West-Central Basalt Plain",
+    "zone_id": "W10-JO-16",
+    "corridor": "Harrat al-Sham - Wadi Qattafi West-Central Basalt Plain",
+    "wave": "v3.2_meridian_wave10",
+    "lat": 31.897137,
+    "lon": 37.288384,
+    "morphology": "arid_stone_enclosure",
+    "archetype": "arid_stone_enclosure",
+    "diameter_or_length_m": 48.0,
+    "diameter_m": 48.0,
+    "width_m": 38.0,
+    "relief_amplitude_cm": 9.8,
+    "snr_sigma": 8.01,
+    "radial_or_ortho_score": 0.664,
+    "mean_slope_deg": 0.39,
+    "patch_exg": -0.0308,
+    "canopy_occluded": false,
+    "data_sources": [
+      "Esri_z18_0.51m_Optical",
+      "Sentinel1_RTC_SAR",
+      "COP_DEM_GLO30"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 0.0,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 11.733,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 12.75,
+      "calibrated_log_bf": 1.2804,
+      "posterior_prob": 0.7825,
+      "radial_or_ortho_score": 0.664,
+      "snr_sigma": 8.01
+    },
+    "raw_log_bf": 12.75,
+    "posterior_prob": 0.7825,
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "KILLED_NATURAL",
+    "redteam_reason": "Visual audit (Esri z18 0.50m + S1 SAR): natural pale silt pockets in Wadi Qattafi basalt lava field without coherent stone walls.",
+    "candidate_id": "CHT-MENA-716",
+    "plate_path": "docs/plates/CHT-MENA-716.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-MENA-716.npz",
+    "patch_path": "data/processed/patches/CHT-MENA-716.npz",
+    "detector_template_m": 48.0,
+    "visual_inspected": true,
+    "visual_audit_timestamp": "2026-12-14T12:42:32Z",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 88.2,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.033,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 0.0,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": null,
+          "core_max_neg_m": 0.0,
+          "core_max_pos_m": 0.0,
+          "snr_sigma": 8.01,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    }
+  },
+  {
+    "theater": "MENA_ARID",
+    "country": "Jordan",
     "region": "Harrat al-Sham — Central Azraq-Safawi Harra",
     "zone_id": "MENA-JO-06",
     "lat": 32.061933,
@@ -43883,6 +48027,110 @@
     "dedup_hit": null,
     "visual_audit_timestamp": "2026-12-13T22:01:01Z",
     "visual_inspected": true
+  },
+  {
+    "theater": "MENA_ARID",
+    "country": "Jordan",
+    "region": "Harrat al-Sham - Ruwayshid North-Central Basalt Shelf",
+    "zone_id": "W10-JO-25",
+    "corridor": "Harrat al-Sham - Ruwayshid North-Central Basalt Shelf",
+    "wave": "v3.2_meridian_wave10",
+    "lat": 32.561651,
+    "lon": 38.073353,
+    "morphology": "arid_stone_enclosure",
+    "archetype": "arid_stone_enclosure",
+    "diameter_or_length_m": 18.0,
+    "diameter_m": 18.0,
+    "width_m": 18.0,
+    "relief_amplitude_cm": 6.7,
+    "snr_sigma": 10.17,
+    "radial_or_ortho_score": 0.881,
+    "mean_slope_deg": 0.4,
+    "patch_exg": -0.0746,
+    "canopy_occluded": false,
+    "data_sources": [
+      "Esri_z18_0.50m_Optical",
+      "Sentinel1_RTC_SAR",
+      "COP_DEM_GLO30"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 0.0,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 11.62,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 12.637,
+      "calibrated_log_bf": 1.263,
+      "posterior_prob": 0.7795,
+      "radial_or_ortho_score": 0.881,
+      "snr_sigma": 10.17
+    },
+    "raw_log_bf": 12.637,
+    "posterior_prob": 0.7795,
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "KILLED_NATURAL",
+    "redteam_reason": "Visual audit (Esri z18 0.50m + S1 SAR): faint natural pale qa' drainage streak and unimproved desert track in Ruwayshid North.",
+    "candidate_id": "CHT-MENA-717",
+    "plate_path": "docs/plates/CHT-MENA-717.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-MENA-717.npz",
+    "patch_path": "data/processed/patches/CHT-MENA-717.npz",
+    "detector_template_m": 18.0,
+    "visual_inspected": true,
+    "visual_audit_timestamp": "2026-12-14T12:42:32Z",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.0,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 0.0,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": null,
+          "core_max_neg_m": 0.0,
+          "core_max_pos_m": 0.0,
+          "snr_sigma": 10.17,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    }
   },
   {
     "candidate_id": "CHT-CH-010",
@@ -45318,6 +49566,131 @@
     "visual_inspected": true
   },
   {
+    "candidate_id": "CHT-FR-706",
+    "theater": "FRANCE_LIDAR_HD",
+    "country": "France",
+    "region": "Alsace — Foret de Haguenau North-East",
+    "zone_id": "W10-FR02",
+    "corridor": "Haguenau Alluvial Terrace",
+    "wave": "v3.2_meridian_wave10",
+    "lat": 48.883084,
+    "lon": 7.876177,
+    "morphology": "rectilinear_enclosure",
+    "archetype": "rectilinear_enclosure",
+    "diameter_or_length_m": 44.0,
+    "diameter_m": 44.0,
+    "width_m": 31.0,
+    "relief_amplitude_cm": 72.5,
+    "snr_sigma": 10.59,
+    "radial_or_ortho_score": 0.698,
+    "mean_slope_deg": 2.74,
+    "tile_mad_cm": 8.13,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.997,
+    "data_sources": [
+      "FR_IGN_LIDAR_HD_05m",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 10.627,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 12.453,
+      "calibrated_log_bf": 1.2346,
+      "posterior_prob": 0.7746,
+      "radial_or_ortho_score": 0.698,
+      "snr_sigma": 10.59
+    },
+    "raw_log_bf": 12.453,
+    "posterior_prob": 0.7746,
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 19.0,
+      "azimuth_coverage": 0.75,
+      "compactness": 0.705,
+      "plow_fft_score": 0.304,
+      "mean_slope_deg": 2.74,
+      "tile_mad_cm": 8.13,
+      "from_rect_v2": true,
+      "full_window_canopy_fraction": 0.998,
+      "s2_features": {
+        "delta_ndvi_z": 0.021,
+        "ndre_z": 0.117,
+        "swir_soil_z": -0.12,
+        "persistence": 0.0,
+        "ndvi_dry_local": 0.559,
+        "ndvi_dry_tile_p90": 0.589
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "KILLED_MODERN",
+    "redteam_reason": "Visual audit (IGN LiDAR HD 0.5m): textbook straight forestry road X-crossroads in Foret de Haguenau.",
+    "plate_path": "docs/plates/CHT-FR-706.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-FR-706.npz",
+    "patch_path": "data/processed/patches/CHT-FR-706.npz",
+    "detector_template_m": 44.0,
+    "visual_inspected": true,
+    "visual_audit_timestamp": "2026-12-14T12:42:32Z",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [
+        "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=29.0x, λ≈10.3m) — inspect for plowing/drains"
+      ],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.983,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "WARN",
+          "fft_stripe_ratio": 28.99,
+          "dominant_wavelength_m": 10.3,
+          "center_pivot_flag": false,
+          "reason": "Strong directional FFT stripe periodicity (anisotropy=29.0x, λ≈10.3m) — inspect for plowing/drains"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 0.57,
+          "core_max_neg_m": 0.47,
+          "core_max_pos_m": 0.36,
+          "snr_sigma": 10.59,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    }
+  },
+  {
     "candidate_id": "CHT-BE-010",
     "theater": "BELGIUM_FLANDERS_DHMV",
     "country": "Belgium",
@@ -46041,6 +50414,129 @@
     "optical_canopy_frac": 0.088,
     "visual_audit_timestamp": "2026-12-13T17:26:43Z",
     "visual_inspected": true
+  },
+  {
+    "candidate_id": "CHT-FR-707",
+    "theater": "FRANCE_LIDAR_HD",
+    "country": "France",
+    "region": "Alsace — Foret de Haguenau North-Central-West",
+    "zone_id": "W10-FR26",
+    "corridor": "Haguenau Alluvial Terrace",
+    "wave": "v3.2_meridian_wave10",
+    "lat": 48.868059,
+    "lon": 7.790065,
+    "morphology": "rectilinear_enclosure",
+    "archetype": "rectilinear_enclosure",
+    "diameter_or_length_m": 44.0,
+    "diameter_m": 44.0,
+    "width_m": 31.0,
+    "relief_amplitude_cm": 97.3,
+    "snr_sigma": 11.65,
+    "radial_or_ortho_score": 0.687,
+    "mean_slope_deg": 5.34,
+    "tile_mad_cm": 6.14,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.993,
+    "data_sources": [
+      "FR_IGN_LIDAR_HD_05m",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 10.384,
+      "family_b_cropmark_bf": 0.27,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 12.385,
+      "calibrated_log_bf": 1.2242,
+      "posterior_prob": 0.7728,
+      "radial_or_ortho_score": 0.687,
+      "snr_sigma": 11.65
+    },
+    "raw_log_bf": 12.385,
+    "posterior_prob": 0.7728,
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 9.7,
+      "azimuth_coverage": 0.75,
+      "compactness": 0.705,
+      "plow_fft_score": 0.0,
+      "mean_slope_deg": 5.34,
+      "tile_mad_cm": 6.14,
+      "from_rect_v2": true,
+      "full_window_canopy_fraction": 0.984,
+      "s2_features": {
+        "delta_ndvi_z": -0.861,
+        "ndre_z": -0.407,
+        "swir_soil_z": -0.221,
+        "persistence": 0.5,
+        "ndvi_dry_local": 0.533,
+        "ndvi_dry_tile_p90": 0.601
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "KILLED_MODERN",
+    "redteam_reason": "Visual audit (IGN LiDAR HD 0.5m): straight forestry road and drainage ditch corner in Foret de Haguenau.",
+    "plate_path": "docs/plates/CHT-FR-707.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-FR-707.npz",
+    "patch_path": "data/processed/patches/CHT-FR-707.npz",
+    "detector_template_m": 44.0,
+    "visual_inspected": true,
+    "visual_audit_timestamp": "2026-12-14T12:42:32Z",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.981,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 4.44,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 1.33,
+          "core_max_neg_m": 0.95,
+          "core_max_pos_m": 0.4,
+          "snr_sigma": 11.65,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    }
   },
   {
     "candidate_id": "CHT-CH-029",
@@ -46803,6 +51299,110 @@
     "dedup_hit": null,
     "visual_audit_timestamp": "2026-12-13T22:01:01Z",
     "visual_inspected": true
+  },
+  {
+    "theater": "MENA_ARID",
+    "country": "Jordan",
+    "region": "Harrat al-Sham - Azraq East North-West Basalt Plain",
+    "zone_id": "W10-JO-12",
+    "corridor": "Harrat al-Sham - Azraq East North-West Basalt Plain",
+    "wave": "v3.2_meridian_wave10",
+    "lat": 31.925793,
+    "lon": 37.124774,
+    "morphology": "arid_stone_enclosure",
+    "archetype": "arid_stone_enclosure",
+    "diameter_or_length_m": 28.0,
+    "diameter_m": 28.0,
+    "width_m": 24.0,
+    "relief_amplitude_cm": 6.3,
+    "snr_sigma": 9.67,
+    "radial_or_ortho_score": 0.738,
+    "mean_slope_deg": 1.33,
+    "patch_exg": -0.0311,
+    "canopy_occluded": false,
+    "data_sources": [
+      "Esri_z18_0.51m_Optical",
+      "Sentinel1_RTC_SAR",
+      "COP_DEM_GLO30"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 0.0,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 11.304,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 12.321,
+      "calibrated_log_bf": 1.2143,
+      "posterior_prob": 0.7711,
+      "radial_or_ortho_score": 0.738,
+      "snr_sigma": 9.67
+    },
+    "raw_log_bf": 12.321,
+    "posterior_prob": 0.7711,
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "KILLED_NATURAL",
+    "redteam_reason": "Visual audit (Esri z18 0.50m + S1 SAR): natural curving dark basalt escarpment rim east of Azraq.",
+    "candidate_id": "CHT-MENA-718",
+    "plate_path": "docs/plates/CHT-MENA-718.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-MENA-718.npz",
+    "patch_path": "data/processed/patches/CHT-MENA-718.npz",
+    "detector_template_m": 28.0,
+    "visual_inspected": true,
+    "visual_audit_timestamp": "2026-12-14T12:42:32Z",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.101,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 0.0,
+          "dominant_wavelength_m": null,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": null,
+          "core_max_neg_m": 0.0,
+          "core_max_pos_m": 0.0,
+          "snr_sigma": 9.67,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    }
   },
   {
     "candidate_id": "CHT-NL-210",
@@ -47705,6 +52305,129 @@
     "visual_inspected": true
   },
   {
+    "candidate_id": "CHT-FR-708",
+    "theater": "FRANCE_LIDAR_HD",
+    "country": "France",
+    "region": "Alsace — Foret de Haguenau North-West (Gundershoffen)",
+    "zone_id": "W10-FR07",
+    "corridor": "Haguenau Alluvial Terrace",
+    "wave": "v3.2_meridian_wave10",
+    "lat": 48.888697,
+    "lon": 7.758309,
+    "morphology": "rectilinear_enclosure",
+    "archetype": "rectilinear_enclosure",
+    "diameter_or_length_m": 44.0,
+    "diameter_m": 44.0,
+    "width_m": 31.0,
+    "relief_amplitude_cm": 156.6,
+    "snr_sigma": 12.6,
+    "radial_or_ortho_score": 0.606,
+    "mean_slope_deg": 4.38,
+    "tile_mad_cm": 4.83,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.713,
+    "data_sources": [
+      "FR_IGN_LIDAR_HD_05m",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 10.234,
+      "family_b_cropmark_bf": 0.27,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 12.235,
+      "calibrated_log_bf": 1.201,
+      "posterior_prob": 0.7687,
+      "radial_or_ortho_score": 0.606,
+      "snr_sigma": 12.6
+    },
+    "raw_log_bf": 12.235,
+    "posterior_prob": 0.7687,
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 16.2,
+      "azimuth_coverage": 0.75,
+      "compactness": 0.705,
+      "plow_fft_score": 0.438,
+      "mean_slope_deg": 4.38,
+      "tile_mad_cm": 4.83,
+      "from_rect_v2": true,
+      "full_window_canopy_fraction": 0.651,
+      "s2_features": {
+        "delta_ndvi_z": 0.625,
+        "ndre_z": 0.073,
+        "swir_soil_z": -0.929,
+        "persistence": 0.5,
+        "ndvi_dry_local": 0.501,
+        "ndvi_dry_tile_p90": 0.551
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "KILLED_MODERN",
+    "redteam_reason": "Visual audit (IGN LiDAR HD 0.5m + Esri optical): major modern highway/canal embankment cutting across agricultural fields near Foret de Haguenau.",
+    "plate_path": "docs/plates/CHT-FR-708.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-FR-708.npz",
+    "patch_path": "data/processed/patches/CHT-FR-708.npz",
+    "detector_template_m": 44.0,
+    "visual_inspected": true,
+    "visual_audit_timestamp": "2026-12-14T12:42:32Z",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0001,
+          "optical_canopy_frac": 0.886,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 6.82,
+          "dominant_wavelength_m": 15.62,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 3.62,
+          "core_max_neg_m": 0.72,
+          "core_max_pos_m": 0.92,
+          "snr_sigma": 12.6,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    }
+  },
+  {
     "theater": "MENA_ARID",
     "country": "Saudi Arabia",
     "region": "Khaybar-Fayd — Eastern Lava Plain",
@@ -47891,6 +52614,131 @@
     "visual_inspected": true
   },
   {
+    "candidate_id": "CHT-NL-704",
+    "theater": "NETHERLANDS_AHN4",
+    "country": "Netherlands",
+    "region": "Gelderland — Veluwe (Elspeet / Stakenberg)",
+    "zone_id": "W10-NL17",
+    "corridor": "Veluwe Deep Beech & Pine",
+    "wave": "v3.2_meridian_wave10",
+    "lat": 52.310857,
+    "lon": 5.782207,
+    "morphology": "barrow_mound",
+    "archetype": "barrow_mound",
+    "diameter_or_length_m": 14.0,
+    "diameter_m": 14.0,
+    "width_m": 14.0,
+    "relief_amplitude_cm": 59.8,
+    "snr_sigma": 6.78,
+    "radial_or_ortho_score": 0.825,
+    "mean_slope_deg": 5.16,
+    "tile_mad_cm": 8.35,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.537,
+    "data_sources": [
+      "PDOK_AHN4_0.5m_DTM",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 10.374,
+      "family_b_cropmark_bf": 0.0,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 12.2,
+      "calibrated_log_bf": 1.1957,
+      "posterior_prob": 0.7678,
+      "radial_or_ortho_score": 0.825,
+      "snr_sigma": 6.78
+    },
+    "raw_log_bf": 12.2,
+    "posterior_prob": 0.7678,
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 19.1,
+      "azimuth_coverage": 1.0,
+      "compactness": 0.956,
+      "plow_fft_score": 0.0,
+      "mean_slope_deg": 5.16,
+      "tile_mad_cm": 8.35,
+      "from_rect_v2": false,
+      "full_window_canopy_fraction": 0.528,
+      "s2_features": {
+        "delta_ndvi_z": 0.806,
+        "ndre_z": 0.49,
+        "swir_soil_z": -0.345,
+        "persistence": 0.333,
+        "ndvi_dry_local": 0.497,
+        "ndvi_dry_tile_p90": 0.528
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "KILLED_MODERN",
+    "redteam_reason": "Visual audit (PDOK AHN4 0.5m + Esri optical): full-plate zoom confirms sharp corner of modern agricultural field-boundary embankment and forest-edge dike near Elspeet.",
+    "plate_path": "docs/plates/CHT-NL-704.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-NL-704.npz",
+    "patch_path": "data/processed/patches/CHT-NL-704.npz",
+    "detector_template_m": 14.0,
+    "visual_inspected": true,
+    "visual_audit_timestamp": "2026-12-14T12:42:32Z",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [
+        "H_agri_plow_fft: Strong directional FFT stripe periodicity (anisotropy=10.1x, λ≈15.78m) — inspect for plowing/drains"
+      ],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 85.0,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0008,
+          "optical_canopy_frac": 0.326,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "WARN",
+          "fft_stripe_ratio": 10.05,
+          "dominant_wavelength_m": 15.78,
+          "center_pivot_flag": false,
+          "reason": "Strong directional FFT stripe periodicity (anisotropy=10.1x, λ≈15.78m) — inspect for plowing/drains"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 0.87,
+          "core_max_neg_m": 0.21,
+          "core_max_pos_m": 0.27,
+          "snr_sigma": 6.78,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    }
+  },
+  {
     "theater": "SOUTH_AMERICA_ANDEAN",
     "country": "Peru",
     "region": "La Libertad — Chao Valley Dry Quebrada",
@@ -48075,6 +52923,129 @@
     "optical_canopy_frac": 0.024,
     "visual_audit_timestamp": "2026-12-13T17:26:43Z",
     "visual_inspected": true
+  },
+  {
+    "candidate_id": "CHT-NL-705",
+    "theater": "NETHERLANDS_AHN4",
+    "country": "Netherlands",
+    "region": "Noord-Brabant — Chaamse Bossen / Alphen",
+    "zone_id": "W10-NL04",
+    "corridor": "Noord-Brabant Coversand Woods",
+    "wave": "v3.2_meridian_wave10",
+    "lat": 51.49562,
+    "lon": 4.913125,
+    "morphology": "rectilinear_enclosure",
+    "archetype": "rectilinear_enclosure",
+    "diameter_or_length_m": 68.0,
+    "diameter_m": 68.0,
+    "width_m": 68.0,
+    "relief_amplitude_cm": 65.8,
+    "snr_sigma": 6.12,
+    "radial_or_ortho_score": 0.902,
+    "mean_slope_deg": 4.69,
+    "tile_mad_cm": 8.71,
+    "canopy_occluded": true,
+    "canopy_fraction": 0.944,
+    "data_sources": [
+      "PDOK_AHN4_0.5m_DTM",
+      "Sentinel2_L2A",
+      "Esri_World_Imagery_z17"
+    ],
+    "scores": {
+      "family_a_lidar_bf": 9.914,
+      "family_b_cropmark_bf": 0.571,
+      "family_c_sar_optical_bf": 1.1,
+      "family_d_context_bf": 1.2,
+      "raw_log_bf": 12.111,
+      "calibrated_log_bf": 1.1819,
+      "posterior_prob": 0.7653,
+      "radial_or_ortho_score": 0.902,
+      "snr_sigma": 6.12
+    },
+    "raw_log_bf": 12.111,
+    "posterior_prob": 0.7653,
+    "detector_metrics": {
+      "bank_ditch_contrast_cm": 9.1,
+      "azimuth_coverage": 1.0,
+      "compactness": 1.0,
+      "plow_fft_score": 0.096,
+      "mean_slope_deg": 4.69,
+      "tile_mad_cm": 8.71,
+      "from_rect_v2": true,
+      "full_window_canopy_fraction": 0.944,
+      "s2_features": {
+        "delta_ndvi_z": 0.136,
+        "ndre_z": -1.021,
+        "swir_soil_z": -0.153,
+        "persistence": 0.667,
+        "ndvi_dry_local": 0.426,
+        "ndvi_dry_tile_p90": 0.606
+      }
+    },
+    "registry_vetting": {
+      "nhle_nearest_m": null,
+      "nrhp_nearest_m": null,
+      "wikidata_nearest_m": null,
+      "osm_historic_nearest_m": null,
+      "osm_modern_kill": false,
+      "osm_modern_tags": [],
+      "novelty_status": "UNCHARTED_CANDIDATE"
+    },
+    "redteam_status": "KILLED_MODERN",
+    "redteam_reason": "Visual audit (PDOK AHN4 0.5m): straight modern forestry plantation compartment ditches and tracks in Chaamse Bossen.",
+    "plate_path": "docs/plates/CHT-NL-705.jpg",
+    "tile_npz_path": "data/processed/patches/CHT-NL-705.npz",
+    "patch_path": "data/processed/patches/CHT-NL-705.npz",
+    "detector_template_m": 68.0,
+    "visual_inspected": true,
+    "visual_audit_timestamp": "2026-12-14T12:42:32Z",
+    "mundane_null_audit": {
+      "auto_triage": "PASS_TO_VISUAL_AUDIT",
+      "auto_reason": "Passed automated mundane-null pre-triage; requires human-grade visual falsification",
+      "warnings": [],
+      "tests": {
+        "H_known_registry": {
+          "hypothesis": "H_known_registry",
+          "status": "PASS",
+          "nearest_source": null,
+          "nearest_m": null,
+          "exclusion_radius_m": 106.2,
+          "reason": "Uncharted across queried heritage registries"
+        },
+        "H_modern": {
+          "hypothesis": "H_modern",
+          "status": "PASS",
+          "osm_modern_kill": false,
+          "osm_modern_tags": [],
+          "bright_artificial_frac": 0.0,
+          "optical_canopy_frac": 0.302,
+          "reason": "No OSM modern infrastructure or artificial surface signature"
+        },
+        "H_agri_plow_fft": {
+          "hypothesis": "H_agri_plow_fft",
+          "status": "PASS",
+          "fft_stripe_ratio": 5.55,
+          "dominant_wavelength_m": 12.02,
+          "center_pivot_flag": false,
+          "reason": "No dominant periodic plow-stripe or center-pivot irrigation signature"
+        },
+        "H_geology_karst_slope": {
+          "hypothesis": "H_geology_karst_slope",
+          "status": "PASS",
+          "mean_slope_deg": 0.96,
+          "core_max_neg_m": 0.57,
+          "core_max_pos_m": 0.3,
+          "snr_sigma": 6.12,
+          "reason": "Terrain slope & micro-relief consistent with plausible archaeological earthwork/masonry"
+        },
+        "H_forestry_track": {
+          "hypothesis": "H_forestry_track",
+          "status": "PASS",
+          "edge_continuity_frac": 0.0,
+          "reason": "Structure footprint bounded within tile (not an edge-to-edge forestry track)"
+        }
+      }
+    }
   },
   {
     "theater": "SOUTH_AMERICA_ANDEAN",

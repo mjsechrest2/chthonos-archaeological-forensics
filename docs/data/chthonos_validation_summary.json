@@ -1,35 +1,35 @@
 {
-  "schema_version": "3.0",
-  "n_total": 120,
-  "n_theaters": 10,
-  "roc_auc": 0.8886,
+  "schema_version": "3.2",
+  "n_total": 140,
+  "n_theaters": 12,
+  "roc_auc": 0.8979,
   "roc_auc_ci95": [
-    0.8241,
-    0.9433
+    0.8422,
+    0.9451
   ],
-  "detector_only_roc_auc": 0.7827,
-  "brier_score": 0.1316,
-  "ece": 0.0439,
+  "detector_only_roc_auc": 0.7871,
+  "brier_score": 0.1306,
+  "ece": 0.0628,
   "platt_a": 0.15391,
   "platt_b": -0.682045,
   "frozen_threshold_bf": 12.0855,
   "frozen_min_prob": 0.7646,
-  "recall": 0.5932,
-  "fpr": 0.0656,
-  "precision": 0.8974,
-  "f1_score": 0.7143,
-  "tp": 35,
+  "recall": 0.5797,
+  "fpr": 0.0563,
+  "precision": 0.9091,
+  "f1_score": 0.708,
+  "tp": 40,
   "fp": 4,
-  "fn": 24,
-  "tn": 57,
-  "n_positives": 59,
-  "n_negatives": 61,
-  "modern_infrastructure_fpr": 0.0244,
+  "fn": 29,
+  "tn": 67,
+  "n_positives": 69,
+  "n_negatives": 71,
+  "modern_infrastructure_fpr": 0.0208,
   "modern_infrastructure_fp": 1,
-  "modern_infrastructure_total": 41,
-  "natural_feature_fpr": 0.1364,
+  "modern_infrastructure_total": 48,
+  "natural_feature_fpr": 0.12,
   "natural_feature_fp": 3,
-  "natural_feature_total": 22,
+  "natural_feature_total": 25,
   "per_theater": {
     "BELGIUM_FLANDERS_DHMV": {
       "n_total": 10,
@@ -79,6 +79,22 @@
       "mean_neg_log_bf": -13.315,
       "validation_split": "out_of_sample_50"
     },
+    "GERMANY_BRANDENBURG_DGM": {
+      "n_total": 10,
+      "n_positive": 5,
+      "n_negative": 5,
+      "tp": 4,
+      "fp": 0,
+      "fn": 1,
+      "tn": 5,
+      "recall_tpr": 0.8,
+      "fpr": 0.0,
+      "roc_auc": 0.96,
+      "brier_score": 0.1046,
+      "mean_pos_log_bf": 10.644,
+      "mean_neg_log_bf": -9.931,
+      "validation_split": "out_of_sample_20_v32"
+    },
     "GERMANY_NRW_DGM": {
       "n_total": 10,
       "n_positive": 5,
@@ -126,6 +142,22 @@
       "mean_pos_log_bf": 12.022,
       "mean_neg_log_bf": -2.636,
       "validation_split": "original_calibration_70"
+    },
+    "SCOTLAND_LIDAR_1M": {
+      "n_total": 10,
+      "n_positive": 5,
+      "n_negative": 5,
+      "tp": 1,
+      "fp": 0,
+      "fn": 4,
+      "tn": 5,
+      "recall_tpr": 0.2,
+      "fpr": 0.0,
+      "roc_auc": 1.0,
+      "brier_score": 0.1447,
+      "mean_pos_log_bf": 5.486,
+      "mean_neg_log_bf": -8.628,
+      "validation_split": "out_of_sample_20_v32"
     },
     "SWITZERLAND_ALTI3D": {
       "n_total": 11,
@@ -210,56 +242,56 @@
       "leaked_ids": []
     },
     "modern_farmyard": {
-      "n": 1,
-      "false_positives": 0,
-      "fpr": 0.0,
-      "osm_killed": 1,
-      "mean_effective_log_bf": -6.631,
-      "leaked_ids": []
-    },
-    "modern_roundabout": {
-      "n": 8,
-      "false_positives": 0,
-      "fpr": 0.0,
-      "osm_killed": 8,
-      "mean_effective_log_bf": -11.174,
-      "leaked_ids": []
-    },
-    "natural_geology": {
       "n": 2,
       "false_positives": 0,
       "fpr": 0.0,
+      "osm_killed": 2,
+      "mean_effective_log_bf": -6.845,
+      "leaked_ids": []
+    },
+    "modern_roundabout": {
+      "n": 10,
+      "false_positives": 0,
+      "fpr": 0.0,
+      "osm_killed": 10,
+      "mean_effective_log_bf": -11.584,
+      "leaked_ids": []
+    },
+    "natural_geology": {
+      "n": 3,
+      "false_positives": 0,
+      "fpr": 0.0,
       "osm_killed": 0,
-      "mean_effective_log_bf": -4.0,
+      "mean_effective_log_bf": -1.306,
       "leaked_ids": []
     },
     "natural_knoll": {
-      "n": 12,
+      "n": 13,
       "false_positives": 1,
-      "fpr": 0.0833,
+      "fpr": 0.0769,
       "osm_killed": 3,
-      "mean_effective_log_bf": 1.616,
+      "mean_effective_log_bf": 0.942,
       "leaked_ids": [
         "NEG-UK-08"
       ]
     },
     "natural_sinkhole": {
-      "n": 6,
+      "n": 7,
       "false_positives": 2,
-      "fpr": 0.3333,
-      "osm_killed": 2,
-      "mean_effective_log_bf": 2.956,
+      "fpr": 0.2857,
+      "osm_killed": 3,
+      "mean_effective_log_bf": 1.141,
       "leaked_ids": [
         "NEG-CH-05",
         "NEG-DE-04"
       ]
     },
     "quarry": {
-      "n": 9,
+      "n": 11,
       "false_positives": 1,
-      "fpr": 0.1111,
-      "osm_killed": 7,
-      "mean_effective_log_bf": -7.578,
+      "fpr": 0.0909,
+      "osm_killed": 9,
+      "mean_effective_log_bf": -8.745,
       "leaked_ids": [
         "NEG-EE-02"
       ]
@@ -273,11 +305,11 @@
       "leaked_ids": []
     },
     "wastewater_tanks": {
-      "n": 6,
+      "n": 8,
       "false_positives": 0,
       "fpr": 0.0,
-      "osm_killed": 6,
-      "mean_effective_log_bf": -11.965,
+      "osm_killed": 8,
+      "mean_effective_log_bf": -11.283,
       "leaked_ids": []
     },
     "wind_turbine": {
@@ -297,571 +329,666 @@
     },
     {
       "fpr": 0.0,
-      "tpr": 0.0169,
+      "tpr": 0.0145,
       "threshold": 18.125
     },
     {
       "fpr": 0.0,
-      "tpr": 0.0339,
+      "tpr": 0.029,
       "threshold": 17.05
     },
     {
       "fpr": 0.0,
-      "tpr": 0.0508,
+      "tpr": 0.0435,
       "threshold": 17.041
     },
     {
       "fpr": 0.0,
-      "tpr": 0.0678,
+      "tpr": 0.058,
       "threshold": 17.01
     },
     {
       "fpr": 0.0,
-      "tpr": 0.0847,
+      "tpr": 0.0725,
       "threshold": 16.73
     },
     {
       "fpr": 0.0,
-      "tpr": 0.1017,
+      "tpr": 0.087,
       "threshold": 16.667
     },
     {
-      "fpr": 0.0164,
-      "tpr": 0.1017,
+      "fpr": 0.0141,
+      "tpr": 0.087,
       "threshold": 16.456
     },
     {
-      "fpr": 0.0164,
-      "tpr": 0.1186,
+      "fpr": 0.0141,
+      "tpr": 0.1014,
       "threshold": 16.271
     },
     {
-      "fpr": 0.0164,
-      "tpr": 0.1356,
+      "fpr": 0.0141,
+      "tpr": 0.1159,
       "threshold": 16.26
     },
     {
-      "fpr": 0.0164,
-      "tpr": 0.1525,
+      "fpr": 0.0141,
+      "tpr": 0.1304,
+      "threshold": 16.215
+    },
+    {
+      "fpr": 0.0141,
+      "tpr": 0.1449,
       "threshold": 16.127
     },
     {
-      "fpr": 0.0164,
-      "tpr": 0.1695,
+      "fpr": 0.0141,
+      "tpr": 0.1594,
       "threshold": 16.075
     },
     {
-      "fpr": 0.0164,
-      "tpr": 0.1864,
+      "fpr": 0.0141,
+      "tpr": 0.1739,
       "threshold": 16.071
     },
     {
-      "fpr": 0.0164,
-      "tpr": 0.2034,
+      "fpr": 0.0141,
+      "tpr": 0.1884,
       "threshold": 16.004
     },
     {
-      "fpr": 0.0164,
-      "tpr": 0.2203,
+      "fpr": 0.0141,
+      "tpr": 0.2029,
       "threshold": 15.843
     },
     {
-      "fpr": 0.0164,
-      "tpr": 0.2373,
+      "fpr": 0.0141,
+      "tpr": 0.2174,
+      "threshold": 15.831
+    },
+    {
+      "fpr": 0.0141,
+      "tpr": 0.2319,
       "threshold": 15.709
     },
     {
-      "fpr": 0.0164,
-      "tpr": 0.2542,
+      "fpr": 0.0141,
+      "tpr": 0.2464,
       "threshold": 15.627
     },
     {
-      "fpr": 0.0164,
-      "tpr": 0.2712,
+      "fpr": 0.0141,
+      "tpr": 0.2609,
       "threshold": 15.596
     },
     {
-      "fpr": 0.0164,
-      "tpr": 0.2881,
+      "fpr": 0.0141,
+      "tpr": 0.2754,
       "threshold": 15.306
     },
     {
-      "fpr": 0.0164,
-      "tpr": 0.3051,
+      "fpr": 0.0141,
+      "tpr": 0.2899,
       "threshold": 15.028
     },
     {
-      "fpr": 0.0164,
-      "tpr": 0.322,
+      "fpr": 0.0141,
+      "tpr": 0.3043,
       "threshold": 14.887
     },
     {
-      "fpr": 0.0164,
-      "tpr": 0.339,
+      "fpr": 0.0141,
+      "tpr": 0.3188,
       "threshold": 14.877
     },
     {
-      "fpr": 0.0164,
-      "tpr": 0.3559,
+      "fpr": 0.0141,
+      "tpr": 0.3333,
       "threshold": 14.742
     },
     {
-      "fpr": 0.0164,
-      "tpr": 0.3729,
+      "fpr": 0.0141,
+      "tpr": 0.3478,
       "threshold": 14.741
     },
     {
-      "fpr": 0.0164,
-      "tpr": 0.3898,
+      "fpr": 0.0141,
+      "tpr": 0.3623,
       "threshold": 14.625
     },
     {
-      "fpr": 0.0164,
-      "tpr": 0.4068,
+      "fpr": 0.0141,
+      "tpr": 0.3768,
       "threshold": 14.563
     },
     {
-      "fpr": 0.0164,
-      "tpr": 0.4237,
+      "fpr": 0.0141,
+      "tpr": 0.3913,
       "threshold": 14.432
     },
     {
-      "fpr": 0.0164,
-      "tpr": 0.4407,
+      "fpr": 0.0141,
+      "tpr": 0.4058,
       "threshold": 14.215
     },
     {
-      "fpr": 0.0328,
-      "tpr": 0.4407,
+      "fpr": 0.0282,
+      "tpr": 0.4058,
       "threshold": 14.05
     },
     {
-      "fpr": 0.0328,
-      "tpr": 0.4576,
+      "fpr": 0.0282,
+      "tpr": 0.4203,
+      "threshold": 14.037
+    },
+    {
+      "fpr": 0.0282,
+      "tpr": 0.4348,
       "threshold": 14.01
     },
     {
-      "fpr": 0.0328,
-      "tpr": 0.4746,
+      "fpr": 0.0282,
+      "tpr": 0.4493,
       "threshold": 13.779
     },
     {
-      "fpr": 0.0492,
-      "tpr": 0.4746,
+      "fpr": 0.0423,
+      "tpr": 0.4493,
       "threshold": 13.695
     },
     {
-      "fpr": 0.0656,
-      "tpr": 0.4746,
+      "fpr": 0.0563,
+      "tpr": 0.4493,
       "threshold": 13.673
     },
     {
-      "fpr": 0.0656,
-      "tpr": 0.4915,
+      "fpr": 0.0563,
+      "tpr": 0.4638,
+      "threshold": 13.451
+    },
+    {
+      "fpr": 0.0563,
+      "tpr": 0.4783,
       "threshold": 13.1
     },
     {
-      "fpr": 0.0656,
-      "tpr": 0.5085,
+      "fpr": 0.0563,
+      "tpr": 0.4928,
       "threshold": 12.958
     },
     {
-      "fpr": 0.0656,
-      "tpr": 0.5254,
+      "fpr": 0.0563,
+      "tpr": 0.5072,
+      "threshold": 12.909
+    },
+    {
+      "fpr": 0.0563,
+      "tpr": 0.5217,
       "threshold": 12.766
     },
     {
-      "fpr": 0.0656,
-      "tpr": 0.5424,
+      "fpr": 0.0563,
+      "tpr": 0.5362,
       "threshold": 12.604
     },
     {
-      "fpr": 0.0656,
-      "tpr": 0.5593,
+      "fpr": 0.0563,
+      "tpr": 0.5507,
       "threshold": 12.402
     },
     {
-      "fpr": 0.0656,
-      "tpr": 0.5763,
+      "fpr": 0.0563,
+      "tpr": 0.5652,
       "threshold": 12.207
     },
     {
-      "fpr": 0.0656,
-      "tpr": 0.5932,
+      "fpr": 0.0563,
+      "tpr": 0.5797,
       "threshold": 12.105
     },
     {
-      "fpr": 0.082,
-      "tpr": 0.5932,
+      "fpr": 0.0704,
+      "tpr": 0.5797,
       "threshold": 11.964
     },
     {
-      "fpr": 0.0984,
-      "tpr": 0.5932,
+      "fpr": 0.0845,
+      "tpr": 0.5797,
       "threshold": 11.943
     },
     {
-      "fpr": 0.1148,
-      "tpr": 0.5932,
+      "fpr": 0.0986,
+      "tpr": 0.5797,
       "threshold": 11.578
     },
     {
-      "fpr": 0.1148,
-      "tpr": 0.6102,
+      "fpr": 0.0986,
+      "tpr": 0.5942,
       "threshold": 11.453
     },
     {
-      "fpr": 0.1311,
-      "tpr": 0.6102,
+      "fpr": 0.1127,
+      "tpr": 0.5942,
       "threshold": 11.331
     },
     {
-      "fpr": 0.1311,
-      "tpr": 0.6271,
+      "fpr": 0.1127,
+      "tpr": 0.6087,
       "threshold": 11.314
     },
     {
-      "fpr": 0.1311,
-      "tpr": 0.6441,
+      "fpr": 0.1127,
+      "tpr": 0.6232,
       "threshold": 11.211
     },
     {
-      "fpr": 0.1311,
-      "tpr": 0.661,
+      "fpr": 0.1127,
+      "tpr": 0.6377,
       "threshold": 10.914
     },
     {
-      "fpr": 0.1311,
-      "tpr": 0.678,
+      "fpr": 0.1127,
+      "tpr": 0.6522,
       "threshold": 10.875
     },
     {
-      "fpr": 0.1311,
-      "tpr": 0.6949,
+      "fpr": 0.1127,
+      "tpr": 0.6667,
+      "threshold": 10.706
+    },
+    {
+      "fpr": 0.1127,
+      "tpr": 0.6812,
       "threshold": 10.638
     },
     {
-      "fpr": 0.1311,
-      "tpr": 0.7119,
+      "fpr": 0.1127,
+      "tpr": 0.6957,
       "threshold": 10.587
     },
     {
-      "fpr": 0.1311,
-      "tpr": 0.7288,
+      "fpr": 0.1127,
+      "tpr": 0.7101,
       "threshold": 10.095
     },
     {
-      "fpr": 0.1311,
-      "tpr": 0.7458,
+      "fpr": 0.1127,
+      "tpr": 0.7246,
       "threshold": 9.937
     },
     {
-      "fpr": 0.1311,
-      "tpr": 0.7627,
+      "fpr": 0.1127,
+      "tpr": 0.7391,
       "threshold": 9.764
     },
     {
-      "fpr": 0.1311,
-      "tpr": 0.7797,
+      "fpr": 0.1127,
+      "tpr": 0.7536,
       "threshold": 8.183
     },
     {
-      "fpr": 0.1475,
-      "tpr": 0.7797,
+      "fpr": 0.1127,
+      "tpr": 0.7681,
+      "threshold": 7.97
+    },
+    {
+      "fpr": 0.1268,
+      "tpr": 0.7681,
       "threshold": 7.865
     },
     {
-      "fpr": 0.1639,
-      "tpr": 0.7797,
+      "fpr": 0.1408,
+      "tpr": 0.7681,
       "threshold": 7.621
     },
     {
-      "fpr": 0.1639,
-      "tpr": 0.7966,
+      "fpr": 0.1408,
+      "tpr": 0.7826,
       "threshold": 7.362
     },
     {
-      "fpr": 0.1639,
-      "tpr": 0.8136,
+      "fpr": 0.1408,
+      "tpr": 0.7971,
       "threshold": 7.058
     },
     {
-      "fpr": 0.1639,
-      "tpr": 0.8305,
+      "fpr": 0.1408,
+      "tpr": 0.8116,
       "threshold": 6.843
     },
     {
-      "fpr": 0.1803,
-      "tpr": 0.8305,
+      "fpr": 0.1549,
+      "tpr": 0.8116,
       "threshold": 6.428
     },
     {
-      "fpr": 0.1967,
-      "tpr": 0.8305,
+      "fpr": 0.169,
+      "tpr": 0.8116,
       "threshold": 6.245
     },
     {
-      "fpr": 0.1967,
-      "tpr": 0.8475,
+      "fpr": 0.169,
+      "tpr": 0.8261,
       "threshold": 5.294
     },
     {
-      "fpr": 0.1967,
-      "tpr": 0.8644,
+      "fpr": 0.169,
+      "tpr": 0.8406,
       "threshold": 5.098
     },
     {
-      "fpr": 0.2131,
-      "tpr": 0.8644,
+      "fpr": 0.1831,
+      "tpr": 0.8406,
       "threshold": 4.796
     },
     {
-      "fpr": 0.2131,
-      "tpr": 0.8814,
+      "fpr": 0.1972,
+      "tpr": 0.8406,
+      "threshold": 4.081
+    },
+    {
+      "fpr": 0.1972,
+      "tpr": 0.8551,
       "threshold": 3.649
     },
     {
-      "fpr": 0.2295,
-      "tpr": 0.8814,
+      "fpr": 0.2113,
+      "tpr": 0.8551,
       "threshold": 2.562
     },
     {
-      "fpr": 0.2459,
-      "tpr": 0.8814,
+      "fpr": 0.2113,
+      "tpr": 0.8696,
+      "threshold": -1.682
+    },
+    {
+      "fpr": 0.2254,
+      "tpr": 0.8696,
       "threshold": -2.044
     },
     {
-      "fpr": 0.2623,
-      "tpr": 0.8814,
+      "fpr": 0.2254,
+      "tpr": 0.8841,
+      "threshold": -3.6
+    },
+    {
+      "fpr": 0.2394,
+      "tpr": 0.8841,
       "threshold": -3.902
     },
     {
-      "fpr": 0.3279,
-      "tpr": 0.8814,
+      "fpr": 0.2958,
+      "tpr": 0.8841,
       "threshold": -4.0
     },
     {
-      "fpr": 0.3443,
-      "tpr": 0.8814,
+      "fpr": 0.3099,
+      "tpr": 0.8841,
       "threshold": -4.524
     },
     {
-      "fpr": 0.3443,
-      "tpr": 0.8983,
+      "fpr": 0.3099,
+      "tpr": 0.8986,
       "threshold": -4.736
     },
     {
-      "fpr": 0.3443,
-      "tpr": 0.9153,
+      "fpr": 0.3099,
+      "tpr": 0.913,
       "threshold": -5.154
     },
     {
-      "fpr": 0.3443,
-      "tpr": 0.9322,
+      "fpr": 0.3099,
+      "tpr": 0.9275,
+      "threshold": -5.187
+    },
+    {
+      "fpr": 0.3099,
+      "tpr": 0.942,
       "threshold": -5.548
     },
     {
-      "fpr": 0.3607,
-      "tpr": 0.9322,
+      "fpr": 0.3239,
+      "tpr": 0.942,
       "threshold": -5.595
     },
     {
-      "fpr": 0.3607,
-      "tpr": 0.9492,
+      "fpr": 0.338,
+      "tpr": 0.942,
+      "threshold": -5.732
+    },
+    {
+      "fpr": 0.338,
+      "tpr": 0.9565,
       "threshold": -5.77
     },
     {
-      "fpr": 0.377,
-      "tpr": 0.9492,
+      "fpr": 0.3521,
+      "tpr": 0.9565,
       "threshold": -5.826
     },
     {
-      "fpr": 0.3934,
-      "tpr": 0.9492,
+      "fpr": 0.3662,
+      "tpr": 0.9565,
       "threshold": -5.976
     },
     {
-      "fpr": 0.4098,
-      "tpr": 0.9492,
+      "fpr": 0.3803,
+      "tpr": 0.9565,
       "threshold": -6.227
     },
     {
-      "fpr": 0.4262,
-      "tpr": 0.9492,
+      "fpr": 0.3944,
+      "tpr": 0.9565,
       "threshold": -6.243
     },
     {
-      "fpr": 0.4262,
-      "tpr": 0.9661,
+      "fpr": 0.3944,
+      "tpr": 0.971,
       "threshold": -6.286
     },
     {
-      "fpr": 0.4426,
-      "tpr": 0.9661,
+      "fpr": 0.4085,
+      "tpr": 0.971,
       "threshold": -6.454
     },
     {
-      "fpr": 0.459,
-      "tpr": 0.9661,
+      "fpr": 0.4225,
+      "tpr": 0.971,
       "threshold": -6.631
     },
     {
-      "fpr": 0.4754,
-      "tpr": 0.9661,
+      "fpr": 0.4366,
+      "tpr": 0.971,
       "threshold": -6.662
     },
     {
-      "fpr": 0.4918,
-      "tpr": 0.9661,
+      "fpr": 0.4507,
+      "tpr": 0.971,
       "threshold": -6.806
     },
     {
-      "fpr": 0.5082,
-      "tpr": 0.9661,
+      "fpr": 0.4648,
+      "tpr": 0.971,
       "threshold": -6.836
     },
     {
-      "fpr": 0.5082,
-      "tpr": 0.9831,
+      "fpr": 0.4648,
+      "tpr": 0.9855,
       "threshold": -6.999
     },
     {
-      "fpr": 0.5246,
-      "tpr": 0.9831,
+      "fpr": 0.4789,
+      "tpr": 0.9855,
+      "threshold": -7.06
+    },
+    {
+      "fpr": 0.493,
+      "tpr": 0.9855,
       "threshold": -7.071
     },
     {
-      "fpr": 0.541,
-      "tpr": 0.9831,
+      "fpr": 0.507,
+      "tpr": 0.9855,
+      "threshold": -7.143
+    },
+    {
+      "fpr": 0.5211,
+      "tpr": 0.9855,
       "threshold": -7.455
     },
     {
-      "fpr": 0.5574,
-      "tpr": 0.9831,
+      "fpr": 0.5352,
+      "tpr": 0.9855,
       "threshold": -7.995
     },
     {
-      "fpr": 0.5738,
-      "tpr": 0.9831,
+      "fpr": 0.5493,
+      "tpr": 0.9855,
       "threshold": -8.552
     },
     {
-      "fpr": 0.5902,
-      "tpr": 0.9831,
+      "fpr": 0.5634,
+      "tpr": 0.9855,
       "threshold": -8.65
     },
     {
-      "fpr": 0.6066,
-      "tpr": 0.9831,
+      "fpr": 0.5775,
+      "tpr": 0.9855,
       "threshold": -8.832
     },
     {
-      "fpr": 0.623,
-      "tpr": 0.9831,
+      "fpr": 0.5915,
+      "tpr": 0.9855,
       "threshold": -8.992
     },
     {
-      "fpr": 0.6393,
-      "tpr": 0.9831,
+      "fpr": 0.6056,
+      "tpr": 0.9855,
       "threshold": -9.137
     },
     {
-      "fpr": 0.6557,
-      "tpr": 0.9831,
+      "fpr": 0.6197,
+      "tpr": 0.9855,
       "threshold": -9.347
     },
     {
-      "fpr": 0.6721,
-      "tpr": 0.9831,
+      "fpr": 0.6338,
+      "tpr": 0.9855,
+      "threshold": -9.753
+    },
+    {
+      "fpr": 0.6479,
+      "tpr": 0.9855,
       "threshold": -9.78
     },
     {
-      "fpr": 0.6885,
-      "tpr": 0.9831,
+      "fpr": 0.662,
+      "tpr": 0.9855,
       "threshold": -9.914
     },
     {
-      "fpr": 0.7049,
-      "tpr": 0.9831,
+      "fpr": 0.6761,
+      "tpr": 0.9855,
       "threshold": -9.942
     },
     {
-      "fpr": 0.7213,
-      "tpr": 0.9831,
+      "fpr": 0.6901,
+      "tpr": 0.9855,
       "threshold": -11.065
     },
     {
-      "fpr": 0.7377,
-      "tpr": 0.9831,
+      "fpr": 0.7042,
+      "tpr": 0.9855,
       "threshold": -11.193
     },
     {
-      "fpr": 0.7541,
-      "tpr": 0.9831,
+      "fpr": 0.7183,
+      "tpr": 0.9855,
+      "threshold": -11.206
+    },
+    {
+      "fpr": 0.7324,
+      "tpr": 0.9855,
       "threshold": -11.548
     },
     {
-      "fpr": 0.7705,
-      "tpr": 0.9831,
+      "fpr": 0.7465,
+      "tpr": 0.9855,
       "threshold": -11.686
     },
     {
-      "fpr": 0.8197,
-      "tpr": 0.9831,
+      "fpr": 0.8028,
+      "tpr": 0.9855,
       "threshold": -12.0
     },
     {
-      "fpr": 0.8361,
-      "tpr": 0.9831,
+      "fpr": 0.8169,
+      "tpr": 0.9855,
       "threshold": -12.058
     },
     {
-      "fpr": 0.8525,
-      "tpr": 0.9831,
+      "fpr": 0.831,
+      "tpr": 0.9855,
       "threshold": -12.326
     },
     {
-      "fpr": 0.8689,
-      "tpr": 0.9831,
+      "fpr": 0.8451,
+      "tpr": 0.9855,
       "threshold": -12.743
     },
     {
-      "fpr": 0.8689,
+      "fpr": 0.8592,
+      "tpr": 0.9855,
+      "threshold": -12.746
+    },
+    {
+      "fpr": 0.8592,
       "tpr": 1.0,
       "threshold": -13.194
     },
     {
-      "fpr": 0.8852,
+      "fpr": 0.8732,
       "tpr": 1.0,
       "threshold": -13.458
     },
     {
-      "fpr": 0.9016,
+      "fpr": 0.8873,
       "tpr": 1.0,
       "threshold": -14.534
     },
     {
-      "fpr": 0.918,
+      "fpr": 0.9014,
       "tpr": 1.0,
       "threshold": -14.976
     },
     {
-      "fpr": 0.9344,
+      "fpr": 0.9155,
+      "tpr": 1.0,
+      "threshold": -15.243
+    },
+    {
+      "fpr": 0.9296,
       "tpr": 1.0,
       "threshold": -15.263
     },
     {
-      "fpr": 0.9508,
+      "fpr": 0.9437,
+      "tpr": 1.0,
+      "threshold": -15.994
+    },
+    {
+      "fpr": 0.9577,
       "tpr": 1.0,
       "threshold": -20.665
     },
     {
-      "fpr": 0.9672,
+      "fpr": 0.9718,
       "tpr": 1.0,
       "threshold": -20.748
     },
     {
-      "fpr": 0.9836,
+      "fpr": 0.9859,
       "tpr": 1.0,
       "threshold": -22.039
     },
@@ -880,37 +1007,37 @@
     {
       "bin_low": 0.0,
       "bin_high": 0.2,
-      "count": 47,
-      "mean_predicted_prob": 0.109,
-      "empirical_positive_rate": 0.1489
+      "count": 57,
+      "mean_predicted_prob": 0.1085,
+      "empirical_positive_rate": 0.1404
     },
     {
       "bin_low": 0.2,
       "bin_high": 0.4,
-      "count": 7,
-      "mean_predicted_prob": 0.2209,
-      "empirical_positive_rate": 0.0
+      "count": 9,
+      "mean_predicted_prob": 0.228,
+      "empirical_positive_rate": 0.2222
     },
     {
       "bin_low": 0.4,
       "bin_high": 0.6,
-      "count": 9,
-      "mean_predicted_prob": 0.5343,
-      "empirical_positive_rate": 0.5556
+      "count": 10,
+      "mean_predicted_prob": 0.5295,
+      "empirical_positive_rate": 0.5
     },
     {
       "bin_low": 0.6,
       "bin_high": 0.8,
-      "count": 25,
-      "mean_predicted_prob": 0.7278,
-      "empirical_positive_rate": 0.76
+      "count": 28,
+      "mean_predicted_prob": 0.7264,
+      "empirical_positive_rate": 0.7857
     },
     {
       "bin_low": 0.8,
       "bin_high": 1.0,
-      "count": 32,
-      "mean_predicted_prob": 0.8442,
-      "empirical_positive_rate": 0.875
+      "count": 36,
+      "mean_predicted_prob": 0.8428,
+      "empirical_positive_rate": 0.8889
     }
   ],
   "out_of_sample_50": {
@@ -1414,6 +1541,944 @@
         "count": 13,
         "mean_predicted_prob": 0.8418,
         "empirical_positive_rate": 0.8462
+      }
+    ]
+  },
+  "oos_20_v32": {
+    "dataset": {
+      "total_catalog": 20,
+      "evaluated_ok": 20,
+      "failed_fetch": 0,
+      "positive_evaluated": 10,
+      "negative_evaluated": 10,
+      "untagged_natural_negatives": 3
+    },
+    "overall_metrics": {
+      "roc_auc": 0.97,
+      "roc_auc_ci95": [
+        0.88,
+        1.0
+      ],
+      "detector_only_roc_auc": 0.81,
+      "brier_score": 0.1246,
+      "ece": 0.2137,
+      "platt_calibration": {
+        "a": 0.15391,
+        "b": -0.682045,
+        "slope": 0.15391,
+        "intercept": -0.682045
+      },
+      "frozen_gate_performance": {
+        "raw_log_bf_threshold": 12.0855,
+        "tp": 5,
+        "fp": 0,
+        "fn": 5,
+        "tn": 10,
+        "recall_tpr": 0.5,
+        "empirical_null_fpr": 0.0,
+        "precision": 1.0,
+        "f1_score": 0.6667,
+        "youden_j": 0.5
+      },
+      "frozen_gate_min_posterior_prob": 0.7646,
+      "provisional_gate_performance": {
+        "raw_log_bf_threshold": 8.6925,
+        "tp": 6,
+        "fp": 0,
+        "fn": 4,
+        "tn": 10,
+        "recall_tpr": 0.6,
+        "empirical_null_fpr": 0.0,
+        "precision": 1.0,
+        "f1_score": 0.75,
+        "youden_j": 0.6
+      },
+      "provisional_gate_min_posterior_prob": 0.6583,
+      "modern_infrastructure_fpr": 0.0,
+      "modern_infrastructure_fp": 0,
+      "modern_infrastructure_total": 7,
+      "untagged_natural_trap_fpr": 0.0,
+      "untagged_natural_trap_fp": 0,
+      "untagged_natural_trap_total": 3
+    },
+    "per_theater": {
+      "GERMANY_BRANDENBURG_DGM": {
+        "n_total": 10,
+        "n_positive": 5,
+        "n_negative": 5,
+        "tp": 4,
+        "fp": 0,
+        "fn": 1,
+        "tn": 5,
+        "recall_tpr": 0.8,
+        "fpr": 0.0,
+        "roc_auc": 0.96,
+        "brier_score": 0.1046,
+        "mean_pos_log_bf": 10.644,
+        "mean_neg_log_bf": -9.931,
+        "validation_split": "out_of_sample_20_v32"
+      },
+      "SCOTLAND_LIDAR_1M": {
+        "n_total": 10,
+        "n_positive": 5,
+        "n_negative": 5,
+        "tp": 1,
+        "fp": 0,
+        "fn": 4,
+        "tn": 5,
+        "recall_tpr": 0.2,
+        "fpr": 0.0,
+        "roc_auc": 1.0,
+        "brier_score": 0.1447,
+        "mean_pos_log_bf": 5.486,
+        "mean_neg_log_bf": -8.628,
+        "validation_split": "out_of_sample_20_v32"
+      }
+    },
+    "per_trap_category": {
+      "modern_farmyard": {
+        "n": 1,
+        "false_positives": 0,
+        "fpr": 0.0,
+        "osm_killed": 1,
+        "mean_effective_log_bf": -7.06,
+        "leaked_ids": []
+      },
+      "modern_roundabout": {
+        "n": 2,
+        "false_positives": 0,
+        "fpr": 0.0,
+        "osm_killed": 2,
+        "mean_effective_log_bf": -13.224,
+        "leaked_ids": []
+      },
+      "natural_geology": {
+        "n": 1,
+        "false_positives": 0,
+        "fpr": 0.0,
+        "osm_killed": 0,
+        "mean_effective_log_bf": 4.081,
+        "leaked_ids": []
+      },
+      "natural_knoll": {
+        "n": 1,
+        "false_positives": 0,
+        "fpr": 0.0,
+        "osm_killed": 0,
+        "mean_effective_log_bf": -7.143,
+        "leaked_ids": []
+      },
+      "natural_sinkhole": {
+        "n": 1,
+        "false_positives": 0,
+        "fpr": 0.0,
+        "osm_killed": 1,
+        "mean_effective_log_bf": -9.753,
+        "leaked_ids": []
+      },
+      "quarry": {
+        "n": 2,
+        "false_positives": 0,
+        "fpr": 0.0,
+        "osm_killed": 2,
+        "mean_effective_log_bf": -13.997,
+        "leaked_ids": []
+      },
+      "wastewater_tanks": {
+        "n": 2,
+        "false_positives": 0,
+        "fpr": 0.0,
+        "osm_killed": 2,
+        "mean_effective_log_bf": -9.239,
+        "leaked_ids": []
+      }
+    },
+    "roc_curve": [
+      {
+        "fpr": 0.0,
+        "tpr": 0.0,
+        "threshold": 17.215
+      },
+      {
+        "fpr": 0.0,
+        "tpr": 0.1,
+        "threshold": 16.215
+      },
+      {
+        "fpr": 0.0,
+        "tpr": 0.2,
+        "threshold": 15.831
+      },
+      {
+        "fpr": 0.0,
+        "tpr": 0.3,
+        "threshold": 14.037
+      },
+      {
+        "fpr": 0.0,
+        "tpr": 0.4,
+        "threshold": 13.451
+      },
+      {
+        "fpr": 0.0,
+        "tpr": 0.5,
+        "threshold": 12.909
+      },
+      {
+        "fpr": 0.0,
+        "tpr": 0.6,
+        "threshold": 10.706
+      },
+      {
+        "fpr": 0.0,
+        "tpr": 0.7,
+        "threshold": 7.97
+      },
+      {
+        "fpr": 0.1,
+        "tpr": 0.7,
+        "threshold": 4.081
+      },
+      {
+        "fpr": 0.1,
+        "tpr": 0.8,
+        "threshold": -1.682
+      },
+      {
+        "fpr": 0.1,
+        "tpr": 0.9,
+        "threshold": -3.6
+      },
+      {
+        "fpr": 0.1,
+        "tpr": 1.0,
+        "threshold": -5.187
+      },
+      {
+        "fpr": 0.2,
+        "tpr": 1.0,
+        "threshold": -5.732
+      },
+      {
+        "fpr": 0.3,
+        "tpr": 1.0,
+        "threshold": -7.06
+      },
+      {
+        "fpr": 0.4,
+        "tpr": 1.0,
+        "threshold": -7.143
+      },
+      {
+        "fpr": 0.5,
+        "tpr": 1.0,
+        "threshold": -9.753
+      },
+      {
+        "fpr": 0.6,
+        "tpr": 1.0,
+        "threshold": -11.206
+      },
+      {
+        "fpr": 0.7,
+        "tpr": 1.0,
+        "threshold": -12.0
+      },
+      {
+        "fpr": 0.8,
+        "tpr": 1.0,
+        "threshold": -12.746
+      },
+      {
+        "fpr": 0.9,
+        "tpr": 1.0,
+        "threshold": -15.243
+      },
+      {
+        "fpr": 1.0,
+        "tpr": 1.0,
+        "threshold": -15.994
+      },
+      {
+        "fpr": 1.0,
+        "tpr": 1.0,
+        "threshold": -16.994
+      }
+    ],
+    "calibration_curve": [
+      {
+        "bin_low": 0.0,
+        "bin_high": 0.2,
+        "count": 10,
+        "mean_predicted_prob": 0.106,
+        "empirical_positive_rate": 0.1
+      },
+      {
+        "bin_low": 0.2,
+        "bin_high": 0.4,
+        "count": 2,
+        "mean_predicted_prob": 0.2529,
+        "empirical_positive_rate": 1.0
+      },
+      {
+        "bin_low": 0.4,
+        "bin_high": 0.6,
+        "count": 1,
+        "mean_predicted_prob": 0.4865,
+        "empirical_positive_rate": 0.0
+      },
+      {
+        "bin_low": 0.6,
+        "bin_high": 0.8,
+        "count": 3,
+        "mean_predicted_prob": 0.7146,
+        "empirical_positive_rate": 1.0
+      },
+      {
+        "bin_low": 0.8,
+        "bin_high": 1.0,
+        "count": 4,
+        "mean_predicted_prob": 0.8317,
+        "empirical_positive_rate": 1.0
+      }
+    ]
+  },
+  "oos_70_total": {
+    "dataset": {
+      "total_catalog": 70,
+      "evaluated_ok": 70,
+      "failed_fetch": 0,
+      "positive_evaluated": 35,
+      "negative_evaluated": 35,
+      "untagged_natural_negatives": 13
+    },
+    "overall_metrics": {
+      "roc_auc": 0.92,
+      "roc_auc_ci95": [
+        0.8424,
+        0.9788
+      ],
+      "detector_only_roc_auc": 0.8327,
+      "brier_score": 0.129,
+      "ece": 0.1412,
+      "platt_calibration": {
+        "a": 0.15391,
+        "b": -0.682045,
+        "slope": 0.15391,
+        "intercept": -0.682045
+      },
+      "frozen_gate_performance": {
+        "raw_log_bf_threshold": 12.0855,
+        "tp": 20,
+        "fp": 2,
+        "fn": 15,
+        "tn": 33,
+        "recall_tpr": 0.5714,
+        "empirical_null_fpr": 0.0571,
+        "precision": 0.9091,
+        "f1_score": 0.7018,
+        "youden_j": 0.5143
+      },
+      "frozen_gate_min_posterior_prob": 0.7646,
+      "provisional_gate_performance": {
+        "raw_log_bf_threshold": 8.6925,
+        "tp": 25,
+        "fp": 2,
+        "fn": 10,
+        "tn": 33,
+        "recall_tpr": 0.7143,
+        "empirical_null_fpr": 0.0571,
+        "precision": 0.9259,
+        "f1_score": 0.8065,
+        "youden_j": 0.6571
+      },
+      "provisional_gate_min_posterior_prob": 0.6583,
+      "modern_infrastructure_fpr": 0.0455,
+      "modern_infrastructure_fp": 1,
+      "modern_infrastructure_total": 22,
+      "untagged_natural_trap_fpr": 0.0769,
+      "untagged_natural_trap_fp": 1,
+      "untagged_natural_trap_total": 13
+    },
+    "per_theater": {
+      "BELGIUM_FLANDERS_DHMV": {
+        "n_total": 10,
+        "n_positive": 5,
+        "n_negative": 5,
+        "tp": 0,
+        "fp": 0,
+        "fn": 5,
+        "tn": 5,
+        "recall_tpr": 0.0,
+        "fpr": 0.0,
+        "roc_auc": 0.84,
+        "brier_score": 0.2442,
+        "mean_pos_log_bf": -0.119,
+        "mean_neg_log_bf": -7.81,
+        "validation_split": "out_of_sample_50"
+      },
+      "ESTONIA_MAAAMET_1M": {
+        "n_total": 10,
+        "n_positive": 5,
+        "n_negative": 5,
+        "tp": 5,
+        "fp": 1,
+        "fn": 0,
+        "tn": 4,
+        "recall_tpr": 1.0,
+        "fpr": 0.2,
+        "roc_auc": 0.88,
+        "brier_score": 0.1333,
+        "mean_pos_log_bf": 15.026,
+        "mean_neg_log_bf": -0.221,
+        "validation_split": "out_of_sample_50"
+      },
+      "FRANCE_LIDAR_HD": {
+        "n_total": 10,
+        "n_positive": 5,
+        "n_negative": 5,
+        "tp": 4,
+        "fp": 0,
+        "fn": 1,
+        "tn": 5,
+        "recall_tpr": 0.8,
+        "fpr": 0.0,
+        "roc_auc": 1.0,
+        "brier_score": 0.0286,
+        "mean_pos_log_bf": 13.655,
+        "mean_neg_log_bf": -13.315,
+        "validation_split": "out_of_sample_50"
+      },
+      "GERMANY_BRANDENBURG_DGM": {
+        "n_total": 10,
+        "n_positive": 5,
+        "n_negative": 5,
+        "tp": 4,
+        "fp": 0,
+        "fn": 1,
+        "tn": 5,
+        "recall_tpr": 0.8,
+        "fpr": 0.0,
+        "roc_auc": 0.96,
+        "brier_score": 0.1046,
+        "mean_pos_log_bf": 10.644,
+        "mean_neg_log_bf": -9.931,
+        "validation_split": "out_of_sample_20_v32"
+      },
+      "GERMANY_NRW_DGM": {
+        "n_total": 10,
+        "n_positive": 5,
+        "n_negative": 5,
+        "tp": 3,
+        "fp": 1,
+        "fn": 2,
+        "tn": 4,
+        "recall_tpr": 0.6,
+        "fpr": 0.2,
+        "roc_auc": 0.92,
+        "brier_score": 0.1562,
+        "mean_pos_log_bf": 9.877,
+        "mean_neg_log_bf": -6.198,
+        "validation_split": "out_of_sample_50"
+      },
+      "SCOTLAND_LIDAR_1M": {
+        "n_total": 10,
+        "n_positive": 5,
+        "n_negative": 5,
+        "tp": 1,
+        "fp": 0,
+        "fn": 4,
+        "tn": 5,
+        "recall_tpr": 0.2,
+        "fpr": 0.0,
+        "roc_auc": 1.0,
+        "brier_score": 0.1447,
+        "mean_pos_log_bf": 5.486,
+        "mean_neg_log_bf": -8.628,
+        "validation_split": "out_of_sample_20_v32"
+      },
+      "WALES_LIDAR_1M": {
+        "n_total": 10,
+        "n_positive": 5,
+        "n_negative": 5,
+        "tp": 3,
+        "fp": 0,
+        "fn": 2,
+        "tn": 5,
+        "recall_tpr": 0.6,
+        "fpr": 0.0,
+        "roc_auc": 1.0,
+        "brier_score": 0.0912,
+        "mean_pos_log_bf": 12.162,
+        "mean_neg_log_bf": -5.944,
+        "validation_split": "out_of_sample_50"
+      }
+    },
+    "per_trap_category": {
+      "golf_course": {
+        "n": 4,
+        "false_positives": 0,
+        "fpr": 0.0,
+        "osm_killed": 4,
+        "mean_effective_log_bf": -6.954,
+        "leaked_ids": []
+      },
+      "modern_farmyard": {
+        "n": 1,
+        "false_positives": 0,
+        "fpr": 0.0,
+        "osm_killed": 1,
+        "mean_effective_log_bf": -7.06,
+        "leaked_ids": []
+      },
+      "modern_roundabout": {
+        "n": 5,
+        "false_positives": 0,
+        "fpr": 0.0,
+        "osm_killed": 5,
+        "mean_effective_log_bf": -12.517,
+        "leaked_ids": []
+      },
+      "natural_geology": {
+        "n": 2,
+        "false_positives": 0,
+        "fpr": 0.0,
+        "osm_killed": 0,
+        "mean_effective_log_bf": 0.041,
+        "leaked_ids": []
+      },
+      "natural_knoll": {
+        "n": 7,
+        "false_positives": 0,
+        "fpr": 0.0,
+        "osm_killed": 3,
+        "mean_effective_log_bf": -4.363,
+        "leaked_ids": []
+      },
+      "natural_sinkhole": {
+        "n": 4,
+        "false_positives": 1,
+        "fpr": 0.25,
+        "osm_killed": 2,
+        "mean_effective_log_bf": -0.869,
+        "leaked_ids": [
+          "NEG-DE-04"
+        ]
+      },
+      "quarry": {
+        "n": 6,
+        "false_positives": 1,
+        "fpr": 0.1667,
+        "osm_killed": 5,
+        "mean_effective_log_bf": -8.491,
+        "leaked_ids": [
+          "NEG-EE-02"
+        ]
+      },
+      "reservoir": {
+        "n": 1,
+        "false_positives": 0,
+        "fpr": 0.0,
+        "osm_killed": 1,
+        "mean_effective_log_bf": -28.8,
+        "leaked_ids": []
+      },
+      "wastewater_tanks": {
+        "n": 5,
+        "false_positives": 0,
+        "fpr": 0.0,
+        "osm_killed": 5,
+        "mean_effective_log_bf": -9.82,
+        "leaked_ids": []
+      }
+    },
+    "roc_curve": [
+      {
+        "fpr": 0.0,
+        "tpr": 0.0,
+        "threshold": 18.05
+      },
+      {
+        "fpr": 0.0,
+        "tpr": 0.0286,
+        "threshold": 17.05
+      },
+      {
+        "fpr": 0.0,
+        "tpr": 0.0571,
+        "threshold": 17.041
+      },
+      {
+        "fpr": 0.0,
+        "tpr": 0.0857,
+        "threshold": 16.667
+      },
+      {
+        "fpr": 0.0286,
+        "tpr": 0.0857,
+        "threshold": 16.456
+      },
+      {
+        "fpr": 0.0286,
+        "tpr": 0.1143,
+        "threshold": 16.215
+      },
+      {
+        "fpr": 0.0286,
+        "tpr": 0.1429,
+        "threshold": 15.831
+      },
+      {
+        "fpr": 0.0286,
+        "tpr": 0.1714,
+        "threshold": 15.627
+      },
+      {
+        "fpr": 0.0286,
+        "tpr": 0.2,
+        "threshold": 15.306
+      },
+      {
+        "fpr": 0.0286,
+        "tpr": 0.2286,
+        "threshold": 14.887
+      },
+      {
+        "fpr": 0.0286,
+        "tpr": 0.2571,
+        "threshold": 14.877
+      },
+      {
+        "fpr": 0.0286,
+        "tpr": 0.2857,
+        "threshold": 14.742
+      },
+      {
+        "fpr": 0.0286,
+        "tpr": 0.3143,
+        "threshold": 14.625
+      },
+      {
+        "fpr": 0.0286,
+        "tpr": 0.3429,
+        "threshold": 14.432
+      },
+      {
+        "fpr": 0.0286,
+        "tpr": 0.3714,
+        "threshold": 14.215
+      },
+      {
+        "fpr": 0.0286,
+        "tpr": 0.4,
+        "threshold": 14.037
+      },
+      {
+        "fpr": 0.0571,
+        "tpr": 0.4,
+        "threshold": 13.673
+      },
+      {
+        "fpr": 0.0571,
+        "tpr": 0.4286,
+        "threshold": 13.451
+      },
+      {
+        "fpr": 0.0571,
+        "tpr": 0.4571,
+        "threshold": 12.958
+      },
+      {
+        "fpr": 0.0571,
+        "tpr": 0.4857,
+        "threshold": 12.909
+      },
+      {
+        "fpr": 0.0571,
+        "tpr": 0.5143,
+        "threshold": 12.766
+      },
+      {
+        "fpr": 0.0571,
+        "tpr": 0.5429,
+        "threshold": 12.402
+      },
+      {
+        "fpr": 0.0571,
+        "tpr": 0.5714,
+        "threshold": 12.105
+      },
+      {
+        "fpr": 0.0571,
+        "tpr": 0.6,
+        "threshold": 10.914
+      },
+      {
+        "fpr": 0.0571,
+        "tpr": 0.6286,
+        "threshold": 10.875
+      },
+      {
+        "fpr": 0.0571,
+        "tpr": 0.6571,
+        "threshold": 10.706
+      },
+      {
+        "fpr": 0.0571,
+        "tpr": 0.6857,
+        "threshold": 10.638
+      },
+      {
+        "fpr": 0.0571,
+        "tpr": 0.7143,
+        "threshold": 9.937
+      },
+      {
+        "fpr": 0.0571,
+        "tpr": 0.7429,
+        "threshold": 8.183
+      },
+      {
+        "fpr": 0.0571,
+        "tpr": 0.7714,
+        "threshold": 7.97
+      },
+      {
+        "fpr": 0.0857,
+        "tpr": 0.7714,
+        "threshold": 7.865
+      },
+      {
+        "fpr": 0.0857,
+        "tpr": 0.8,
+        "threshold": 7.362
+      },
+      {
+        "fpr": 0.1143,
+        "tpr": 0.8,
+        "threshold": 6.428
+      },
+      {
+        "fpr": 0.1429,
+        "tpr": 0.8,
+        "threshold": 4.796
+      },
+      {
+        "fpr": 0.1714,
+        "tpr": 0.8,
+        "threshold": 4.081
+      },
+      {
+        "fpr": 0.1714,
+        "tpr": 0.8286,
+        "threshold": -1.682
+      },
+      {
+        "fpr": 0.1714,
+        "tpr": 0.8571,
+        "threshold": -3.6
+      },
+      {
+        "fpr": 0.2286,
+        "tpr": 0.8571,
+        "threshold": -4.0
+      },
+      {
+        "fpr": 0.2286,
+        "tpr": 0.8857,
+        "threshold": -5.187
+      },
+      {
+        "fpr": 0.2286,
+        "tpr": 0.9143,
+        "threshold": -5.548
+      },
+      {
+        "fpr": 0.2571,
+        "tpr": 0.9143,
+        "threshold": -5.732
+      },
+      {
+        "fpr": 0.2571,
+        "tpr": 0.9429,
+        "threshold": -5.77
+      },
+      {
+        "fpr": 0.2571,
+        "tpr": 0.9714,
+        "threshold": -6.286
+      },
+      {
+        "fpr": 0.2857,
+        "tpr": 0.9714,
+        "threshold": -6.454
+      },
+      {
+        "fpr": 0.3143,
+        "tpr": 0.9714,
+        "threshold": -6.662
+      },
+      {
+        "fpr": 0.3429,
+        "tpr": 0.9714,
+        "threshold": -6.836
+      },
+      {
+        "fpr": 0.3429,
+        "tpr": 1.0,
+        "threshold": -6.999
+      },
+      {
+        "fpr": 0.3714,
+        "tpr": 1.0,
+        "threshold": -7.06
+      },
+      {
+        "fpr": 0.4,
+        "tpr": 1.0,
+        "threshold": -7.071
+      },
+      {
+        "fpr": 0.4286,
+        "tpr": 1.0,
+        "threshold": -7.143
+      },
+      {
+        "fpr": 0.4571,
+        "tpr": 1.0,
+        "threshold": -7.455
+      },
+      {
+        "fpr": 0.4857,
+        "tpr": 1.0,
+        "threshold": -8.65
+      },
+      {
+        "fpr": 0.5143,
+        "tpr": 1.0,
+        "threshold": -8.992
+      },
+      {
+        "fpr": 0.5429,
+        "tpr": 1.0,
+        "threshold": -9.753
+      },
+      {
+        "fpr": 0.5714,
+        "tpr": 1.0,
+        "threshold": -9.914
+      },
+      {
+        "fpr": 0.6,
+        "tpr": 1.0,
+        "threshold": -9.942
+      },
+      {
+        "fpr": 0.6286,
+        "tpr": 1.0,
+        "threshold": -11.065
+      },
+      {
+        "fpr": 0.6571,
+        "tpr": 1.0,
+        "threshold": -11.206
+      },
+      {
+        "fpr": 0.6857,
+        "tpr": 1.0,
+        "threshold": -11.686
+      },
+      {
+        "fpr": 0.7429,
+        "tpr": 1.0,
+        "threshold": -12.0
+      },
+      {
+        "fpr": 0.7714,
+        "tpr": 1.0,
+        "threshold": -12.058
+      },
+      {
+        "fpr": 0.8,
+        "tpr": 1.0,
+        "threshold": -12.326
+      },
+      {
+        "fpr": 0.8286,
+        "tpr": 1.0,
+        "threshold": -12.743
+      },
+      {
+        "fpr": 0.8571,
+        "tpr": 1.0,
+        "threshold": -12.746
+      },
+      {
+        "fpr": 0.8857,
+        "tpr": 1.0,
+        "threshold": -15.243
+      },
+      {
+        "fpr": 0.9143,
+        "tpr": 1.0,
+        "threshold": -15.263
+      },
+      {
+        "fpr": 0.9429,
+        "tpr": 1.0,
+        "threshold": -15.994
+      },
+      {
+        "fpr": 0.9714,
+        "tpr": 1.0,
+        "threshold": -20.748
+      },
+      {
+        "fpr": 1.0,
+        "tpr": 1.0,
+        "threshold": -28.8
+      },
+      {
+        "fpr": 1.0,
+        "tpr": 1.0,
+        "threshold": -29.8
+      }
+    ],
+    "calibration_curve": [
+      {
+        "bin_low": 0.0,
+        "bin_high": 0.2,
+        "count": 32,
+        "mean_predicted_prob": 0.1065,
+        "empirical_positive_rate": 0.1562
+      },
+      {
+        "bin_low": 0.2,
+        "bin_high": 0.4,
+        "count": 4,
+        "mean_predicted_prob": 0.2337,
+        "empirical_positive_rate": 0.5
+      },
+      {
+        "bin_low": 0.4,
+        "bin_high": 0.6,
+        "count": 3,
+        "mean_predicted_prob": 0.5256,
+        "empirical_positive_rate": 0.0
+      },
+      {
+        "bin_low": 0.6,
+        "bin_high": 0.8,
+        "count": 14,
+        "mean_predicted_prob": 0.7154,
+        "empirical_positive_rate": 0.9286
+      },
+      {
+        "bin_low": 0.8,
+        "bin_high": 1.0,
+        "count": 17,
+        "mean_predicted_prob": 0.8394,
+        "empirical_positive_rate": 0.8824
       }
     ]
   },
@@ -3357,11 +4422,309 @@
       "predicted_positive": false,
       "gate_pass": false,
       "outcome": "TN"
+    },
+    {
+      "control_id": "POS-BB-01",
+      "label": 1,
+      "ground_truth": "POSITIVE",
+      "name": "Slawenburg Raddusch",
+      "theater": "GERMANY_BRANDENBURG_DGM",
+      "validation_split": "out_of_sample_20_v32",
+      "lat": 51.8049,
+      "lon": 14.03036,
+      "raw_log_bf": 15.831,
+      "posterior_prob": 0.8525,
+      "predicted_positive": true,
+      "gate_pass": true,
+      "outcome": "TP"
+    },
+    {
+      "control_id": "POS-BB-02",
+      "label": 1,
+      "ground_truth": "POSITIVE",
+      "name": "Burgwallinsel Fergitz (Oberuckersee)",
+      "theater": "GERMANY_BRANDENBURG_DGM",
+      "validation_split": "out_of_sample_20_v32",
+      "lat": 53.1825,
+      "lon": 13.8438,
+      "raw_log_bf": -5.187,
+      "posterior_prob": 0.1854,
+      "predicted_positive": false,
+      "gate_pass": false,
+      "outcome": "FN"
+    },
+    {
+      "control_id": "POS-BB-03",
+      "label": 1,
+      "ground_truth": "POSITIVE",
+      "name": "Pennigsberg Slavic Burgwall (Mittenwalde)",
+      "theater": "GERMANY_BRANDENBURG_DGM",
+      "validation_split": "out_of_sample_20_v32",
+      "lat": 52.29611,
+      "lon": 13.60083,
+      "raw_log_bf": 12.909,
+      "posterior_prob": 0.7866,
+      "predicted_positive": true,
+      "gate_pass": true,
+      "outcome": "TP"
+    },
+    {
+      "control_id": "POS-BB-04",
+      "label": 1,
+      "ground_truth": "POSITIVE",
+      "name": "Römerschanze (Potsdam-Sacrow)",
+      "theater": "GERMANY_BRANDENBURG_DGM",
+      "validation_split": "out_of_sample_20_v32",
+      "lat": 52.44167,
+      "lon": 13.0625,
+      "raw_log_bf": 13.451,
+      "posterior_prob": 0.8003,
+      "predicted_positive": true,
+      "gate_pass": true,
+      "outcome": "TP"
+    },
+    {
+      "control_id": "POS-BB-05",
+      "label": 1,
+      "ground_truth": "POSITIVE",
+      "name": "Königsgrab von Seddin",
+      "theater": "GERMANY_BRANDENBURG_DGM",
+      "validation_split": "out_of_sample_20_v32",
+      "lat": 53.13522,
+      "lon": 11.97472,
+      "raw_log_bf": 16.215,
+      "posterior_prob": 0.8598,
+      "predicted_positive": true,
+      "gate_pass": true,
+      "outcome": "TP"
+    },
+    {
+      "control_id": "POS-SC-01",
+      "label": 1,
+      "ground_truth": "POSITIVE",
+      "name": "Rough Castle Fort (Antonine Wall)",
+      "theater": "SCOTLAND_LIDAR_1M",
+      "validation_split": "out_of_sample_20_v32",
+      "lat": 55.9978,
+      "lon": -3.856,
+      "raw_log_bf": 10.706,
+      "posterior_prob": 0.7243,
+      "predicted_positive": false,
+      "gate_pass": false,
+      "outcome": "FN"
+    },
+    {
+      "control_id": "POS-SC-02",
+      "label": 1,
+      "ground_truth": "POSITIVE",
+      "name": "Bar Hill Fort (Antonine Wall)",
+      "theater": "SCOTLAND_LIDAR_1M",
+      "validation_split": "out_of_sample_20_v32",
+      "lat": 55.959,
+      "lon": -4.072,
+      "raw_log_bf": 7.97,
+      "posterior_prob": 0.6329,
+      "predicted_positive": false,
+      "gate_pass": false,
+      "outcome": "FN"
+    },
+    {
+      "control_id": "POS-SC-03",
+      "label": 1,
+      "ground_truth": "POSITIVE",
+      "name": "Cairnpapple Hill Henge & Cairn",
+      "theater": "SCOTLAND_LIDAR_1M",
+      "validation_split": "out_of_sample_20_v32",
+      "lat": 55.92806,
+      "lon": -3.6225,
+      "raw_log_bf": -3.6,
+      "posterior_prob": 0.2251,
+      "predicted_positive": false,
+      "gate_pass": false,
+      "outcome": "FN"
+    },
+    {
+      "control_id": "POS-SC-04",
+      "label": 1,
+      "ground_truth": "POSITIVE",
+      "name": "Chesters Hill Fort (Drem)",
+      "theater": "SCOTLAND_LIDAR_1M",
+      "validation_split": "out_of_sample_20_v32",
+      "lat": 55.99358,
+      "lon": -2.79061,
+      "raw_log_bf": 14.037,
+      "posterior_prob": 0.8143,
+      "predicted_positive": true,
+      "gate_pass": true,
+      "outcome": "TP"
+    },
+    {
+      "control_id": "POS-SC-05",
+      "label": 1,
+      "ground_truth": "POSITIVE",
+      "name": "Traprain Law Hillfort",
+      "theater": "SCOTLAND_LIDAR_1M",
+      "validation_split": "out_of_sample_20_v32",
+      "lat": 55.96306,
+      "lon": -2.6725,
+      "raw_log_bf": -1.682,
+      "posterior_prob": 0.2807,
+      "predicted_positive": false,
+      "gate_pass": false,
+      "outcome": "FN"
+    },
+    {
+      "control_id": "NEG-BB-01",
+      "label": 0,
+      "ground_truth": "NEGATIVE",
+      "name": "Potsdam Modern Highway Roundabout",
+      "theater": "GERMANY_BRANDENBURG_DGM",
+      "validation_split": "out_of_sample_20_v32",
+      "lat": 52.39255,
+      "lon": 13.07307,
+      "raw_log_bf": -15.243,
+      "posterior_prob": 0.0462,
+      "predicted_positive": false,
+      "gate_pass": false,
+      "outcome": "TN"
+    },
+    {
+      "control_id": "NEG-BB-02",
+      "label": 0,
+      "ground_truth": "NEGATIVE",
+      "name": "Tagebau Rüdersdorf Limestone Quarry",
+      "theater": "GERMANY_BRANDENBURG_DGM",
+      "validation_split": "out_of_sample_20_v32",
+      "lat": 52.47624,
+      "lon": 13.78015,
+      "raw_log_bf": -15.994,
+      "posterior_prob": 0.0413,
+      "predicted_positive": false,
+      "gate_pass": false,
+      "outcome": "TN"
+    },
+    {
+      "control_id": "NEG-BB-03",
+      "label": 0,
+      "ground_truth": "NEGATIVE",
+      "name": "Klärwerk Münchehofe Wastewater Plant",
+      "theater": "GERMANY_BRANDENBURG_DGM",
+      "validation_split": "out_of_sample_20_v32",
+      "lat": 52.49046,
+      "lon": 13.65872,
+      "raw_log_bf": -12.746,
+      "posterior_prob": 0.0664,
+      "predicted_positive": false,
+      "gate_pass": false,
+      "outcome": "TN"
+    },
+    {
+      "control_id": "NEG-BB-04",
+      "label": 0,
+      "ground_truth": "NEGATIVE",
+      "name": "Runde Soll Weichselian Kettle Hole",
+      "theater": "GERMANY_BRANDENBURG_DGM",
+      "validation_split": "out_of_sample_20_v32",
+      "lat": 52.54222,
+      "lon": 13.62417,
+      "raw_log_bf": -9.753,
+      "posterior_prob": 0.1013,
+      "predicted_positive": false,
+      "gate_pass": false,
+      "outcome": "TN"
+    },
+    {
+      "control_id": "NEG-BB-05",
+      "label": 0,
+      "ground_truth": "NEGATIVE",
+      "name": "Schorfheide Glacial Outwash & Forestry Grid",
+      "theater": "GERMANY_BRANDENBURG_DGM",
+      "validation_split": "out_of_sample_20_v32",
+      "lat": 52.90218,
+      "lon": 13.55533,
+      "raw_log_bf": 4.081,
+      "posterior_prob": 0.4865,
+      "predicted_positive": false,
+      "gate_pass": false,
+      "outcome": "TN"
+    },
+    {
+      "control_id": "NEG-SC-01",
+      "label": 0,
+      "ground_truth": "NEGATIVE",
+      "name": "Holyrood Roundabout (Edinburgh)",
+      "theater": "SCOTLAND_LIDAR_1M",
+      "validation_split": "out_of_sample_20_v32",
+      "lat": 55.95061,
+      "lon": -3.17194,
+      "raw_log_bf": -11.206,
+      "posterior_prob": 0.0827,
+      "predicted_positive": false,
+      "gate_pass": false,
+      "outcome": "TN"
+    },
+    {
+      "control_id": "NEG-SC-02",
+      "label": 0,
+      "ground_truth": "NEGATIVE",
+      "name": "Five Sisters Oil-Shale Bing (West Calder)",
+      "theater": "SCOTLAND_LIDAR_1M",
+      "validation_split": "out_of_sample_20_v32",
+      "lat": 55.86037,
+      "lon": -3.5911,
+      "raw_log_bf": -12.0,
+      "posterior_prob": 0.0739,
+      "predicted_positive": false,
+      "gate_pass": false,
+      "outcome": "TN"
+    },
+    {
+      "control_id": "NEG-SC-03",
+      "label": 0,
+      "ground_truth": "NEGATIVE",
+      "name": "Newbridge Waste Water Treatment Works",
+      "theater": "SCOTLAND_LIDAR_1M",
+      "validation_split": "out_of_sample_20_v32",
+      "lat": 55.94343,
+      "lon": -3.39921,
+      "raw_log_bf": -5.732,
+      "posterior_prob": 0.173,
+      "predicted_positive": false,
+      "gate_pass": false,
+      "outcome": "TN"
+    },
+    {
+      "control_id": "NEG-SC-04",
+      "label": 0,
+      "ground_truth": "NEGATIVE",
+      "name": "Whitehill Mains Modern Farmyard",
+      "theater": "SCOTLAND_LIDAR_1M",
+      "validation_split": "out_of_sample_20_v32",
+      "lat": 55.92925,
+      "lon": -3.09025,
+      "raw_log_bf": -7.06,
+      "posterior_prob": 0.1457,
+      "predicted_positive": false,
+      "gate_pass": false,
+      "outcome": "TN"
+    },
+    {
+      "control_id": "NEG-SC-05",
+      "label": 0,
+      "ground_truth": "NEGATIVE",
+      "name": "North Berwick Law Natural Volcanic Plug",
+      "theater": "SCOTLAND_LIDAR_1M",
+      "validation_split": "out_of_sample_20_v32",
+      "lat": 56.04859,
+      "lon": -2.71597,
+      "raw_log_bf": -7.143,
+      "posterior_prob": 0.1441,
+      "predicted_positive": false,
+      "gate_pass": false,
+      "outcome": "TN"
     }
   ],
   "unvalidated_theaters": [
-    "SOUTH_AMERICA_ANDEAN",
-    "GERMANY_BRANDENBURG_DGM",
-    "SCOTLAND_LIDAR_1M"
+    "SOUTH_AMERICA_ANDEAN"
   ]
 }

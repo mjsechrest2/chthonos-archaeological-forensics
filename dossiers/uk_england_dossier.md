@@ -1,7 +1,7 @@
 # Theater 1: United Kingdom (England) — 1m Bare-Earth LiDAR Sub-Canopy Survey
 
-**Pipeline:** CHTHONOS v3.1 (Operation New Horizons) Multi-Modal Archaeological Forensics  
-**Generated (UTC):** 2026-12-14T04:03:58Z  
+**Pipeline:** CHTHONOS v3.2 (Operation Meridian) Multi-Modal Archaeological Forensics  
+**Generated (UTC):** 2026-12-14T12:43:15Z  
 **Sensors:** UK Environment Agency 1m LiDAR DTM (2022 Composite), Sentinel-2 L2A Multi-Season Cropmarks, Esri 0.3m–0.6m Optical  
 **Exclusion Registries:** Historic England NHLE (Scheduled Monuments & Listed Buildings), Wikidata SPARQL, OSM Overpass  
 
@@ -16,10 +16,6 @@
 | Provisional Holds | 2 |
 | Red-Team Falsified Kills | 50 (90.9% kill rate) |
 | Kills Breakdown (Modern / Natural / Known / Low-SNR) | 38 / 12 / 0 / 0 |
-
-### Theater Master Composite Evidence Plate
-
-![UK_ENGLAND_LIDAR Master Plate](../docs/plates/theater_uk_england_plate.jpg)
 
 ---
 

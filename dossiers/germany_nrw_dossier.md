@@ -1,7 +1,7 @@
 # Theater 7: Germany (North Rhine-Westphalia) — 1m DGM1 Bare-Earth LiDAR Limes & Heathland Survey
 
-**Pipeline:** CHTHONOS v3.1 (Operation New Horizons) Multi-Modal Archaeological Forensics  
-**Generated (UTC):** 2026-12-14T04:03:58Z  
+**Pipeline:** CHTHONOS v3.2 (Operation Meridian) Multi-Modal Archaeological Forensics  
+**Generated (UTC):** 2026-12-14T12:43:15Z  
 **Sensors:** Geobasis NRW 1m DGM1 Bare-Earth LiDAR DTM, Sentinel-2 L2A, Esri 0.3m–0.6m Optical  
 **Exclusion Registries:** Wikidata SPARQL, OSM Overpass (historic/archaeological_site), Modern Infrastructure Exclusion  
 
@@ -16,10 +16,6 @@
 | Provisional Holds | 0 |
 | Red-Team Falsified Kills | 31 (93.9% kill rate) |
 | Kills Breakdown (Modern / Natural / Known / Low-SNR) | 27 / 4 / 0 / 0 |
-
-### Theater Master Composite Evidence Plate
-
-![GERMANY_NRW_DGM Master Plate](../docs/plates/theater_germany_nrw_plate.jpg)
 
 ---
 

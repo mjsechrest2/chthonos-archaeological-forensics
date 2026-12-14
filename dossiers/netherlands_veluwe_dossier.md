@@ -1,7 +1,7 @@
 # Theater 2: Netherlands (Veluwe & Heuvelrug) — 0.5m AHN4 Bare-Earth LiDAR Survey
 
-**Pipeline:** CHTHONOS v3.1 (Operation New Horizons) Multi-Modal Archaeological Forensics  
-**Generated (UTC):** 2026-12-14T04:03:58Z  
+**Pipeline:** CHTHONOS v3.2 (Operation Meridian) Multi-Modal Archaeological Forensics  
+**Generated (UTC):** 2026-12-14T12:43:15Z  
 **Sensors:** PDOK AHN4 0.5m Bare-Earth LiDAR DTM, Sentinel-2 L2A, Esri 0.3m–0.6m Optical  
 **Exclusion Registries:** Wikidata SPARQL, OSM Overpass (historic/archaeological_site), Modern Infrastructure Exclusion  
 
@@ -11,15 +11,11 @@
 
 | Metric | Value |
 |---|---|
-| Candidates Audited (Automated + Visual Red-Team) | **64** |
-| **Ironclad Uncharted Survivors** | **6** |
+| Candidates Audited (Automated + Visual Red-Team) | **69** |
+| **Ironclad Uncharted Survivors** | **7** |
 | Provisional Holds | 3 |
-| Red-Team Falsified Kills | 55 (85.9% kill rate) |
-| Kills Breakdown (Modern / Natural / Known / Low-SNR) | 32 / 23 / 0 / 0 |
-
-### Theater Master Composite Evidence Plate
-
-![NETHERLANDS_AHN4 Master Plate](../docs/plates/theater_netherlands_veluwe_plate.jpg)
+| Red-Team Falsified Kills | 59 (85.5% kill rate) |
+| Kills Breakdown (Modern / Natural / Known / Low-SNR) | 36 / 23 / 0 / 0 |
 
 ---
 
@@ -29,6 +25,7 @@
 |---|---|---|---|---:|---:|---:|---:|---|---|
 | **CHT-NL-003** | Gelderland - Veluwe (Hoog Buurlo / Radio Kootwijk Woods) | `52.169540, 5.878102` | annular ringwork | 36.0 × 36.0 | 154 | 1.83 | 0.862 | > 1,500 m | [Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=52.169540,5.878102&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@52.169540,5.878102,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=52.169540&mlon=5.878102#map=17/52.169540/5.878102) · [AHN Viewer](https://www.ahn.nl/ahn-viewer) |
 | **CHT-NL-004** | Gelderland - Veluwezoom (Onzalige Bossen) | `52.047154, 6.038272` | barrow mound | 24.0 × 24.0 | 222 | 1.75 | 0.852 | > 1,500 m | [Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=52.047154,6.038272&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@52.047154,6.038272,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=52.047154&mlon=6.038272#map=17/52.047154/6.038272) · [AHN Viewer](https://www.ahn.nl/ahn-viewer) |
+| **CHT-NL-701** | Gelderland — Veluwe (Planken Wambuis / Otterlo) | `52.074135, 5.793227` | barrow mound | 16.0 × 15.0 | 65 | 1.73 | 0.849 | > 1,500 m | [Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=52.074135,5.793227&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@52.074135,5.793227,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=52.074135&mlon=5.793227#map=17/52.074135/5.793227) · [AHN Viewer](https://www.ahn.nl/ahn-viewer) |
 | **CHT-NL-015** | Gelderland - Veluwe (Ede / Ginkelse Bos) | `52.050026, 5.747320` | barrow mound | 65.0 × 34.0 | 77 | 1.64 | 0.838 | > 1,500 m | [Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=52.050026,5.747320&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@52.050026,5.747320,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=52.050026&mlon=5.747320#map=17/52.050026/5.747320) · [AHN Viewer](https://www.ahn.nl/ahn-viewer) |
 | **CHT-NL-014** | Gelderland - Veluwe (Loenermark Woods) | `52.100082, 6.002935` | barrow mound | 38.0 × 38.0 | 60 | 1.57 | 0.828 | > 1,500 m | [Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=52.100082,6.002935&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@52.100082,6.002935,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=52.100082&mlon=6.002935#map=17/52.100082/6.002935) · [AHN Viewer](https://www.ahn.nl/ahn-viewer) |
 | **CHT-NL-203** | Gelderland - Veluwe (Vierhouten East / Gortelse Bos) | `52.310742, 5.874354` | barrow mound | 22.0 × 22.0 | 93 | 1.52 | 0.820 | > 1,500 m | [Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=52.310742,5.874354&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@52.310742,5.874354,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=52.310742&mlon=5.874354#map=17/52.310742/5.874354) · [AHN Viewer](https://www.ahn.nl/ahn-viewer) |
@@ -51,6 +48,14 @@
 - **Visual Red-Team Justification:** Visual audit (0.5m AHN4 VAT/SLRM/SVF/Optical): textbook 24m sub-canopy Veluwe Bronze Age/Neolithic burial barrow (grafheuvel, +135cm dome) ringed by a crisp continuous -55cm circular ring-ditch, completely invisible beneath unbroken deciduous canopy with zero heritage record.
 
 ![CHT-NL-004 Evidence Plate](../docs/plates/CHT-NL-004.jpg)
+
+#### CHT-NL-701 — Barrow Mound (Gelderland — Veluwe (Planken Wambuis / Otterlo))
+- **Coordinates:** `52.074135, 5.793227` ([Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=52.074135,5.793227&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@52.074135,5.793227,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=52.074135&mlon=5.793227#map=17/52.074135/5.793227) · [AHN Viewer](https://www.ahn.nl/ahn-viewer))
+- **Dimensions & Relief:** 16.0 m × 15.0 m; relief amplitude `64.9 cm`; canopy occluded: `True`
+- **4-Family Evidence Log-BF:** A (LiDAR) `13.27` | B (S2 Cropmark) `0.85` | C (SAR/Optical) `1.10` | D (Context) `1.20` → Calibrated `1.73` (Platt `P = 0.849`)
+- **Visual Red-Team Justification:** Visual audit (PDOK AHN4 0.5m VAT/SLRM/SVF): textbook prehistoric Veluwe barrow alignment (3 discrete circular mounds along woodland-heath margin in Planken Wambuis; primary mound 16.0x15.0m, +64.9cm symmetric Gaussian relief, sym=0.95, SNR=11.86s, BF=15.64, P=0.849).
+
+![CHT-NL-701 Evidence Plate](../docs/plates/CHT-NL-701.jpg)
 
 #### CHT-NL-015 — Barrow Mound (Gelderland - Veluwe (Ede / Ginkelse Bos))
 - **Coordinates:** `52.050026, 5.747320` ([Google Sat](https://www.google.com/maps/@?api=1&map_action=map&center=52.050026,5.747320&zoom=18&basemap=satellite) · [Google Earth](https://earth.google.com/web/@52.050026,5.747320,150a,500d,35y,0h,0t,0r) · [OSM](https://www.openstreetmap.org/?mlat=52.050026&mlon=5.747320#map=17/52.050026/5.747320) · [AHN Viewer](https://www.ahn.nl/ahn-viewer))
@@ -132,6 +137,8 @@ High kill rates are an intentional hallmark of CHTHONOS scientific rigor: every 
 | CHT-NL-107 | `52.08851, 5.91444` | barrow mound | **KILLED_NATURAL** | Visual audit (0.5m AHN4 VAT/SLRM/SVF + Optical): elongated linear drift-sand ridge / forestry boundary bank under dense conifer canopy. |
 | CHT-NL-118 | `52.04072, 5.36528` | barrow mound | **KILLED_MODERN** | Visual audit (0.5m AHN4 VAT/SLRM/SVF + Optical): radiating bundle of sunken historic/forestry cart tracks (karrensporen) near Doorn. |
 | CHT-NL-205 | `52.31164, 5.87362` | rectilinear enclosure | **KILLED_NATURAL** | Visual inspection: irregular natural blowout hollow / deep pit in Vierhouten woodland. |
+| CHT-NL-702 | `52.91638, 6.57747` | rectilinear enclosure | **KILLED_MODERN** | Visual audit (PDOK AHN4 0.5m): modern forestry plantation plow-furrows and compartment ditches in Boswachterij Hooghalen. |
+| CHT-NL-703 | `52.81578, 6.76610` | rectilinear enclosure | **KILLED_MODERN** | Visual audit (PDOK AHN4 0.5m): straight modern forestry road and drainage ditch grid in Boswachterij Sleen. |
 | CHT-NL-209 | `51.40462, 5.62107` | barrow mound | **KILLED_NATURAL** | Visual inspection: irregular natural heathland drift-sand ridges bordering a pond on Strabrechtse Heide. |
 | CHT-NL-211 | `51.56953, 5.26952` | barrow mound | **KILLED_MODERN** | Visual inspection: straight parallel forestry drainage ditches (rabatten) beside natural ponds on Kampina. |
 | CHT-NL-207 | `51.37710, 5.64006` | rectilinear enclosure | **KILLED_NATURAL** | Visual inspection: natural parabolic drift-sand dune blowout on Strabrechtse Heide. |
@@ -141,6 +148,8 @@ High kill rates are an intentional hallmark of CHTHONOS scientific rigor: every 
 | CHT-NL-212 | `52.93905, 6.76773` | rectilinear enclosure | **KILLED_MODERN** | Visual inspection: straight modern forestry road T-junction in Borger/Buinen, Drenthe. |
 | CHT-NL-210 | `51.37756, 5.64152` | rectilinear enclosure | **KILLED_NATURAL** | Visual inspection: natural drift-sand ridges adjacent to a curved forestry track on Strabrechtse Heide. |
 | CHT-NL-117 | `52.35259, 6.41515` | barrow mound | **KILLED_NATURAL** | Visual audit (0.5m AHN4 VAT/SLRM/SVF + Optical): heathland sand blowouts, deflation hollows, and foot tracks on Sallandse Heuvelrug. |
+| CHT-NL-704 | `52.31086, 5.78221` | barrow mound | **KILLED_MODERN** | Visual audit (PDOK AHN4 0.5m + Esri optical): full-plate zoom confirms sharp corner of modern agricultural field-boundary embankment and forest-edge dike near Elspeet. |
+| CHT-NL-705 | `51.49562, 4.91312` | rectilinear enclosure | **KILLED_MODERN** | Visual audit (PDOK AHN4 0.5m): straight modern forestry plantation compartment ditches and tracks in Chaamse Bossen. |
 | CHT-NL-110 | `52.04139, 5.81707` | barrow mound | **KILLED_NATURAL** | Visual audit (0.5m AHN4 VAT/SLRM/SVF + Optical): irregular heathland drift-sand ridges and tracks on Planken Wambuis. |
 | CHT-NL-111 | `53.04827, 6.68008` | barrow mound | **KILLED_MODERN** | Visual audit (0.5m AHN4 VAT/SLRM/SVF + Optical): parallel straight tree-lined agricultural pasture drainage ditches and field berm. |
 | CHT-NL-213 | `52.24428, 5.67367` | rectilinear enclosure | **KILLED_MODERN** | Visual inspection: straight modern forestry road crossroads in Speulderbos, Veluwe. |

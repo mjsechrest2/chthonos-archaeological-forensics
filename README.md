@@ -1,36 +1,37 @@
-# CHTHONOS v3.1 ("Operation New Horizons") — Multi-Modal Bare-Earth LiDAR & Orbital Archaeological Forensics
+# CHTHONOS v3.2 ("Operation Meridian") — Multi-Modal Bare-Earth LiDAR & Orbital Archaeological Forensics
 
-**Research by Michael Sechrest** · **Live Interactive Discovery Portal:** [https://mjsechrest2.github.io/chthonos-archaeological-forensics/](https://mjsechrest2.github.io/chthonos-archaeological-forensics/) · **Illustrated PDF Dossier:** [CHTHONOS_v3_1_Discovery_Dossier.pdf](docs/data/CHTHONOS_v3_1_Discovery_Dossier.pdf)
+**Research by Michael Sechrest** · **Live Interactive Discovery Portal:** [https://mjsechrest2.github.io/chthonos-archaeological-forensics/](https://mjsechrest2.github.io/chthonos-archaeological-forensics/) · **Illustrated PDF Dossier:** [CHTHONOS_v3_2_Discovery_Dossier.pdf](docs/data/CHTHONOS_v3_2_Discovery_Dossier.pdf)
 
-Completing the open-source forensic discovery trilogy alongside **[PELAGOS](https://mjsechrest2.github.io/pelagos-shipwreck-forensics/)** *(Sea — Maritime Shipwreck Forensics)* and **[OURANOS](https://mjsechrest2.github.io/ouranos-celestial-forensics/)** *(Sky — Celestial Compact Remnant Forensics)*, **CHTHONOS v3.1 ("Operation New Horizons")** *(Earth)* screens **432.08 km² across 704 live geospatial tiles** spanning **13 global theaters** (including newly unlocked **Theater 13: Scotland SRSP 1m Bare-Earth LiDAR**, **France IGN LiDAR HD 0.5m**, **Germany Brandenburg LGB 1m DGM1**, and **Wave 9 Jordanian Black Desert basalt harraat**) using **4 physically independent evidence families**, a **120-site 10-theater frozen-gate blind validation benchmark** (including a **50-site zero-tuning out-of-sample proof** achieving **OOS ROC-AUC 0.9040**), multi-registry archival exclusion, and **100.0% manual visual Red-Team falsification**.
+Completing the open-source forensic discovery trilogy alongside **[PELAGOS](https://mjsechrest2.github.io/pelagos-shipwreck-forensics/)** *(Sea — Maritime Shipwreck Forensics)* and **[OURANOS](https://mjsechrest2.github.io/ouranos-celestial-forensics/)** *(Sky — Celestial Compact Remnant Forensics)*, **CHTHONOS v3.2 ("Operation Meridian")** *(Earth)* screens **477.93 km² across 784 live geospatial tiles** spanning **13 global theaters** (including **Wave 10 High-Yield sweeps** across Jordan/Saudi basalt *harraat*, Scotland SRSP 1m Bare-Earth LiDAR, France IGN LiDAR HD 0.5m, and Netherlands AHN4 0.5m) using **4 physically independent evidence families**, a **140-site 12-theater frozen-gate blind validation benchmark** (including **70 zero-tuning out-of-sample controls** across 7 European LiDAR theaters achieving **70-site OOS ROC-AUC `0.9200`** and **v3.2 20-site Scotland+Brandenburg OOS ROC-AUC `0.9700` with `0.0%` FPR**), multi-registry archival exclusion, and **100.0% manual visual Red-Team falsification**.
 
-![CHTHONOS v3.1 Global 11-Theater Showcase](docs/plates/chthonos_global_master_plate.jpg)
+![CHTHONOS v3.2 Global 11-Theater Showcase](docs/plates/chthonos_global_master_plate.jpg)
 
 ---
 
-## Campaign Progress Scorecard (v1.0 → v2.0 → v3.1)
+## Campaign Progress Scorecard (v1.0 → v2.0 → v3.2)
 
-| Metric | CHTHONOS v1.0 | CHTHONOS v2.0 | **CHTHONOS v3.1 ("Operation New Horizons")** | Total Growth |
+| Metric | CHTHONOS v1.0 | CHTHONOS v2.0 | **CHTHONOS v3.2 ("Operation Meridian")** | Total Growth |
 |---|---:|---:|---:|---:|
-| **Total Area Screened (Live Rasters)** | `112.76 km²` | `206.51 km²` | **`432.08 km²`** | `+319.32 km² (+283.2%)` |
-| **Geospatial Tiles Analyzed** | `175` | `328` | **`704`** | `+529 tiles` |
+| **Total Area Screened (Live Rasters)** | `112.76 km²` | `206.51 km²` | **`477.93 km²`** | `+365.17 km² (+323.8%)` |
+| **Geospatial Tiles Analyzed** | `175` | `328` | **`784`** | `+609 tiles` |
 | **Global Theaters (Active Discovery)** | `6 (5 active)` | `10 (9 active)` | **`13 (11 active, 2 honest nulls)`** | `+7 European LiDAR theaters` |
-| **Raw Multi-Physics Detections** | `3,498` | `8,435` | **`18,006`** | `+14,508 raw detections` |
-| **Visually Audited 6-Panel Plates (100%)** | `205` | `314` | **`534`** | `+329 audited plates` |
-| **False Alarms Ruthlessly Killed (Kill Rate)** | `183 (89.3%)` | `282 (89.8%)` | **`481 (90.1%)`** | `+298 traps caught` |
+| **Raw Multi-Physics Detections** | `3,498` | `8,435` | **`20,383`** | `+16,885 raw detections` |
+| **Visually Audited 6-Panel Plates (100%)** | `205` | `314` | **`577`** | `+372 audited plates` |
+| **False Alarms Ruthlessly Killed (Kill Rate)** | `183 (89.3%)` | `282 (89.8%)` | **`520 (90.1%)`** | `+337 traps caught` |
 | **Provisional Holds (Follow-Up)** | `7` | `11` | **`18`** | `+11 holds` |
-| **Verified Uncharted Discoveries (Sub-Canopy)** | `15 (10 canopy)` | `21 (13 canopy)` | **`35 (32 Tier-1 + 3 Tier-2 · 19 canopy)`** | **`+20 verified discoveries`** |
-| **Blind Validation Controls (Theaters)** | `70 (5 theaters)` | `70 (5 theaters)` | **`120 (10 theaters · 50 OOS)`** | **`+50 zero-tuning OOS controls`** |
+| **Verified Uncharted Discoveries (Sub-Canopy)** | `15 (10 canopy)` | `21 (13 canopy)` | **`39 (36 Tier-1 + 3 Tier-2 · 20 canopy)`** | **`+24 verified discoveries`** |
+| **Blind Validation Controls (Theaters)** | `70 (5 theaters)` | `70 (5 theaters)` | **`140 (12 theaters · 70 OOS)`** | **`+70 zero-tuning OOS controls`** |
 | **Verified Heritage & Academic Contacts** | `42 (6 theaters)` | `58 (10 theaters)` | **`73 (13 theaters)`** | `+31 verified contacts` |
 
-- **120-Site 10-Theater Frozen-Gate Blind Validation (ZERO Parameter Tuning — exact locked `frozen_gates.json`: `raw log BF ≥ 12.0855`, `P ≥ 0.7646`, Platt `a = 0.15391`, `b = -0.682045`):**
-  - **Combined 120-Site Global Benchmark (`59` Positive Ancient Structures + `61` Negative Modern/Natural Traps across `10` Theaters):** **ROC-AUC `0.8886`** (`95% CI: [0.8241, 0.9433]`; Brier `0.1316`, ECE `0.0439`; `TP=35, FN=24, FP=4, TN=57`; Precision **`89.7%`**, Recall `59.3%`, Null FPR `6.6%` [4/61], Modern-Trap FPR **`2.4%`** [1/41], Natural-Trap FPR `13.6%` [3/22]).
-  - **v3.0 50-Site Zero-Tuning Out-of-Sample Proof (5 European LiDAR Expansion Theaters):** **OOS ROC-AUC `0.9040`** (`95% CI: [0.7968, 0.9760]`; `TP=15, FN=10, FP=2, TN=23`; Precision `88.2%`, Recall `60.0%`, Null FPR `8.0%` [2/25]). Per-theater OOS AUC: **France IGN LiDAR HD `1.0000`** (4/5 TP, 0/5 FP) · **Wales 1m LiDAR `1.0000`** (3/5 TP, 0/5 FP) · **Germany NRW `0.9200`** · **Estonia `0.8800`** · **Belgium Flanders `0.8400`**.
+- **140-Site 12-Theater Frozen-Gate Blind Validation (ZERO Parameter Tuning — exact locked `frozen_gates.json`: `raw log BF ≥ 12.0855`, `P ≥ 0.7646`, Platt `a = 0.15391`, `b = -0.682045`):**
+  - **Combined 140-Site Global Benchmark (`69` Positive Ancient Structures + `71` Negative Modern/Natural Traps across `12` Theaters):** **ROC-AUC `0.8979`** (`95% CI: [0.8422, 0.9451]`; Brier `0.1306`, ECE `0.0628`; `TP=40, FN=29, FP=4, TN=67`; Precision **`90.9%`**, Recall `58.0%`, Null FPR `5.6%` [4/71], Modern-Trap FPR **`2.1%`** [1/48], Natural-Trap FPR `12.0%` [3/25]).
+  - **v3.2 20-Site Zero-Tuning Out-of-Sample Extension (Scotland SRSP 1m + Germany Brandenburg DGM1):** **OOS ROC-AUC `0.9700`** (`95% CI: [0.8800, 1.0000]`; Brier `0.1246`; `TP=5, FN=5, FP=0, TN=10`; **Precision `100.0%`**, **Null FPR `0.0%`** [0/10]) — **Scotland `1.0000`** (1/5 TP, 0/5 FP) · **Brandenburg `0.9600`** (4/5 TP, 0/5 FP, cleanly rejecting Weichselian kettle hole *Soll* & all 4 modern traps).
+  - **Combined 70-Site Zero-Tuning OOS Proof (7 European LiDAR Theaters: v3.0 50 + v3.2 20):** **OOS ROC-AUC `0.9200`** (`95% CI: [0.8424, 0.9788]`; `TP=20, FN=15, FP=2, TN=33`; Precision `90.9%`, Recall `57.1%`, Null FPR `5.7%` [2/35]).
   - **Original 70-Site Calibration Suite (5 Theaters — 100% Untouched):** **ROC-AUC `0.8856`** (`95% CI: [0.7949, 0.9526]`; `TP=20, FN=14, FP=2, TN=34`; Modern-Trap FPR **`0.0%`** [0/26]; UK `0.9556`, US `0.9286`, MENA `0.9048`, NL `0.8889`, CH `0.6333`).
-- **Adversarial Red-Team Falsification (`534` audited plates — `100.0%` visual inspection):**
-  - **481 ruthlessly killed (`90.1%` Red-Team Kill Rate):** every modern road, WWII airfield berm, quarry, Fife coal-shaft *bing*, agricultural stone clearance pile (*kivihunnik*), Weichselian glacial kettle hole (*Soll*), forestry ditch, and geological outcrop visually falsified and logged transparently.
+- **Adversarial Red-Team Falsification (`577` audited plates — `100.0%` visual inspection):**
+  - **520 ruthlessly killed (`90.1%` Red-Team Kill Rate):** every modern road, WWII airfield berm, quarry, Fife coal-shaft *bing*, agricultural stone clearance pile (*kivihunnik*), Weichselian glacial kettle hole (*Soll*), forestry ditch, and geological outcrop visually falsified and logged transparently.
   - **18 Provisional Holds** (including `CHT-SC-008`, `CHT-MENA-606`, `CHT-MENA-618`, `CHT-FR-001`, `CHT-NL-215`, `CHT-MENA-222`, `CHT-EE-201`, `CHT-CH-024`, `CHT-SA-050`, `CHT-BE-007`).
-  - **35 Verified Uncharted Discoveries** (`32` Tier-1 Ironclad clearing `log BF ≥ 12.0855` + `3` Tier-2 Visual Priority `CHT-BE-008`, `CHT-MENA-014`, `CHT-NL-112`) across **11 active discovery theaters (12 countries/nations)** — **19 sub-canopy occluded** (strict `>=100m` spatial deduplication verified) — plus **2 honest scientific null theaters** (South America `0 / 56` and Germany Brandenburg `0 / 9`).
+  - **39 Verified Uncharted Discoveries** (`36` Tier-1 Ironclad clearing `log BF ≥ 12.0855` + `3` Tier-2 Visual Priority `CHT-BE-008`, `CHT-MENA-014`, `CHT-NL-112`) across **11 active discovery theaters (12 countries/nations)** — **20 sub-canopy occluded** (strict `>=100m` spatial deduplication verified) — plus **2 honest scientific null theaters** (South America `0 / 56` and Germany Brandenburg `0 / 9`).
 
 ---
 
@@ -38,26 +39,35 @@ Completing the open-source forensic discovery trilogy alongside **[PELAGOS](http
 
 | Theater | Primary Open Sensor | Tiles | Area (km²) | Raw Detections | Audited | Killed (Kill %) | Holds | **Verified (Canopy)** |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
-| **Arid MENA & N. Africa** *(v3.1 Wave 9)* (`MENA_ARID`) | 0.3m Optical + S1/S2 | `110` | `89.10` | `1,533` | `102` | `86 (84.3%)` | `6` | **`10 (0)`** |
-| **Netherlands** (`NETHERLANDS_AHN4`) | PDOK AHN4 0.5m DTM | `84` | `28.41` | `2,091` | `64` | `55 (85.9%)` | `3` | **`6 (5)`** |
-| **France** (`FRANCE_LIDAR_HD`) | IGN LiDAR HD 0.5m DTM | `70` | `25.24` | `1,458` | `30` | `25 (83.3%)` | `1` | **`4 (3)`** |
+| **Arid MENA & N. Africa** *(v3.2 Wave 10)* (`MENA_ARID`) | 0.3m Optical + S1/S2 | `136` | `110.16` | `1,940` | `120` | `101 (84.2%)` | `6` | **`13 (0)`** |
+| **Netherlands** *(v3.2 Wave 10)* (`NETHERLANDS_AHN4`) | PDOK AHN4 0.5m DTM | `100` | `33.38` | `2,671` | `69` | `59 (85.5%)` | `3` | **`7 (6)`** |
+| **France** *(v3.2 Wave 10)* (`FRANCE_LIDAR_HD`) | IGN LiDAR HD 0.5m DTM | `86` | `31.01` | `2,017` | `38` | `33 (86.8%)` | `1` | **`4 (3)`** |
 | **UK / England** (`UK_ENGLAND_LIDAR`) | EA 1m Bare-Earth DTM | `84` | `53.89` | `2,413` | `55` | `50 (90.9%)` | `2` | **`3 (2)`** |
 | **Switzerland** (`SWITZERLAND_ALTI3D`) | swisstopo 0.5m DTM | `50` | `18.03` | `1,451` | `36` | `32 (88.9%)` | `1` | **`3 (3)`** |
+| **United States** (`US_3DEP_LIDAR`) | USGS 3DEP 1m LiDAR | `44` | `43.74` | `1,211` | `47` | `45 (95.7%)` | `0` | **`2 (1)`** |
 | **Germany (NRW)** (`GERMANY_NRW_DGM`) | Geobasis NRW 1m DGM | `54` | `34.63` | `1,463` | `33` | `31 (93.9%)` | `0` | **`2 (2)`** |
 | **Wales** (`WALES_LIDAR_1M`) | DataMapWales 1m COG | `50` | `31.83` | `1,568` | `22` | `20 (90.9%)` | `0` | **`2 (0)`** |
-| **United States** (`US_3DEP_LIDAR`) | USGS 3DEP 1m LiDAR | `44` | `43.74` | `1,211` | `47` | `45 (95.7%)` | `0` | **`2 (1)`** |
-| **Scotland** *(NEW v3.1)* (`SCOTLAND_LIDAR_1M`) | SRSP 1m Bare-Earth COG | `24` | `15.36` | `885` | `13` | `11 (84.6%)` | `1` | **`1 (1)`** |
+| **Scotland** *(v3.2 Wave 10)* (`SCOTLAND_LIDAR_1M`) | SRSP 1m Bare-Earth COG | `46` | `29.41` | `1,716` | `25` | `23 (92.0%)` | `1` | **`1 (1)`** |
 | **Belgium (Flanders)** (`BELGIUM_FLANDERS_DHMV`) | Digitaal Vlaanderen 1m | `38` | `24.38` | `1,458` | `27` | `25 (92.6%)` | `1` | **`1 (1)`** |
 | **Estonia** (`ESTONIA_MAAAMET_1M`) | Maa-amet 1m ALS DTM | `38` | `24.38` | `1,323` | `40` | `37 (92.5%)` | `2` | **`1 (1)`** |
-| **Germany (Brandenburg)** (`GERMANY_BRANDENBURG_DGM`) | LGB GeoBasis-BB 1m DGM1 | `16` | `10.27` | `604` | `9` | `9 (100.0%)` | `0` | **`0 (0)`** *(Honest Null)* |
 | **South America / Andes** (`SOUTH_AMERICA_ANDEAN`) | 0.5m Optical + S1/S2 | `42` | `32.83` | `548` | `56` | `55 (98.2%)` | `1` | **`0 (0)`** *(Honest Null)* |
-| **TOTAL (13 Theaters)** | **Multi-Modal LiDAR + Orbital** | **`704`** | **`432.08`** | **`18,006`** | **`534`** | **`481 (90.1%)`** | **`18`** | **`35 (19)`** |
+| **Germany (Brandenburg)** (`GERMANY_BRANDENBURG_DGM`) | LGB GeoBasis-BB 1m DGM1 | `16` | `10.27` | `604` | `9` | `9 (100.0%)` | `0` | **`0 (0)`** *(Honest Null)* |
+| **TOTAL (13 Theaters)** | **Multi-Modal LiDAR + Orbital** | **`784`** | **`477.93`** | **`20,383`** | **`577`** | **`520 (90.1%)`** | **`18`** | **`39 (20)`** |
 
 ---
 
-## Final 35 Verified Uncharted Discoveries (32 Tier-1 Ironclad + 3 Tier-2 Visual Priority)
+## Final 39 Verified Uncharted Discoveries (36 Tier-1 Ironclad + 3 Tier-2 Visual Priority)
 
 > **Mandatory Scientific Status:** Every survivor below is a **Candidate Uncharted Archaeological Structure** derived from open remote-sensing physics — **not** a confirmed excavation discovery. Automated novelty screening queries open public registries (Historic England NHLE, NPS NRHP, Wikidata, Pleiades, OpenStreetMap) and cannot replace restricted county HERs, Historic Environment Scotland Trove/Canmore, Dutch Archis, Flemish CAI, Welsh Coflein/Heneb HER, German LVR/LWL/BLDAM records, Estonian National Register, French SRA / Patriarche / INRAP archives, Swiss cantonal inventories, SHPO site files, or field ground-truthing.
+
+### v3.2 "Operation Meridian" Wave 10 Tier-1 Ironclad Survivors (4)
+
+| Candidate ID | Theater | Region (Country) | WGS84 (Lat, Lon) | Morphology | Visually Measured Size / Relief | Canopy | Raw log BF | Platt P | Nearest Open Registry |
+|---|---|---|---|---|---:|---:|---:|---:|---|
+| **`CHT-NL-701`** *(v3.2 NEW!)* | `NETHERLANDS_AHN4` | Gelderland — Veluwe Planken Wambuis (NL) | `52.07414, 5.79323` | Prehistoric Barrow Alignment (3 Mounds) | 16.0×15.0m / 64.9cm | Yes | `15.64` | `84.9%` | Clear (>500m) |
+| **`CHT-MENA-703`** *(v3.2 NEW!)* | `MENA_ARID` | Harrat al-Sham — Ruwayshid West (Jordan) | `32.42478, 37.99066` | Thick-Walled Basalt Ring Enclosure + Cells | 18.0×16.0m / Opt+SAR | Open | `14.80` | `83.2%` | Clear (>500m) |
+| **`CHT-MENA-710`** *(v3.2 NEW!)* | `MENA_ARID` | Harrat al-Sham — Ruwayshid West (Jordan) | `32.42364, 37.98555` | Multi-Cellular Basalt Stone Compound | 48.0×36.0m / Opt+SAR | Open | `13.89` | `81.1%` | Clear (>500m) |
+| **`CHT-MENA-711`** *(v3.2 NEW!)* | `MENA_ARID` | Harrat Khaybar — Central-East (Saudi Arabia) | `25.83753, 40.15623` | Basalt Funerary Pendant / Keyhole Enclosure | 82.0×36.0m / Opt+SAR | Open | `13.88` | `81.1%` | Clear (>500m) |
 
 ### v3.1 "Operation New Horizons" Tier-1 Ironclad Survivors (5)
 
@@ -123,13 +133,13 @@ Completing the open-source forensic discovery trilogy alongside **[PELAGOS](http
 ## Repository Layout
 
 - `docs/index.html` — Self-contained 4-tab GitHub Pages Discovery Portal:
-  1. **Simple Guide & Progress** — Plain-English zero-jargon storytelling, v1.0 → v2.0 Progress Tracker, "Look What We Found" Flagship Gallery, and one-click Illustrated PDF download
-  2. **Interactive Map & Catalog** — 10-Theater Leaflet Map with quick-jump controls, searchable Ironclad Catalog, live filtered CSV/GeoJSON/KML exports, and Forensic Dossier Drawer
-  3. **Evidence Plates & Red-Team Audit** — Global + 9 Theater Master Plates, 6-Panel Lightbox Gallery, Mandatory Scientific Caveats, and Full Transparent Kill Log
-  4. **Scientific Validation & Outreach** — 70-Site Blind Validation Chart.js plots, 4-Family Bayesian Explorer, Direct GIS/PDF Downloads, and Verified 10-Theater Outreach Directory
-- `docs/data/CHTHONOS_v3_1_Discovery_Dossier.pdf` — Museum-grade illustrated multi-page executive PDF dossier generated via ReportLab + Pillow (`src/build_pdf_dossier.py`)
-- `docs/data/` — Open GIS & benchmark pack (`chthonos_ironclad_catalog.{geojson,csv,kml,json}`, `chthonos_redteam_audit.{csv,json}`, `chthonos_validation_summary.json`, `chthonos_portal_data.json`)
-- `docs/plates/` — All **534** individual 6-panel Forensic Evidence Plates + **11 Per-Theater Master Composite Plates** + **Global 11-Theater Showcase Plate**
+  1. **Simple Guide & Progress** — Plain-English zero-jargon storytelling, v1.0 → v2.0 → v3.2 Progress Tracker, "Look What We Found" Flagship Gallery, and one-click Illustrated PDF download
+  2. **Interactive Map & Catalog** — 13-Theater Leaflet Map with quick-jump controls, searchable Ironclad Catalog, live filtered CSV/GeoJSON/KML exports, and Forensic Dossier Drawer
+  3. **Evidence Plates & Red-Team Audit** — Global + 11 Per-Theater Master Plates, 6-Panel Lightbox Gallery, Mandatory Scientific Caveats, and Full Transparent Kill Log
+  4. **Scientific Validation & Outreach** — 140-Site 12-Theater Blind Validation Chart.js plots, 4-Family Bayesian Explorer, Direct GIS/PDF/CSV Downloads, and Verified 13-Theater Outreach Directory
+- `docs/data/CHTHONOS_v3_2_Discovery_Dossier.pdf` — Museum-grade illustrated multi-page executive PDF dossier generated via ReportLab + Pillow (`src/build_pdf_dossier.py`, with synced legacy `v3_1` & `v2` copies)
+- `docs/data/` — Open GIS & benchmark pack (`chthonos_ironclad_catalog.{geojson,csv,kml,json}`, `chthonos_redteam_audit.{csv,json}`, `chthonos_validation_summary.json`, `chthonos_blind_validation_140.csv`, `chthonos_portal_data.json`)
+- `docs/plates/` — All **577** individual 6-panel Forensic Evidence Plates + **11 Per-Theater Master Composite Plates** + **Global 11-Theater Showcase Plate**
 - `dossiers/` — Thirteen theater-level Markdown forensic dossiers (`uk_england`, `netherlands_veluwe`, `switzerland_alpine`, `us_3dep`, `mena_arid`, `south_america`, `germany_nrw`, `belgium_flanders`, `wales_lidar`, `estonia_baltic`, `france_lidarhd`, `germany_brandenburg`, `scotland_lidar`)
 - `outreach/` — Verified 13-theater heritage agency & academic directory (`researcher_directory.json` with **73 live-verified contacts**, `RESEARCHER_OUTREACH_PACK.md`) and **13** tailored outreach letters (`outreach/emails/01..13_*.md`)
 - `src/core/` — Live open-data connectors for 10 national/global LiDAR & orbital endpoints (`connectors.py`, including SRSP Scotland AWS Open Data COGs & GeoBasis-BB Brandenburg WCS), LiDAR visualization (`lidar_viz.py`), multi-modal + rectilinear v2 detectors (`detectors.py`), sub-additive Bayesian fusion (`bayesian_fusion.py`), and multi-registry vetting (`registry_vetting.py`)
@@ -144,8 +154,8 @@ Completing the open-source forensic discovery trilogy alongside **[PELAGOS](http
 # 1. Verify all 8 live open geospatial connectors & v2 rectilinear detector (9/9 tests)
 pytest tests/test_core.py -v
 
-# 2. Re-run 70-site frozen-gate blind validation benchmark
-python -m src.validation.calibration
+# 2. Run ruthless automated cross-file portal, catalog, validation & asset self-audit
+pytest tests/test_portal_audit.py -v
 
 # 3. Rebuild docs/data/*, docs/index.html, and Illustrated PDF Dossier + run integrity checks
 python src/build_v2_portal.py

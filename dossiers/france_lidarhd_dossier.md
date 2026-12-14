@@ -1,7 +1,7 @@
 # Theater 11: France (IGN LiDAR HD) — 0.5m Bare-Earth LiDAR Forest Survey
 
-**Pipeline:** CHTHONOS v3.1 (Operation New Horizons) Multi-Modal Archaeological Forensics  
-**Generated (UTC):** 2026-12-14T04:03:58Z  
+**Pipeline:** CHTHONOS v3.2 (Operation Meridian) Multi-Modal Archaeological Forensics  
+**Generated (UTC):** 2026-12-14T12:43:15Z  
 **Sensors:** IGN France LiDAR HD 0.5m Bare-Earth DTM (Lambert-93), Sentinel-2 L2A, Esri 0.3m–0.6m Optical  
 **Exclusion Registries:** Wikidata SPARQL, OSM Overpass (historic/archaeological_site), Modern Infrastructure Exclusion  
 
@@ -11,15 +11,11 @@
 
 | Metric | Value |
 |---|---|
-| Candidates Audited (Automated + Visual Red-Team) | **30** |
+| Candidates Audited (Automated + Visual Red-Team) | **38** |
 | **Ironclad Uncharted Survivors** | **4** |
 | Provisional Holds | 1 |
-| Red-Team Falsified Kills | 25 (83.3% kill rate) |
-| Kills Breakdown (Modern / Natural / Known / Low-SNR) | 16 / 8 / 1 / 0 |
-
-### Theater Master Composite Evidence Plate
-
-![FRANCE_LIDAR_HD Master Plate](../docs/plates/theater_france_lidarhd_plate.jpg)
+| Red-Team Falsified Kills | 33 (86.8% kill rate) |
+| Kills Breakdown (Modern / Natural / Known / Low-SNR) | 24 / 8 / 1 / 0 |
 
 ---
 
@@ -82,12 +78,16 @@ High kill rates are an intentional hallmark of CHTHONOS scientific rigor: every 
 | CHT-FR-014 | `48.64311, 1.74169` | barrow mound | **KILLED_MODERN** | Visual inspection: forest-edge road bordering plowed farmland with orthogonal forestry drainage grid in Forêt de Rambouillet. |
 | CHT-FR-008 | `48.77389, 5.84744` | barrow mound | **KILLED_MODERN** | Visual inspection: rectangular excavated pond/depression beside a meandering stream at a plowed field margin in Forêt de la Reine. |
 | CHT-FR-010 | `48.82793, 7.85530` | barrow mound | **KILLED_MODERN** | Visual inspection: straight forestry road/ditch verge with irregular spoil mounds in Forêt de Haguenau. |
+| CHT-FR-701 | `48.88504, 7.92673` | rectilinear enclosure | **KILLED_MODERN** | Visual audit (IGN LiDAR HD 0.5m): modern forestry compartment grid with parallel drainage ditches and woodland tracks in Foret de Haguenau. |
 | CHT-FR-017 | `47.77442, 4.68261` | barrow mound | **KILLED_MODERN** | Visual inspection: crosshair falls directly on a straight diagonal forestry road verge in Forêt de Châtillon (separate rectangular enclosure sits off-target in SE quadrant). |
 | CHT-FR-018 | `49.36458, 2.95483` | barrow mound | **KILLED_MODERN** | Visual inspection: small rectangular foundation/pit sandwiched directly between two parallel modern forestry roads in Forêt de Compiègne. |
 | CHT-FR-009 | `46.66356, 2.68658` | barrow mound | **KILLED_MODERN** | Visual inspection: straight modern forestry parcel drainage ditches and road margin in Forêt de Tronçais. |
+| CHT-FR-702 | `47.80347, 4.84413` | rectilinear enclosure | **KILLED_MODERN** | Visual audit (IGN LiDAR HD 0.5m): straight parallel forestry tracks and woodland parcel boundary walls on Chatillonais Plateau. |
 | CHT-FR-302 | `47.82364, 4.66283` | barrow mound | **KILLED_KNOWN** | Dedup kill (50m SE of CHT-FR-301): eastern masonry wall bastion belonging to the same CHT-FR-301 Gallo-Roman rectilinear enclosure complex in Forêt de Châtillon. |
 | CHT-FR-007 | `48.44470, 2.72655` | rectilinear enclosure | **KILLED_MODERN** | Visual inspection: large multi-basin historic sandstone quarry pit (carrière de grès) with deeply excavated interior and spoil berms in Forêt de Fontainebleau. |
 | CHT-FR-013 | `48.77615, 5.84807` | barrow mound | **KILLED_NATURAL** | Visual inspection: natural stream/ditch Y-junction in open pasture bordering Forêt de la Reine. |
+| CHT-FR-703 | `48.85417, 7.95279` | rectilinear enclosure | **KILLED_MODERN** | Visual audit (IGN LiDAR HD 0.5m): textbook straight forestry road X-intersection in Foret de Haguenau. |
+| CHT-FR-704 | `48.86706, 7.78962` | rectilinear enclosure | **KILLED_MODERN** | Visual audit (IGN LiDAR HD 0.5m): textbook right-angle forestry road and drainage canal T-junction in Foret de Haguenau. |
 | CHT-FR-303 | `48.83143, 7.92279` | rectilinear enclosure | **KILLED_NATURAL** | Visual inspection: natural meandering woodland stream channel crossed by a forestry track culvert in Forêt de Haguenau. |
 | CHT-FR-304 | `48.85510, 7.92234` | barrow mound | **KILLED_NATURAL** | Visual inspection: natural braided paleochannel and dendritic stream gully network in Forêt de Haguenau. |
 | CHT-FR-011 | `46.66552, 2.68288` | rectilinear enclosure | **KILLED_MODERN** | Visual inspection: straight modern forestry road and drainage ditch intersection in Forêt de Tronçais. |
@@ -97,8 +97,12 @@ High kill rates are an intentional hallmark of CHTHONOS scientific rigor: every 
 | CHT-FR-307 | `48.84412, 7.89036` | barrow mound | **KILLED_MODERN** | Visual inspection: WWII crenulated zig-zag defensive trench line and foxhole network beside a forestry track in Forêt de Haguenau. |
 | CHT-FR-308 | `48.86612, 7.86064` | rectilinear enclosure | **KILLED_MODERN** | Visual inspection: forking forestry drainage ditch / stream Y-junction in Forêt de Haguenau. |
 | CHT-FR-019 | `46.63421, 2.71671` | barrow mound | **KILLED_MODERN** | Visual inspection: parallel linear forestry road and ditch corridor with spoil berms in Forêt de Tronçais. |
+| CHT-FR-705 | `48.88567, 7.92411` | rectilinear enclosure | **KILLED_MODERN** | Visual audit (IGN LiDAR HD 0.5m): straight forestry road and drainage ditch junction in Foret de Haguenau. |
 | CHT-FR-309 | `48.86409, 7.89097` | barrow mound | **KILLED_MODERN** | Visual inspection: straight modern forestry road with flanking drainage ditches and roadside spoil in Forêt de Haguenau. |
 | CHT-FR-310 | `48.84622, 7.86056` | barrow mound | **KILLED_NATURAL** | Visual inspection: ambiguous forest-floor micro-hummock / windthrow noise in Forêt de Haguenau. |
+| CHT-FR-706 | `48.88308, 7.87618` | rectilinear enclosure | **KILLED_MODERN** | Visual audit (IGN LiDAR HD 0.5m): textbook straight forestry road X-crossroads in Foret de Haguenau. |
+| CHT-FR-707 | `48.86806, 7.79007` | rectilinear enclosure | **KILLED_MODERN** | Visual audit (IGN LiDAR HD 0.5m): straight forestry road and drainage ditch corner in Foret de Haguenau. |
+| CHT-FR-708 | `48.88870, 7.75831` | rectilinear enclosure | **KILLED_MODERN** | Visual audit (IGN LiDAR HD 0.5m + Esri optical): major modern highway/canal embankment cutting across agricultural fields near Foret de Haguenau. |
 
 ---
 
