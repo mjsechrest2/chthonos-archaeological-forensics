@@ -104,7 +104,7 @@ jobs:
       - name: Run automated cross-file portal & catalog self-audit (pytest)
         run: |
           pip install -q pytest
-          pytest tests/test_portal_audit.py -v
+          pytest tests/test_portal_audit.py tests/test_novelty.py -v
 
   unit-tests:
     name: Core Physics & Scoring Unit Tests (Offline)
