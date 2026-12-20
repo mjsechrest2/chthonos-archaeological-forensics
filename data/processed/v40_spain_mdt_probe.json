@@ -1,0 +1,409 @@
+{
+  "probe_utc": "2026-12-20T04:20:27Z",
+  "test_site": {
+    "name": "Numantia",
+    "lat": 41.8097,
+    "lon": -2.4442,
+    "epsg25830": [
+      546167.01,
+      4628797.07
+    ]
+  },
+  "primary_wcs": "https://servicios.idee.es/wcs-inspire/mdt",
+  "get_capabilities_status": 200,
+  "advertised_coverages": [
+    "Elevacion4258_1000",
+    "Elevacion4326_1000",
+    "Elevacion4258_500",
+    "Elevacion4326_500",
+    "Elevacion4258_200",
+    "Elevacion4258_25",
+    "Elevacion4258_5",
+    "Elevacion25830_1000",
+    "Elevacion4083_1000",
+    "Elevacion25830_500",
+    "Elevacion4083_500",
+    "Elevacion25830_200",
+    "Elevacion4083_200",
+    "Elevacion25830_25",
+    "Elevacion4083_25",
+    "Elevacion25830_5",
+    "Elevacion4083_5"
+  ],
+  "supported_formats": [
+    "image/tiff",
+    "ArcGrid",
+    "application/asc",
+    "image/png",
+    "image/jpeg",
+    "image/gif",
+    "image/png; mode=8bit",
+    "image/png; mode=8bit",
+    "GEOTIFFINT16",
+    "GEOTIFF_RGB"
+  ],
+  "describe_coverage": {
+    "Elevacion25830_5": {
+      "status": 200,
+      "len": 2536,
+      "snippet": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<wcs:CoverageDescriptions xmlns:wcs=\"http://www.opengis.net/wcs/2.0\" xmlns:ows=\"http://www.opengis.net/ows/2.0\" xmlns:ogc=\"http://www.opengis.net/ogc\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns:gml=\"http://www.opengis.net/gml/3.2\" xmlns:gmlcov=\"http://www.opengis.net/gmlcov/1.0\" xmlns:swe=\"http://www.opengis.net/swe/2.0\" xsi:schemaLocation=\"http://www.opengis.net/wcs/2.0 http://schemas.opengis.net/wcs/2.0/wcsAll.xsd \">\n  <wcs:CoverageDescription gml:id=\"Elevacion25830_5\">\n    <gml:boundedBy>\n      <gml:Envelope srsName=\"http://www.opengis.net/def/crs/EPSG/0/25830\" axisLabels=\"x y\" uomLabels=\"m m\" srsDimension=\"2\">\n        <gml:lowerCorner>-19452.5 3901197.5</gml:lowerCorner>\n        <gml:upperCorner>1140352.5 4865682.5</gml:upperCorner>\n      </gml:Envelope>\n    </gml:boundedBy>\n    <wcs:CoverageId>Elevacion25830_5</wcs:CoverageId>\n    <gml:domainSet>\n      <gml:RectifiedGrid dimension=\"2\" gml:id=\"grid_Elevacion25830_5\">\n        <gml:limits>\n          <gml:GridEnvelope>\n            <gml:low>0 0</gml:low>\n            <gml:high>231960 192896</gml:high>\n          </gml:GridEnvelope>\n    ",
+      "uom": [
+        {
+          "code": "W.m-2.Sr-1"
+        }
+      ]
+    },
+    "Elevacion25830_25": {
+      "status": 200,
+      "len": 2540,
+      "snippet": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<wcs:CoverageDescriptions xmlns:wcs=\"http://www.opengis.net/wcs/2.0\" xmlns:ows=\"http://www.opengis.net/ows/2.0\" xmlns:ogc=\"http://www.opengis.net/ogc\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns:gml=\"http://www.opengis.net/gml/3.2\" xmlns:gmlcov=\"http://www.opengis.net/gmlcov/1.0\" xmlns:swe=\"http://www.opengis.net/swe/2.0\" xsi:schemaLocation=\"http://www.opengis.net/wcs/2.0 http://schemas.opengis.net/wcs/2.0/wcsAll.xsd \">\n  <wcs:CoverageDescription gml:id=\"Elevacion25830_25\">\n    <gml:boundedBy>\n      <gml:Envelope srsName=\"http://www.opengis.net/def/crs/EPSG/0/25830\" axisLabels=\"x y\" uomLabels=\"m m\" srsDimension=\"2\">\n        <gml:lowerCorner>-19487.5 3901187.5</gml:lowerCorner>\n        <gml:upperCorner>1140387.5 4865712.5</gml:upperCorner>\n      </gml:Envelope>\n    </gml:boundedBy>\n    <wcs:CoverageId>Elevacion25830_25</wcs:CoverageId>\n    <gml:domainSet>\n      <gml:RectifiedGrid dimension=\"2\" gml:id=\"grid_Elevacion25830_25\">\n        <gml:limits>\n          <gml:GridEnvelope>\n            <gml:low>0 0</gml:low>\n            <gml:high>46394 38580</gml:high>\n          </gml:GridEnvelope>\n   ",
+      "uom": [
+        {
+          "code": "W.m-2.Sr-1"
+        }
+      ]
+    },
+    "Elevacion4258_5": {
+      "status": 200,
+      "len": 2519,
+      "snippet": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<wcs:CoverageDescriptions xmlns:wcs=\"http://www.opengis.net/wcs/2.0\" xmlns:ows=\"http://www.opengis.net/ows/2.0\" xmlns:ogc=\"http://www.opengis.net/ogc\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns:gml=\"http://www.opengis.net/gml/3.2\" xmlns:gmlcov=\"http://www.opengis.net/gmlcov/1.0\" xmlns:swe=\"http://www.opengis.net/swe/2.0\" xsi:schemaLocation=\"http://www.opengis.net/wcs/2.0 http://schemas.opengis.net/wcs/2.0/wcsAll.xsd \">\n  <wcs:CoverageDescription gml:id=\"Elevacion4258_5\">\n    <gml:boundedBy>\n      <gml:Envelope srsName=\"http://www.opengis.net/def/crs/EPSG/0/4326\" axisLabels=\"lat long\" uomLabels=\"deg deg\" srsDimension=\"2\">\n        <gml:lowerCorner>27.63 -18.21</gml:lowerCorner>\n        <gml:upperCorner>43.93 4.94</gml:upperCorner>\n      </gml:Envelope>\n    </gml:boundedBy>\n    <wcs:CoverageId>Elevacion4258_5</wcs:CoverageId>\n    <gml:domainSet>\n      <gml:RectifiedGrid dimension=\"2\" gml:id=\"grid_Elevacion4258_5\">\n        <gml:limits>\n          <gml:GridEnvelope>\n            <gml:low>0 0</gml:low>\n            <gml:high>513872 361818</gml:high>\n          </gml:GridEnvelope>\n        </gml:",
+      "uom": [
+        {
+          "code": "W.m-2.Sr-1"
+        }
+      ]
+    },
+    "Elevacion25830_2": {
+      "status": 404,
+      "len": 536,
+      "error": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<ows:ExceptionReport xmlns:ows=\"http://www.opengis.net/ows/2.0\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" version=\"2.0.1\" xml:lang=\"en-US\" xsi:schemaLocation=\"http://www.opengis.net/ows/2.0 http://schemas.opengis.net/ows/2.0/owsExceptionReport.xsd\">"
+    }
+  },
+  "get_coverage_tests": [
+    {
+      "coverage_id": "Elevacion25830_5",
+      "format": "image/tiff",
+      "http_status": 200,
+      "content_type": "image/tiff",
+      "content_length": 3656,
+      "native_dtype": "int16",
+      "shape": [
+        40,
+        40
+      ],
+      "crs": "EPSG:25830",
+      "pixel_size": [
+        5.0,
+        5.0
+      ],
+      "nodata": null,
+      "min": 1063.0,
+      "max": 1075.0,
+      "unique_count": 13,
+      "fractional_nonzero_pct": 0.0,
+      "sample_values": [
+        1063.0,
+        1064.0,
+        1065.0,
+        1066.0,
+        1067.0,
+        1068.0,
+        1068.0,
+        1068.0,
+        1069.0,
+        1069.0,
+        1070.0,
+        1070.0
+      ]
+    },
+    {
+      "coverage_id": "Elevacion25830_25",
+      "format": "image/tiff",
+      "http_status": 200,
+      "content_type": "image/tiff",
+      "content_length": 584,
+      "native_dtype": "int16",
+      "shape": [
+        8,
+        8
+      ],
+      "crs": "EPSG:25830",
+      "pixel_size": [
+        25.0,
+        25.0
+      ],
+      "nodata": null,
+      "min": 1065.0,
+      "max": 1075.0,
+      "unique_count": 9,
+      "fractional_nonzero_pct": 0.0,
+      "sample_values": [
+        1065.0,
+        1069.0,
+        1070.0,
+        1072.0,
+        1072.0,
+        1072.0,
+        1071.0,
+        1070.0,
+        1068.0,
+        1070.0,
+        1072.0,
+        1073.0
+      ]
+    },
+    {
+      "coverage_id": "Elevacion25830_2",
+      "format": "image/tiff",
+      "http_status": 404,
+      "content_type": "text/xml; charset=UTF-8",
+      "content_length": 647,
+      "error_preview": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<ows:ExceptionReport xmlns:ows=\"http://www.opengis.net/ows/2.0\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" version=\"2.0.1\" xml:lang=\"en-US\" xsi:schemaLocation=\"http://www.opengis.net/ows/2.0 http://schemas.opengis.net/ows/2.0/owsExceptionReport.xsd\">\n  <ows:Exception exceptionCode=\"NoSuchCoverage\" l"
+    },
+    {
+      "coverage_id": "Elevacion4258_5",
+      "format": "image/tiff",
+      "http_status": 200,
+      "content_type": "image/tiff",
+      "content_length": 4290,
+      "native_dtype": "int16",
+      "shape": [
+        44,
+        44
+      ],
+      "crs": "EPSG:4326",
+      "pixel_size": [
+        4.5454545454537164e-05,
+        4.545454545437192e-05
+      ],
+      "nodata": null,
+      "min": 1064.0,
+      "max": 1075.0,
+      "unique_count": 12,
+      "fractional_nonzero_pct": 0.0,
+      "sample_values": [
+        1064.0,
+        1065.0,
+        1065.0,
+        1066.0,
+        1067.0,
+        1068.0,
+        1068.0,
+        1068.0,
+        1068.0,
+        1069.0,
+        1069.0,
+        1070.0
+      ]
+    }
+  ],
+  "format_tests": [
+    {
+      "coverage_id": "Elevacion25830_5",
+      "format": "ArcGrid",
+      "http_status": 200,
+      "content_type": "multipart/related; boundary=wcs",
+      "content_length": 15773,
+      "body_preview": "\r\n--wcs\r\nContent-Type: application/asc\r\nContent-Description: coverage data\r\nContent-Transfer-Encoding: binary\r\nContent-ID: coverage/out.asc\r\nContent-Disposition: INLINE; filename=out.asc\r\n\r\nncols        40\nnrows        40\nxllcorner    546067.005860000034\nyllcorner    4628697.067429999821\ncellsize     5.000000000000\n 1062.839 1063.866 1064.865 1065.864 1066.851 1067.646 1067.970 1068.414 1068.959 1069.222 1069.691 1070.008 1070.039 1070.407 1071.001 1071.030 1071.239 1071.665 1071.910 1071.930 1071.773 1071.777 1072.205 1072.491 1072.512 1072.503 1072.308 1072.052 1072.004 1072.000 1072.000 107"
+    },
+    {
+      "coverage_id": "Elevacion25830_5",
+      "format": "application/asc",
+      "http_status": 200,
+      "content_type": "multipart/related; boundary=wcs",
+      "content_length": 15773,
+      "body_preview": "\r\n--wcs\r\nContent-Type: application/asc\r\nContent-Description: coverage data\r\nContent-Transfer-Encoding: binary\r\nContent-ID: coverage/out.asc\r\nContent-Disposition: INLINE; filename=out.asc\r\n\r\nncols        40\nnrows        40\nxllcorner    546067.005860000034\nyllcorner    4628697.067429999821\ncellsize     5.000000000000\n 1062.839 1063.866 1064.865 1065.864 1066.851 1067.646 1067.970 1068.414 1068.959 1069.222 1069.691 1070.008 1070.039 1070.407 1071.001 1071.030 1071.239 1071.665 1071.910 1071.930 1071.773 1071.777 1072.205 1072.491 1072.512 1072.503 1072.308 1072.052 1072.004 1072.000 1072.000 107"
+    },
+    {
+      "coverage_id": "Elevacion25830_5",
+      "format": "image/png",
+      "http_status": 200,
+      "content_type": "image/png",
+      "content_length": 1494,
+      "body_preview": "\ufffdPNG\r\n\u001a\n\u0000\u0000\u0000\rIHDR\u0000\u0000\u0000(\u0000\u0000\u0000(\b\u0002\u0000\u0000\u0000\u0003\ufffd/:\u0000\u0000\u0005\ufffdIDATX\ufffd\ufffd\ufffd\ufffdN\u001dg\u0010\ufffd\ufffd\ufffd\b~\u0000$\ufffd`\ufffd\u0092Y\ufffdb\ufffde/\ufffdl\ufffd \u00190`!\ufffdf\u0006Al3c1\ufffd1\ufffd\ufffd@\u0018\u0014\ufffd0\u001bB\ufffd@\ufffd\ufffd|\ufffd1u\u007f\ufffd\ufffd\ufffd\u0010\ufffd\ufffd\u0002\ufffd\ufffd\ufffdSu\ufffd\ufffdo\"\t\t\t\ufffd\ufffd\u077b\u007f\ufffd\ufffd\u00c7\u000f\u001f=z\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u014b\ufffd\ufffd\ufffd\u05ef_744\ufffd\ufffdE[[[ooo__\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd/^|\ufffd\ufffdinn\ufffd7/fff>~\ufffd\ufffd\ufffdM|\ufffd\ufffdahh\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdzZsss\u0004jRR\u0483\u0007\u000f\ufffd\ufffd\u04df={\ufffd\ufffd\ufffd555\\\ufffd\ufffd\u077b\ufffd\ufffd\ufffd\ufffd\ufffdnn\u0016\u0015\ufffd\ufffd\ufffd\u0007\ufffd\u000b\u000b\u000b\ufffd\ufffd\ufffd\ufffd\ufffd\u0012l\u0003\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdD\ufffd\ufffd\ufffd\ufffd)))iiiO\ufffd<\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd/**\u0012\u0015\ufffdP\ufffd\ufffd\ufffdzzz\u0006\u0006\u0006\ufffd\ufffd\u018c\ufffd\u0014i\u0015uyy\ufffd\u000f/\ufffd\u0000{~~\ufffd\ufffd\\?::*pggg\u0014\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdKruuuSS\ufffd\ufffd\ufffd\u0000u|||\ufffd\u000b=n\u048b\ufffd\ufffdY\ufffd+++ wvvvww766\ufffd\ufffd_...Z\ufffd\ufffd\ufffd\ufffd\ufffd-0\ufffd\ufffd\ufffd\ufffd\u0010\u0015\ufffd/_\ufffd,//G\ufffd\u06f7oE%\ufffd\ufffd\ufffd\rIXQy\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u0016\ufffd?\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd:l\ufffd[\ufffdUi\ufffd\ufffd\ufffd`J\ufffd\ufffd\ufffd\u04df\ufffd(,,Dnee%I\ufffdMdXr\u0270!\ufffdYz\ufffd\ufffd\ufffd\ufffd\ufffd\u0007y\ufffd\u0005\u001f\ufffd\ufffd\ufffd\u0005Vp=7\"\ufffdG\ufffd@\ufffd\ufffd\u001a\ufffd\ufffd\ufffd\u371c\ufffd\ufffd\ufffdl\ufffd\ufffd)\ufffd\ufffd\u026d\ufffd\ufffd+\ufffd\u0007\ufffd\u0003\ufffd\ufffd\uaaa8(\ufffd\ufffd\ufffd3\ufffdR)\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdL<eyV\u000b\ufffd\u0010\ufffd]\ufffd*\ufffdbss3H\ufffd\ufffdq\ufffd\ufffd+\u0004\ufffd\ufffd\ufffd\u03df\ufffdd\ufffd\ufffd[\ufffdydd\ufffdGE%\u0015\ufffd\ufffd\ufffdr\u0006\ufffdA\ufffdj\u0014\u0002\ufffd\n\ufffd\ufffd\u0005Inoo\ufffd"
+    },
+    {
+      "coverage_id": "Elevacion25830_5",
+      "format": "image/jpeg",
+      "http_status": 200,
+      "content_type": "image/jpeg",
+      "content_length": 469,
+      "body_preview": "\ufffd\ufffd\ufffd\ufffd\u0000\u0010JFIF\u0000\u0001\u0001\u0000\u0000\u0001\u0000\u0001\u0000\u0000\ufffd\ufffd\u0000C\u0000\b\u0006\u0006\u0007\u0006\u0005\b\u0007\u0007\u0007\t\t\b\n\f\u0014\r\f\u000b\u000b\f\u0019\u0012\u0013\u000f\u0014\u001d\u001a\u001f\u001e\u001d\u001a\u001c\u001c $.' \",#\u001c\u001c(7),01444\u001f'9=82<.342\ufffd\ufffd\u0000C\u0001\t\t\t\f\u000b\f\u0018\r\r\u00182!\u001c!22222222222222222222222222222222222222222222222222\ufffd\ufffd\u0000\u0011\b\u0000(\u0000(\u0003\u0001\"\u0000\u0002\u0011\u0001\u0003\u0011\u0001\ufffd\ufffd\u0000\u0019\u0000\u0000\u0003\u0001\u0001\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0004\u0005\u0006\u0003\u0001\ufffd\ufffd\u0000$\u0010\u0000\u0001\u0003\u0004\u0002\u0002\u0002\u0003\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0001\u0000\u0002\u0011\u0003\u0004!1\u0005\u0012AQ\"a\ufffd\ufffd\ufffd\ufffd\ufffd\u0000\u0014\u0001\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\ufffd\ufffd\u0000\u0014\u0011\u0001\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\ufffd\ufffd\u0000\f\u0003\u0001\u0000\u0002\u0011\u0003\u0011\u0000?\u0000s\ufffd\ufffdYE\ufffd`nq\ufffd\ufffd\ufffd\ufffd\u0000\f\u0014\ufffd\u0019b\ufffdh-Z\ufffdk\u0000\ufffd\u03a8\u0017\ufffd\ufffd%\ufffdb\u0007\ufffdt\ufffd\ufffd`>\ufffd\ufffd\ufffd\u076di\u001eJ\ufffdv\ufffd#\ufffd+\u007fO\ufffd\ufffdh\u0014.\ufffd\ufffdbP\ufffd\ufffd:\ufffdkG\ufffd\ufffd4\u0001o@\u00df\ufffd.\u039b`f<+\u0014\u0000\ufffd'\ufffd\ufffd\ufffd.\ufffd3\u001e\ufffd\u001a\ufffd!\ufffd iH\ufffd\ufffd\u0000?Ch r\u0019i\u0013\ufffd\ufffdp\ufffd\ufffd.\"P\ufffd\ufffd\ufffdt\u0013\ufffdU)\ufffd\ufffdS\ufffd\bA\ufffdj\ufffd\ufffd\ufffd\u001e\ufffd>B\ufffd\u0003{\ufffdB\u0010f\ufffd\ufffd\u0012\u001c\ufffd\ufffd\u0010\ufffd\u001f\ufffd\ufffd"
+    },
+    {
+      "coverage_id": "Elevacion25830_5",
+      "format": "image/gif",
+      "http_status": 200,
+      "content_type": "image/gif",
+      "content_length": 1372,
+      "body_preview": "\ufffdPNG\r\n\u001a\n\u0000\u0000\u0000\rIHDR\u0000\u0000\u0000(\u0000\u0000\u0000(\b\u0003\u0000\u0000\u0000\ufffd H_\u0000\u0000\u0001}PLTEfff\ufffd\ufffd\ufffdnnn\ufffd\ufffd\ufffdvvvaaa\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdBBB\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd^^^rrr\ufffd\ufffd\ufffdjjj\ufffd\ufffd\ufffdbbb\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdRRR\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd|||qqq\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ud9f4\udf4d\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u00ee\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u03b3\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u6d75\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u012d\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u073e\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ubefb\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u1cb2\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd^2mM\u0000\u0000\u0003\ufffdIDAT8\ufffde\ufffd\ufffd\u007f\u0012W\u0014\u0167\u06aa\ufffd\ufffdkm\ufffd\ua5a8ib\ufffd\u001e\ufffd\u0005HB\u0002\ufffd\u0006!\ufffd\u0010\ufffd\u0012\ufffd\ufffd0\ufffdo\ufffdo\ufffd\ufffd\r\u0013\ufffd\ufffd\r>\ufffd\u03f9\ufffd\ufffd{\u07d5~\u007f\ufffd\ufffd\ufffd\ufffdn\ufffd{\ufffduh\ufffd\ufffd\ufffd\u001e\ufffdF\ufffdT\ufffd\ufffdk4>\u000f\u0018c\ufffd\ufffdn~:\ufffdmMz\ufffd\u04d5G?l\u0000\\\ufffd\ufffd6g\ufffdxWaLiU\ufffd\ufffd\ufffd\ufffdg\ufffdJ*c\ufffd\ufffd\u0004\u07be\ufffd\ufffd\ufffd\u0007\ufffd\ufffd\u001e\ufffd\u001f\ue573\ufffd\u000e8_\n\ufffd\ufffdn;\ufffd'@\u0015\ufffdi~!P\ufffd\ufffd\u000b\ufffd\ufffdd\ufffdl\ufffd\ufffd\n\ufffd\"\ufffd\ufffd\u054e\ufffdA\ufffd\ufffdF\ufffd\ufffd.\ufffd\u01ff\ufffd\ufffdx"
+    },
+    {
+      "coverage_id": "Elevacion25830_5",
+      "format": "image/png; mode=8bit",
+      "http_status": 200,
+      "content_type": "image/png; mode=8bit",
+      "content_length": 1372,
+      "body_preview": "\ufffdPNG\r\n\u001a\n\u0000\u0000\u0000\rIHDR\u0000\u0000\u0000(\u0000\u0000\u0000(\b\u0003\u0000\u0000\u0000\ufffd H_\u0000\u0000\u0001}PLTEfff\ufffd\ufffd\ufffdnnn\ufffd\ufffd\ufffdvvvaaa\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdBBB\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd^^^rrr\ufffd\ufffd\ufffdjjj\ufffd\ufffd\ufffdbbb\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdRRR\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd|||qqq\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ud9f4\udf4d\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u00ee\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u03b3\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u6d75\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u012d\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u073e\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ubefb\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u1cb2\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd^2mM\u0000\u0000\u0003\ufffdIDAT8\ufffde\ufffd\ufffd\u007f\u0012W\u0014\u0167\u06aa\ufffd\ufffdkm\ufffd\ua5a8ib\ufffd\u001e\ufffd\u0005HB\u0002\ufffd\u0006!\ufffd\u0010\ufffd\u0012\ufffd\ufffd0\ufffdo\ufffdo\ufffd\ufffd\r\u0013\ufffd\ufffd\r>\ufffd\u03f9\ufffd\ufffd{\u07d5~\u007f\ufffd\ufffd\ufffd\ufffdn\ufffd{\ufffduh\ufffd\ufffd\ufffd\u001e\ufffdF\ufffdT\ufffd\ufffdk4>\u000f\u0018c\ufffd\ufffdn~:\ufffdmMz\ufffd\u04d5G?l\u0000\\\ufffd\ufffd6g\ufffdxWaLiU\ufffd\ufffd\ufffd\ufffdg\ufffdJ*c\ufffd\ufffd\u0004\u07be\ufffd\ufffd\ufffd\u0007\ufffd\ufffd\u001e\ufffd\u001f\ue573\ufffd\u000e8_\n\ufffd\ufffdn;\ufffd'@\u0015\ufffdi~!P\ufffd\ufffd\u000b\ufffd\ufffdd\ufffdl\ufffd\ufffd\n\ufffd\"\ufffd\ufffd\u054e\ufffdA\ufffd\ufffdF\ufffd\ufffd.\ufffd\u01ff\ufffd\ufffdx"
+    },
+    {
+      "coverage_id": "Elevacion25830_5",
+      "format": "image/png; mode=8bit",
+      "http_status": 200,
+      "content_type": "image/png; mode=8bit",
+      "content_length": 1372,
+      "body_preview": "\ufffdPNG\r\n\u001a\n\u0000\u0000\u0000\rIHDR\u0000\u0000\u0000(\u0000\u0000\u0000(\b\u0003\u0000\u0000\u0000\ufffd H_\u0000\u0000\u0001}PLTEfff\ufffd\ufffd\ufffdnnn\ufffd\ufffd\ufffdvvvaaa\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdBBB\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd^^^rrr\ufffd\ufffd\ufffdjjj\ufffd\ufffd\ufffdbbb\ufffd\ufffd\ufffd\ufffd\ufffd\ufffdRRR\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd|||qqq\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ud9f4\udf4d\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u00ee\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u03b3\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u6d75\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u012d\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u073e\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ubefb\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\u1cb2\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd^2mM\u0000\u0000\u0003\ufffdIDAT8\ufffde\ufffd\ufffd\u007f\u0012W\u0014\u0167\u06aa\ufffd\ufffdkm\ufffd\ua5a8ib\ufffd\u001e\ufffd\u0005HB\u0002\ufffd\u0006!\ufffd\u0010\ufffd\u0012\ufffd\ufffd0\ufffdo\ufffdo\ufffd\ufffd\r\u0013\ufffd\ufffd\r>\ufffd\u03f9\ufffd\ufffd{\u07d5~\u007f\ufffd\ufffd\ufffd\ufffdn\ufffd{\ufffduh\ufffd\ufffd\ufffd\u001e\ufffdF\ufffdT\ufffd\ufffdk4>\u000f\u0018c\ufffd\ufffdn~:\ufffdmMz\ufffd\u04d5G?l\u0000\\\ufffd\ufffd6g\ufffdxWaLiU\ufffd\ufffd\ufffd\ufffdg\ufffdJ*c\ufffd\ufffd\u0004\u07be\ufffd\ufffd\ufffd\u0007\ufffd\ufffd\u001e\ufffd\u001f\ue573\ufffd\u000e8_\n\ufffd\ufffdn;\ufffd'@\u0015\ufffdi~!P\ufffd\ufffd\u000b\ufffd\ufffdd\ufffdl\ufffd\ufffd\n\ufffd\"\ufffd\ufffd\u054e\ufffdA\ufffd\ufffdF\ufffd\ufffd.\ufffd\u01ff\ufffd\ufffdx"
+    },
+    {
+      "coverage_id": "Elevacion25830_5",
+      "format": "GEOTIFFINT16",
+      "http_status": 200,
+      "content_type": "image/tiff",
+      "content_length": 3656,
+      "native_dtype": "int16",
+      "shape": [
+        40,
+        40
+      ],
+      "crs": "EPSG:25830",
+      "pixel_size": [
+        5.0,
+        5.0
+      ],
+      "nodata": null,
+      "min": 1063.0,
+      "max": 1075.0,
+      "unique_count": 13,
+      "fractional_nonzero_pct": 0.0,
+      "sample_values": [
+        1063.0,
+        1064.0,
+        1065.0,
+        1066.0,
+        1067.0,
+        1068.0,
+        1068.0,
+        1068.0,
+        1069.0,
+        1069.0,
+        1070.0,
+        1070.0
+      ]
+    },
+    {
+      "coverage_id": "Elevacion25830_5",
+      "format": "GEOTIFF_RGB",
+      "http_status": 200,
+      "content_type": "image/tiff",
+      "content_length": 5292,
+      "native_dtype": "uint8",
+      "shape": [
+        40,
+        40
+      ],
+      "crs": "EPSG:25830",
+      "pixel_size": [
+        5.0,
+        5.0
+      ],
+      "nodata": null,
+      "min": 66.0,
+      "max": 255.0,
+      "unique_count": 127,
+      "fractional_nonzero_pct": 0.0,
+      "sample_values": [
+        66.0,
+        82.0,
+        98.0,
+        113.0,
+        129.0,
+        141.0,
+        146.0,
+        153.0,
+        161.0,
+        165.0,
+        173.0,
+        178.0
+      ]
+    }
+  ],
+  "alternative_endpoints": [
+    {
+      "url": "https://servicios.idee.es/wcs-inspire/mdt02?service=WCS&version=2.0.1&request=GetCapabilities",
+      "http_status": 200,
+      "content_type": "text/xml",
+      "len": 12162,
+      "snippet": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<wcs:Capabilities xmlns:wcs=\"http://www.opengis.net/wcs/2.0\" xmlns:ows=\"http://www.opengis.net/ows/2.0\" xmlns:ogc=\"http://www.opengis.net/ogc\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns:gml=\"http://www.opengis.net/gml/3.2\" xmlns:gmlcov=\"http://www.op"
+    },
+    {
+      "url": "https://servicios.idee.es/wms-inspire/mdt?service=WMS&request=GetCapabilities",
+      "http_status": 200,
+      "content_type": "text/xml",
+      "len": 24617,
+      "snippet": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<WMS_Capabilities xmlns:srv=\"http://schemas.opengis.net/iso/19139/20060504/srv/srv.xsd\" xmlns:gmd=\"http://schemas.opengis.net/iso/19139/20060504/gmd/gmd.xsd\" xmlns:gco=\"http://schemas.opengis.net/iso/19139/20060504/gco/gco.xsd\" xmlns:inspire_vs=\"http://inspire.ec.europa.eu/schemas/inspire_vs/1.0\" xmlns:gml=\"ht"
+    },
+    {
+      "url": "https://www.ign.es/wcs/mdt?service=WCS&request=GetCapabilities",
+      "http_status": 404,
+      "content_type": "text/html;charset=utf-8",
+      "len": 975
+    },
+    {
+      "url": "https://api-coverages.idee.es/collections",
+      "http_status": 200,
+      "content_type": "application/json",
+      "len": 138705,
+      "snippet": "{\n    \"collections\":[\n        {\n            \"id\":\"EL.ElevationGridCoverage_4326_1000\",\n            \"title\":\"MDT Espa\\u00f1a EPSG:4326 1000\",\n            \"description\":\"Representaci\\u00f3n de los Modelos Digitales de Elevaciones de Espa\\u00f1a a una resoluci\\u00f3n de 1000 m a partir de las nubes de puntos LIDAR de la primera Cobertura con un paso d"
+    },
+    {
+      "url": "https://api-features.idee.es/collections",
+      "http_status": 200,
+      "content_type": "application/json",
+      "len": 271094,
+      "snippet": "{\n    \"collections\":[\n        {\n            \"id\":\"address\",\n            \"title\":\"AD Direcci\\u00f3n\",\n            \"description\":\"Una identificaci\\u00f3n de la localizaci\\u00f3n fija de una propiedad por medio de una composici\\u00f3n estructurada de nombres geogr\\u00e1ficos e identificadores.\",\n            \"keywords\":[\n                \"direcci\\u00f3n"
+    },
+    {
+      "url": "https://wmts.idee.es/",
+      "error": "HTTPSConnectionPool(host='wmts.idee.es', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='wmts.idee.es', port=443): Failed to resol"
+    },
+    {
+      "url": "https://servicios.idee.es/wcs-inspire/mdt?service=WCS&version=1.1.1&request=GetCapabilities",
+      "http_status": 200,
+      "content_type": "text/xml",
+      "len": 12162,
+      "snippet": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<wcs:Capabilities xmlns:wcs=\"http://www.opengis.net/wcs/2.0\" xmlns:ows=\"http://www.opengis.net/ows/2.0\" xmlns:ogc=\"http://www.opengis.net/ogc\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns:gml=\"http://www.opengis.net/gml/3.2\" xmlns:gmlcov=\"http://www.op"
+    }
+  ],
+  "float32_unauth_wcs_found": true,
+  "arcgrid_float32_discovery": {
+    "endpoint": "https://servicios.idee.es/wcs-inspire/mdt",
+    "coverage_id": "Elevacion25830_5",
+    "format": "application/asc",
+    "http_status": 200,
+    "content_type": "multipart/related; boundary=wcs",
+    "content_length_bytes": 131055,
+    "header": [
+      "ncols        120",
+      "nrows        120",
+      "xllcorner    545867.010000000009",
+      "yllcorner    4628497.070000000298",
+      "cellsize     5.000000000000"
+    ],
+    "pixel_count": 14400,
+    "min_m": 1007.364,
+    "max_m": 1075.0,
+    "mean_m": 1052.215,
+    "unique_values": 11138,
+    "fractional_nonzero_pct": 94.12,
+    "exact_integer_pct": 5.88,
+    "quantization_note": "image/tiff silently outputs GEOTIFFINT16 (0.0% fractional values); application/asc returns millimeter-precision (0.001 m) floating-point elevations from the exact same WCS endpoint."
+  },
+  "mdt02_status": {
+    "wcs_mdt02_alias_note": "https://servicios.idee.es/wcs-inspire/mdt02 returns the identical 12,162-byte GetCapabilities XML as wcs-inspire/mdt (17 coverages, none at 2 m).",
+    "elevacion25830_2_http_status": 404,
+    "api_coverages_idee_max_res_m": 5,
+    "api_coverages_idee_tiff_http_status": 500,
+    "float32_5m_available_via_asc": true,
+    "float32_2m_wcs_available": false
+  }
+}

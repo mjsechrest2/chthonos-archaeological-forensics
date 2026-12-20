@@ -5,7 +5,7 @@ All live connectors follow the exact ``(dtm_float32, meta_dict)`` contract of
 hacks, ``np.nan`` nodata masking, and disk caching in ``data/raw/cache/``.
 
 Verified live anonymous bare-earth elevation connectors:
-- ``fetch_es_cnig_dtm``: Spain CNIG/IGN MDT 5.0 m native (WCS 2.0.1, EPSG:25830, ``Elevacion25830_5``)
+- ``fetch_es_cnig_dtm``: Spain CNIG/IGN MDT 5.0 m native float32 via ``application/asc`` (WCS 2.0.1, EPSG:25830, ``Elevacion25830_5``; note ``image/tiff`` silently quantizes to ``int16``)
 - ``fetch_pl_gugik_dtm``: Poland GUGiK NMT GRID1 1.0 m native float32 (WCS 2.0.1, EPSG:2180, ``DTM_PL-KRON86-NH_TIFF``)
 - ``fetch_it_tinitaly_dtm``: Italy INGV Tinitaly 10.0 m native float32 (WCS 2.0.1, EPSG:32632, ``TINItaly_1_1__tinitaly_dem``)
   — substituted for Sweden Lantmäteriet STAC Höjd v1 (``dtm-cog``), whose STAC catalog/items
@@ -24,6 +24,7 @@ import numpy as np
 from rasterio.enums import Resampling
 from rasterio.io import MemoryFile
 from rasterio.transform import from_bounds as transform_from_bounds
+from rasterio.transform import from_origin as transform_from_origin
 from rasterio.warp import reproject
 
 from src.core.connectors import (
@@ -157,6 +158,66 @@ def _fetch_wcs201_dtm(
     return arr, meta
 
 
+def _parse_wcs_asc_multipart(text: str, label: str) -> Tuple[np.ndarray, Any, float]:
+    """Parse an OGC WCS 2.0.1 multipart ``application/asc`` (Esri AAIGrid) response.
+
+    Returns ``(float32_array, affine_transform, cellsize_m)`` with ``NODATA_value``
+    masked to ``np.nan``. Preserves full millimeter-precision floating-point values
+    that MapServer's ``image/tiff`` format silently truncates to ``int16``.
+    """
+    asc_body: str | None = None
+    for part in text.split("--wcs"):
+        idx = part.find("ncols")
+        if idx != -1:
+            asc_body = part[idx:]
+            break
+    if asc_body is None:
+        # Handle non-multipart direct ASCII response gracefully
+        idx = text.find("ncols")
+        if idx != -1:
+            asc_body = text[idx:]
+    if asc_body is None:
+        raise RuntimeError(f"{label} WCS application/asc response missing AAIGrid header")
+
+    lines = [ln.strip() for ln in asc_body.splitlines() if ln.strip() and ln.strip() != "--"]
+    header: Dict[str, float] = {}
+    data_start = 0
+    for i, ln in enumerate(lines):
+        tokens = ln.split()
+        key = tokens[0].lower()
+        if key in ("ncols", "nrows", "xllcorner", "yllcorner", "xllcenter", "yllcenter", "cellsize", "nodata_value") and len(tokens) >= 2:
+            header[key] = float(tokens[1])
+            data_start = i + 1
+        else:
+            break
+
+    ncols = int(round(header["ncols"]))
+    nrows = int(round(header["nrows"]))
+    cellsize = float(header["cellsize"])
+    if "xllcorner" in header and "yllcorner" in header:
+        west = header["xllcorner"]
+        north = header["yllcorner"] + nrows * cellsize
+    else:
+        west = header["xllcenter"] - 0.5 * cellsize
+        north = header["yllcenter"] + (nrows - 0.5) * cellsize
+
+    raw_vals: list[float] = []
+    for ln in lines[data_start:]:
+        if ln.startswith("--"):
+            break
+        raw_vals.extend(float(v) for v in ln.split())
+    expected = nrows * ncols
+    if len(raw_vals) != expected:
+        raise RuntimeError(f"{label} AAIGrid size mismatch: expected {expected} values, got {len(raw_vals)}")
+
+    arr = np.asarray(raw_vals, dtype=np.float32).reshape((nrows, ncols))
+    nodata = header.get("nodata_value")
+    if nodata is not None:
+        arr = _mask_nodata_float32(arr, nodata)
+    tf = transform_from_origin(west, north, cellsize, cellsize)
+    return arr, tf, cellsize
+
+
 def fetch_es_cnig_dtm(
     lat: float,
     lon: float,
@@ -166,30 +227,98 @@ def fetch_es_cnig_dtm(
 ) -> Tuple[np.ndarray, Dict[str, Any]]:
     """Fetch bare-earth MDT from Spain CNIG/IGN WCS 2.0.1 (``Elevacion25830_5``).
 
-    Native resolution is ``5.0 m`` (``int16``, cast to ``float32``) in ``EPSG:25830``
-    (ETRS89 / UTM zone 30N), covering mainland Spain and the Balearic Islands.
+    Native resolution is ``5.0 m`` in ``EPSG:25830`` (ETRS89 / UTM zone 30N), covering
+    mainland Spain and the Balearic Islands.
+
+    Requests ``FORMAT=application/asc`` (Esri AAIGrid) instead of ``image/tiff`` because
+    the upstream IDEE MapServer silently encodes ``image/tiff`` as ``GEOTIFFINT16``
+    (1 m integer quantization), whereas ``application/asc`` returns full millimeter-precision
+    (0.001 m) floating-point elevations from the identical live anonymous endpoint.
+    Note: ``Elevacion25830_2`` (MDT02 2 m) returns HTTP 404 on both ``wcs-inspire/mdt``
+    and ``wcs-inspire/mdt02``; see ``data/processed/v40_spain_mdt_probe.json``.
     Resamples cleanly with bilinear interpolation when ``target_res_m != 5.0``.
     """
-    return _fetch_wcs201_dtm(
-        cache_prefix="es_cnig_dtm",
-        wcs_url=ES_CNIG_WCS,
-        coverage_id=ES_CNIG_COVERAGE,
+    cache_prefix = "es_cnig_dtm_f32"
+    params_key = {
+        "lat": round(float(lat), 6),
+        "lon": round(float(lon), 6),
+        "half_size_m": float(half_size_m),
+        "target_res_m": float(target_res_m),
+        "format": "application/asc",
+    }
+    if use_cache:
+        cached = _load_cache(cache_prefix, params_key)
+        if cached is not None:
+            return cached
+
+    tr = _get_transformer("EPSG:4326", ES_CNIG_CRS)
+    cx, cy = tr.transform(float(lon), float(lat))
+    min_x, max_x = cx - half_size_m, cx + half_size_m
+    min_y, max_y = cy - half_size_m, cy + half_size_m
+
+    req_params = [
+        ("SERVICE", "WCS"),
+        ("VERSION", "2.0.1"),
+        ("REQUEST", "GetCoverage"),
+        ("COVERAGEID", ES_CNIG_COVERAGE),
+        ("FORMAT", "application/asc"),
+        ("SUBSET", f"x({min_x:.2f},{max_x:.2f})"),
+        ("SUBSET", f"y({min_y:.2f},{max_y:.2f})"),
+    ]
+    sess = _get_session()
+    resp = sess.get(ES_CNIG_WCS, params=req_params, timeout=35, verify=True)
+    if resp.status_code != 200:
+        raise RuntimeError(f"Spain_CNIG_IGN_MDT5 WCS HTTP {resp.status_code}: {resp.text[:250]}")
+
+    src_arr, src_tf, native_res = _parse_wcs_asc_multipart(resp.text, "Spain_CNIG_IGN_MDT5")
+
+    if abs(target_res_m - native_res) > 1e-3:
+        out_w = max(16, int(round((2.0 * half_size_m) / target_res_m)))
+        out_h = max(16, int(round((2.0 * half_size_m) / target_res_m)))
+        dst_tf = transform_from_bounds(min_x, min_y, max_x, max_y, out_w, out_h)
+        dst_arr = np.full((out_h, out_w), np.nan, dtype=np.float32)
+        reproject(
+            source=src_arr,
+            destination=dst_arr,
+            src_transform=src_tf,
+            src_crs=ES_CNIG_CRS,
+            src_nodata=np.nan,
+            dst_transform=dst_tf,
+            dst_crs=ES_CNIG_CRS,
+            dst_nodata=np.nan,
+            resampling=Resampling.bilinear,
+        )
+        arr, tf, pix_m = dst_arr, dst_tf, float(target_res_m)
+    else:
+        arr, tf, pix_m = src_arr, src_tf, native_res
+
+    if int(np.isfinite(arr).sum()) == 0:
+        raise RuntimeError(f"Spain_CNIG_IGN_MDT5 WCS returned all-nodata at ({lat}, {lon})")
+
+    meta = _make_meta(
         crs_str=ES_CNIG_CRS,
-        axis_x="x",
-        axis_y="y",
-        label="Spain_CNIG_IGN_MDT5",
-        source_name=f"CNIG_IGN_{ES_CNIG_COVERAGE}",
-        theater="SPAIN_CNIG_MDT_5M",
-        country="Spain",
-        vertical_datum="Alicante (EVRS/RETE)",
-        license_str="CC-BY-4.0 (CNIG / IGN Spain)",
-        lat=lat,
-        lon=lon,
-        half_size_m=half_size_m,
-        target_res_m=target_res_m,
-        use_cache=use_cache,
-        extra_meta={"axis_labels": "x y"},
+        transform=tf,
+        shape=arr.shape,
+        pixel_size_m=pix_m,
+        source=f"CNIG_IGN_{ES_CNIG_COVERAGE}_ASC_F32",
+        center_lat=lat,
+        center_lon=lon,
+        extra={
+            "theater": "SPAIN_CNIG_MDT_5M",
+            "country": "Spain",
+            "vertical_datum": "Alicante (EVRS/RETE)",
+            "native_res_m": native_res,
+            "native_dtype": "float32_ascii_grid",
+            "wcs_format": "application/asc",
+            "coverage_id": ES_CNIG_COVERAGE,
+            "wcs_url": ES_CNIG_WCS,
+            "license": "CC-BY-4.0 (CNIG / IGN Spain)",
+            "axis_labels": "x y",
+        },
     )
+    if use_cache:
+        _save_cache(cache_prefix, params_key, arr, meta)
+    return arr, meta
 
 
 # ---------------------------------------------------------------------------

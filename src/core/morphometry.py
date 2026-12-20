@@ -359,7 +359,9 @@ def check_elongation_flag(
     ar = float(aspect_ratio)
     max_ar = float(max_aspect_ratio)
     morph_l = (morphology or "").lower().strip()
-    exempt = any(kw in morph_l for kw in _LINEAR_MORPHOLOGY_KEYWORDS)
+    import re
+    morph_tokens = set(re.split(r"[^a-z0-9]+", morph_l))
+    exempt = any(kw in morph_tokens for kw in _LINEAR_MORPHOLOGY_KEYWORDS)
     flagged = (ar > max_ar) and not exempt
 
     if exempt and ar > max_ar:

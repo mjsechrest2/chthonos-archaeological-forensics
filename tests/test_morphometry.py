@@ -198,6 +198,10 @@ def test_check_elongation_flag():
     assert elongated["exempt"] is False
     assert "stream" in elongated["reason"].lower()
 
+    recti = check_elongation_flag(4.13, morphology="rectilinear_enclosure")
+    assert recti["flagged"] is True
+    assert recti["exempt"] is False
+
     for morph in ("desert_kite", "stone_wall", "funerary_avenue", "linear_bank", "post_alignment"):
         exempt = check_elongation_flag(5.0, morphology=morph)
         assert exempt["flagged"] is False

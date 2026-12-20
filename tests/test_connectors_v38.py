@@ -38,7 +38,25 @@ def _assert_dtm_contract(arr: np.ndarray, meta: dict, expected_crs: str) -> None
 
 
 def test_es_cnig_dtm_numantia_live() -> None:
-    """Spain CNIG/IGN MDT 5 m native resampled to 2.0 m over Numantia."""
+    """Spain CNIG/IGN MDT 5 m native float32 (via application/asc) over Numantia."""
+    # Native 5.0 m check: proves upstream delivers true sub-meter floating-point values
+    # rather than int16 1 m integer quantization (which image/tiff silently returns).
+    arr_nat, meta_nat = fetch_es_cnig_dtm(
+        lat=41.8097, lon=-2.4442, half_size_m=300.0, target_res_m=5.0, use_cache=True
+    )
+    _assert_dtm_contract(arr_nat, meta_nat, "EPSG:25830")
+    assert meta_nat["native_res_m"] == pytest.approx(5.0, abs=1e-3)
+    assert meta_nat["coverage_id"] == "Elevacion25830_5"
+    assert meta_nat["native_dtype"] == "float32_ascii_grid"
+    assert meta_nat["wcs_format"] == "application/asc"
+    finite_nat = arr_nat[np.isfinite(arr_nat)]
+    frac_nonzero_pct = 100.0 * float(np.mean(np.abs(finite_nat - np.round(finite_nat)) > 1e-4))
+    assert frac_nonzero_pct > 80.0, (
+        f"Expected >80% fractional sub-meter elevations at native 5m, got {frac_nonzero_pct:.1f}%"
+    )
+    assert len(np.unique(finite_nat)) > 1000, "Expected rich continuous elevation precision"
+
+    # Resampled 2.0 m check
     arr, meta = fetch_es_cnig_dtm(
         lat=41.8097, lon=-2.4442, half_size_m=300.0, target_res_m=2.0, use_cache=True
     )
@@ -47,6 +65,7 @@ def test_es_cnig_dtm_numantia_live() -> None:
     assert meta["pixel_size_m"] == pytest.approx(2.0, abs=1e-3)
     assert meta["native_res_m"] == pytest.approx(5.0, abs=1e-3)
     assert meta["coverage_id"] == "Elevacion25830_5"
+    assert meta["native_dtype"] == "float32_ascii_grid"
     mean_elev = float(np.nanmean(arr))
     assert 980.0 < mean_elev < 1120.0, f"Unexpected Numantia elevation: {mean_elev}"
 
