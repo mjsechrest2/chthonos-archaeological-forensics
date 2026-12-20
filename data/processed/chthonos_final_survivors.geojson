@@ -3633,6 +3633,37 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          37.438523,
+          32.790903
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-MENA-2829",
+        "tier": "TIER_1_IRONCLAD",
+        "tier_label": "Tier 1 · Ironclad",
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "cleared_frozen_ironclad_gate": true,
+        "theater": "MENA_ARID",
+        "country": "Jordan",
+        "region": "Harrat al-Sham - Wadi Rajil North 57",
+        "morphology": "Prehistoric Basalt Ringed Cairn Enclosure & Adjacent Multi-Cell Honeycomb Complex",
+        "diameter_or_length_m": 26.0,
+        "width_m": 24.0,
+        "detector_template_m": 18.0,
+        "relief_amplitude_cm": 25.7,
+        "canopy_occluded": false,
+        "raw_log_bf": 13.065,
+        "posterior_prob": 0.7906,
+        "snr_sigma": 8.22,
+        "plate_path": "docs/plates/CHT-MENA-2829.jpg",
+        "redteam_reason": "Museum-grade prehistoric basalt dry-stone ringed cairn/enclosure centered dead-on crosshair (~26x24m outer bright-rimmed basalt collar surrounding a sharp ~8-10m dark central cairn/pit core) with attached curving stone wall spurs and a ~14m eastern satellite cell; additionally, ~90m NW in Panel 1 & Panel 4 sits a textbook ~65x50m multi-cell honeycomb enclosure cluster (~8-10 interlocking circular/polygonal stone chambers). Zero modern roads, vehicle tracks, or buildings anywhere in Panel 1 or Panel 4; relief=25.7cm."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -4.272137,
           53.192315
         ]
