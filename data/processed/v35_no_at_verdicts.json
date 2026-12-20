@@ -1,0 +1,103 @@
+{
+  "version": "v3.5_four_new_nations_no_at",
+  "campaign": "CHTHONOS v3.5 Operation Four New Nations — Norway & Austria Bare-Earth LiDAR Red-Team Audit",
+  "audited_utc": "2026-12-20T02:46:30Z",
+  "frozen_gates": {
+    "min_raw_log_bf": 12.0855,
+    "min_posterior_prob": 0.7646,
+    "min_snr_sigma": 3.5,
+    "min_radial_or_ortho_score": 0.51
+  },
+  "summary": {
+    "total_tiles_ok": 28,
+    "total_area_km2": 7.875,
+    "total_raw_detections": 973,
+    "total_auto_killed_modern": 11,
+    "total_auto_killed_known": 0,
+    "total_candidates_visually_audited": 3,
+    "promoted_ironclad_survivors": 0,
+    "killed_visual_redteam": 3,
+    "by_theater": {
+      "NORWAY_HOYDEDATA_1M": {
+        "tiles_ok": 14,
+        "area_km2": 5.04,
+        "raw_detections": 516,
+        "auto_killed_modern": 5,
+        "auto_killed_known": 0,
+        "candidates_audited": 3,
+        "promoted": 0,
+        "killed": 3
+      },
+      "AUSTRIA_TIROL_DGM_0.5M": {
+        "tiles_ok": 14,
+        "area_km2": 2.835,
+        "raw_detections": 457,
+        "auto_killed_modern": 6,
+        "auto_killed_known": 0,
+        "candidates_audited": 0,
+        "promoted": 0,
+        "killed": 0
+      }
+    }
+  },
+  "verdicts": [
+    {
+      "candidate_id": "CHT-NO-001",
+      "theater": "NORWAY_HOYDEDATA_1M",
+      "country": "Norway",
+      "region": "Østfold — Rygge / Dilling Wooded Bench",
+      "zone_id": "NO-18",
+      "lat": 59.394451,
+      "lon": 10.719124,
+      "morphology": "barrow_mound",
+      "detector_template_m": 22.0,
+      "diameter_or_length_m": 22.0,
+      "width_m": 22.0,
+      "raw_log_bf": 15.419,
+      "posterior_prob": 0.8444,
+      "redteam_status": "KILLED_NATURAL_OUTCROP_OR_QUARRY",
+      "kill_category": "natural_rocky_tree_island_with_pit",
+      "redteam_reason": "Esri high-res optical and bare-earth LiDAR (VAT/SLRM/SVF) show an irregular teardrop-shaped wooded rocky outcrop (Norwegian åkerholme) left unplowed in a modern cultivated field adjacent to modern farm buildings on the east, containing an asymmetric jagged central pit/depression rather than a coherent burial mound. Crosshairs miss the feature center; killed under zero-compromise Tier-1 Ironclad bar.",
+      "plate_path": "docs/plates/CHT-NO-001.jpg"
+    },
+    {
+      "candidate_id": "CHT-NO-002",
+      "theater": "NORWAY_HOYDEDATA_1M",
+      "country": "Norway",
+      "region": "Østfold — Sarpsborg / Tune / Kalnes Woods",
+      "zone_id": "NO-08",
+      "lat": 59.304988,
+      "lon": 11.063569,
+      "morphology": "rectilinear_enclosure",
+      "detector_template_m": 68.0,
+      "diameter_or_length_m": 68.0,
+      "width_m": 68.0,
+      "raw_log_bf": 13.369,
+      "posterior_prob": 0.7983,
+      "redteam_status": "KILLED_MODERN_INFRASTRUCTURE",
+      "kill_category": "modern_graded_field_or_sand_pad",
+      "redteam_reason": "Esri high-res optical reveals an open, bright flat bare-earth/sand graded agricultural pad or embankment-bounded paddock next to a modern treeline and dark waterbody—not a sub-canopy prehistoric enclosure. The sharp straight southern embankment produces a false rectilinear signature in bare-earth SLRM/VAT.",
+      "plate_path": "docs/plates/CHT-NO-002.jpg"
+    },
+    {
+      "candidate_id": "CHT-NO-003",
+      "theater": "NORWAY_HOYDEDATA_1M",
+      "country": "Norway",
+      "region": "Rogaland — Klepp / Orre Heathland Fringe",
+      "zone_id": "NO-06",
+      "lat": 58.754214,
+      "lon": 5.561555,
+      "morphology": "barrow_mound",
+      "detector_template_m": 34.0,
+      "diameter_or_length_m": 34.0,
+      "width_m": 34.0,
+      "raw_log_bf": 12.751,
+      "posterior_prob": 0.7825,
+      "redteam_status": "KILLED_MODERN_INFRASTRUCTURE",
+      "kill_category": "modern_field_boundary_track_and_ditch",
+      "redteam_reason": "Bare-earth LiDAR (VAT/SLRM/SVF) and Esri optical unequivocally show a sharp modern L-bend agricultural trackway, drainage ditch, and field boundary wall cutting through open pasture—no burial mound or radial earthwork is present.",
+      "plate_path": "docs/plates/CHT-NO-003.jpg"
+    }
+  ],
+  "promoted_survivors": []
+}

@@ -19,6 +19,7 @@ from __future__ import annotations
 
 import json
 import math
+import textwrap
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
 
@@ -55,7 +56,7 @@ STATUS_STYLES: Dict[str, Tuple[str, str]] = {
     "KILLED_LOW_SNR": (ACCENT_SLATE, "KILLED: LOW SNR"),
 }
 
-PIPELINE_VERSION = "CHTHONOS v3.3 (Operation Half-Thousand)"
+PIPELINE_VERSION = "CHTHONOS v3.5 (Operation Four New Nations)"
 
 THEATER_SLUGS: Dict[str, str] = {
     # v1.0 theaters
@@ -77,6 +78,11 @@ THEATER_SLUGS: Dict[str, str] = {
     "GERMANY_BRANDENBURG_DGM": "germany_brandenburg",
     # v3.1 theaters
     "SCOTLAND_LIDAR_1M": "scotland_lidar",
+    # v3.5 theaters (Operation Four New Nations)
+    "NORWAY_HOYDEDATA_1M": "norway_hoydedata",
+    "AUSTRIA_TIROL_DGM_0.5M": "austria_tirol",
+    "CANADA_HRDEM_1M": "canada_hrdem",
+    "NZ_LINZ_DEM_1M": "nz_linz",
 }
 
 # Human-readable short names (plate titles / global showcase)
@@ -95,12 +101,16 @@ THEATER_LABELS: Dict[str, str] = {
     "FRANCE_LIDAR_HD": "France (IGN LiDAR HD 0.5m)",
     "GERMANY_BRANDENBURG_DGM": "Germany Brandenburg (LGB DGM1 1m)",
     "SCOTLAND_LIDAR_1M": "Scotland (SRSP 1m LiDAR)",
+    "NORWAY_HOYDEDATA_1M": "Norway (Høydedata 1m DTM)",
+    "AUSTRIA_TIROL_DGM_0.5M": "Austria Tirol (DGM 0.5m)",
+    "CANADA_HRDEM_1M": "Canada (HRDEM 1m DTM)",
+    "NZ_LINZ_DEM_1M": "New Zealand (LINZ 1m DTM)",
 }
 
 # Arid optical+SAR theaters (no bare-earth LiDAR; Esri optical is primary)
 ARID_THEATERS = frozenset({"MENA_ARID", "SOUTH_AMERICA_ANDEAN", "NORTH_AFRICA_ARID"})
 # Native LiDAR DTM resolution fallbacks (used only if patch lacks pixel_size_m)
-HALF_METER_THEATERS = frozenset({"NETHERLANDS_AHN4", "SWITZERLAND_ALTI3D", "FRANCE_LIDAR_HD"})
+HALF_METER_THEATERS = frozenset({"NETHERLANDS_AHN4", "SWITZERLAND_ALTI3D", "FRANCE_LIDAR_HD", "AUSTRIA_TIROL_DGM_0.5M"})
 LIDAR_SOURCE_LABELS: Dict[str, str] = {
     "UK_ENGLAND_LIDAR": "EA 1m DTM",
     "NETHERLANDS_AHN4": "AHN4 0.5m DTM",
@@ -113,6 +123,10 @@ LIDAR_SOURCE_LABELS: Dict[str, str] = {
     "FRANCE_LIDAR_HD": "IGN LiDAR HD 0.5m",
     "GERMANY_BRANDENBURG_DGM": "LGB BB DGM1",
     "SCOTLAND_LIDAR_1M": "SRSP 1m DTM",
+    "NORWAY_HOYDEDATA_1M": "Kartverket 1m DTM",
+    "AUSTRIA_TIROL_DGM_0.5M": "Tirol DGM 0.5m",
+    "CANADA_HRDEM_1M": "NRCan HRDEM 1m",
+    "NZ_LINZ_DEM_1M": "LINZ 1m DTM",
 }
 
 # Registry distance keys -> short telemetry labels (generic: any `*_nearest_m` is shown)
@@ -768,18 +782,26 @@ def render_candidate_plate(
     ]
     reason = str(candidate.get("redteam_reason", "") or "").strip()
     if reason:
-        short_r = reason if len(reason) <= 78 else reason[:75] + "..."
-        lines.append(f"NOTE     : {short_r}")
+        wrapped = textwrap.wrap(reason, width=47)
+        if len(wrapped) > 3:
+            wrapped = wrapped[:3]
+            if len(wrapped[2]) > 44:
+                wrapped[2] = wrapped[2][:44].rstrip(" ,.;:-") + "..."
+            else:
+                wrapped[2] = wrapped[2].rstrip(" ,.;:-") + "..."
+        for idx, wline in enumerate(wrapped):
+            prefix = "NOTE     : " if idx == 0 else "           "
+            lines.append(f"{prefix}{wline}")
 
     ax6_card.text(
-        0.03, 0.94,
+        0.025, 0.94,
         "\n".join(lines),
         color=TEXT_PRIMARY,
-        fontsize=7.35,
+        fontsize=6.85,
         family="monospace",
         va="top",
         ha="left",
-        linespacing=1.42,
+        linespacing=1.34,
         transform=ax6_card.transAxes,
     )
 
@@ -826,7 +848,7 @@ def render_theater_master_plate(
 
     fig.text(
         0.03, 1.0 - (0.18 / fig_h),
-        f"CHTHONOS v3.3 THEATER MASTER PLATE  |  {theater_label(theater_name)}  ({len(candidates)} IRONCLAD {'SURVIVOR' if len(candidates) == 1 else 'SURVIVORS'}"
+        f"CHTHONOS v3.5 THEATER MASTER PLATE  |  {theater_label(theater_name)}  ({len(candidates)} IRONCLAD {'SURVIVOR' if len(candidates) == 1 else 'SURVIVORS'}"
         + (f", TOP {n} SHOWN)" if len(candidates) > n else ")"),
         color=TEXT_PRIMARY, fontsize=14.0, fontweight="bold", va="top",
     )
@@ -958,7 +980,7 @@ def render_global_master_plate(
 
     fig.text(
         0.022, 1.0 - 0.30 / fig_h,
-        "CHTHONOS v3.3 \"OPERATION HALF-THOUSAND\" — GLOBAL MULTI-THEATER ARCHAEOLOGICAL DISCOVERY SHOWCASE",
+        "CHTHONOS v3.5 \"OPERATION FOUR NEW NATIONS\" — GLOBAL MULTI-THEATER ARCHAEOLOGICAL DISCOVERY SHOWCASE",
         color=TEXT_PRIMARY, fontsize=15.0, fontweight="bold", va="top",
     )
     fig.text(
@@ -1026,7 +1048,7 @@ def render_audit_contact_sheet(
     candidates: List[Dict[str, Any]],
     out_path: str | Path,
     base_dir: Optional[Path] = None,
-    title: str = "CHTHONOS v3.3 VISUAL RED-TEAM CONTACT SHEET",
+    title: str = "CHTHONOS v3.5 VISUAL RED-TEAM CONTACT SHEET",
     dpi: int = 140,
 ) -> Optional[Path]:
     """Render a crisp 4-column visual triage contact sheet (VAT/Opt | SLRM/Zoom | SVF/SAR | Optical Truth)."""
