@@ -1,10 +1,10 @@
 To: eamena@arch.ox.ac.uk; apaame-classics@uwa.edu.au; hugh.thomas@uwa.edu.au; melissa.kennedy@uwa.edu.au
 Cc: david.kennedy@uwa.edu.au; jasonur@fas.harvard.edu
-Subject: Open Sub-Meter Optical + Sentinel-1 RTC SAR Candidate Pack (CHTHONOS v4.0): 44 Visually Verified Uncharted Structures (incl. 9 New v3.9–v4.0 Jordan Tier-1 Sites)
+Subject: Open Sub-Meter Optical + Sentinel-1 RTC SAR Candidate Pack (CHTHONOS v4.1): 52 Visually Verified Uncharted Structures (incl. 17 New v3.9–v4.1 Jordan Tier-1 Sites)
 
 Dear EAMENA Team (Oxford), APAAME Archive, Dr. Thomas, Dr. Kennedy, and Near Eastern Remote-Sensing Colleagues,
 
-I am writing to share an updated, openly reproducible multi-modal remote-sensing package from **CHTHONOS v4.0 ("Operation Eight Hundred")**, an open-source archaeological forensics engine combining national bare-earth LiDAR and orbital optical/SAR data.
+I am writing to share an updated, openly reproducible multi-modal remote-sensing package from **CHTHONOS v4.1 / v4.2 ("Operation Nine Hundred")**, an open-source archaeological forensics engine combining national bare-earth LiDAR and orbital optical/SAR data.
 
 - **Live Interactive Discovery Portal & Evidence Plates:** https://mjsechrest2.github.io/chthonos-archaeological-forensics/
 - **Illustrated Executive PDF Dossier (v3.7):** https://mjsechrest2.github.io/chthonos-archaeological-forensics/data/CHTHONOS_v3_7_Discovery_Dossier.pdf
@@ -12,17 +12,58 @@ I am writing to share an updated, openly reproducible multi-modal remote-sensing
 - **140-Site Blind Validation Controls (CSV):** https://mjsechrest2.github.io/chthonos-archaeological-forensics/data/chthonos_blind_validation_140.csv
 - **Theater Forensic Dossier:** https://github.com/mjsechrest2/chthonos-archaeological-forensics/blob/main/dossiers/mena_arid_dossier.md
 
-### Summary of Sub-Meter Optical + Sentinel-1 RTC SAR Screening & Novelty Cross-Match (CHTHONOS v4.0)
-Using open **Sub-Meter Optical + Sentinel-1 RTC SAR** fused with multi-temporal Sentinel-2 L2A, Sentinel-1 RTC SAR, and sub-meter optical imagery, **CHTHONOS v4.0 ("Operation Eight Hundred")** spans **830.43 km² across 1,358 tiles and 19 global theaters**. All scoring weights and Platt calibration parameters were frozen prior to discovery and validated on a **140-site 12-theater blind control benchmark** (combined ROC-AUC **0.8979**, 70-site zero-tuning out-of-sample ROC-AUC **0.9200**, 0.0% [0/26] calibration modern-infrastructure FPR).
+### Summary of Sub-Meter Optical + Sentinel-1 RTC SAR Screening & Novelty Cross-Match (CHTHONOS v4.1 / v4.2)
+Using open **Sub-Meter Optical + Sentinel-1 RTC SAR** fused with multi-temporal Sentinel-2 L2A, Sentinel-1 RTC SAR, and sub-meter optical imagery, **CHTHONOS v4.1 ("Operation Nine Hundred")** spans **874.17 km² across 1,412 tiles and 19 global theaters**. All scoring weights and Platt calibration parameters were frozen prior to discovery and validated on a **140-site 12-theater blind control benchmark** (combined ROC-AUC **0.8979**, 70-site zero-tuning out-of-sample ROC-AUC **0.9200**, 0.0% [0/26] calibration modern-infrastructure FPR).
 
-Following open-registry screening (multi-language Wikipedia + Wikidata + OpenStreetMap) and **100% manual visual Red-Team falsification** (**769/861 = 89.3% global kill rate**), **44 MENA candidates** (43 Tier-1 Ironclad + 1 Tier-2 Visual Priority) now survive in the consolidated `chthonos_final_survivors.json` catalog (**72 global verified discoveries: 69 T1 + 3 T2**), including **9 new v3.9–v4.0 Jordan Tier-1 Ironclad discoveries** (4 from Wave 17 + 5 from Wave 18).
+Following open-registry screening (multi-language Wikipedia + Wikidata + OpenStreetMap) and **100% manual visual Red-Team falsification** (**796/897 = 88.7% global kill rate**), **52 MENA candidates** (51 Tier-1 Ironclad + 1 Tier-2 Visual Priority) now survive in the consolidated `chthonos_final_survivors.json` catalog (**80 global verified discoveries: 77 T1 + 3 T2**), including **17 new v3.9–v4.1 Jordan Tier-1 Ironclad discoveries** (4 from Wave 17 + 5 from Wave 18 + **8 from Wave 19**).
 
-**Global Open-Literature Novelty Cross-Match (v4.0):** In our automated 6-language Wikipedia (`en`, `nl`, `fr`, `de`, `es`, `pl`) + Wikidata SPARQL cross-match (`v40_literature_crossmatch.json`, **67 sites** evaluated prior to the final 5-site Wave 18 append):
-- **0/67 (0.0%) direct hits ≤150 m**
-- **56/67 (83.6%) completely unrecorded >500 m** (42/67 with zero hits within 1,000 m; 14/67 context-only 500–1,000 m; 11/67 nearby context 150–500 m)
-- Within the MENA subset evaluated (39 sites), **35/39 returned zero hits within 1,000 m** (including all 4 v3.9 Wave 17 Jordan discoveries below: `CHT-MENA-1403`, `1405`, `1413`, `1414`).
+**Global Open-Literature Novelty Cross-Match (v4.2, 80/80 Complete):** In our automated 6-language Wikipedia (`en`, `nl`, `fr`, `de`, `es`, `pl`) + Wikidata SPARQL cross-match (`v42_literature_crossmatch_80.json`, **80/80 sites**, **480/480** Wikipedia OK, **80/80** Wikidata OK):
+- **0/80 (0.0%) direct hits ≤150 m**
+- **69/80 (86.2%) completely unrecorded >500 m** (55/80 with zero hits within 1,000 m; 14/80 context-only 500–1,000 m; 11/80 nearby context 150–500 m)
+- Within the MENA subset (**52/52 evaluated**), **48/52 (92.3%) returned zero hits within 1,000 m** and **51/52 (98.1%) are completely unrecorded >500 m** — including **all 17/17 v3.9–v4.1 Wave 17–19 Jordan discoveries** (`NO_HIT_GT_1000M`).
 
-### New v3.9 + v4.0 Jordan Tier-1 Ironclad Discoveries (9 Sites)
+### New v4.1 Wave 19 Jordan Tier-1 Ironclad Discoveries (8 Sites)
+1. **`CHT-MENA-1601` (Tier 1 · Ironclad) — Harrat al-Sham - Azraq East Basalt Plain 05**
+   - **Coordinates (WGS84):** `32.110853, 37.087347`
+   - **Morphology & Metrics:** Open/exposed Honeycomb Basalt Enclosure Complex (`60.0 m × 45.0 m` core, relief `17.2 cm`, raw log BF `15.91`, Platt `P = 85.4%`, SNR `12.12σ`, sym `0.662`). Museum-grade prehistoric basalt dry-stone honeycomb enclosure complex of interlocking bright-floored circular/ovoid stone cells with thick dark basalt walls bordering a meandering natural pale silt channel on Azraq East basalt plain, with a flanking multi-cell cluster ~90 m NW. Zero modern vehicle tracks crossing the chambers. Open-literature cross-match: `NO_HIT_GT_1000M`.
+   - **6-Panel Evidence Plate:** https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-MENA-1601.jpg
+
+2. **`CHT-MENA-1602` (Tier 1 · Ironclad) — Harrat al-Sham - Wadi Qattafi Basalt Plain 38**
+   - **Coordinates (WGS84):** `32.073841, 37.481529`
+   - **Morphology & Metrics:** Open/exposed Honeycomb Basalt Enclosure Complex (`50.0 m × 38.0 m` core, relief `15.3 cm`, raw log BF `14.95`, Platt `P = 83.5%`, SNR `10.67σ`, sym `0.816`). Textbook twin-complex prehistoric basalt dry-stone honeycomb enclosure (8+ razor-sharp interlocking polygonal/circular bright-floored chambers, plus secondary intact twin-lobe enclosure ~35 m NE) on Wadi Qattafi basalt plain. Zero modern roads/tracks crossing either complex. Open-literature cross-match: `NO_HIT_GT_1000M`.
+   - **6-Panel Evidence Plate:** https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-MENA-1602.jpg
+
+3. **`CHT-MENA-1604` (Tier 1 · Ironclad) — Harrat al-Sham - Jabal Qurma Basalt Plain 14**
+   - **Coordinates (WGS84):** `31.743919, 37.394288`
+   - **Morphology & Metrics:** Open/exposed Honeycomb Basalt Enclosure Complex (`105.0 m × 75.0 m` core, relief `8.1 cm`, raw log BF `14.74`, Platt `P = 83.0%`, SNR `10.57σ`, sym `0.546`). Large prehistoric basalt dry-stone honeycomb enclosure complex of dozens of interlocking circular/ovoid stone chambers centered on a flat basalt rise surrounded by pale silt/qa in Jabal Qurma. Zero modern roads/tracks crossing the site (nearest faint track >100 m NW). Open-literature cross-match: `NO_HIT_GT_1000M`.
+   - **6-Panel Evidence Plate:** https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-MENA-1604.jpg
+
+4. **`CHT-MENA-1608` (Tier 1 · Ironclad) — Harrat al-Sham - Wadi Rajil Basalt Plain 26**
+   - **Coordinates (WGS84):** `32.426967, 37.409593`
+   - **Morphology & Metrics:** Open/exposed Circular Basalt Ring Enclosure (`35.0 m × 30.0 m` outer wall apron enclosing hollow ~18 m ring, relief `25.3 cm`, raw log BF `13.94`, Platt `P = 81.2%`, SNR `12.94σ`, sym `0.823`). Crisp prehistoric circular basalt boulder ring enclosure / cairn-ring with eastern outer lobe cells perched on a dark basalt knoll in Wadi Rajil. Zero modern roads/tracks anywhere near the structure. Open-literature cross-match: `NO_HIT_GT_1000M`.
+   - **6-Panel Evidence Plate:** https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-MENA-1608.jpg
+
+5. **`CHT-MENA-1610` (Tier 1 · Ironclad) — Harrat al-Sham - Wisad Pools Basalt Plain 52**
+   - **Coordinates (WGS84):** `31.954190, 37.699781`
+   - **Morphology & Metrics:** Open/exposed Honeycomb Basalt Enclosure Complex (`55.0 m × 42.0 m` core, relief `19.2 cm`, raw log BF `13.43`, Platt `P = 80.0%`, SNR `8.92σ`, sym `0.801`). Museum-grade prehistoric basalt dry-stone honeycomb enclosure complex (6+ razor-sharp interlocking bright-floored circular/polygonal chambers with thick black basalt walls, plus intact secondary honeycomb clusters ~60 m SE and ~65 m E) at Wisad Pools. Zero modern roads/tracks crossing the site. Open-literature cross-match: `NO_HIT_GT_1000M`.
+   - **6-Panel Evidence Plate:** https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-MENA-1610.jpg
+
+6. **`CHT-MENA-1616` (Tier 1 · Ironclad) — Harrat al-Sham - Wadi Rajil Basalt Plain 46**
+   - **Coordinates (WGS84):** `32.515622, 37.387314`
+   - **Morphology & Metrics:** Open/exposed Honeycomb Basalt Enclosure Complex (`95.0 m × 70.0 m` dense grid, relief `27.8 cm`, raw log BF `13.19`, Platt `P = 79.4%`, SNR `9.83σ`, sym `0.884`). Museum-grade prehistoric basalt dry-stone honeycomb enclosure complex (15+ razor-sharp interlocking bright-floored circular/polygonal chambers with thick black basalt walls and flanking eastern cells) on Wadi Rajil basalt plain. Main core complex is pristine. Open-literature cross-match: `NO_HIT_GT_1000M`.
+   - **6-Panel Evidence Plate:** https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-MENA-1616.jpg
+
+7. **`CHT-MENA-1621` (Tier 1 · Ironclad) — Harrat al-Sham - Wadi Rajil Basalt Plain 51**
+   - **Coordinates (WGS84):** `32.533638, 37.435819`
+   - **Morphology & Metrics:** Open/exposed Honeycomb Basalt Enclosure Complex (`50.0 m × 35.0 m` core, relief `18.7 cm`, raw log BF `13.00`, Platt `P = 78.9%`, SNR `8.13σ`, sym `0.776`). Museum-grade prehistoric basalt dry-stone honeycomb enclosure complex (6–7 razor-sharp interlocking bright-floored circular/polygonal chambers with thick black basalt walls, plus secondary intact enclosure clusters ~80 m WNW and ~85 m SW) on Wadi Rajil basalt plain. Zero modern roads/tracks crossing the core. Open-literature cross-match: `NO_HIT_GT_1000M`.
+   - **6-Panel Evidence Plate:** https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-MENA-1621.jpg
+
+8. **`CHT-MENA-1624` (Tier 1 · Ironclad) — Harrat al-Sham - Wadi Qattafi Basalt Plain 38**
+   - **Coordinates (WGS84):** `32.078745, 37.481776`
+   - **Morphology & Metrics:** Open/exposed Honeycomb Basalt Enclosure Complex (`48.0 m × 40.0 m` core, relief `11.1 cm`, raw log BF `12.91`, Platt `P = 78.7%`, SNR `7.63σ`, sym `0.805`). Museum-grade twin prehistoric basalt dry-stone honeycomb enclosure complex (6–8 razor-sharp interlocking bright-floored circular/polygonal chambers, plus intact secondary ~35×28 m circular honeycomb enclosure ~45 m W; ~545 m N of `CHT-MENA-1602`) on Wadi Qattafi basalt plain. Zero modern roads/tracks crossing either complex. Open-literature cross-match: `NO_HIT_GT_1000M`.
+   - **6-Panel Evidence Plate:** https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-MENA-1624.jpg
+
+### Prior v3.9 + v4.0 Jordan Tier-1 Ironclad Discoveries (9 Sites)
 #### v3.9 Wave 17 — Wadi Rajil (4 Sites)
 1. **`CHT-MENA-1403` (Tier 1 · Ironclad) — Harrat al-Sham - Wadi Rajil Far-NW Basalt Plain**
    - **Coordinates (WGS84):** `32.485065, 37.311574`
@@ -103,7 +144,7 @@ Following open-registry screening (multi-language Wikipedia + Wikidata + OpenStr
 - **`CHT-MENA-1003`, `CHT-MENA-906`, `CHT-MENA-907`, `CHT-MENA-909`:** Dense Wadi Qattafi / Far-North Compound Plain cluster of interlocking stone enclosures and desert kites (`BF = 14.36–14.90`).
 - **`CHT-MENA-711` & `CHT-MENA-027`:** Monumental Saudi Arabian Harrat Khaybar keyhole pendant / funerary tail (`82×36 m`) and desert kite (`30×30 m`).
 
-### Earlier Verified MENA Arid Candidate Inventory (Prior v3.0–v3.7: 25 Structures; 44 Total MENA Verified)
+### Earlier Verified MENA Arid Candidate Inventory (Prior v3.0–v3.7: 25 Structures; 52 Total MENA Verified)
 
 1. **`CHT-MENA-1001` (Tier 1 · Ironclad) — Harrat al-Sham - Wadi Qattafi East-Southeast Basin Rim**
    - **Coordinates (WGS84):** `31.98231, 37.37106`
@@ -231,7 +272,7 @@ Following open-registry screening (multi-language Wikipedia + Wikidata + OpenStr
    - **6-Panel Evidence Plate:** https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-MENA-014.jpg
 
 ### Honest Scientific Caveats & Database Cross-Check Request
-All 44 MENA features are framed strictly as **Candidate Uncharted Structures** relative to open global registries (multi-language Wikipedia/Wikidata/OSM). Given the extraordinary comprehensiveness of the **EAMENA**, **APAAME**, and **AAKSA** archaeological inventories across the Jordanian Badia and Harrat Khaybar, any or all of these stone structures may already hold internal EAMENA/APAAME/AAKSA record IDs—which would simultaneously serve as an invaluable external validation of the automated Optical + Sentinel-1 SAR detector!
+All 52 MENA features are framed strictly as **Candidate Uncharted Structures** relative to open global registries (multi-language Wikipedia/Wikidata/OSM). Given the extraordinary comprehensiveness of the **EAMENA**, **APAAME**, and **AAKSA** archaeological inventories across the Jordanian Badia and Harrat Khaybar, any or all of these stone structures may already hold internal EAMENA/APAAME/AAKSA record IDs—which would simultaneously serve as an invaluable external validation of the automated Optical + Sentinel-1 SAR detector!
 
 All GeoJSON/KML layers, 6-panel optical/SAR plates, and full audit logs are openly available above. I would welcome any cross-check feedback, existing record IDs, or collaboration opportunities.
 

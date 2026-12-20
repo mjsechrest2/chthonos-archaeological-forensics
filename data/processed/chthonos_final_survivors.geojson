@@ -6,6 +6,37 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          37.450781,
+          32.537387
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-MENA-1701",
+        "tier": "TIER_1_IRONCLAD",
+        "tier_label": "Tier 1 · Ironclad",
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "cleared_frozen_ironclad_gate": true,
+        "theater": "MENA_ARID",
+        "country": "Jordan",
+        "region": "Harrat al-Sham - Wadi Rajil Basalt Plain 61",
+        "morphology": "Prehistoric Concentric Ring & Honeycomb Basalt Enclosure Complex",
+        "diameter_or_length_m": 60.0,
+        "width_m": 45.0,
+        "detector_template_m": 18.0,
+        "relief_amplitude_cm": 25.5,
+        "canopy_occluded": false,
+        "raw_log_bf": 16.365,
+        "posterior_prob": 0.8626,
+        "snr_sigma": 15.52,
+        "plate_path": "docs/plates/CHT-MENA-1701.jpg",
+        "redteam_reason": "Museum-grade prehistoric basalt dry-stone concentric ring and multi-cell honeycomb enclosure complex (60x45m dead-center cluster of crisp circular bright-floored stone cells, immediately north of an intact ~55m concentric double-ring basalt wheel enclosure) on Wadi Rajil basalt plain. Zero modern tracks crossing any chamber in Panel 4 natural-color view; relief=25.5cm."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           5.878102,
           52.16954
         ]
@@ -185,6 +216,37 @@
         "snr_sigma": 12.12,
         "plate_path": "docs/plates/CHT-MENA-1601.jpg",
         "redteam_reason": "Museum-grade prehistoric basalt dry-stone honeycomb enclosure complex (60x45m core of interlocking bright-floored circular/ovoid stone cells with thick dark basalt walls) bordering a meandering natural pale silt channel on Azraq East basalt plain, with a flanking multi-cell cluster ~90m NW. Zero modern vehicle tracks crossing the chambers in Panel 4 natural-color view; relief=17.2cm."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6.028928,
+          48.641672
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-FR-1411",
+        "tier": "TIER_1_IRONCLAD",
+        "tier_label": "Tier 1 · Ironclad",
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "cleared_frozen_ironclad_gate": true,
+        "theater": "FRANCE_LIDAR_HD",
+        "country": "France",
+        "region": "Lorraine",
+        "morphology": "barrow_mound",
+        "diameter_or_length_m": 23.435,
+        "width_m": 16.025,
+        "detector_template_m": 22.0,
+        "relief_amplitude_cm": null,
+        "canopy_occluded": null,
+        "raw_log_bf": 15.903,
+        "posterior_prob": 0.9894,
+        "snr_sigma": 16.15,
+        "plate_path": "docs/plates/CHT-FR-1411.jpg",
+        "redteam_reason": "Genuine isolated circular/oval sub-canopy barrow/tumulus (~16 m, +65 cm symmetrical bell-shaped profile in E-W and N-S cross-sections, faint -15 to -20 cm surrounding collar/ditch) under dense uninterrupted forest canopy in Foret de Haye, clear of tracks/roads, zero registry/OSM hits."
       }
     },
     {
@@ -402,6 +464,37 @@
         "snr_sigma": 8.21,
         "plate_path": "docs/plates/CHT-MENA-1405.jpg",
         "redteam_reason": "Pristine twin-cell figure-eight prehistoric basalt dry-stone enclosure compound (45x26m main bi-lobed core with smaller northern cell) integrated with a curving ~120m eastern stone guiding wall arm on Wadi Rajil North-East High Shelf. Zero modern roads crossing the site in Panel 4 natural-color view; relief=17.7cm."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.402898,
+          32.081077
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-MENA-1702",
+        "tier": "TIER_1_IRONCLAD",
+        "tier_label": "Tier 1 · Ironclad",
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "cleared_frozen_ironclad_gate": true,
+        "theater": "MENA_ARID",
+        "country": "Jordan",
+        "region": "Harrat al-Sham - Wadi Qattafi Basalt Plain 03",
+        "morphology": "Honeycomb Basalt Enclosure Complex",
+        "diameter_or_length_m": 55.0,
+        "width_m": 45.0,
+        "detector_template_m": 18.0,
+        "relief_amplitude_cm": 19.2,
+        "canopy_occluded": false,
+        "raw_log_bf": 15.236,
+        "posterior_prob": 0.8406,
+        "snr_sigma": 13.76,
+        "plate_path": "docs/plates/CHT-MENA-1702.jpg",
+        "redteam_reason": "Crisp prehistoric basalt dry-stone circular/polygonal honeycomb enclosure complex (55x45m core of interlocking bright-floored circular chambers with thick dark basalt walls) bordering pale silt/qa to the east on Wadi Qattafi basalt plain. Zero modern roads/tracks crossing the site in Panel 4 natural-color view; relief=19.2cm."
       }
     },
     {
@@ -874,6 +967,37 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          37.45041,
+          32.536265
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-MENA-1706",
+        "tier": "TIER_1_IRONCLAD",
+        "tier_label": "Tier 1 · Ironclad",
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "cleared_frozen_ironclad_gate": true,
+        "theater": "MENA_ARID",
+        "country": "Jordan",
+        "region": "Harrat al-Sham - Wadi Rajil Basalt Plain 61",
+        "morphology": "Twin Circular Basalt Ring Enclosure Complex",
+        "diameter_or_length_m": 45.0,
+        "width_m": 25.0,
+        "detector_template_m": 18.0,
+        "relief_amplitude_cm": 26.0,
+        "canopy_occluded": false,
+        "raw_log_bf": 14.52,
+        "posterior_prob": 0.8253,
+        "snr_sigma": 13.83,
+        "plate_path": "docs/plates/CHT-MENA-1706.jpg",
+        "redteam_reason": "Crisp twin-chamber prehistoric circular basalt boulder ring enclosure complex (45x25m stacked figure-8 pair of bright-floored dry-stone rings dead-center, ~130m SSW of CHT-MENA-1701, flanked by the intact ~55m concentric double-ring basalt wheel ~50m NNE and another multi-cell cluster ~80m S) on Wadi Rajil basalt plain. Zero modern roads/tracks crossing any structure in Panel 4 natural-color view; relief=26.0cm."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           37.311451,
           31.998234
         ]
@@ -1122,6 +1246,37 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          37.418583,
+          31.823755
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-MENA-1707",
+        "tier": "TIER_1_IRONCLAD",
+        "tier_label": "Tier 1 · Ironclad",
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "cleared_frozen_ironclad_gate": true,
+        "theater": "MENA_ARID",
+        "country": "Jordan",
+        "region": "Harrat al-Sham - Jabal Qurma Basalt Plain 49",
+        "morphology": "Honeycomb Basalt Enclosure Complex",
+        "diameter_or_length_m": 75.0,
+        "width_m": 55.0,
+        "detector_template_m": 18.0,
+        "relief_amplitude_cm": 20.2,
+        "canopy_occluded": false,
+        "raw_log_bf": 14.136,
+        "posterior_prob": 0.8166,
+        "snr_sigma": 10.24,
+        "plate_path": "docs/plates/CHT-MENA-1707.jpg",
+        "redteam_reason": "Museum-grade prehistoric basalt dry-stone honeycomb enclosure complex (75x55m core spanning dead-center ring-pair and adjoining dense ~60x50m eastern grid of 10+ razor-sharp interlocking polygonal/circular bright-floored chambers, plus flanking western cluster) on Jabal Qurma basalt plain. Zero modern roads/tracks anywhere near the site in Panel 4 natural-color view; relief=20.2cm."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -2.079835,
           50.669936
         ]
@@ -1208,6 +1363,68 @@
         "snr_sigma": 9.11,
         "plate_path": "docs/plates/CHT-CH-025.jpg",
         "redteam_reason": "Visual audit (0.5m swissALTI3D VAT/SLRM/SVF + 0.1m SWISSIMAGE): razor-sharp 16m sub-canopy circular burial barrow (Grabhügel, +45cm smooth symmetrical dome with faint -15cm ring-ditch, Sym=0.93, SNR=9.1σ, P=0.816) on dead-flat Bern Forst moraine plateau, completely invisible beneath dense canopy in 0.1m SWISSIMAGE with zero Wikidata/OSM heritage record."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.446253,
+          32.437259
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-MENA-1708",
+        "tier": "TIER_1_IRONCLAD",
+        "tier_label": "Tier 1 · Ironclad",
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "cleared_frozen_ironclad_gate": true,
+        "theater": "MENA_ARID",
+        "country": "Jordan",
+        "region": "Harrat al-Sham - Wadi Rajil Basalt Plain 11",
+        "morphology": "Circular Basalt Ring Enclosure Complex",
+        "diameter_or_length_m": 45.0,
+        "width_m": 38.0,
+        "detector_template_m": 28.0,
+        "relief_amplitude_cm": 15.9,
+        "canopy_occluded": false,
+        "raw_log_bf": 14.078,
+        "posterior_prob": 0.8153,
+        "snr_sigma": 13.11,
+        "plate_path": "docs/plates/CHT-MENA-1708.jpg",
+        "redteam_reason": "Textbook isolated prehistoric circular basalt ring / multi-cell enclosure (45x38m outer dry-stone apron enclosing 6-8 bright-floored ovoid chambers arranged in a tight ring) perched on a dark basalt rise facing pale silt to the east in Wadi Rajil. Zero modern roads/tracks anywhere near the structure in Panel 4 natural-color view; relief=15.9cm."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.120322,
+          32.139955
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-MENA-1709",
+        "tier": "TIER_1_IRONCLAD",
+        "tier_label": "Tier 1 · Ironclad",
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "cleared_frozen_ironclad_gate": true,
+        "theater": "MENA_ARID",
+        "country": "Jordan",
+        "region": "Harrat al-Sham - Azraq East Basalt Plain 10",
+        "morphology": "Honeycomb Basalt Enclosure Complex",
+        "diameter_or_length_m": 65.0,
+        "width_m": 55.0,
+        "detector_template_m": 18.0,
+        "relief_amplitude_cm": 22.1,
+        "canopy_occluded": false,
+        "raw_log_bf": 14.073,
+        "posterior_prob": 0.8152,
+        "snr_sigma": 10.3,
+        "plate_path": "docs/plates/CHT-MENA-1709.jpg",
+        "redteam_reason": "Crisp prehistoric basalt dry-stone honeycomb enclosure complex (65x55m core of interlocking bright-floored circular/ovoid stone chambers with thick black basalt walls and faint curvilinear stone wall extending SE) bordering a pale silt/qa pan to the NE in Azraq East. Zero modern vehicle tracks crossing the site in Panel 4 natural-color view; relief=22.1cm."
       }
     },
     {
@@ -1742,6 +1959,37 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          37.416888,
+          31.822829
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-MENA-1719",
+        "tier": "TIER_1_IRONCLAD",
+        "tier_label": "Tier 1 · Ironclad",
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "cleared_frozen_ironclad_gate": true,
+        "theater": "MENA_ARID",
+        "country": "Jordan",
+        "region": "Harrat al-Sham - Jabal Qurma Basalt Plain 49",
+        "morphology": "Circular Basalt Ring & Honeycomb Enclosure Complex",
+        "diameter_or_length_m": 50.0,
+        "width_m": 45.0,
+        "detector_template_m": 18.0,
+        "relief_amplitude_cm": 24.7,
+        "canopy_occluded": false,
+        "raw_log_bf": 13.488,
+        "posterior_prob": 0.8012,
+        "snr_sigma": 13.79,
+        "plate_path": "docs/plates/CHT-MENA-1719.jpg",
+        "redteam_reason": "Museum-grade prehistoric basalt dry-stone circular ring and adjoining honeycomb enclosure complex (dead-center ~28x24m razor-sharp boulder ring with dark perimeter cairns, flanked ~45m NNE by a textbook ~50x45m 5-cell polygonal honeycomb enclosure, ~30m W by an ~18m ring, and ~85m E by a ~22m ring; ~185m SW of CHT-MENA-1707) on Jabal Qurma basalt plain. Zero modern roads/tracks anywhere near the site in Panel 4 natural-color view; relief=24.7cm."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           5.59527,
           51.393929
         ]
@@ -1859,6 +2107,37 @@
         "snr_sigma": 8.92,
         "plate_path": "docs/plates/CHT-MENA-1610.jpg",
         "redteam_reason": "Museum-grade prehistoric basalt dry-stone honeycomb enclosure complex (55x42m core of 6+ razor-sharp interlocking bright-floored circular/polygonal chambers with thick black basalt walls, plus intact secondary honeycomb clusters ~60m SE and ~65m E) at Wisad Pools. Zero modern roads/tracks crossing the site in Panel 4 natural-color view; relief=19.2cm."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.118267,
+          32.14239
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-MENA-1722",
+        "tier": "TIER_1_IRONCLAD",
+        "tier_label": "Tier 1 · Ironclad",
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "cleared_frozen_ironclad_gate": true,
+        "theater": "MENA_ARID",
+        "country": "Jordan",
+        "region": "Harrat al-Sham - Azraq East Basalt Plain 10",
+        "morphology": "Honeycomb Basalt Enclosure Complex",
+        "diameter_or_length_m": 52.0,
+        "width_m": 42.0,
+        "detector_template_m": 18.0,
+        "relief_amplitude_cm": 24.0,
+        "canopy_occluded": false,
+        "raw_log_bf": 13.398,
+        "posterior_prob": 0.799,
+        "snr_sigma": 10.65,
+        "plate_path": "docs/plates/CHT-MENA-1722.jpg",
+        "redteam_reason": "Museum-grade prehistoric basalt dry-stone honeycomb enclosure complex (52x42m dead-center core of 8+ razor-sharp interlocking bright-floored circular/polygonal chambers with thick black basalt walls, plus a secondary intact multi-cell cluster ~75m S across a pale silt rise) on Azraq East basalt plain. Zero modern roads/tracks crossing either complex in Panel 4 natural-color view; relief=24.0cm."
       }
     },
     {
