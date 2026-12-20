@@ -5,11 +5,11 @@
 **Repository & Open GIS Packages:** [https://github.com/mjsechrest2/chthonos-archaeological-forensics](https://github.com/mjsechrest2/chthonos-archaeological-forensics)  
 **Directory Verified:** 2026-12-20 (`19` theaters, `96` verified institutional/academic contacts in `outreach/researcher_directory.json`; zero fabricated addresses)
 
-### v4.1 / v4.2 Headline Statistics ("Operation Nine Hundred")
-- **Verified Discoveries:** **80** (`77` Tier-1 Ironclad + `3` Tier-2 Visual Priority)
-- **Total Screened Area:** **874.17 km²** across **1,412 tiles** and **19 global theaters**
-- **Red-Team Falsification Kill Rate:** **796 / 897 = 88.7%** (100% manual visual inspection)
-- **Open-Literature Novelty Cross-Match (6-lang Wikipedia + Wikidata, 80/80 complete):** **0 / 80 (0.0%) direct hits ≤150 m**; **69 / 80 (86.2%) completely unrecorded >500 m** (`55/80` zero hits within 1,000 m; `14/80` distant context 500–1,000 m; `11/80` nearby context 150–500 m; API reliability `480/480` Wikipedia OK, `80/80` Wikidata OK)
+### v4.2 ("Operation Nine Hundred") Headline Statistics
+- **Verified Discoveries:** **89** (`86` Tier-1 Ironclad + `3` Tier-2 Visual Priority)
+- **Total Screened Area:** **916.80 km²** across **1,476 tiles** and **19 global theaters**
+- **Red-Team Falsification Kill Rate:** **840 / 951 = 88.3%** (100% manual visual inspection; `22` provisional holds)
+- **Open-Literature Novelty Cross-Match (6-lang Wikipedia + Wikidata, 89/89 complete):** **0 / 89 (0.0%) direct hits ≤150 m**; **78 / 89 (87.6%) completely unrecorded >500 m** (`63/89` zero hits within 1,000 m; `15/89` distant context 500–1,000 m; `11/89` nearby context 150–500 m; MENA subset: **59 / 60 = 98.3% unrecorded >500 m**)
 
 ---
 

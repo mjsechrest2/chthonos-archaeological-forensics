@@ -104,6 +104,7 @@ jobs:
       - name: Run automated cross-file portal & catalog self-audit (pytest)
         run: |
           pip install -q pytest
+          python src/check_release_sync.py
           pytest tests/test_portal_audit.py -v
 
   unit-tests:
