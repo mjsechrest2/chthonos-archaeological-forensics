@@ -56,7 +56,7 @@ STATUS_STYLES: Dict[str, Tuple[str, str]] = {
     "KILLED_LOW_SNR": (ACCENT_SLATE, "KILLED: LOW SNR"),
 }
 
-PIPELINE_VERSION = "CHTHONOS v4.4 (Operation Centennial)"
+PIPELINE_VERSION = "CHTHONOS v4.5 (Operation Beyond Thousand)"
 
 THEATER_SLUGS: Dict[str, str] = {
     # v1.0 theaters
