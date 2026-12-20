@@ -282,3 +282,17 @@ With warm regards,
 Independent Forensic Data Scientist — PELAGOS · OURANOS · CHTHONOS
 Live Portal: https://mjsechrest2.github.io/chthonos-archaeological-forensics/
 Repository: https://github.com/mjsechrest2/chthonos-archaeological-forensics
+
+### Addendum: Wave 20 Jordan Tier-1 Ironclad Discoveries (CHTHONOS v4.2, +8 Sites -> 60 MENA Total)
+All 8 Wave 20 sites were visually audited on `z=18` (`0.50 m/px`) imagery, cleared the locked frozen Ironclad gate (`BF >= 12.0855`, `P >= 0.7646`), and returned **`NO_HIT_GT_1000M`** in our **89/89** live Wikipedia/Wikidata cross-match (`MENA 60/60`: **`59/60 = 98.3%`** unrecorded `>500 m`, **`0/60`** direct hits `<=150 m`).
+
+| ID | WGS84 (Lat, Lon) | Region | Morphology | Dim (m) | BF | Platt P | Plate |
+|---|---|---|---|---|---:|---:|---|
+| `CHT-MENA-1701` | `32.537387, 37.450781` | Harrat al-Sham - Wadi Rajil Basalt Plain 61 | Prehistoric Concentric Ring & Honeycomb Basalt Enclosure Complex | 60.0×45.0 | 16.36 | 86.3% | [Plate](https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-MENA-1701.jpg) |
+| `CHT-MENA-1702` | `32.081077, 37.402898` | Harrat al-Sham - Wadi Qattafi Basalt Plain 03 | Honeycomb Basalt Enclosure Complex | 55.0×45.0 | 15.24 | 84.1% | [Plate](https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-MENA-1702.jpg) |
+| `CHT-MENA-1706` | `32.536265, 37.450410` | Harrat al-Sham - Wadi Rajil Basalt Plain 61 | Twin Circular Basalt Ring Enclosure Complex | 45.0×25.0 | 14.52 | 82.5% | [Plate](https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-MENA-1706.jpg) |
+| `CHT-MENA-1707` | `31.823755, 37.418583` | Harrat al-Sham - Jabal Qurma Basalt Plain 49 | Honeycomb Basalt Enclosure Complex | 75.0×55.0 | 14.14 | 81.7% | [Plate](https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-MENA-1707.jpg) |
+| `CHT-MENA-1708` | `32.437259, 37.446253` | Harrat al-Sham - Wadi Rajil Basalt Plain 11 | Circular Basalt Ring Enclosure Complex | 45.0×38.0 | 14.08 | 81.5% | [Plate](https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-MENA-1708.jpg) |
+| `CHT-MENA-1709` | `32.139955, 37.120322` | Harrat al-Sham - Azraq East Basalt Plain 10 | Honeycomb Basalt Enclosure Complex | 65.0×55.0 | 14.07 | 81.5% | [Plate](https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-MENA-1709.jpg) |
+| `CHT-MENA-1719` | `31.822829, 37.416888` | Harrat al-Sham - Jabal Qurma Basalt Plain 49 | Circular Basalt Ring & Honeycomb Enclosure Complex | 50.0×45.0 | 13.49 | 80.1% | [Plate](https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-MENA-1719.jpg) |
+| `CHT-MENA-1722` | `32.142390, 37.118267` | Harrat al-Sham - Azraq East Basalt Plain 10 | Honeycomb Basalt Enclosure Complex | 52.0×42.0 | 13.40 | 79.9% | [Plate](https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-MENA-1722.jpg) |

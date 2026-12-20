@@ -136,4 +136,4 @@ jobs:
           assert 0.70 < p_gate < 0.85, f"Unexpected calibrated prob: {p_gate}"
           print("Core frozen-gate Platt calibration smoke test PASSED:", res)
           EOF
-          python -m pytest tests/test_novelty.py -v
+          python -m pytest tests/test_novelty.py tests/test_release_sync.py -v
