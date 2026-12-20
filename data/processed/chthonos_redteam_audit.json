@@ -88811,7 +88811,7 @@
       "snr_sigma": 25.97,
       "radial_or_ortho_score": 0.856,
       "raw_log_bf": 21.683,
-      "posterior_prob": 0.9993,
+      "posterior_prob": 0.9343,
       "bayesian_scores": {
         "family_a_lidar_bf": 15.885,
         "family_b_cropmark_bf": 4.957,
@@ -88879,9 +88879,10 @@
       "scores": {
         "raw_log_bf": 21.683,
         "calibrated_log_bf": 7.3078,
-        "posterior_prob": 0.9993,
+        "posterior_prob": 0.9343,
         "snr_sigma": 25.97,
-        "radial_or_ortho_score": 0.856
+        "radial_or_ortho_score": 0.856,
+        "uncalibrated_posterior_prob_orig": 0.9993
       },
       "tile_npz_path": "data/processed/patches/CHT-FR-1401.npz"
     },
@@ -88903,7 +88904,7 @@
       "snr_sigma": 30.76,
       "radial_or_ortho_score": 1.0,
       "raw_log_bf": 21.107,
-      "posterior_prob": 0.9991,
+      "posterior_prob": 0.9287,
       "bayesian_scores": {
         "family_a_lidar_bf": 16.844,
         "family_b_cropmark_bf": 3.147,
@@ -88971,9 +88972,10 @@
       "scores": {
         "raw_log_bf": 21.107,
         "calibrated_log_bf": 7.0313,
-        "posterior_prob": 0.9991,
+        "posterior_prob": 0.9287,
         "snr_sigma": 30.76,
-        "radial_or_ortho_score": 1.0
+        "radial_or_ortho_score": 1.0,
+        "uncalibrated_posterior_prob_orig": 0.9991
       },
       "tile_npz_path": "data/processed/patches/CHT-FR-1402.npz"
     },
@@ -88995,7 +88997,7 @@
       "snr_sigma": 16.29,
       "radial_or_ortho_score": 0.973,
       "raw_log_bf": 18.596,
-      "posterior_prob": 0.9971,
+      "posterior_prob": 0.8984,
       "bayesian_scores": {
         "family_a_lidar_bf": 16.77,
         "family_b_cropmark_bf": 0.0,
@@ -89063,9 +89065,10 @@
       "scores": {
         "raw_log_bf": 18.596,
         "calibrated_log_bf": 5.8262,
-        "posterior_prob": 0.9971,
+        "posterior_prob": 0.8984,
         "snr_sigma": 16.29,
-        "radial_or_ortho_score": 0.973
+        "radial_or_ortho_score": 0.973,
+        "uncalibrated_posterior_prob_orig": 0.9971
       },
       "tile_npz_path": "data/processed/patches/CHT-FR-1403.npz"
     },
@@ -89087,7 +89090,7 @@
       "snr_sigma": 14.88,
       "radial_or_ortho_score": 0.976,
       "raw_log_bf": 18.008,
-      "posterior_prob": 0.9961,
+      "posterior_prob": 0.8899,
       "bayesian_scores": {
         "family_a_lidar_bf": 15.046,
         "family_b_cropmark_bf": 1.611,
@@ -89155,9 +89158,10 @@
       "scores": {
         "raw_log_bf": 18.008,
         "calibrated_log_bf": 5.5439,
-        "posterior_prob": 0.9961,
+        "posterior_prob": 0.8899,
         "snr_sigma": 14.88,
-        "radial_or_ortho_score": 0.976
+        "radial_or_ortho_score": 0.976,
+        "uncalibrated_posterior_prob_orig": 0.9961
       },
       "tile_npz_path": "data/processed/patches/CHT-FR-1404.npz"
     },
@@ -89179,7 +89183,7 @@
       "snr_sigma": 13.98,
       "radial_or_ortho_score": 0.844,
       "raw_log_bf": 17.815,
-      "posterior_prob": 0.9957,
+      "posterior_prob": 0.8869,
       "bayesian_scores": {
         "family_a_lidar_bf": 14.09,
         "family_b_cropmark_bf": 2.511,
@@ -89247,9 +89251,10 @@
       "scores": {
         "raw_log_bf": 17.815,
         "calibrated_log_bf": 5.4512,
-        "posterior_prob": 0.9957,
+        "posterior_prob": 0.8869,
         "snr_sigma": 13.98,
-        "radial_or_ortho_score": 0.844
+        "radial_or_ortho_score": 0.844,
+        "uncalibrated_posterior_prob_orig": 0.9957
       },
       "tile_npz_path": "data/processed/patches/CHT-FR-1405.npz"
     },
@@ -89271,7 +89276,7 @@
       "snr_sigma": 18.22,
       "radial_or_ortho_score": 0.946,
       "raw_log_bf": 16.831,
-      "posterior_prob": 0.9932,
+      "posterior_prob": 0.8708,
       "bayesian_scores": {
         "family_a_lidar_bf": 14.83,
         "family_b_cropmark_bf": 0.27,
@@ -89339,9 +89344,10 @@
       "scores": {
         "raw_log_bf": 16.831,
         "calibrated_log_bf": 4.9789,
-        "posterior_prob": 0.9932,
+        "posterior_prob": 0.8708,
         "snr_sigma": 18.22,
-        "radial_or_ortho_score": 0.946
+        "radial_or_ortho_score": 0.946,
+        "uncalibrated_posterior_prob_orig": 0.9932
       },
       "tile_npz_path": "data/processed/patches/CHT-FR-1406.npz"
     },
@@ -89363,7 +89369,7 @@
       "snr_sigma": 16.14,
       "radial_or_ortho_score": 0.736,
       "raw_log_bf": 16.652,
-      "posterior_prob": 0.9926,
+      "posterior_prob": 0.8677,
       "bayesian_scores": {
         "family_a_lidar_bf": 14.06,
         "family_b_cropmark_bf": 1.17,
@@ -89431,9 +89437,10 @@
       "scores": {
         "raw_log_bf": 16.652,
         "calibrated_log_bf": 4.8928,
-        "posterior_prob": 0.9926,
+        "posterior_prob": 0.8677,
         "snr_sigma": 16.14,
-        "radial_or_ortho_score": 0.736
+        "radial_or_ortho_score": 0.736,
+        "uncalibrated_posterior_prob_orig": 0.9926
       },
       "tile_npz_path": "data/processed/patches/CHT-FR-1407.npz"
     },
@@ -89455,7 +89462,7 @@
       "snr_sigma": 17.57,
       "radial_or_ortho_score": 0.981,
       "raw_log_bf": 16.53,
-      "posterior_prob": 0.9921,
+      "posterior_prob": 0.8655,
       "bayesian_scores": {
         "family_a_lidar_bf": 13.939,
         "family_b_cropmark_bf": 1.17,
@@ -89523,9 +89530,10 @@
       "scores": {
         "raw_log_bf": 16.53,
         "calibrated_log_bf": 4.8345,
-        "posterior_prob": 0.9921,
+        "posterior_prob": 0.8655,
         "snr_sigma": 17.57,
-        "radial_or_ortho_score": 0.981
+        "radial_or_ortho_score": 0.981,
+        "uncalibrated_posterior_prob_orig": 0.9921
       },
       "tile_npz_path": "data/processed/patches/CHT-FR-1408.npz"
     },
@@ -89547,7 +89555,7 @@
       "snr_sigma": 9.87,
       "radial_or_ortho_score": 0.879,
       "raw_log_bf": 16.484,
-      "posterior_prob": 0.9919,
+      "posterior_prob": 0.8647,
       "bayesian_scores": {
         "family_a_lidar_bf": 14.191,
         "family_b_cropmark_bf": 0.72,
@@ -89615,9 +89623,10 @@
       "scores": {
         "raw_log_bf": 16.484,
         "calibrated_log_bf": 4.8123,
-        "posterior_prob": 0.9919,
+        "posterior_prob": 0.8647,
         "snr_sigma": 9.87,
-        "radial_or_ortho_score": 0.879
+        "radial_or_ortho_score": 0.879,
+        "uncalibrated_posterior_prob_orig": 0.9919
       },
       "tile_npz_path": "data/processed/patches/CHT-FR-1409.npz"
     },
@@ -89639,7 +89648,7 @@
       "snr_sigma": 14.48,
       "radial_or_ortho_score": 0.961,
       "raw_log_bf": -3.524,
-      "posterior_prob": 0.0082,
+      "posterior_prob": 0.2272,
       "bayesian_scores": {
         "family_a_lidar_bf": 13.485,
         "family_b_cropmark_bf": 1.17,
@@ -89709,9 +89718,10 @@
       "scores": {
         "raw_log_bf": -3.524,
         "calibrated_log_bf": -4.7914,
-        "posterior_prob": 0.0082,
+        "posterior_prob": 0.2272,
         "snr_sigma": 14.48,
-        "radial_or_ortho_score": 0.961
+        "radial_or_ortho_score": 0.961,
+        "uncalibrated_posterior_prob_orig": 0.0082
       },
       "tile_npz_path": "data/processed/patches/CHT-FR-1410.npz"
     },
@@ -89733,7 +89743,7 @@
       "snr_sigma": 16.15,
       "radial_or_ortho_score": 0.944,
       "raw_log_bf": 15.903,
-      "posterior_prob": 0.9894,
+      "posterior_prob": 0.8539,
       "bayesian_scores": {
         "family_a_lidar_bf": 14.077,
         "family_b_cropmark_bf": 0.0,
@@ -89801,9 +89811,10 @@
       "scores": {
         "raw_log_bf": 15.903,
         "calibrated_log_bf": 4.5332,
-        "posterior_prob": 0.9894,
+        "posterior_prob": 0.8539,
         "snr_sigma": 16.15,
-        "radial_or_ortho_score": 0.944
+        "radial_or_ortho_score": 0.944,
+        "uncalibrated_posterior_prob_orig": 0.9894
       },
       "tile_npz_path": "data/processed/patches/CHT-FR-1411.npz",
       "diameter_or_length_m": 23.435,
@@ -89830,7 +89841,7 @@
       "snr_sigma": 12.15,
       "radial_or_ortho_score": 1.0,
       "raw_log_bf": -3.97,
-      "posterior_prob": 0.0067,
+      "posterior_prob": 0.2153,
       "bayesian_scores": {
         "family_a_lidar_bf": 13.122,
         "family_b_cropmark_bf": 1.056,
@@ -89901,9 +89912,10 @@
       "scores": {
         "raw_log_bf": -3.97,
         "calibrated_log_bf": -5.0054,
-        "posterior_prob": 0.0067,
+        "posterior_prob": 0.2153,
         "snr_sigma": 12.15,
-        "radial_or_ortho_score": 1.0
+        "radial_or_ortho_score": 1.0,
+        "uncalibrated_posterior_prob_orig": 0.0067
       },
       "tile_npz_path": "data/processed/patches/CHT-FR-1412.npz"
     },
@@ -89925,7 +89937,7 @@
       "snr_sigma": 23.36,
       "radial_or_ortho_score": 0.595,
       "raw_log_bf": 17.868,
-      "posterior_prob": 0.9958,
+      "posterior_prob": 0.8878,
       "bayesian_scores": {
         "family_a_lidar_bf": 16.042,
         "family_b_cropmark_bf": 0.0,
@@ -89993,9 +90005,10 @@
       "scores": {
         "raw_log_bf": 17.868,
         "calibrated_log_bf": 5.4765,
-        "posterior_prob": 0.9958,
+        "posterior_prob": 0.8878,
         "snr_sigma": 23.36,
-        "radial_or_ortho_score": 0.595
+        "radial_or_ortho_score": 0.595,
+        "uncalibrated_posterior_prob_orig": 0.9958
       },
       "tile_npz_path": "data/processed/patches/CHT-UK-1401.npz"
     },
@@ -90017,7 +90030,7 @@
       "snr_sigma": 12.76,
       "radial_or_ortho_score": 0.985,
       "raw_log_bf": -1.358,
-      "posterior_prob": 0.0229,
+      "posterior_prob": 0.2909,
       "bayesian_scores": {
         "family_a_lidar_bf": 14.842,
         "family_b_cropmark_bf": 1.17,
@@ -90087,9 +90100,10 @@
       "scores": {
         "raw_log_bf": -1.358,
         "calibrated_log_bf": -3.7517,
-        "posterior_prob": 0.0229,
+        "posterior_prob": 0.2909,
         "snr_sigma": 12.76,
-        "radial_or_ortho_score": 0.985
+        "radial_or_ortho_score": 0.985,
+        "uncalibrated_posterior_prob_orig": 0.0229
       },
       "tile_npz_path": "data/processed/patches/CHT-UK-1402.npz"
     },
@@ -90111,7 +90125,7 @@
       "snr_sigma": 13.63,
       "radial_or_ortho_score": 0.886,
       "raw_log_bf": 16.358,
-      "posterior_prob": 0.9914,
+      "posterior_prob": 0.8624,
       "bayesian_scores": {
         "family_a_lidar_bf": 14.064,
         "family_b_cropmark_bf": 0.72,
@@ -90179,9 +90193,10 @@
       "scores": {
         "raw_log_bf": 16.358,
         "calibrated_log_bf": 4.7517,
-        "posterior_prob": 0.9914,
+        "posterior_prob": 0.8624,
         "snr_sigma": 13.63,
-        "radial_or_ortho_score": 0.886
+        "radial_or_ortho_score": 0.886,
+        "uncalibrated_posterior_prob_orig": 0.9914
       },
       "tile_npz_path": "data/processed/patches/CHT-UK-1403.npz"
     },
@@ -90203,7 +90218,7 @@
       "snr_sigma": 12.59,
       "radial_or_ortho_score": 0.828,
       "raw_log_bf": 15.866,
-      "posterior_prob": 0.9892,
+      "posterior_prob": 0.8532,
       "bayesian_scores": {
         "family_a_lidar_bf": 12.496,
         "family_b_cropmark_bf": 2.093,
@@ -90271,9 +90286,10 @@
       "scores": {
         "raw_log_bf": 15.866,
         "calibrated_log_bf": 4.5158,
-        "posterior_prob": 0.9892,
+        "posterior_prob": 0.8532,
         "snr_sigma": 12.59,
-        "radial_or_ortho_score": 0.828
+        "radial_or_ortho_score": 0.828,
+        "uncalibrated_posterior_prob_orig": 0.9892
       },
       "tile_npz_path": "data/processed/patches/CHT-UK-1404.npz"
     },
@@ -90295,7 +90311,7 @@
       "snr_sigma": 10.36,
       "radial_or_ortho_score": 0.769,
       "raw_log_bf": -3.078,
-      "posterior_prob": 0.0102,
+      "posterior_prob": 0.2394,
       "bayesian_scores": {
         "family_a_lidar_bf": 13.122,
         "family_b_cropmark_bf": 1.17,
@@ -90365,9 +90381,10 @@
       "scores": {
         "raw_log_bf": -3.078,
         "calibrated_log_bf": -4.5773,
-        "posterior_prob": 0.0102,
+        "posterior_prob": 0.2394,
         "snr_sigma": 10.36,
-        "radial_or_ortho_score": 0.769
+        "radial_or_ortho_score": 0.769,
+        "uncalibrated_posterior_prob_orig": 0.0102
       },
       "tile_npz_path": "data/processed/patches/CHT-UK-1405.npz"
     },
@@ -90389,7 +90406,7 @@
       "snr_sigma": 11.46,
       "radial_or_ortho_score": 0.876,
       "raw_log_bf": -3.931,
-      "posterior_prob": 0.0068,
+      "posterior_prob": 0.2163,
       "bayesian_scores": {
         "family_a_lidar_bf": 13.068,
         "family_b_cropmark_bf": 1.17,
@@ -90460,9 +90477,10 @@
       "scores": {
         "raw_log_bf": -3.931,
         "calibrated_log_bf": -4.9871,
-        "posterior_prob": 0.0068,
+        "posterior_prob": 0.2163,
         "snr_sigma": 11.46,
-        "radial_or_ortho_score": 0.876
+        "radial_or_ortho_score": 0.876,
+        "uncalibrated_posterior_prob_orig": 0.0068
       },
       "tile_npz_path": "data/processed/patches/CHT-UK-1406.npz"
     },
@@ -90484,7 +90502,7 @@
       "snr_sigma": 12.23,
       "radial_or_ortho_score": 0.857,
       "raw_log_bf": -5.625,
-      "posterior_prob": 0.003,
+      "posterior_prob": 0.1754,
       "bayesian_scores": {
         "family_a_lidar_bf": 12.974,
         "family_b_cropmark_bf": 1.17,
@@ -90557,9 +90575,10 @@
       "scores": {
         "raw_log_bf": -5.625,
         "calibrated_log_bf": -5.8001,
-        "posterior_prob": 0.003,
+        "posterior_prob": 0.1754,
         "snr_sigma": 12.23,
-        "radial_or_ortho_score": 0.857
+        "radial_or_ortho_score": 0.857,
+        "uncalibrated_posterior_prob_orig": 0.003
       },
       "tile_npz_path": "data/processed/patches/CHT-UK-1407.npz"
     },
@@ -90581,7 +90600,7 @@
       "snr_sigma": 11.27,
       "radial_or_ortho_score": 0.97,
       "raw_log_bf": 14.907,
-      "posterior_prob": 0.983,
+      "posterior_prob": 0.8337,
       "bayesian_scores": {
         "family_a_lidar_bf": 13.89,
         "family_b_cropmark_bf": 0.0,
@@ -90649,9 +90668,10 @@
       "scores": {
         "raw_log_bf": 14.907,
         "calibrated_log_bf": 4.0552,
-        "posterior_prob": 0.983,
+        "posterior_prob": 0.8337,
         "snr_sigma": 11.27,
-        "radial_or_ortho_score": 0.97
+        "radial_or_ortho_score": 0.97,
+        "uncalibrated_posterior_prob_orig": 0.983
       },
       "tile_npz_path": "data/processed/patches/CHT-UK-1408.npz"
     },
@@ -90673,7 +90693,7 @@
       "snr_sigma": 10.63,
       "radial_or_ortho_score": 0.708,
       "raw_log_bf": 15.651,
-      "posterior_prob": 0.988,
+      "posterior_prob": 0.849,
       "bayesian_scores": {
         "family_a_lidar_bf": 13.825,
         "family_b_cropmark_bf": 0.0,
@@ -90741,9 +90761,10 @@
       "scores": {
         "raw_log_bf": 15.651,
         "calibrated_log_bf": 4.4125,
-        "posterior_prob": 0.988,
+        "posterior_prob": 0.849,
         "snr_sigma": 10.63,
-        "radial_or_ortho_score": 0.708
+        "radial_or_ortho_score": 0.708,
+        "uncalibrated_posterior_prob_orig": 0.988
       },
       "tile_npz_path": "data/processed/patches/CHT-UK-1409.npz"
     },
@@ -90765,7 +90786,7 @@
       "snr_sigma": 11.77,
       "radial_or_ortho_score": 0.895,
       "raw_log_bf": -3.472,
-      "posterior_prob": 0.0084,
+      "posterior_prob": 0.2286,
       "bayesian_scores": {
         "family_a_lidar_bf": 12.728,
         "family_b_cropmark_bf": 1.17,
@@ -90835,9 +90856,10 @@
       "scores": {
         "raw_log_bf": -3.472,
         "calibrated_log_bf": -4.7666,
-        "posterior_prob": 0.0084,
+        "posterior_prob": 0.2286,
         "snr_sigma": 11.77,
-        "radial_or_ortho_score": 0.895
+        "radial_or_ortho_score": 0.895,
+        "uncalibrated_posterior_prob_orig": 0.0084
       },
       "tile_npz_path": "data/processed/patches/CHT-UK-1410.npz"
     },
@@ -90859,7 +90881,7 @@
       "snr_sigma": 9.59,
       "radial_or_ortho_score": 0.741,
       "raw_log_bf": 15.147,
-      "posterior_prob": 0.9848,
+      "posterior_prob": 0.8388,
       "bayesian_scores": {
         "family_a_lidar_bf": 12.095,
         "family_b_cropmark_bf": 1.716,
@@ -90927,9 +90949,10 @@
       "scores": {
         "raw_log_bf": 15.147,
         "calibrated_log_bf": 4.1703,
-        "posterior_prob": 0.9848,
+        "posterior_prob": 0.8388,
         "snr_sigma": 9.59,
-        "radial_or_ortho_score": 0.741
+        "radial_or_ortho_score": 0.741,
+        "uncalibrated_posterior_prob_orig": 0.9848
       },
       "tile_npz_path": "data/processed/patches/CHT-UK-1411.npz"
     },
@@ -90951,7 +90974,7 @@
       "snr_sigma": 9.77,
       "radial_or_ortho_score": 0.967,
       "raw_log_bf": 15.32,
-      "posterior_prob": 0.986,
+      "posterior_prob": 0.8424,
       "bayesian_scores": {
         "family_a_lidar_bf": 13.494,
         "family_b_cropmark_bf": 0.0,
@@ -91019,9 +91042,10 @@
       "scores": {
         "raw_log_bf": 15.32,
         "calibrated_log_bf": 4.2535,
-        "posterior_prob": 0.986,
+        "posterior_prob": 0.8424,
         "snr_sigma": 9.77,
-        "radial_or_ortho_score": 0.967
+        "radial_or_ortho_score": 0.967,
+        "uncalibrated_posterior_prob_orig": 0.986
       },
       "tile_npz_path": "data/processed/patches/CHT-UK-1412.npz"
     },
@@ -91043,7 +91067,7 @@
       "snr_sigma": 16.22,
       "radial_or_ortho_score": 0.641,
       "raw_log_bf": 16.153,
-      "posterior_prob": 0.9906,
+      "posterior_prob": 0.8586,
       "bayesian_scores": {
         "family_a_lidar_bf": 12.598,
         "family_b_cropmark_bf": 2.31,
@@ -91111,9 +91135,10 @@
       "scores": {
         "raw_log_bf": 16.153,
         "calibrated_log_bf": 4.6534,
-        "posterior_prob": 0.9906,
+        "posterior_prob": 0.8586,
         "snr_sigma": 16.22,
-        "radial_or_ortho_score": 0.641
+        "radial_or_ortho_score": 0.641,
+        "uncalibrated_posterior_prob_orig": 0.9906
       },
       "tile_npz_path": "data/processed/patches/CHT-FR-1413.npz"
     },
@@ -91135,7 +91160,7 @@
       "snr_sigma": 12.61,
       "radial_or_ortho_score": 0.817,
       "raw_log_bf": -3.27,
-      "posterior_prob": 0.0093,
+      "posterior_prob": 0.2341,
       "bayesian_scores": {
         "family_a_lidar_bf": 12.93,
         "family_b_cropmark_bf": 1.17,
@@ -91205,9 +91230,10 @@
       "scores": {
         "raw_log_bf": -3.27,
         "calibrated_log_bf": -4.6695,
-        "posterior_prob": 0.0093,
+        "posterior_prob": 0.2341,
         "snr_sigma": 12.61,
-        "radial_or_ortho_score": 0.817
+        "radial_or_ortho_score": 0.817,
+        "uncalibrated_posterior_prob_orig": 0.0093
       },
       "tile_npz_path": "data/processed/patches/CHT-FR-1414.npz"
     }

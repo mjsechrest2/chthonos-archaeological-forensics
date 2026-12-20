@@ -71,6 +71,20 @@ def check_sync() -> list[str]:
             for k in ("raw_log_bf", "posterior_prob", "snr_sigma"):
                 if k not in sc or sc[k] is None:
                     errors.append(f"{cid}: scores missing '{k}'")
+            # Enforce locked Platt calibration consistency (platt_a=0.15391, platt_b=-0.682045)
+            if sc.get("raw_log_bf") is not None and sc.get("posterior_prob") is not None:
+                import math
+                gates_p = ROOT / "data" / "validation" / "frozen_gates.json"
+                if gates_p.exists():
+                    gates = json.loads(gates_p.read_text(encoding="utf-8"))
+                    pa = float(gates.get("calibration", gates)["platt_a"])
+                    pb = float(gates.get("calibration", gates)["platt_b"])
+                    exp_p = 1.0 / (1.0 + math.exp(-(pa * float(sc["raw_log_bf"]) + pb)))
+                    if abs(float(sc["posterior_prob"]) - exp_p) > 0.02:
+                        errors.append(
+                            f"{cid}: uncalibrated posterior_prob={sc['posterior_prob']} "
+                            f"(expected Platt {exp_p:.4f} for BF={sc['raw_log_bf']})"
+                        )
         if c.get("tier") not in ("TIER_1_IRONCLAD", "TIER_2_VISUAL_PRIORITY"):
             errors.append(f"{cid}: invalid tier={c.get('tier')!r}")
         plate = c.get("plate_path") or f"docs/plates/{cid}.jpg"

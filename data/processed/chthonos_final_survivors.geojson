@@ -243,7 +243,7 @@
         "relief_amplitude_cm": null,
         "canopy_occluded": null,
         "raw_log_bf": 15.903,
-        "posterior_prob": 0.9894,
+        "posterior_prob": 0.8539,
         "snr_sigma": 16.15,
         "plate_path": "docs/plates/CHT-FR-1411.jpg",
         "redteam_reason": "Genuine isolated circular/oval sub-canopy barrow/tumulus (~16 m, +65 cm symmetrical bell-shaped profile in E-W and N-S cross-sections, faint -15 to -20 cm surrounding collar/ditch) under dense uninterrupted forest canopy in Foret de Haye, clear of tracks/roads, zero registry/OSM hits."

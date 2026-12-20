@@ -59,7 +59,7 @@ Following open-registry screening (Wikidata + OpenStreetMap) and **100% manual v
 ### v4.0 Provisional Hold Candidate (NOT Ironclad — Ground-Truth Verification Requested)
 - **`CHT-NL-915` — PROVISIONAL HOLD (not Ironclad) — Noord-Brabant — Boswachterij Dorst (`V40-NL-08`)**
   - **Coordinates (WGS84):** `51.594130, 4.869328`
-  - **Morphology & Metrics:** Sub-canopy occluded barrow mound (`46.0 m` template; `52.3 m × 43.5 m` footprint / `40.7 m` equiv. diam., raw log BF `16.69`, Platt `P = 99.3%`, SNR `10.65σ`, radial sym `0.943`, canopy fraction `0.934`). Distinct ~40 m raised ring/mound cluster (`+65 cm` SLRM) beneath conifer canopy inside furrowed Boswachterij Dorst plantation; held pending ground-truth/Archis check vs historic enclosure or forestry spoil bund.
+  - **Morphology & Metrics:** Sub-canopy occluded barrow mound (`46.0 m` template; `52.3 m × 43.5 m` footprint / `40.7 m` equiv. diam., raw log BF `16.69`, Platt `P = 86.8%`, SNR `10.65σ`, radial sym `0.943`, canopy fraction `0.934`). Distinct ~40 m raised ring/mound cluster (`+65 cm` SLRM) beneath conifer canopy inside furrowed Boswachterij Dorst plantation; held pending ground-truth/Archis check vs historic enclosure or forestry spoil bund.
   - **6-Panel Evidence Plate:** https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-NL-915.jpg
 
 ### Honest Scientific Caveats & Archis Verification Request

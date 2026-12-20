@@ -25,7 +25,7 @@ Following open-registry screening (Wikidata + OpenStreetMap) and **100% manual v
 ### v4.0 Provisional Hold Candidate (NOT Ironclad — Ground-Truth Verification Requested)
 - **`CHT-BE-213` — PROVISIONAL HOLD (not Ironclad) — Limburg — Beringen / Koersel Forest (`V40-BE-06`)**
   - **Coordinates (WGS84):** `51.090883, 5.288670`
-  - **Morphology & Metrics:** Sub-canopy occluded barrow mound (`34.0 m` template; `32.2 m × 26.6 m` footprint / `28.3 m` equiv. diam., peak relief `+116.1 cm`, raw log BF `17.41`, Platt `P = 99.5%`, SNR `13.61σ`, radial sym `0.917`, canopy fraction `0.75`). Isolated ~25 m rounded mound (`+61 cm` SLRM, `~+95 cm` peak cross-section) framed by plantation drainage ditches in Koersel Forest; held pending Onroerend Erfgoed / orthophoto check (ancient mound vs ditch-junction spoil).
+  - **Morphology & Metrics:** Sub-canopy occluded barrow mound (`34.0 m` template; `32.2 m × 26.6 m` footprint / `28.3 m` equiv. diam., peak relief `+116.1 cm`, raw log BF `17.41`, Platt `P = 88.0%`, SNR `13.61σ`, radial sym `0.917`, canopy fraction `0.75`). Isolated ~25 m rounded mound (`+61 cm` SLRM, `~+95 cm` peak cross-section) framed by plantation drainage ditches in Koersel Forest; held pending Onroerend Erfgoed / orthophoto check (ancient mound vs ditch-junction spoil).
   - **6-Panel Evidence Plate:** https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-BE-213.jpg
 
 ### Honest Scientific Caveats & CAI Cross-Check Request

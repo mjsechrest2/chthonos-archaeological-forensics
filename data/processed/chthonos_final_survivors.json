@@ -648,7 +648,7 @@
       "snr_sigma": 16.15,
       "radial_or_ortho_score": 0.944,
       "raw_log_bf": 15.903,
-      "posterior_prob": 0.9894,
+      "posterior_prob": 0.8539,
       "bayesian_scores": {
         "family_a_lidar_bf": 14.077,
         "family_b_cropmark_bf": 0.0,
@@ -716,9 +716,10 @@
       "scores": {
         "raw_log_bf": 15.903,
         "calibrated_log_bf": 4.5332,
-        "posterior_prob": 0.9894,
+        "posterior_prob": 0.8539,
         "snr_sigma": 16.15,
-        "radial_or_ortho_score": 0.944
+        "radial_or_ortho_score": 0.944,
+        "uncalibrated_posterior_prob_orig": 0.9894
       },
       "tile_npz_path": "data/processed/patches/CHT-FR-1411.npz",
       "diameter_or_length_m": 23.435,

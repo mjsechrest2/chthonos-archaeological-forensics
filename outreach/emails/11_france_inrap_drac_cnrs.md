@@ -16,7 +16,7 @@ I am writing to share an updated, openly reproducible multi-modal remote-sensing
 ### Summary of IGN LiDAR HD 0.5m Screening & Blind Validation (CHTHONOS v3.3)
 Using open **IGN LiDAR HD 0.5m** fused with multi-temporal Sentinel-2 L2A, Sentinel-1 RTC SAR, and sub-meter optical imagery, **CHTHONOS v3.3 ("Operation Half-Thousand")** screened **31.01 km² across 86 tiles** in this theater (part of **536.33 km² across 13 global theaters**). All scoring weights and Platt calibration parameters were frozen prior to discovery and validated on a **140-site 12-theater blind control benchmark** (combined ROC-AUC **0.8979**, 70-site zero-tuning out-of-sample ROC-AUC **0.9200**, 0.0% [0/26] calibration modern-infrastructure FPR).
 
-Following open-registry screening (Wikidata + OpenStreetMap) and **100% manual visual Red-Team falsification**, **6 France candidates** now survive in our consolidated `chthonos_final_survivors.json` catalog (**89 global survivors**), including the brand-new **`CHT-FR-1411`** sub-canopy barrow mound in Lorraine's **Forêt de Haye Southwest** (`BF=15.90`, `P=0.989`) and **`CHT-FR-1203`** ditched platform enclosure in **Forêt de la Reine**.
+Following open-registry screening (Wikidata + OpenStreetMap) and **100% manual visual Red-Team falsification**, **6 France candidates** now survive in our consolidated `chthonos_final_survivors.json` catalog (**89 global survivors**), including the brand-new **`CHT-FR-1411`** sub-canopy barrow mound in Lorraine's **Forêt de Haye Southwest** (`BF=15.90`, `P=0.854`) and **`CHT-FR-1203`** ditched platform enclosure in **Forêt de la Reine**.
 
 1. **`CHT-FR-006` (Tier 1 · Ironclad) — Alsace — Forêt de Haguenau (Oberhoffen)**
    - **Coordinates (WGS84):** `48.82819, 7.85200`
@@ -45,7 +45,7 @@ Following open-registry screening (Wikidata + OpenStreetMap) and **100% manual v
 
 6. **`CHT-FR-1411` (Tier 1 · Ironclad · New v4.2 Highlight) — Lorraine — Forêt de Haye Southwest**
    - **Coordinates (WGS84):** `48.641672, 6.028928`
-   - **Morphology & Metrics:** Sub-canopy occluded barrow mound (`23.4 m × 16.0 m`, AR `1.46`, peak relief `79.7 cm`, raw log BF `15.90`, Platt `P = 98.9%`, SNR `16.15σ`, sym `0.94`). Dense closed forest canopy, symmetrical bell profile with faint `-15 to -20 cm` collar/ditch, zero registry or OSM hits.
+   - **Morphology & Metrics:** Sub-canopy occluded barrow mound (`23.4 m × 16.0 m`, AR `1.46`, peak relief `79.7 cm`, raw log BF `15.90`, Platt `P = 85.4%`, SNR `16.15σ`, sym `0.94`). Dense closed forest canopy, symmetrical bell profile with faint `-15 to -20 cm` collar/ditch, zero registry or OSM hits.
    - **6-Panel Evidence Plate:** https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-FR-1411.jpg
 
 ### Honest Scientific Caveats & Patriarche / SRA Archival Cross-Check Request

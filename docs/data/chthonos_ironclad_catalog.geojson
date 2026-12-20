@@ -258,7 +258,7 @@
         "canopy_occluded": false,
         "raw_log_bf": 15.903,
         "calibrated_log_bf": 4.5332,
-        "posterior_prob": 0.9894,
+        "posterior_prob": 0.8539,
         "snr_sigma": 16.15,
         "novelty_status": "UNCHARTED_CANDIDATE",
         "redteam_status": "IRONCLAD_SURVIVOR",
