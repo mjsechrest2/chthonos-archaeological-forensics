@@ -13,7 +13,11 @@ PROJECT_ROOT = Path(__file__).resolve().parents[1]
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
-from src.core.morphometry import measure_lidar_footprint, measure_optical_footprint
+from src.core.morphometry import (
+    check_elongation_flag,
+    measure_lidar_footprint,
+    measure_optical_footprint,
+)
 
 PATCH_DIR = PROJECT_ROOT / "data" / "processed" / "patches"
 
@@ -178,3 +182,26 @@ def test_edge_cases():
         measure_lidar_footprint(flat, pixel_size_m=1.0, polarity="invalid")
     with pytest.raises(ValueError):
         measure_optical_footprint(flat_rgb, pixel_size_m=0.5, mode="invalid")
+
+
+def test_check_elongation_flag():
+    """Elongated non-linear features are flagged; linear morphologies are exempted."""
+    compact = check_elongation_flag(1.8, morphology="barrow_mound")
+    assert compact["flagged"] is False
+    assert compact["exempt"] is False
+
+    boundary = check_elongation_flag(3.5, morphology="enclosure")
+    assert boundary["flagged"] is False
+
+    elongated = check_elongation_flag(4.2, morphology="enclosure")
+    assert elongated["flagged"] is True
+    assert elongated["exempt"] is False
+    assert "stream" in elongated["reason"].lower()
+
+    for morph in ("desert_kite", "stone_wall", "funerary_avenue", "linear_bank", "post_alignment"):
+        exempt = check_elongation_flag(5.0, morphology=morph)
+        assert exempt["flagged"] is False
+        assert exempt["exempt"] is True
+
+    custom_thresh = check_elongation_flag(2.8, morphology="mound", max_aspect_ratio=2.5)
+    assert custom_thresh["flagged"] is True

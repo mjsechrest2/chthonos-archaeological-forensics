@@ -341,3 +341,42 @@ def measure_optical_footprint(
     out = _region_metrics(comp_mask, pixel_size_m)
     out.update({"mode_used": mode_used, "peak_z": round(peak_z, 3), "found": True})
     return out
+
+
+_LINEAR_MORPHOLOGY_KEYWORDS = ("kite", "wall", "avenue", "linear", "alignment")
+
+
+def check_elongation_flag(
+    aspect_ratio: float,
+    morphology: str = "",
+    max_aspect_ratio: float = 3.5,
+) -> dict[str, Any]:
+    """Pre-vet overly elongated anomalies as likely natural streams, ditches, or roads.
+
+    Explicitly linear archaeological morphologies (containing ``"kite"``, ``"wall"``,
+    ``"avenue"``, ``"linear"``, or ``"alignment"``) are exempted from flagging.
+    """
+    ar = float(aspect_ratio)
+    max_ar = float(max_aspect_ratio)
+    morph_l = (morphology or "").lower().strip()
+    exempt = any(kw in morph_l for kw in _LINEAR_MORPHOLOGY_KEYWORDS)
+    flagged = (ar > max_ar) and not exempt
+
+    if exempt and ar > max_ar:
+        reason = f"Exempt linear morphology ({morphology!r}) despite aspect_ratio={ar:.2f} > {max_ar:.2f}"
+    elif flagged:
+        reason = (
+            f"Elongated anomaly (aspect_ratio={ar:.2f} > {max_ar:.2f}); "
+            "likely natural stream, modern ditch, or road"
+        )
+    else:
+        reason = f"Within elongation threshold (aspect_ratio={ar:.2f} <= {max_ar:.2f})"
+
+    return {
+        "flagged": flagged,
+        "exempt": exempt,
+        "aspect_ratio": round(ar, 3),
+        "max_aspect_ratio": round(max_ar, 3),
+        "morphology": morphology,
+        "reason": reason,
+    }

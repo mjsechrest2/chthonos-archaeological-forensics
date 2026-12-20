@@ -855,6 +855,78 @@
           "verification_source": "auckland.ac.nz"
         }
       ]
+    },
+    {
+      "theater_id": "POLAND_GUGIK_1M",
+      "theater_name": "Poland — Vistula & Baltic Lowlands Bare-Earth LiDAR (GUGiK NMT GRID1 1m DTM)",
+      "contacts": [
+        {
+          "organization": "Narodowy Instytut Dziedzictwa (NID — National Institute of Cultural Heritage)",
+          "contact_name": "Archaeology Department (Dział Archeologii)",
+          "role": "National heritage register, AZP (Archeologiczne Zdjęcie Polski) coordination, and ALS/LiDAR heritage standards",
+          "email": "archeologia@nid.pl",
+          "secondary_email": "nid@nid.pl",
+          "portal_url": "https://www.nid.pl/",
+          "verification_source": "nid.pl"
+        },
+        {
+          "organization": "University of Warsaw — Faculty of Archaeology (Wydział Archeologii UW)",
+          "contact_name": "Dean's Office / General Secretariat",
+          "role": "Leading Polish academic center for landscape, non-invasive, and GIS/LiDAR archaeology",
+          "email": "wauw@uw.edu.pl",
+          "portal_url": "https://archeologia.uw.edu.pl/",
+          "verification_source": "uw.edu.pl"
+        },
+        {
+          "organization": "Adam Mickiewicz University, Poznań (AMU) — Faculty of Archaeology (Wydział Archeologii UAM)",
+          "contact_name": "Prof. dr hab. Andrzej Michałowski (Dean) & Faculty Office",
+          "role": "Polish archaeological research hub covering Greater Poland, Pomerania, and non-invasive remote sensing",
+          "email": "wauam@amu.edu.pl",
+          "secondary_email": "Andrzej.Michalowski@amu.edu.pl",
+          "portal_url": "https://archeologia.amu.edu.pl/",
+          "verification_source": "amu.edu.pl"
+        }
+      ]
+    },
+    {
+      "theater_id": "SPAIN_CNIG_MDT_2M",
+      "theater_name": "Spain — Iberian Peninsula Bare-Earth Elevation (CNIG/IGN PNOA LiDAR & MDT)",
+      "contacts": [
+        {
+          "organization": "CSIC — Instituto de Ciencias del Patrimonio (INCIPIT, Santiago de Compostela)",
+          "contact_name": "INCIPIT General Secretariat",
+          "role": "National Research Council institute specializing in landscape archaeology, heritage sciences, and LiDAR prospection",
+          "email": "info@incipit.csic.es",
+          "portal_url": "https://www.incipit.csic.es/",
+          "verification_source": "asaee-antropologia.org / akvo.org (official CSIC INCIPIT listing)"
+        },
+        {
+          "organization": "Instituto Geográfico Nacional (IGN) / Centro Nacional de Información Geográfica (CNIG)",
+          "contact_name": "PNOA LiDAR & MDT Team",
+          "role": "National open PNOA-LiDAR point clouds and MDT elevation data services",
+          "email": "pnoalidar@transportes.gob.es",
+          "secondary_email": "cddconsultas@cnig.es",
+          "portal_url": "https://www.ign.es/",
+          "verification_source": "ign.es"
+        },
+        {
+          "organization": "Universidad Complutense de Madrid (UCM) — Departamento de Prehistoria, Historia Antigua y Arqueología",
+          "contact_name": "Miriam Valdés Guía (Director) & Department Secretariat",
+          "role": "University prehistory and archaeology research department (Faculty of Geography and History)",
+          "email": "dp440@ucm.es",
+          "secondary_email": "mavaldes@ucm.es",
+          "portal_url": "https://www.ucm.es/preharq/",
+          "verification_source": "ucm.es"
+        },
+        {
+          "organization": "Universidad de León — Departamento de Historia (Prehistoria y Arqueología)",
+          "contact_name": "Faculty Administration (Prehistory & Archaeology)",
+          "role": "Northwest Iberia prehistoric, Roman military, and landscape archaeology research",
+          "email": "ffladm@unileon.es",
+          "portal_url": "https://departamentos.unileon.es/historia/",
+          "verification_source": "unileon.es"
+        }
+      ]
     }
   ]
 }

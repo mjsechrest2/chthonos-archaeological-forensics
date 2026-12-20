@@ -20,6 +20,17 @@ from .connectors import (
     pixel_to_wgs84,
     wgs84_to_pixel,
 )
+from .connectors_v34 import (
+    fetch_no_hoydedata_dtm,
+    fetch_at_tirol_dtm,
+    fetch_ca_hrdem_dtm,
+    fetch_nz_linz_dtm,
+)
+from .connectors_v38 import (
+    fetch_pl_gugik_dtm,
+    fetch_es_cnig_dtm,
+    fetch_it_tinitaly_dtm,
+)
 from .lidar_viz import (
     compute_slrm,
     compute_multi_slrm,
@@ -49,6 +60,7 @@ from .registry_vetting import (
 from .morphometry import (
     measure_lidar_footprint,
     measure_optical_footprint,
+    check_elongation_flag,
 )
 
 __all__ = [
@@ -64,6 +76,13 @@ __all__ = [
     "fetch_ee_maaamet_dtm",
     "fetch_fr_lidarhd_dtm",
     "fetch_scotland_dtm",
+    "fetch_no_hoydedata_dtm",
+    "fetch_at_tirol_dtm",
+    "fetch_ca_hrdem_dtm",
+    "fetch_nz_linz_dtm",
+    "fetch_pl_gugik_dtm",
+    "fetch_es_cnig_dtm",
+    "fetch_it_tinitaly_dtm",
     "fetch_cop_dem",
     "fetch_esri_imagery",
     "fetch_sentinel2_cropmark",
@@ -89,4 +108,5 @@ __all__ = [
     "query_osm_overpass",
     "measure_lidar_footprint",
     "measure_optical_footprint",
+    "check_elongation_flag",
 ]

@@ -1,10 +1,10 @@
 To: eamena@arch.ox.ac.uk; apaame-classics@uwa.edu.au; hugh.thomas@uwa.edu.au; melissa.kennedy@uwa.edu.au
 Cc: david.kennedy@uwa.edu.au; jasonur@fas.harvard.edu
-Subject: Open Sub-Meter Optical + Sentinel-1 RTC SAR Candidate Pack (CHTHONOS v3.7): 25 Visually Verified Uncharted Structures (Jordan Harrat al-Sham & Saudi Harrat Khaybar)
+Subject: Open Sub-Meter Optical + Sentinel-1 RTC SAR Candidate Pack (CHTHONOS v3.9): 35 Visually Verified Uncharted Structures (incl. 5 New v3.8 Jordan Tier-1 Sites)
 
 Dear EAMENA Team (Oxford), APAAME Archive, Dr. Thomas, Dr. Kennedy, and Near Eastern Remote-Sensing Colleagues,
 
-I am writing to share an updated, openly reproducible multi-modal remote-sensing package from **CHTHONOS v3.7 ("Operation Seven Hundred")**, an open-source archaeological forensics engine combining national bare-earth LiDAR and orbital optical/SAR data.
+I am writing to share an updated, openly reproducible multi-modal remote-sensing package from **CHTHONOS v3.9 ("Operation Vistula & Levant")**, an open-source archaeological forensics engine combining national bare-earth LiDAR and orbital optical/SAR data.
 
 - **Live Interactive Discovery Portal & Evidence Plates:** https://mjsechrest2.github.io/chthonos-archaeological-forensics/
 - **Illustrated Executive PDF Dossier (v3.7):** https://mjsechrest2.github.io/chthonos-archaeological-forensics/data/CHTHONOS_v3_7_Discovery_Dossier.pdf
@@ -15,7 +15,33 @@ I am writing to share an updated, openly reproducible multi-modal remote-sensing
 ### Summary of Sub-Meter Optical + Sentinel-1 RTC SAR Screening & Blind Validation (CHTHONOS v3.7)
 Using open **Sub-Meter Optical + Sentinel-1 RTC SAR** fused with multi-temporal Sentinel-2 L2A, Sentinel-1 RTC SAR, and sub-meter optical imagery, **CHTHONOS v3.7 ("Operation Seven Hundred")** dramatically expanded our Harrat al-Sham basalt desert screening. All scoring weights and Platt calibration parameters were frozen prior to discovery and validated on a **140-site 12-theater blind control benchmark** (combined ROC-AUC **0.8979**, 70-site zero-tuning out-of-sample ROC-AUC **0.9200**, 0.0% [0/26] calibration modern-infrastructure FPR).
 
-Following open-registry screening (Wikidata + OpenStreetMap) and **100% manual visual Red-Team falsification** of every 6-panel forensic plate, **25 MENA candidates** (**24 Tier 1 Ironclad**, **1 Tier 2 Visual Priority** — **23 in Jordan's Harrat al-Sham** and **2 in Saudi Arabia's Harrat Khaybar**) survived as **Visually Verified Uncharted Archaeological Candidates** (part of **52 global survivors** across our multi-theater catalog: 49 Tier 1 Ironclad, 3 Tier 2 Visual Priority).
+Following open-registry screening (Wikidata + OpenStreetMap) and **100% manual visual Red-Team falsification** of every 6-panel forensic plate, **35 MENA candidates** now survive in the consolidated `chthonos_final_survivors.json` catalog (**63 global survivors**), including **5 new v3.8 Jordan Tier-1 Ironclad discoveries** added in Operation Vistula & Levant.
+
+### New v3.8 Jordan Tier-1 Ironclad Discoveries (5 Sites)
+1. **`CHT-MENA-1302` (Tier 1 · Ironclad) — Harrat al-Sham - Wadi Rajil Upper-North High Plain**
+   - **Coordinates (WGS84):** `32.461830, 37.415155`
+   - **Morphology & Metrics:** Open/exposed desert kite / trefoil enclosure (`40 m × 30 m` core within `~110×80 m` multi-cluster complex, relief `32.4 cm`, raw log BF `16.20`, Platt `P = 86.0%`, SNR `14.38σ`, sym `0.915`). Museum-grade 3-chamber trefoil prehistoric basalt dry-stone enclosure integrated into a larger honeycomb basalt village complex. Zero modern roads, tracks, or fences.
+   - **6-Panel Evidence Plate:** https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-MENA-1302.jpg
+
+2. **`CHT-MENA-1304` (Tier 1 · Ironclad) — Harrat al-Sham - Wadi Rajil Northwest Outer Shelf**
+   - **Coordinates (WGS84):** `32.421769, 37.294440`
+   - **Morphology & Metrics:** Open/exposed desert kite / oval enclosure (`28 m × 20 m` core linked to `~180 m` curved stone guiding-wall arm, relief `20.7 cm`, raw log BF `14.61`, Platt `P = 82.7%`, SNR `11.64σ`, sym `0.729`). Paired ~70 m NE with a razor-sharp multi-chambered honeycomb basalt village (~90×70 m). Zero modern tracks or interference.
+   - **6-Panel Evidence Plate:** https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-MENA-1304.jpg
+
+3. **`CHT-MENA-1307` (Tier 1 · Ironclad) — Harrat al-Sham - Wisad Pools SE Outer Shelf**
+   - **Coordinates (WGS84):** `31.870221, 37.742594`
+   - **Morphology & Metrics:** Open/exposed desert kite / ring-enclosure cluster (`24 m × 22 m` dead-center core ring within `~110×90 m` cluster, relief `5.0 cm`, raw log BF `14.06`, Platt `P = 81.5%`, SNR `9.99σ`, sym `0.856`). Crystal-clear cluster of 6–8 circular/oval basalt ring-enclosures on an untouched silt-and-basalt plain; zero modern tracks.
+   - **6-Panel Evidence Plate:** https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-MENA-1307.jpg
+
+4. **`CHT-MENA-1310` (Tier 1 · Ironclad) — Harrat al-Sham - Azraq East East-Rim Terrace**
+   - **Coordinates (WGS84):** `32.098002, 37.084745`
+   - **Morphology & Metrics:** Open/exposed arid stone enclosure / desert kite (`65 m × 40 m` core enclosure chain with `~22×18 m` central head ring, relief `21.5 cm`, raw log BF `13.46`, Platt `P = 80.1%`, SNR `10.80σ`, sym `0.821`). Flanked by sweeping curved stone guiding walls extending >120 m NW and NE; zero modern tracks or interference.
+   - **6-Panel Evidence Plate:** https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-MENA-1310.jpg
+
+5. **`CHT-MENA-1318` (Tier 1 · Ironclad) — Harrat al-Sham - Wisad Pools SE Outer Shelf**
+   - **Coordinates (WGS84):** `31.871128, 37.739166`
+   - **Morphology & Metrics:** Open/exposed arid stone enclosure (`85 m × 55 m` twin-arc crescent span, relief `9.0 cm`, raw log BF `12.99`, Platt `P = 78.9%`, SNR `12.59σ`, sym `0.622`). Museum-grade multi-chambered prehistoric basalt honeycomb settlement compound (8–10 interlocking circular/polygonal stone-walled rooms) ~340 m WNW of `CHT-MENA-1307`; zero modern tracks.
+   - **6-Panel Evidence Plate:** https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-MENA-1318.jpg
 
 ### Standout v3.7 Highlights
 - **`CHT-MENA-1001` (BF = 16.18, highest-scoring candidate in the entire MENA theater):** `110×85 m` multi-cellular basalt compound overlooking the Wadi Qattafi East-Southeast Basin Rim.

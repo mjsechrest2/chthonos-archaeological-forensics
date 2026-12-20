@@ -56,7 +56,7 @@ STATUS_STYLES: Dict[str, Tuple[str, str]] = {
     "KILLED_LOW_SNR": (ACCENT_SLATE, "KILLED: LOW SNR"),
 }
 
-PIPELINE_VERSION = "CHTHONOS v3.7 (Operation Seven Hundred)"
+PIPELINE_VERSION = "CHTHONOS v3.9 (Operation Vistula & Levant)"
 
 THEATER_SLUGS: Dict[str, str] = {
     # v1.0 theaters
@@ -83,6 +83,10 @@ THEATER_SLUGS: Dict[str, str] = {
     "AUSTRIA_TIROL_DGM_0.5M": "austria_tirol",
     "CANADA_HRDEM_1M": "canada_hrdem",
     "NZ_LINZ_DEM_1M": "nz_linz",
+    # v3.9 theaters (Operation Vistula & Levant)
+    "POLAND_GUGIK_1M": "poland_gugik",
+    "SPAIN_CNIG_MDT_2M": "spain_cnig",
+    "ITALY_TINITALY_10M": "italy_tinitaly",
 }
 
 # Human-readable short names (plate titles / global showcase)
@@ -105,6 +109,9 @@ THEATER_LABELS: Dict[str, str] = {
     "AUSTRIA_TIROL_DGM_0.5M": "Austria Tirol (DGM 0.5m)",
     "CANADA_HRDEM_1M": "Canada (HRDEM 1m DTM)",
     "NZ_LINZ_DEM_1M": "New Zealand (LINZ 1m DTM)",
+    "POLAND_GUGIK_1M": "Poland (GUGiK NMT 1m)",
+    "SPAIN_CNIG_MDT_2M": "Spain (CNIG/IGN MDT 2m)",
+    "ITALY_TINITALY_10M": "Italy (INGV Tinitaly 10m)",
 }
 
 # Arid optical+SAR theaters (no bare-earth LiDAR; Esri optical is primary)
@@ -127,6 +134,9 @@ LIDAR_SOURCE_LABELS: Dict[str, str] = {
     "AUSTRIA_TIROL_DGM_0.5M": "Tirol DGM 0.5m",
     "CANADA_HRDEM_1M": "NRCan HRDEM 1m",
     "NZ_LINZ_DEM_1M": "LINZ 1m DTM",
+    "POLAND_GUGIK_1M": "GUGiK NMT 1m DTM",
+    "SPAIN_CNIG_MDT_2M": "CNIG/IGN MDT 2m",
+    "ITALY_TINITALY_10M": "INGV Tinitaly 10m",
 }
 
 # Registry distance keys -> short telemetry labels (generic: any `*_nearest_m` is shown)

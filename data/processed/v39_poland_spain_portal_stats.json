@@ -1,0 +1,21 @@
+{
+  "version": "v3.9_operation_vistula_levant",
+  "generated_utc": "2026-12-20T04:18:19Z",
+  "theaters": {
+    "POLAND_GUGIK_1M": {
+      "tiles_ok": 18,
+      "area_km2": 6.48,
+      "raw_detections": 672
+    },
+    "SPAIN_CNIG_MDT_2M": {
+      "tiles_ok": 14,
+      "area_km2": 11.34,
+      "raw_detections": 560
+    }
+  },
+  "totals": {
+    "tiles_screened": 32,
+    "total_area_km2": 17.82,
+    "raw_detections": 1232
+  }
+}
