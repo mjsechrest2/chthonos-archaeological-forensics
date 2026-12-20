@@ -46,6 +46,10 @@ from .registry_vetting import (
     query_wikidata_archaeology,
     query_osm_overpass,
 )
+from .morphometry import (
+    measure_lidar_footprint,
+    measure_optical_footprint,
+)
 
 __all__ = [
     "fetch_uk_ea_dtm",
@@ -83,4 +87,6 @@ __all__ = [
     "query_nrhp",
     "query_wikidata_archaeology",
     "query_osm_overpass",
+    "measure_lidar_footprint",
+    "measure_optical_footprint",
 ]

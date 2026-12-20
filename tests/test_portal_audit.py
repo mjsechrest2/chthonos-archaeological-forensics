@@ -442,7 +442,7 @@ def test_no_stale_strings_in_portal_and_readme(portal_data: Dict[str, Any]) -> N
             m = rx.search(text)
             assert m is None, f"Stale string '{label}' found in {path.name}: {m.group(0)!r}"
 
-    # In v3.6+, docs/index.html (excluding embedded JSON data) must have zero stale v3.1 / v3.2 strings
+    # In v3.7+, docs/index.html (excluding embedded JSON data) must have zero stale v3.1 / v3.2 strings
     if _version_tuple(portal_data.get("version", "0")) >= (3, 3):
         html_text = (DOCS_DIR / "index.html").read_text(encoding="utf-8")
         html_no_embedded = re.sub(
@@ -543,11 +543,11 @@ def test_referenced_plates_and_pdfs_valid_magic_bytes(
         with p.open("rb") as f:
             assert f.read(5) == PDF_MAGIC, f"Invalid PDF magic bytes: {p}"
 
-    # 4. In v3.6+, verify v3.6 PDF AND legacy v3.2, v3.1 & v2 synced copies exist with valid PDF magic
+    # 4. In v3.7+, verify v3.7 PDF AND legacy v3.2, v3.1 & v2 synced copies exist with valid PDF magic
     ver_t = _version_tuple(portal_data.get("version", "0"))
     if ver_t >= (3, 3):
         required_pdfs = [
-            "CHTHONOS_v3_6_Discovery_Dossier.pdf",
+            "CHTHONOS_v3_7_Discovery_Dossier.pdf",
             "CHTHONOS_v3_2_Discovery_Dossier.pdf",
             "CHTHONOS_v3_1_Discovery_Dossier.pdf",
             "CHTHONOS_v2_Discovery_Dossier.pdf",

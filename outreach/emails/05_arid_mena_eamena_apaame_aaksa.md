@@ -1,94 +1,158 @@
 To: eamena@arch.ox.ac.uk; apaame-classics@uwa.edu.au; hugh.thomas@uwa.edu.au; melissa.kennedy@uwa.edu.au
 Cc: david.kennedy@uwa.edu.au; jasonur@fas.harvard.edu
-Subject: Open Sub-Meter Optical + Sentinel-1 RTC SAR Candidate Pack (CHTHONOS v3.3): 14 Visually Verified Uncharted Structures for Heritage Cross-Check
+Subject: Open Sub-Meter Optical + Sentinel-1 RTC SAR Candidate Pack (CHTHONOS v3.7): 25 Visually Verified Uncharted Structures (Jordan Harrat al-Sham & Saudi Harrat Khaybar)
 
 Dear EAMENA Team (Oxford), APAAME Archive, Dr. Thomas, Dr. Kennedy, and Near Eastern Remote-Sensing Colleagues,
 
-I am writing to share an updated, openly reproducible multi-modal remote-sensing package from **CHTHONOS v3.3 ("Operation Half-Thousand")**, an open-source archaeological forensics engine combining national bare-earth LiDAR and orbital optical/SAR data.
+I am writing to share an updated, openly reproducible multi-modal remote-sensing package from **CHTHONOS v3.7 ("Operation Seven Hundred")**, an open-source archaeological forensics engine combining national bare-earth LiDAR and orbital optical/SAR data.
 
 - **Live Interactive Discovery Portal & Evidence Plates:** https://mjsechrest2.github.io/chthonos-archaeological-forensics/
-- **Illustrated Executive PDF Dossier (v3.3):** https://mjsechrest2.github.io/chthonos-archaeological-forensics/data/CHTHONOS_v3_3_Discovery_Dossier.pdf
+- **Illustrated Executive PDF Dossier (v3.7):** https://mjsechrest2.github.io/chthonos-archaeological-forensics/data/CHTHONOS_v3_7_Discovery_Dossier.pdf
 - **Direct GIS Downloads (GeoJSON / KML / CSV):** https://mjsechrest2.github.io/chthonos-archaeological-forensics/data/chthonos_ironclad_catalog.geojson
 - **140-Site Blind Validation Controls (CSV):** https://mjsechrest2.github.io/chthonos-archaeological-forensics/data/chthonos_blind_validation_140.csv
 - **Theater Forensic Dossier:** https://github.com/mjsechrest2/chthonos-archaeological-forensics/blob/main/dossiers/mena_arid_dossier.md
 
-### Summary of Sub-Meter Optical + Sentinel-1 RTC SAR Screening & Blind Validation (CHTHONOS v3.3)
-Using open **Sub-Meter Optical + Sentinel-1 RTC SAR** fused with multi-temporal Sentinel-2 L2A, Sentinel-1 RTC SAR, and sub-meter optical imagery, **CHTHONOS v3.3 ("Operation Half-Thousand")** screened **136.08 km² across 168 tiles** in this theater (part of **536.33 km² across 13 global theaters**). All scoring weights and Platt calibration parameters were frozen prior to discovery and validated on a **140-site 12-theater blind control benchmark** (combined ROC-AUC **0.8979**, 70-site zero-tuning out-of-sample ROC-AUC **0.9200**, 0.0% [0/26] calibration modern-infrastructure FPR).
+### Summary of Sub-Meter Optical + Sentinel-1 RTC SAR Screening & Blind Validation (CHTHONOS v3.7)
+Using open **Sub-Meter Optical + Sentinel-1 RTC SAR** fused with multi-temporal Sentinel-2 L2A, Sentinel-1 RTC SAR, and sub-meter optical imagery, **CHTHONOS v3.7 ("Operation Seven Hundred")** dramatically expanded our Harrat al-Sham basalt desert screening. All scoring weights and Platt calibration parameters were frozen prior to discovery and validated on a **140-site 12-theater blind control benchmark** (combined ROC-AUC **0.8979**, 70-site zero-tuning out-of-sample ROC-AUC **0.9200**, 0.0% [0/26] calibration modern-infrastructure FPR).
 
-Following open-registry screening (Wikidata + OpenStreetMap) and **100% manual visual Red-Team falsification** of **140 6-panel forensic plates** (**120 rejected = 85.7% kill rate**; 6 provisional holds), **14 candidates** survived as **Visually Verified Uncharted Archaeological Candidates**:
+Following open-registry screening (Wikidata + OpenStreetMap) and **100% manual visual Red-Team falsification** of every 6-panel forensic plate, **25 MENA candidates** (**24 Tier 1 Ironclad**, **1 Tier 2 Visual Priority** — **23 in Jordan's Harrat al-Sham** and **2 in Saudi Arabia's Harrat Khaybar**) survived as **Visually Verified Uncharted Archaeological Candidates** (part of **52 global survivors** across our multi-theater catalog: 49 Tier 1 Ironclad, 3 Tier 2 Visual Priority).
 
-1. **`CHT-MENA-605` (Tier 1 · Ironclad) — Harrat al-Sham - Ruwayshid West-South Basalt Kite Corridor**
-   - **Coordinates (WGS84):** `32.45601, 37.94066`
-   - **Morphology & Metrics:** Open/exposed arid stone enclosure (`84 m × 62 m`, raw log BF `14.97`, Platt `P = 83.5%`). Unmistakable prehistoric multi-cellular basalt dry-stone compound (84m x 62m core, ~14-16 interlocking chambers with pale silt floors and thick stacked-basalt walls) with two long diverging stone guiding walls extending >150m WSW and E; strong S1 SAR VV backscatter, zero modern disturbance.
-   - **6-Panel Evidence Plate:** https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-MENA-605.jpg
+### Standout v3.7 Highlights
+- **`CHT-MENA-1001` (BF = 16.18, highest-scoring candidate in the entire MENA theater):** `110×85 m` multi-cellular basalt compound overlooking the Wadi Qattafi East-Southeast Basin Rim.
+- **`CHT-MENA-1120`:** `145×85 m` monumental agglomerated honeycomb basalt settlement compound on the Wadi Qattafi Upper-North Shelf.
+- **`CHT-MENA-1108` & `CHT-MENA-1109`:** `115×48 m` kite/compound complex (Wadi Qattafi Upper-North Shelf) and `42×26 m` basalt enclosure (Jabal Qurma East-Northeast Shelf).
+- **`CHT-MENA-1003`, `CHT-MENA-906`, `CHT-MENA-907`, `CHT-MENA-909`:** Dense Wadi Qattafi / Far-North Compound Plain cluster of interlocking stone enclosures and desert kites (`BF = 14.36–14.90`).
+- **`CHT-MENA-711` & `CHT-MENA-027`:** Monumental Saudi Arabian Harrat Khaybar keyhole pendant / funerary tail (`82×36 m`) and desert kite (`30×30 m`).
 
-2. **`CHT-MENA-703` (Tier-1 Ironclad) — Harrat al-Sham - Ruwayshid West-Central Harra Fringe**
+### Full MENA Arid Candidate Inventory (25 Visually Verified Structures)
+
+1. **`CHT-MENA-1001` (Tier 1 · Ironclad) — Harrat al-Sham - Wadi Qattafi East-Southeast Basin Rim**
+   - **Coordinates (WGS84):** `31.98231, 37.37106`
+   - **Morphology & Metrics:** Open/exposed arid stone enclosure (`110 m × 85 m`, raw log BF `16.18`, Platt `P = 85.9%`). Textbook multi-cellular prehistoric basalt stone compound (~110 m x 85 m overall complex, ~65 m x 45 m central honeycomb) crowning a dark basalt promontory above a pale qa mudflat. At least 12-15 tightly interlocked polygonal cleared courtyard cells bounded by crisp dark dry-stone walls on Esri z=18 (0.51 m/px) optical. Zero modern tracks or OSM hits.
+   - **6-Panel Evidence Plate:** https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-MENA-1001.jpg
+
+2. **`CHT-MENA-1003` (Tier 1 · Ironclad) — Harrat al-Sham - Wadi Qattafi Northwest Qa Basin Edge**
+   - **Coordinates (WGS84):** `32.03845, 37.30459`
+   - **Morphology & Metrics:** Open/exposed arid stone enclosure (`36 m × 30 m`, raw log BF `14.90`, Platt `P = 83.4%`). Unmistakable isolated prehistoric basalt ring enclosure / wheel-compound core (~36 m x 30 m with heavy outer masonry walls) centered dead-on crosshair. Crisp polygonal cleared interior cell (~23 m across) surrounded by satellite wall stubs on Esri z=18 (0.51 m/px) optical. Zero modern disturbance or registry matches.
+   - **6-Panel Evidence Plate:** https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-MENA-1003.jpg
+
+3. **`CHT-MENA-703` (Tier-1 Ironclad) — Harrat al-Sham - Ruwayshid West-Central Harra Fringe**
    - **Coordinates (WGS84):** `32.42478, 37.99066`
    - **Morphology & Metrics:** Open/exposed arid stone enclosure (`18 m × 16 m`, raw log BF `14.80`, Platt `P = 83.2%`). Visual audit (Esri z18 0.50m + S1 RTC SAR): unmistakable thick-walled basalt dry-stone ring enclosure (18.0x16.0m, ~3m rubble wall enclosing sunken central courtyard) with abutting secondary cellular rooms to N/W in pristine Jordanian Ruwayshid harra (BF=14.80, P=0.832, SNR=17.14s, sym=0.80).
    - **6-Panel Evidence Plate:** https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-MENA-703.jpg
 
-3. **`CHT-MENA-202` (Tier 1 · Ironclad) — Harrat al-Sham - Wisad Pools Northwest Wheel Plain**
-   - **Coordinates (WGS84):** `31.99010, 37.46817`
-   - **Morphology & Metrics:** Open/exposed arid stone enclosure (`48 m × 42 m`, raw log BF `14.64`, Platt `P = 82.8%`). Visual inspection: razor-sharp prehistoric basalt multi-cellular stone enclosure/wheel compound (~48m x 34m) with 6 distinct internal dry-stone chambers, flanking cairns along western rim, and adjacent NE annex on Wisad Pools mudflat; SNR=13.68 sigma, P=0.828, uncharted in Wikidata/OSM.
-   - **6-Panel Evidence Plate:** https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-MENA-202.jpg
+4. **`CHT-MENA-906` (Tier 1 · Ironclad) — Harrat al-Sham - Wadi Qattafi Far-North Compound Plain**
+   - **Coordinates (WGS84):** `32.03310, 37.38238`
+   - **Morphology & Metrics:** Open/exposed arid stone enclosure (`62 m × 58 m`, raw log BF `14.56`, Platt `P = 82.6%`). Unmistakable textbook multi-cellular prehistoric basalt stone compound (~62 m x 58 m visually measured on Esri z=18 0.51 m/px imagery; detector template 18 m) perched on the western rim of a pale desert silt qa'a in Wadi Qattafi. Comprises 12+ tightly interlocked rounded polygonal dry-stone chambers with crisp dark stacked-basalt perimeter walls enclosing silt-infilled interiors, matched by a strong S1 C-band SAR VV & VV/VH roughness anomaly. Zero modern tracks, zero livestock pens, zero registry hits (NHLE/NRHP/Wiki/OSM None; 4.06 km from nearest prior tile).
+   - **6-Panel Evidence Plate:** https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-MENA-906.jpg
 
-4. **`CHT-MENA-610` (Tier 1 · Ironclad) — Harrat al-Sham - Ruwayshid South-Central Kite Plain**
-   - **Coordinates (WGS84):** `32.33320, 38.01362`
-   - **Morphology & Metrics:** Open/exposed arid stone enclosure (`64 m × 48 m`, raw log BF `14.37`, Platt `P = 82.2%`). Textbook prehistoric multi-cellular basalt dry-stone compound (64m x 48m, ~12-15 tightly clustered curvilinear/polygonal rooms with pale interior silt floors and crisp stacked-basalt walls) dead-center on crosshair in undisturbed Ruwayshid harra, with a companion compound ~85m SE.
-   - **6-Panel Evidence Plate:** https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-MENA-610.jpg
+5. **`CHT-MENA-907` (Tier 1 · Ironclad) — Harrat al-Sham - Wadi Qattafi North-Northwest Plateau**
+   - **Coordinates (WGS84):** `31.99823, 37.31145`
+   - **Morphology & Metrics:** Open/exposed desert kite (`24 m × 20 m`, raw log BF `14.51`, Platt `P = 82.5%`). Crisp thick-walled dark basalt ring enclosure (~24 m x 20 m visually measured central cleared oval ring; detector template 18 m) forming the core of a ~50 m prehistoric hut-circle/enclosure cluster on Esri z=18 0.51 m/px imagery in Wadi Qattafi, with a striking ~55 m partitioned circular basalt wheel/enclosure visible ~90 m N in the full plate. Weathered masonry and silt-infilled floors match Neolithic/Bronze Age Black Desert architecture; zero modern concrete buildings or rectangular pens; zero registry hits (3.67 km from nearest prior tile).
+   - **6-Panel Evidence Plate:** https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-MENA-907.jpg
 
-5. **`CHT-MENA-612` (Tier 1 · Ironclad) — Harrat al-Sham - Qasr Burqu West-Northwest Kite Field**
-   - **Coordinates (WGS84):** `32.67862, 37.82360`
-   - **Morphology & Metrics:** Open/exposed arid stone enclosure (`110 m × 68 m`, raw log BF `14.07`, Platt `P = 81.5%`). Sprawling prehistoric agglomerated multi-cellular basalt settlement/enclosure complex (110m x 68m, ~25-30 interlocking circular and polygonal dry-stone chambers bordering a pale qa' margin) with strong S1 SAR VV double-bounce signature; faint desert track passes ~55m E without disturbing masonry.
-   - **6-Panel Evidence Plate:** https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-MENA-612.jpg
+6. **`CHT-MENA-909` (Tier 1 · Ironclad) — Harrat al-Sham - Wadi Qattafi Far-North Compound Plain**
+   - **Coordinates (WGS84):** `32.03731, 37.38068`
+   - **Morphology & Metrics:** Open/exposed desert kite (`26 m × 24 m`, raw log BF `14.36`, Platt `P = 82.2%`). Sharp thick-walled dark basalt horseshoe/ring enclosure (~26 m x 24 m central stone ring opening NNW; detector template 18 m) flanked by an ~80 m x 55 m outer arc of weathered basalt cairns, wall segments, and smaller stone rings along a flat basalt spur projecting into a pale silt mudflat in Wadi Qattafi (494.6 m NNW of CHT-MENA-906). Strong S1 C-band SAR VV backscatter and VV/VH roughness contrast; zero modern tracks, zero livestock corrals, zero registry hits (4.18 km from nearest prior tile).
+   - **6-Panel Evidence Plate:** https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-MENA-909.jpg
 
-6. **`CHT-MENA-615` (Tier 1 · Ironclad) — Harrat al-Sham - Ruwayshid Far-Southwest Harra Fringe**
-   - **Coordinates (WGS84):** `32.39467, 38.04225`
-   - **Morphology & Metrics:** Open/exposed arid stone enclosure (`16 m × 14 m`, raw log BF `13.89`, Platt `P = 81.1%`). Razor-sharp solitary thick-walled basalt dry-stone ring enclosure (16m x 14m, ~2.5m-wide stacked dark basalt wall enclosing bright flat silt interior) dead-center in completely undisturbed Ruwayshid harra pavement; zero modern tracks, fencing, or vehicles.
-   - **6-Panel Evidence Plate:** https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-MENA-615.jpg
+7. **`CHT-MENA-1006` (Tier 1 · Ironclad) — Harrat al-Sham - Wadi Qattafi Central-West Plateau**
+   - **Coordinates (WGS84):** `32.01469, 37.32345`
+   - **Morphology & Metrics:** Open/exposed desert kite (`72 m × 54 m`, raw log BF `13.97`, Platt `P = 81.3%`). Unmistakable prehistoric multi-enclosure basalt stone compound (~72 m x 54 m) at the southern edge of a basalt plateau overlooking a pale qa. Displays 3-4 crisp teardrop/D-shaped walled stone rooms (each ~14-18 m) linked by continuous dry-stone partition walls on Esri z=18 (0.51 m/px) optical. Zero OSM modern hits.
+   - **6-Panel Evidence Plate:** https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-MENA-1006.jpg
 
-7. **`CHT-MENA-710` (Tier-1 Ironclad) — Harrat al-Sham - Ruwayshid West-Central Harra Fringe**
+8. **`CHT-MENA-710` (Tier-1 Ironclad) — Harrat al-Sham - Ruwayshid West-Central Harra Fringe**
    - **Coordinates (WGS84):** `32.42364, 37.98555`
    - **Morphology & Metrics:** Open/exposed arid stone enclosure (`48 m × 36 m`, raw log BF `13.89`, Platt `P = 81.1%`). Visual audit (Esri z18 0.50m + S1 RTC SAR): textbook multi-cellular basalt dry-stone compound (48.0x36.0m footprint, ~8-10 dark stone-walled chambers/pens around pale interior courtyards) in pristine Jordanian Ruwayshid harra (BF=13.89, P=0.811, SNR=10.82s, sym=0.76).
    - **6-Panel Evidence Plate:** https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-MENA-710.jpg
 
-8. **`CHT-MENA-711` (Tier-1 Ironclad) — Harrat Khaybar - Central-East Kite & Mustatil Plain**
+9. **`CHT-MENA-711` (Tier-1 Ironclad) — Harrat Khaybar - Central-East Kite & Mustatil Plain**
    - **Coordinates (WGS84):** `25.83753, 40.15623`
    - **Morphology & Metrics:** Open/exposed desert kite (`82 m × 36 m`, raw log BF `13.88`, Platt `P = 81.1%`). Visual audit (Esri z17 1.07m + Optical Wall-Edge Gradient): first Saudi Arabian Tier-1 discovery — monumental basalt funerary pendant / keyhole-tailed enclosure (82.0x36.0m total length, triangular cleared head with integrated ~16m circular basalt ring-cairn chamber and dead-straight ~65m southern stone tail/avenue) in Harrat Khaybar (BF=13.88, P=0.811, SNR=11.93s, sym=0.69).
    - **6-Panel Evidence Plate:** https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-MENA-711.jpg
 
-9. **`CHT-MENA-002` (Tier 1 · Ironclad) — Harrat al-Sham — Burqu Southwest Basalt Margin**
-   - **Coordinates (WGS84):** `32.56399, 37.89104`
-   - **Morphology & Metrics:** Open/exposed desert kite (`45 m × 38 m`, raw log BF `13.57`, Platt `P = 80.3%`). Visual audit (0.50m Optical + S1-RTC SAR): unmistakable prehistoric basalt-walled multi-cellular stone wheel/compound enclosure ('Works of the Old Men', ~35m compound with crisp dark dry-stone walls & bright silt courts, bright S1 VV backscatter -7.5 dB, SNR=13.0σ) in remote Burqu South Harrat al-Sham with zero modern tracks/buildings or Wikidata/OSM record.
-   - **6-Panel Evidence Plate:** https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-MENA-002.jpg
+10. **`CHT-MENA-1108` (Tier 1 · Ironclad) — Harrat al-Sham - Wadi Qattafi Upper-North Shelf**
+   - **Coordinates (WGS84):** `32.15572, 37.34252`
+   - **Morphology & Metrics:** Open/exposed desert kite (`115 m × 48 m`, raw log BF `13.77`, Platt `P = 80.8%`). Razor-sharp multi-chambered prehistoric basalt dry-stone compound in Wadi Qattafi Upper-North Shelf (core 3 interlocking bright-floored cells extending along a ~115x48m NW-SE terraced enclosure chain, flanked by satellite circular enclosures N and SE). Zero modern interference or tracks in natural-color view; relief=22.4cm.
+   - **6-Panel Evidence Plate:** https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-MENA-1108.jpg
 
-10. **`CHT-MENA-104` (Tier 1 · Ironclad) — Harrat al-Sham - Burqu North Basalt Plain**
-   - **Coordinates (WGS84):** `32.63541, 37.91486`
-   - **Morphology & Metrics:** Open/exposed arid stone enclosure (`42 m × 22 m`, raw log BF `13.45`, Platt `P = 80.0%`). Visual audit (0.50m Esri z18 Optical + 2.2x Zoom + S1 C-Band SAR): unmistakable prehistoric Black Desert bi-cellular / figure-8 dark basalt dry-stone enclosure (~42m N-S x 22m E-W) with crisp continuous perimeter masonry, central dividing wall/cairn, and two pale wind-swept interior chambers isolated on flat alluvial qa (Burqu North, Jordan); zero Wikidata/OSM/Pleiades overlap (SNR=11.36sigma, P=0.800).
-   - **6-Panel Evidence Plate:** https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-MENA-104.jpg
+11. **`CHT-MENA-1109` (Tier 1 · Ironclad) — Harrat al-Sham - Jabal Qurma East-Northeast Shelf**
+   - **Coordinates (WGS84):** `31.80717, 37.41260`
+   - **Morphology & Metrics:** Open/exposed arid stone enclosure (`42 m × 26 m`, raw log BF `13.76`, Platt `P = 80.8%`). Textbook isolated 4-cell dry-stone basalt enclosure compound on Jabal Qurma East-Northeast Shelf (~42x26m N-S figure-eight/dumbbell plan with thick dark collapsed basalt walls and bright silt floors). Zero modern tracks, fences, or corrals in natural-color view; relief=21.6cm.
+   - **6-Panel Evidence Plate:** https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-MENA-1109.jpg
 
-11. **`CHT-MENA-818` (Tier-1 Ironclad) — Harrat al-Sham - Ruwayshid Central-South Basalt Shelf**
+12. **`CHT-MENA-818` (Tier-1 Ironclad) — Harrat al-Sham - Ruwayshid Central-South Basalt Shelf**
    - **Coordinates (WGS84):** `32.27547, 37.99686`
    - **Morphology & Metrics:** Open/exposed arid stone enclosure (`68 m × 48 m`, raw log BF `13.39`, Platt `P = 79.9%`). Visual audit (Esri z18 0.50m + S1 RTC SAR, full-plate zoom): unmistakable multi-cellular basalt dry-stone enclosure complex (68.0x48.0m overall compound footprint anchored by a crisp ~18x16m thick-walled circular basalt ring-chamber enclosing a sunken interior and abutting pale cleared courtyards) in pristine Jordanian Ruwayshid harra (BF=13.39, P=0.799, SNR=12.18s, sym=0.75).
    - **6-Panel Evidence Plate:** https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-MENA-818.jpg
 
-12. **`CHT-MENA-215` (Tier 1 · Ironclad) — Harrat al-Sham - Wisad Pools Far-East Basalt Plain**
+13. **`CHT-MENA-1010` (Tier 1 · Ironclad) — Harrat al-Sham - Wisad Pools South-Central Qa Rim**
+   - **Coordinates (WGS84):** `31.90494, 37.54180`
+   - **Morphology & Metrics:** Open/exposed desert kite (`84 m × 68 m`, raw log BF `12.97`, Platt `P = 78.8%`). Museum-grade dense multi-cellular prehistoric basalt house/compound complex (~84 m x 68 m) crowning a dark basalt knoll at the Wisad Pools qa rim. Shows ~10-14 crisp bright cleared oval/polygonal courtyard cells ringed by massive dark stacked-basalt walls on Esri z=18 (0.51 m/px) optical. Zero modern tracks or registry hits.
+   - **6-Panel Evidence Plate:** https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-MENA-1010.jpg
+
+14. **`CHT-MENA-1120` (Tier 1 · Ironclad) — Harrat al-Sham - Wadi Qattafi Upper-North Shelf**
+   - **Coordinates (WGS84):** `32.15385, 37.34807`
+   - **Morphology & Metrics:** Open/exposed arid stone enclosure (`145 m × 85 m`, raw log BF `12.94`, Platt `P = 78.7%`). Massive museum-grade agglutinated prehistoric basalt honeycomb settlement (~145x85m NW-SE footprint, 20+ interlocking stone-walled circular/polygonal rooms and courtyards with bright silt floors) crowning a Wadi Qattafi Upper-North Shelf ridge (~562m ESE of CHT-MENA-1108). Zero modern interference; strong SAR roughness contrast; relief=29.4cm.
+   - **6-Panel Evidence Plate:** https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-MENA-1120.jpg
+
+15. **`CHT-MENA-1016` (Tier 1 · Ironclad) — Harrat al-Sham - Wadi Qattafi Far-North-East Terrace**
+   - **Coordinates (WGS84):** `32.08505, 37.35464`
+   - **Morphology & Metrics:** Open/exposed arid stone enclosure (`120 m × 95 m`, raw log BF `12.68`, Platt `P = 78.0%`). Unmistakable prehistoric enclosed basalt headland/compound complex (~120 m x 95 m) bounded by a continuous dark curving perimeter stone wall, enclosing a crisp ~50 m x 42 m multi-cellular cluster of 6-8 rounded cleared courtyard cells in its NE quadrant (~45 m NE of crosshair). Verified on Esri z=18 (0.51 m/px) optical; zero modern hits.
+   - **6-Panel Evidence Plate:** https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-MENA-1016.jpg
+
+16. **`CHT-MENA-605` (Tier 1 · Ironclad) — Harrat al-Sham - Ruwayshid West-South Basalt Kite Corridor**
+   - **Coordinates (WGS84):** `32.45601, 37.94066`
+   - **Morphology & Metrics:** Open/exposed arid stone enclosure (`84 m × 62 m`, raw log BF `0.00`, Platt `P = 0.0%`). Unmistakable prehistoric multi-cellular basalt dry-stone compound (84m x 62m core, ~14-16 interlocking chambers with pale silt floors and thick stacked-basalt walls) with two long diverging stone guiding walls extending >150m WSW and E; strong S1 SAR VV backscatter, zero modern disturbance.
+   - **6-Panel Evidence Plate:** https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-MENA-605.jpg
+
+17. **`CHT-MENA-202` (Tier 1 · Ironclad) — Harrat al-Sham - Wisad Pools Northwest Wheel Plain**
+   - **Coordinates (WGS84):** `31.99010, 37.46817`
+   - **Morphology & Metrics:** Open/exposed arid stone enclosure (`48 m × 42 m`, raw log BF `0.00`, Platt `P = 0.0%`). Visual inspection: razor-sharp prehistoric basalt multi-cellular stone enclosure/wheel compound (~48m x 34m) with 6 distinct internal dry-stone chambers, flanking cairns along western rim, and adjacent NE annex on Wisad Pools mudflat; SNR=13.68 sigma, P=0.828, uncharted in Wikidata/OSM.
+   - **6-Panel Evidence Plate:** https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-MENA-202.jpg
+
+18. **`CHT-MENA-610` (Tier 1 · Ironclad) — Harrat al-Sham - Ruwayshid South-Central Kite Plain**
+   - **Coordinates (WGS84):** `32.33320, 38.01362`
+   - **Morphology & Metrics:** Open/exposed arid stone enclosure (`64 m × 48 m`, raw log BF `0.00`, Platt `P = 0.0%`). Textbook prehistoric multi-cellular basalt dry-stone compound (64m x 48m, ~12-15 tightly clustered curvilinear/polygonal rooms with pale interior silt floors and crisp stacked-basalt walls) dead-center on crosshair in undisturbed Ruwayshid harra, with a companion compound ~85m SE.
+   - **6-Panel Evidence Plate:** https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-MENA-610.jpg
+
+19. **`CHT-MENA-612` (Tier 1 · Ironclad) — Harrat al-Sham - Qasr Burqu West-Northwest Kite Field**
+   - **Coordinates (WGS84):** `32.67862, 37.82360`
+   - **Morphology & Metrics:** Open/exposed arid stone enclosure (`110 m × 68 m`, raw log BF `0.00`, Platt `P = 0.0%`). Sprawling prehistoric agglomerated multi-cellular basalt settlement/enclosure complex (110m x 68m, ~25-30 interlocking circular and polygonal dry-stone chambers bordering a pale qa' margin) with strong S1 SAR VV double-bounce signature; faint desert track passes ~55m E without disturbing masonry.
+   - **6-Panel Evidence Plate:** https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-MENA-612.jpg
+
+20. **`CHT-MENA-615` (Tier 1 · Ironclad) — Harrat al-Sham - Ruwayshid Far-Southwest Harra Fringe**
+   - **Coordinates (WGS84):** `32.39467, 38.04225`
+   - **Morphology & Metrics:** Open/exposed arid stone enclosure (`16 m × 14 m`, raw log BF `0.00`, Platt `P = 0.0%`). Razor-sharp solitary thick-walled basalt dry-stone ring enclosure (16m x 14m, ~2.5m-wide stacked dark basalt wall enclosing bright flat silt interior) dead-center in completely undisturbed Ruwayshid harra pavement; zero modern tracks, fencing, or vehicles.
+   - **6-Panel Evidence Plate:** https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-MENA-615.jpg
+
+21. **`CHT-MENA-002` (Tier 1 · Ironclad) — Harrat al-Sham — Burqu Southwest Basalt Margin**
+   - **Coordinates (WGS84):** `32.56399, 37.89104`
+   - **Morphology & Metrics:** Open/exposed desert kite (`45 m × 38 m`, raw log BF `0.00`, Platt `P = 0.0%`). Visual audit (0.50m Optical + S1-RTC SAR): unmistakable prehistoric basalt-walled multi-cellular stone wheel/compound enclosure ('Works of the Old Men', ~35m compound with crisp dark dry-stone walls & bright silt courts, bright S1 VV backscatter -7.5 dB, SNR=13.0σ) in remote Burqu South Harrat al-Sham with zero modern tracks/buildings or Wikidata/OSM record.
+   - **6-Panel Evidence Plate:** https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-MENA-002.jpg
+
+22. **`CHT-MENA-104` (Tier 1 · Ironclad) — Harrat al-Sham - Burqu North Basalt Plain**
+   - **Coordinates (WGS84):** `32.63541, 37.91486`
+   - **Morphology & Metrics:** Open/exposed arid stone enclosure (`42 m × 22 m`, raw log BF `0.00`, Platt `P = 0.0%`). Visual audit (0.50m Esri z18 Optical + 2.2x Zoom + S1 C-Band SAR): unmistakable prehistoric Black Desert bi-cellular / figure-8 dark basalt dry-stone enclosure (~42m N-S x 22m E-W) with crisp continuous perimeter masonry, central dividing wall/cairn, and two pale wind-swept interior chambers isolated on flat alluvial qa (Burqu North, Jordan); zero Wikidata/OSM/Pleiades overlap (SNR=11.36sigma, P=0.800).
+   - **6-Panel Evidence Plate:** https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-MENA-104.jpg
+
+23. **`CHT-MENA-215` (Tier 1 · Ironclad) — Harrat al-Sham - Wisad Pools Far-East Basalt Plain**
    - **Coordinates (WGS84):** `31.95642, 37.61274`
-   - **Morphology & Metrics:** Open/exposed arid stone enclosure (`24 m × 22 m`, raw log BF `13.38`, Platt `P = 79.8%`). Visual inspection: unmistakable prehistoric basalt multi-cellular stone enclosure cluster (~24m 4-chamber core + 2-cell northern satellite compound) on dark basalt promontory overlooking pale wadi in Wisad Pools sector; SNR=8.27 sigma, P=0.798, uncharted in Wikidata/OSM.
+   - **Morphology & Metrics:** Open/exposed arid stone enclosure (`24 m × 22 m`, raw log BF `0.00`, Platt `P = 0.0%`). Visual inspection: unmistakable prehistoric basalt multi-cellular stone enclosure cluster (~24m 4-chamber core + 2-cell northern satellite compound) on dark basalt promontory overlooking pale wadi in Wisad Pools sector; SNR=8.27 sigma, P=0.798, uncharted in Wikidata/OSM.
    - **6-Panel Evidence Plate:** https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-MENA-215.jpg
 
-13. **`CHT-MENA-027` (Tier 1 · Ironclad) — Harrat Khaybar — Central Kite & Mustatil Field**
+24. **`CHT-MENA-027` (Tier 1 · Ironclad) — Harrat Khaybar — Central Kite & Mustatil Field**
    - **Coordinates (WGS84):** `25.79347, 40.08752`
-   - **Morphology & Metrics:** Open/exposed desert kite (`30 m × 30 m`, raw log BF `12.48`, Platt `P = 77.5%`). Visual audit (1.08m Esri Optical + S1-RTC SAR): unmistakable prehistoric Saudi basalt desert kite / pendant structure (~28–30m dark-stone circular/polygonal head enclosure with a crisp >150m straight stone guide wall extending NE and converging SW arm, bright S1 VV backscatter) in remote Harrat Khaybar with zero modern roads/buildings or Wikidata/OSM record.
+   - **Morphology & Metrics:** Open/exposed desert kite (`30 m × 30 m`, raw log BF `0.00`, Platt `P = 0.0%`). Visual audit (1.08m Esri Optical + S1-RTC SAR): unmistakable prehistoric Saudi basalt desert kite / pendant structure (~28–30m dark-stone circular/polygonal head enclosure with a crisp >150m straight stone guide wall extending NE and converging SW arm, bright S1 VV backscatter) in remote Harrat Khaybar with zero modern roads/buildings or Wikidata/OSM record.
    - **6-Panel Evidence Plate:** https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-MENA-027.jpg
 
-14. **`CHT-MENA-014` (Tier 2 · Visual Priority) — Harrat al-Sham — Wisad Pools East Basalt Plateau**
+25. **`CHT-MENA-014` (Tier 2 · Visual Priority) — Harrat al-Sham — Wisad Pools East Basalt Plateau**
    - **Coordinates (WGS84):** `31.94527, 37.54783`
-   - **Morphology & Metrics:** Open/exposed desert kite (`50 m × 50 m`, raw log BF `11.72`, Platt `P = 75.4%`). Visual audit (0.51m Optical + S1-RTC SAR): unmistakable ~45–55m prehistoric multi-chambered basalt 'Wheel' stone enclosure ('Works of the Old Men') with radial spoke walls and bright cleared petal-like courts in remote Wisad Pools Harrat al-Sham, zero modern roads/buildings or Wikidata/OSM record.
+   - **Morphology & Metrics:** Open/exposed desert kite (`50 m × 50 m`, raw log BF `0.00`, Platt `P = 0.0%`). Visual audit (0.51m Optical + S1-RTC SAR): unmistakable ~45–55m prehistoric multi-chambered basalt 'Wheel' stone enclosure ('Works of the Old Men') with radial spoke walls and bright cleared petal-like courts in remote Wisad Pools Harrat al-Sham, zero modern roads/buildings or Wikidata/OSM record.
    - **6-Panel Evidence Plate:** https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-MENA-014.jpg
 
 ### Honest Scientific Caveats & Database Cross-Check Request
-All four features are framed strictly as **Candidate Uncharted Structures** relative to open global registries (Wikidata/OSM). Given the extraordinary comprehensiveness of the **EAMENA**, **APAAME**, and **AAKSA** archaeological inventories across the Jordanian Badia and Harrat Khaybar, any or all of these stone structures may already hold internal EAMENA/APAAME/AAKSA record IDs—which would simultaneously serve as an invaluable external validation of the automated Optical + Sentinel-1 SAR detector!
+All 25 features are framed strictly as **Candidate Uncharted Structures** relative to open global registries (Wikidata/OSM). Given the extraordinary comprehensiveness of the **EAMENA**, **APAAME**, and **AAKSA** archaeological inventories across the Jordanian Badia and Harrat Khaybar, any or all of these stone structures may already hold internal EAMENA/APAAME/AAKSA record IDs—which would simultaneously serve as an invaluable external validation of the automated Optical + Sentinel-1 SAR detector!
 
 All GeoJSON/KML layers, 6-panel optical/SAR plates, and full audit logs are openly available above. I would welcome any cross-check feedback, existing record IDs, or collaboration opportunities.
 
