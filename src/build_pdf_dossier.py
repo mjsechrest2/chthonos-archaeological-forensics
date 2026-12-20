@@ -8,7 +8,7 @@ Reads:
   - docs/plates/*.jpg
 
 Writes:
-  - docs/data/CHTHONOS_v4_3_Discovery_Dossier.pdf
+  - docs/data/CHTHONOS_v4_4_Discovery_Dossier.pdf
 
 Uses ReportLab + Pillow to produce a museum-grade, multi-page illustrated report
 suitable for both non-technical readers (plain-English executive summary, progress
@@ -48,7 +48,7 @@ from reportlab.platypus import (
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 PORTAL_DATA_PATH = PROJECT_ROOT / "docs" / "data" / "chthonos_portal_data.json"
 DIRECTORY_PATH = PROJECT_ROOT / "outreach" / "researcher_directory.json"
-OUTPUT_PDF_PATH = PROJECT_ROOT / "docs" / "data" / "CHTHONOS_v4_3_Discovery_Dossier.pdf"
+OUTPUT_PDF_PATH = PROJECT_ROOT / "docs" / "data" / "CHTHONOS_v4_4_Discovery_Dossier.pdf"
 
 # Editorial palette matching docs/index.html
 NAVY = colors.HexColor("#102A43")
@@ -255,7 +255,7 @@ def select_flagships(survivors: List[Dict[str, Any]], max_count: int = 10) -> Li
 class NumberedCanvas(canvas.Canvas):
     """Canvas with subtle editorial header/footer and Page X of Y numbering."""
 
-    def __init__(self, *args, version_label: str = "v4.3", codename: str = "Operation One Thousand", **kwargs):
+    def __init__(self, *args, version_label: str = "v4.4", codename: str = "Operation Centennial", **kwargs):
         super().__init__(*args, **kwargs)
         self._saved_page_states: List[dict] = []
         self._version_label = version_label

@@ -56,11 +56,21 @@ Following open-registry screening (Wikidata + OpenStreetMap) and **100% manual v
    - **Morphology & Metrics:** Open/exposed barrow mound (`30 m × 30 m`, raw log BF `11.68`, Platt `P = 75.3%`). Visual audit (0.5m AHN4 VAT/SLRM/SVF + Optical + S2): museum-textbook ~30m circular leveled burial barrow (+26cm symmetric dome in both E-W and N-S profiles, Sym=0.95, SNR=5.68sigma) encircled by a continuous -12cm circular ring-ditch (~45m outer diameter) in flat open Veluwe meadow near Wolfheze; zero Wikidata/OSM overlap.
    - **6-Panel Evidence Plate:** https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-NL-112.jpg
 
-### v4.0 Provisional Hold Candidate (NOT Ironclad — Ground-Truth Verification Requested)
+### v4.0–v4.3 Provisional Hold Candidates (NOT Ironclad — Ground-Truth Verification Requested)
 - **`CHT-NL-915` — PROVISIONAL HOLD (not Ironclad) — Noord-Brabant — Boswachterij Dorst (`V40-NL-08`)**
   - **Coordinates (WGS84):** `51.594130, 4.869328`
   - **Morphology & Metrics:** Sub-canopy occluded barrow mound (`46.0 m` template; `52.3 m × 43.5 m` footprint / `40.7 m` equiv. diam., raw log BF `16.69`, Platt `P = 86.8%`, SNR `10.65σ`, radial sym `0.943`, canopy fraction `0.934`). Distinct ~40 m raised ring/mound cluster (`+65 cm` SLRM) beneath conifer canopy inside furrowed Boswachterij Dorst plantation; held pending ground-truth/Archis check vs historic enclosure or forestry spoil bund.
   - **6-Panel Evidence Plate:** https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-NL-915.jpg
+
+- **`CHT-NL-1310` — PROVISIONAL HOLD (not Ironclad) — Gelderland — Veluwezoom Posbank Woods (`V43-NL-03`)**
+  - **Coordinates (WGS84):** `52.040562, 6.013988`
+  - **Morphology & Metrics:** Sub-canopy occluded barrow mound (`14.0 m` template; `12.0 m × 9.7 m` footprint / `10.7 m` equiv. diam., raw log BF `15.31`, Platt `P = 84.2%`, SNR `14.27σ`, peak relief `171.1 cm`, canopy fraction `0.429`). Cluster of 4–5 sharp circular/oval positive mounds (`+140 cm`, ~10–15 m diameter) under closed canopy in Veluwezoom; held for RCE/Archis ground-truthing to distinguish unrecorded barrow group from steep stabilized drift-sand dunes.
+  - **6-Panel Evidence Plate:** https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-NL-1310.jpg
+
+- **`CHT-NL-1311` — PROVISIONAL HOLD (not Ironclad) — Gelderland — Veluwezoom Posbank Woods (`V43-NL-03`)**
+  - **Coordinates (WGS84):** `52.040671, 6.012065`
+  - **Morphology & Metrics:** Sub-canopy occluded barrow mound (`14.0 m` template; `14.5 m × 12.2 m` footprint / `12.4 m` equiv. diam., raw log BF `15.22`, Platt `P = 84.0%`, SNR `12.84σ`, peak relief `147.1 cm`, radial sym `0.932`, canopy fraction `0.419`). Symmetrical circular ~12 m positive mound (`+125 cm` bell-shaped profile in E-W and N-S cross-sections) under closed canopy in Veluwezoom, zero registry/OSM hits; sits ~20 m west of a straight forest track, held for RCE/Archis ground-truthing vs. moraine dune/spoil mound.
+  - **6-Panel Evidence Plate:** https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-NL-1311.jpg
 
 ### Honest Scientific Caveats & Archis Verification Request
 All eight verified features (plus provisional hold `CHT-NL-915`) are strictly presented as **Candidate Uncharted Archaeological Structures**. Because our automated novelty filter only accesses public open datasets (Wikipedia/Wikidata/OSM) and does not query the restricted national **Archis** database or internal *Heritage Quest* citizen-science inventories, some or all of these earthworks may already be known in Archis/AMK or prove upon field check to be historic charcoal kilns, forestry features, spoil bunds, or drift-sand formations.

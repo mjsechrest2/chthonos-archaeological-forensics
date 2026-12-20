@@ -139,6 +139,39 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          37.410188,
+          31.694856
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-MENA-2101",
+        "tier": "TIER_1_IRONCLAD",
+        "tier_label": "Tier 1 · Ironclad",
+        "cleared_frozen_ironclad_gate": true,
+        "theater": "MENA_ARID",
+        "country": "Jordan",
+        "region": "Harrat al-Sham - Jabal Qurma East 09",
+        "morphology": "Multi-Cell Basalt Enclosure Complex",
+        "diameter_or_length_m": 75.0,
+        "width_m": 45.0,
+        "detector_template_m": 18.0,
+        "relief_amplitude_cm": 8.0,
+        "canopy_occluded": false,
+        "raw_log_bf": 16.275,
+        "calibrated_log_bf": 1.8228,
+        "posterior_prob": 0.860907,
+        "snr_sigma": 16.33,
+        "novelty_status": "UNCHARTED_CANDIDATE",
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "redteam_reason": "Pristine prehistoric basalt dry-stone multi-cell enclosure complex (75x45m contiguous cluster of 6-8 razor-sharp interlocking circular/ovoid pale-floored chambers bounded by thick dark basalt walls) atop a dark basalt rise in Jabal Qurma East. Natural-color Panel 4 confirms zero tracks/roads touching or grazing the structure (only a very faint distant E-W rut ~95-105m south near frame edge). SNR=16.33σ, sym=0.83, relief=8.0cm.",
+        "plate_path": "docs/plates/CHT-MENA-2101.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           37.415155,
           32.46183
         ]
@@ -667,6 +700,39 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          37.322764,
+          32.343301
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-MENA-2003",
+        "tier": "TIER_1_IRONCLAD",
+        "tier_label": "Tier 1 · Ironclad",
+        "cleared_frozen_ironclad_gate": true,
+        "theater": "MENA_ARID",
+        "country": "Jordan",
+        "region": "Harrat al-Sham - North Wadi Qattafi 48",
+        "morphology": "Prehistoric Honeycomb Basalt Enclosure Complex",
+        "diameter_or_length_m": 100.0,
+        "width_m": 65.0,
+        "detector_template_m": 18.0,
+        "relief_amplitude_cm": 18.7,
+        "canopy_occluded": false,
+        "raw_log_bf": 15.068,
+        "calibrated_log_bf": 1.6371,
+        "posterior_prob": 0.8371,
+        "snr_sigma": 11.62,
+        "novelty_status": "UNCHARTED_CANDIDATE",
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "redteam_reason": "Museum-grade prehistoric basalt dry-stone honeycomb enclosure complex on North Wadi Qattafi basalt plain (~100x65m overall NW-SE span: dense dead-center cluster of ~20 razor-sharp interlocking bright-floored polygonal/circular chambers with thick black basalt walls, plus a crisp twin-cell satellite enclosure immediately SE). Zero modern roads or vehicle tracks crossing any structure in Panel 4 natural-color view; relief=18.7cm.",
+        "plate_path": "docs/plates/CHT-MENA-2003.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           37.940659,
           32.456014
         ]
@@ -1089,6 +1155,39 @@
         "redteam_status": "IRONCLAD_SURVIVOR",
         "redteam_reason": "Unmistakable textbook multi-cellular prehistoric basalt stone compound (~62 m x 58 m visually measured on Esri z=18 0.51 m/px imagery; detector template 18 m) perched on the western rim of a pale desert silt qa'a in Wadi Qattafi. Comprises 12+ tightly interlocked rounded polygonal dry-stone chambers with crisp dark stacked-basalt perimeter walls enclosing silt-infilled interiors, matched by a strong S1 C-band SAR VV & VV/VH roughness anomaly. Zero modern tracks, zero livestock pens, zero registry hits (NHLE/NRHP/Wiki/OSM None; 4.06 km from nearest prior tile).",
         "plate_path": "docs/plates/CHT-MENA-906.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.976687,
+          31.90298
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-MENA-2008",
+        "tier": "TIER_1_IRONCLAD",
+        "tier_label": "Tier 1 · Ironclad",
+        "cleared_frozen_ironclad_gate": true,
+        "theater": "MENA_ARID",
+        "country": "Jordan",
+        "region": "Harrat al-Sham - Wisad Pools East 09",
+        "morphology": "Prehistoric Twin Circular Basalt Ring Enclosure",
+        "diameter_or_length_m": 36.0,
+        "width_m": 22.0,
+        "detector_template_m": 18.0,
+        "relief_amplitude_cm": 10.8,
+        "canopy_occluded": false,
+        "raw_log_bf": 14.548,
+        "calibrated_log_bf": 1.5571,
+        "posterior_prob": 0.8259,
+        "snr_sigma": 10.76,
+        "novelty_status": "UNCHARTED_CANDIDATE",
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "redteam_reason": "Textbook prehistoric basalt dry-stone twin-ring circular enclosure on the edge of a pale silt/qa basin (Wisad Pools East). Dead-center razor-sharp figure-8 pair of interlocking dark-walled circular stone rings (~36x22m N-S combined footprint, each cell ~16-18m diameter) overlooking a smooth qa shoreline ~45m E. Zero modern roads or vehicle tracks anywhere in Panel 1 or 4; relief=10.8cm.",
+        "plate_path": "docs/plates/CHT-MENA-2008.jpg"
       }
     },
     {
@@ -2053,6 +2152,39 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          37.311976,
+          31.98802
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-MENA-2115",
+        "tier": "TIER_1_IRONCLAD",
+        "tier_label": "Tier 1 · Ironclad",
+        "cleared_frozen_ironclad_gate": true,
+        "theater": "MENA_ARID",
+        "country": "Jordan",
+        "region": "Harrat al-Sham - Wadi Qattafi SW 11",
+        "morphology": "Multi-Cell Basalt Stone Enclosure",
+        "diameter_or_length_m": 36.0,
+        "width_m": 26.0,
+        "detector_template_m": 18.0,
+        "relief_amplitude_cm": 11.5,
+        "canopy_occluded": false,
+        "raw_log_bf": 13.841,
+        "calibrated_log_bf": 1.4483,
+        "posterior_prob": 0.809725,
+        "snr_sigma": 10.18,
+        "novelty_status": "UNCHARTED_CANDIDATE",
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "redteam_reason": "Compact pristine prehistoric basalt dry-stone multi-cell enclosure (36x26m interlocking cluster of 3-4 sharp pale-floored circular/ovoid chambers ringed by thick dark basalt walls) on an isolated basalt rise in Wadi Qattafi SW. Natural-color Panel 4 confirms zero modern roads, vehicle tracks, corrals, or fences anywhere in the 260m frame. SNR=10.18σ, sym=0.64, relief=11.5cm.",
+        "plate_path": "docs/plates/CHT-MENA-2115.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           37.415381,
           32.443751
         ]
@@ -2482,6 +2614,39 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          37.805036,
+          32.516364
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-MENA-2026",
+        "tier": "TIER_1_IRONCLAD",
+        "tier_label": "Tier 1 · Ironclad",
+        "cleared_frozen_ironclad_gate": true,
+        "theater": "MENA_ARID",
+        "country": "Jordan",
+        "region": "Harrat al-Sham - Wadi Rajil East 67",
+        "morphology": "Prehistoric Spoked-Wheel Honeycomb Basalt Enclosure",
+        "diameter_or_length_m": 46.0,
+        "width_m": 45.0,
+        "detector_template_m": 28.0,
+        "relief_amplitude_cm": 22.0,
+        "canopy_occluded": false,
+        "raw_log_bf": 13.433,
+        "calibrated_log_bf": 1.3854,
+        "posterior_prob": 0.7999,
+        "snr_sigma": 8.63,
+        "novelty_status": "UNCHARTED_CANDIDATE",
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "redteam_reason": "Extraordinary museum-grade prehistoric basalt dry-stone spoked-wheel / honeycomb enclosure on Wadi Rajil East (~46x45m dead-center razor-sharp circular outer basalt wall enclosing 7-8 interlocking radial polygonal bright-floored chambers, sym=0.94, relief=22.0cm). Borders a natural pale silt wadi band ~30m north; zero modern roads or vehicle tracks crossing the wheel in Panel 4 natural-color view.",
+        "plate_path": "docs/plates/CHT-MENA-2026.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           37.699781,
           31.95419
         ]
@@ -2607,6 +2772,39 @@
         "redteam_status": "IRONCLAD_SURVIVOR",
         "redteam_reason": "Visual inspection: unmistakable prehistoric basalt multi-cellular stone enclosure cluster (~24m 4-chamber core + 2-cell northern satellite compound) on dark basalt promontory overlooking pale wadi in Wisad Pools sector; SNR=8.27 sigma, P=0.798, uncharted in Wikidata/OSM.",
         "plate_path": "docs/plates/CHT-MENA-215.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.285514,
+          32.582694
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-MENA-2028",
+        "tier": "TIER_1_IRONCLAD",
+        "tier_label": "Tier 1 · Ironclad",
+        "cleared_frozen_ironclad_gate": true,
+        "theater": "MENA_ARID",
+        "country": "Jordan",
+        "region": "Harrat al-Sham - Wadi Rajil North 36",
+        "morphology": "Prehistoric Multi-Cell Basalt Ring Enclosure Chain",
+        "diameter_or_length_m": 68.0,
+        "width_m": 32.0,
+        "detector_template_m": 18.0,
+        "relief_amplitude_cm": 32.7,
+        "canopy_occluded": false,
+        "raw_log_bf": 13.372,
+        "calibrated_log_bf": 1.376,
+        "posterior_prob": 0.7983,
+        "snr_sigma": 9.89,
+        "novelty_status": "UNCHARTED_CANDIDATE",
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "redteam_reason": "Crisp prehistoric basalt dry-stone circular ring and multi-cell enclosure chain on Wadi Rajil North basalt plain (~68x32m overall N-S footprint: dead-center stacked pair of sharp bright-floored ovoid basalt-walled rings continuing directly north into a cluster of 5-6 intact circular/polygonal stone cells). Zero modern roads or vehicle tracks crossing any structure in Panel 4 natural-color view; relief=32.7cm.",
+        "plate_path": "docs/plates/CHT-MENA-2028.jpg"
       }
     },
     {

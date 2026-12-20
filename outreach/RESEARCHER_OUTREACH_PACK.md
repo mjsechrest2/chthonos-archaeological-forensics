@@ -1,15 +1,15 @@
-# CHTHONOS v4.1 / v4.2 ("Operation Nine Hundred") — Verified Archaeological Researcher Outreach Pack
+# CHTHONOS v4.3 ("Operation One Thousand") — Verified Archaeological Researcher Outreach Pack
 
 **Investigator:** Michael Sechrest  
 **Live Discovery Portal:** [https://mjsechrest2.github.io/chthonos-archaeological-forensics/](https://mjsechrest2.github.io/chthonos-archaeological-forensics/)  
 **Repository & Open GIS Packages:** [https://github.com/mjsechrest2/chthonos-archaeological-forensics](https://github.com/mjsechrest2/chthonos-archaeological-forensics)  
 **Directory Verified:** 2026-12-20 (`19` theaters, `96` verified institutional/academic contacts in `outreach/researcher_directory.json`; zero fabricated addresses)
 
-### v4.2 ("Operation Nine Hundred") Headline Statistics
-- **Verified Discoveries:** **89** (`86` Tier-1 Ironclad + `3` Tier-2 Visual Priority)
-- **Total Screened Area:** **916.80 km²** across **1,476 tiles** and **19 global theaters**
-- **Red-Team Falsification Kill Rate:** **840 / 951 = 88.3%** (100% manual visual inspection; `22` provisional holds)
-- **Open-Literature Novelty Cross-Match (6-lang Wikipedia + Wikidata, 89/89 complete):** **0 / 89 (0.0%) direct hits ≤150 m**; **78 / 89 (87.6%) completely unrecorded >500 m** (`63/89` zero hits within 1,000 m; `15/89` distant context 500–1,000 m; `11/89` nearby context 150–500 m; MENA subset: **59 / 60 = 98.3% unrecorded >500 m**)
+### v4.3 ("Operation One Thousand") Headline Statistics
+- **Verified Discoveries:** **98** (`95` Tier-1 Ironclad + `3` Tier-2 Visual Priority)
+- **Total Screened Area:** **1,011.32 km²** across **1,606 tiles** and **19 global theaters**
+- **Red-Team Falsification Kill Rate:** **924 / 1,046 = 88.3%** (100% manual visual inspection; `24` provisional holds)
+- **Open-Literature Novelty Cross-Match (6-lang Wikipedia + Wikidata, 98/98 complete):** **0 / 98 (0.0%) direct hits ≤150 m**; **87 / 98 (88.8%) completely unrecorded >500 m** (`72/98` zero hits within 1,000 m; `15/98` distant context 500–1,000 m; `11/98` nearby context 150–500 m; MENA subset: **68 / 69 = 98.6% unrecorded >500 m**, `65/69` zero hits within 1,000 m)
 
 ---
 
