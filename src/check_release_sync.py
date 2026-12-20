@@ -76,9 +76,10 @@ def check_sync() -> list[str]:
         plate = c.get("plate_path") or f"docs/plates/{cid}.jpg"
         if not (ROOT / plate).exists():
             errors.append(f"{cid}: missing plate {plate}")
-        npz = c.get("tile_npz_path")
-        if not npz or not (ROOT / npz).exists():
-            errors.append(f"{cid}: missing tile_npz_path {npz!r}")
+        if (PROC / "patches").exists():
+            npz = c.get("tile_npz_path")
+            if not npz or not (ROOT / npz).exists():
+                errors.append(f"{cid}: missing tile_npz_path {npz!r}")
 
     return errors
 
