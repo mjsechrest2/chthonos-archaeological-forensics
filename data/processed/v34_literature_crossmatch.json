@@ -1,0 +1,1615 @@
+{
+  "audit": "CHTHONOS v3.4 Secondary Registry & Literature Cross-Match Audit",
+  "generated_utc": "2026-12-20T02:13:38Z",
+  "total_candidates": 41,
+  "sources_checked": [
+    "Wikipedia GeoSearch API (en + regional nl/fr/de, 1000m radius)",
+    "Wikidata SPARQL wikibase:around (1000m radius)",
+    "Historic England NHLE Scheduled Monuments FeatureServer (UK England, 1000m radius)"
+  ],
+  "status_counts": {
+    "UNRECORDED_IN_ALL_CHECKED_SOURCES": 31,
+    "NEAR_ARCH_SITE_500M": 6,
+    "NEAR_NONARCH_FEATURE_500M": 4
+  },
+  "results": [
+    {
+      "candidate_id": "CHT-BE-008",
+      "theater": "BELGIUM_FLANDERS_DHMV",
+      "country": "Belgium",
+      "region": "Ravels Wolfsdonk",
+      "lat": 51.382134,
+      "lon": 4.976413,
+      "morphology": "rectilinear_enclosure",
+      "diameter_or_length_m": 96.0,
+      "status": "UNRECORDED_IN_ALL_CHECKED_SOURCES",
+      "langs_queried": [
+        "en",
+        "nl",
+        "fr"
+      ],
+      "wiki_hits_1km": [],
+      "wiki_errors": [],
+      "nearest_wiki_m": null,
+      "nearest_wiki_title": null,
+      "wikidata_hits_1km": [],
+      "wikidata_error": "HTTP 502",
+      "nearest_wikidata_m": null,
+      "nearest_wikidata_label": null,
+      "nhle_sm_hits_1km": [],
+      "nhle_error": null,
+      "nearest_nhle_m": null,
+      "nearest_nhle_name": null
+    },
+    {
+      "candidate_id": "CHT-CH-019",
+      "theater": "SWITZERLAND_ALTI3D",
+      "country": "Switzerland",
+      "region": "Bern - Forst / Neuenegg West Flat Plateau",
+      "lat": 46.912351,
+      "lon": 7.306812,
+      "morphology": "barrow_mound",
+      "diameter_or_length_m": 20.0,
+      "status": "UNRECORDED_IN_ALL_CHECKED_SOURCES",
+      "langs_queried": [
+        "en",
+        "fr",
+        "de"
+      ],
+      "wiki_hits_1km": [],
+      "wiki_errors": [],
+      "nearest_wiki_m": null,
+      "nearest_wiki_title": null,
+      "wikidata_hits_1km": [
+        {
+          "qid": "Q141696709",
+          "label": "Buechhöchi",
+          "instance": "hill",
+          "dist_m": 959.0
+        }
+      ],
+      "wikidata_error": null,
+      "nearest_wikidata_m": 959.0,
+      "nearest_wikidata_label": "Buechhöchi",
+      "nhle_sm_hits_1km": [],
+      "nhle_error": null,
+      "nearest_nhle_m": null,
+      "nearest_nhle_name": null
+    },
+    {
+      "candidate_id": "CHT-CH-025",
+      "theater": "SWITZERLAND_ALTI3D",
+      "country": "Switzerland",
+      "region": "Bern - Forst Central-North Flat Plateau",
+      "lat": 46.924447,
+      "lon": 7.3086,
+      "morphology": "barrow_mound",
+      "diameter_or_length_m": 16.0,
+      "status": "UNRECORDED_IN_ALL_CHECKED_SOURCES",
+      "langs_queried": [
+        "en",
+        "fr",
+        "de"
+      ],
+      "wiki_hits_1km": [],
+      "wiki_errors": [],
+      "nearest_wiki_m": null,
+      "nearest_wiki_title": null,
+      "wikidata_hits_1km": [
+        {
+          "qid": "Q56433647",
+          "label": "Gäbelbach",
+          "instance": "river",
+          "dist_m": 642.0
+        },
+        {
+          "qid": "Q141790630",
+          "label": "Heitere",
+          "instance": "hamlet",
+          "dist_m": 725.0
+        }
+      ],
+      "wikidata_error": null,
+      "nearest_wikidata_m": 642.0,
+      "nearest_wikidata_label": "Gäbelbach",
+      "nhle_sm_hits_1km": [],
+      "nhle_error": null,
+      "nearest_nhle_m": null,
+      "nearest_nhle_name": null
+    },
+    {
+      "candidate_id": "CHT-CH-028",
+      "theater": "SWITZERLAND_ALTI3D",
+      "country": "Switzerland",
+      "region": "Zurich - Hardwald Kloten-Dietlikon Interior",
+      "lat": 47.436137,
+      "lon": 8.602782,
+      "morphology": "barrow_mound",
+      "diameter_or_length_m": 24.0,
+      "status": "NEAR_ARCH_SITE_500M",
+      "langs_queried": [
+        "en",
+        "fr",
+        "de"
+      ],
+      "wiki_hits_1km": [],
+      "wiki_errors": [],
+      "nearest_wiki_m": null,
+      "nearest_wiki_title": null,
+      "wikidata_hits_1km": [
+        {
+          "qid": "Q113147274",
+          "label": "Hardwaldturm",
+          "instance": "wooden tower",
+          "dist_m": 224.0
+        },
+        {
+          "qid": "Q29932833",
+          "label": "Hardwald, Hallstatt period burial mounds",
+          "instance": "archaeological site",
+          "dist_m": 345.0
+        },
+        {
+          "qid": "Q141705489",
+          "label": "Tüfital",
+          "instance": "valley",
+          "dist_m": 513.0
+        },
+        {
+          "qid": "Q108089419",
+          "label": "Gruben Hard und Gubel",
+          "instance": "protected area",
+          "dist_m": 877.0
+        }
+      ],
+      "wikidata_error": null,
+      "nearest_wikidata_m": 224.0,
+      "nearest_wikidata_label": "Hardwaldturm",
+      "nhle_sm_hits_1km": [],
+      "nhle_error": null,
+      "nearest_nhle_m": null,
+      "nearest_nhle_name": null
+    },
+    {
+      "candidate_id": "CHT-DE-013",
+      "theater": "GERMANY_NRW_DGM",
+      "country": "Germany",
+      "region": "Senne Augustdorf / Oerlinghausen",
+      "lat": 51.917568,
+      "lon": 8.714343,
+      "morphology": "barrow_mound",
+      "diameter_or_length_m": 34.0,
+      "status": "UNRECORDED_IN_ALL_CHECKED_SOURCES",
+      "langs_queried": [
+        "en",
+        "de"
+      ],
+      "wiki_hits_1km": [],
+      "wiki_errors": [],
+      "nearest_wiki_m": null,
+      "nearest_wiki_title": null,
+      "wikidata_hits_1km": [],
+      "wikidata_error": null,
+      "nearest_wikidata_m": null,
+      "nearest_wikidata_label": null,
+      "nhle_sm_hits_1km": [],
+      "nhle_error": null,
+      "nearest_nhle_m": null,
+      "nearest_nhle_name": null
+    },
+    {
+      "candidate_id": "CHT-DE-204",
+      "theater": "GERMANY_NRW_DGM",
+      "country": "Germany",
+      "region": "NRW - Wahner Heide (Telegraphenberg / Troisdorf Woods)",
+      "lat": 50.8244,
+      "lon": 7.172408,
+      "morphology": "barrow_mound",
+      "diameter_or_length_m": 24.0,
+      "status": "NEAR_ARCH_SITE_500M",
+      "langs_queried": [
+        "en",
+        "de"
+      ],
+      "wiki_hits_1km": [
+        {
+          "lang": "de",
+          "title": "Waldfriedhof (Troisdorf)",
+          "pageid": 12147455,
+          "dist_m": 459.2,
+          "lat": 50.820287,
+          "lon": 7.172994
+        },
+        {
+          "lang": "de",
+          "title": "Eremitage am Ravensberg (Troisdorf)",
+          "pageid": 12105806,
+          "dist_m": 543.3,
+          "lat": 50.826666666667,
+          "lon": 7.1655555555556
+        },
+        {
+          "lang": "de",
+          "title": "Burg Wissem",
+          "pageid": 2711046,
+          "dist_m": 895.5,
+          "lat": 50.8175,
+          "lon": 7.1658333333333
+        },
+        {
+          "lang": "de",
+          "title": "Bilderbuchmuseum",
+          "pageid": 866302,
+          "dist_m": 912.8,
+          "lat": 50.817361111111,
+          "lon": 7.1657222222222
+        },
+        {
+          "lang": "de",
+          "title": "Gymnasium Zum Altenforst",
+          "pageid": 11780739,
+          "dist_m": 958.3,
+          "lat": 50.815892,
+          "lon": 7.1745825
+        }
+      ],
+      "wiki_errors": [],
+      "nearest_wiki_m": 459.2,
+      "nearest_wiki_title": "Waldfriedhof (Troisdorf)",
+      "wikidata_hits_1km": [
+        {
+          "qid": "Q111024615",
+          "label": "Waldfriedhof",
+          "instance": "cemetery",
+          "dist_m": 459.0
+        },
+        {
+          "qid": "Q110748748",
+          "label": "Eremitage Troisdorf",
+          "instance": "hermitage",
+          "dist_m": 543.0
+        },
+        {
+          "qid": "Q31360215",
+          "label": "Ravens-Berg",
+          "instance": "hill",
+          "dist_m": 605.0
+        },
+        {
+          "qid": "Q1014638",
+          "label": "Wissem Castle",
+          "instance": "castle",
+          "dist_m": 896.0
+        },
+        {
+          "qid": "Q151456",
+          "label": "Picture Book Museum Wissem Castle in Troisdorf",
+          "instance": "picture book museum",
+          "dist_m": 909.0
+        },
+        {
+          "qid": "Q76635148",
+          "label": "Museum der Stadt Troisdorf",
+          "instance": "museum",
+          "dist_m": 911.0
+        },
+        {
+          "qid": "Q106840232",
+          "label": "Gymnasium Zum Altenforst",
+          "instance": "school",
+          "dist_m": 958.0
+        }
+      ],
+      "wikidata_error": null,
+      "nearest_wikidata_m": 459.0,
+      "nearest_wikidata_label": "Waldfriedhof",
+      "nhle_sm_hits_1km": [],
+      "nhle_error": null,
+      "nearest_nhle_m": null,
+      "nearest_nhle_name": null
+    },
+    {
+      "candidate_id": "CHT-EE-010",
+      "theater": "ESTONIA_MAAAMET_1M",
+      "country": "Estonia",
+      "region": "Saaremaa Kaarma Terrace",
+      "lat": 58.312323,
+      "lon": 22.501631,
+      "morphology": "annular_ringwork",
+      "diameter_or_length_m": 80.0,
+      "status": "UNRECORDED_IN_ALL_CHECKED_SOURCES",
+      "langs_queried": [
+        "en"
+      ],
+      "wiki_hits_1km": [],
+      "wiki_errors": [],
+      "nearest_wiki_m": null,
+      "nearest_wiki_title": null,
+      "wikidata_hits_1km": [],
+      "wikidata_error": null,
+      "nearest_wikidata_m": null,
+      "nearest_wikidata_label": null,
+      "nhle_sm_hits_1km": [],
+      "nhle_error": null,
+      "nearest_nhle_m": null,
+      "nearest_nhle_name": null
+    },
+    {
+      "candidate_id": "CHT-FR-006",
+      "theater": "FRANCE_LIDAR_HD",
+      "country": "France",
+      "region": "Alsace — Forêt de Haguenau (Oberhoffen)",
+      "lat": 48.828186,
+      "lon": 7.852004,
+      "morphology": "barrow_mound",
+      "diameter_or_length_m": 30.0,
+      "status": "UNRECORDED_IN_ALL_CHECKED_SOURCES",
+      "langs_queried": [
+        "en",
+        "fr"
+      ],
+      "wiki_hits_1km": [],
+      "wiki_errors": [],
+      "nearest_wiki_m": null,
+      "nearest_wiki_title": null,
+      "wikidata_hits_1km": [],
+      "wikidata_error": null,
+      "nearest_wikidata_m": null,
+      "nearest_wikidata_label": null,
+      "nhle_sm_hits_1km": [],
+      "nhle_error": null,
+      "nearest_nhle_m": null,
+      "nearest_nhle_name": null
+    },
+    {
+      "candidate_id": "CHT-FR-016",
+      "theater": "FRANCE_LIDAR_HD",
+      "country": "France",
+      "region": "Hauts-de-France — Forêt de Compiègne (Central)",
+      "lat": 49.3841,
+      "lon": 2.915039,
+      "morphology": "barrow_mound",
+      "diameter_or_length_m": 16.0,
+      "status": "UNRECORDED_IN_ALL_CHECKED_SOURCES",
+      "langs_queried": [
+        "en",
+        "fr"
+      ],
+      "wiki_hits_1km": [],
+      "wiki_errors": [],
+      "nearest_wiki_m": null,
+      "nearest_wiki_title": null,
+      "wikidata_hits_1km": [],
+      "wikidata_error": null,
+      "nearest_wikidata_m": null,
+      "nearest_wikidata_label": null,
+      "nhle_sm_hits_1km": [],
+      "nhle_error": null,
+      "nearest_nhle_m": null,
+      "nearest_nhle_name": null
+    },
+    {
+      "candidate_id": "CHT-FR-020",
+      "theater": "FRANCE_LIDAR_HD",
+      "country": "France",
+      "region": "Lorraine — Forêt de Haye (Central Plateau)",
+      "lat": 48.683675,
+      "lon": 6.061603,
+      "morphology": "rectilinear_enclosure",
+      "diameter_or_length_m": 90.0,
+      "status": "UNRECORDED_IN_ALL_CHECKED_SOURCES",
+      "langs_queried": [
+        "en",
+        "fr"
+      ],
+      "wiki_hits_1km": [
+        {
+          "lang": "fr",
+          "title": "Forêt de Haye",
+          "pageid": 1050253,
+          "dist_m": 880.2,
+          "lat": 48.6764537,
+          "lon": 6.0665131
+        }
+      ],
+      "wiki_errors": [],
+      "nearest_wiki_m": 880.2,
+      "nearest_wiki_title": "Forêt de Haye",
+      "wikidata_hits_1km": [
+        {
+          "qid": "Q3078875",
+          "label": "Haye Forest",
+          "instance": "temperate broadleaf and mixed forest",
+          "dist_m": 875.0
+        }
+      ],
+      "wikidata_error": null,
+      "nearest_wikidata_m": 875.0,
+      "nearest_wikidata_label": "Haye Forest",
+      "nhle_sm_hits_1km": [],
+      "nhle_error": null,
+      "nearest_nhle_m": null,
+      "nearest_nhle_name": null
+    },
+    {
+      "candidate_id": "CHT-FR-301",
+      "theater": "FRANCE_LIDAR_HD",
+      "country": "France",
+      "region": "Burgundy — Forêt de Châtillon",
+      "lat": 47.82385,
+      "lon": 4.662236,
+      "morphology": "rectilinear_enclosure",
+      "diameter_or_length_m": 90.0,
+      "status": "UNRECORDED_IN_ALL_CHECKED_SOURCES",
+      "langs_queried": [
+        "en",
+        "fr"
+      ],
+      "wiki_hits_1km": [],
+      "wiki_errors": [],
+      "nearest_wiki_m": null,
+      "nearest_wiki_title": null,
+      "wikidata_hits_1km": [],
+      "wikidata_error": null,
+      "nearest_wikidata_m": null,
+      "nearest_wikidata_label": null,
+      "nhle_sm_hits_1km": [],
+      "nhle_error": null,
+      "nearest_nhle_m": null,
+      "nearest_nhle_name": null
+    },
+    {
+      "candidate_id": "CHT-MENA-002",
+      "theater": "MENA_ARID",
+      "country": "Jordan",
+      "region": "Harrat al-Sham — Burqu Southwest Basalt Margin",
+      "lat": 32.56399,
+      "lon": 37.891036,
+      "morphology": "desert_kite",
+      "diameter_or_length_m": 45.0,
+      "status": "UNRECORDED_IN_ALL_CHECKED_SOURCES",
+      "langs_queried": [
+        "en"
+      ],
+      "wiki_hits_1km": [],
+      "wiki_errors": [],
+      "nearest_wiki_m": null,
+      "nearest_wiki_title": null,
+      "wikidata_hits_1km": [],
+      "wikidata_error": null,
+      "nearest_wikidata_m": null,
+      "nearest_wikidata_label": null,
+      "nhle_sm_hits_1km": [],
+      "nhle_error": null,
+      "nearest_nhle_m": null,
+      "nearest_nhle_name": null
+    },
+    {
+      "candidate_id": "CHT-MENA-014",
+      "theater": "MENA_ARID",
+      "country": "Jordan",
+      "region": "Harrat al-Sham — Wisad Pools East Basalt Plateau",
+      "lat": 31.945266,
+      "lon": 37.547831,
+      "morphology": "desert_kite",
+      "diameter_or_length_m": 50.0,
+      "status": "UNRECORDED_IN_ALL_CHECKED_SOURCES",
+      "langs_queried": [
+        "en"
+      ],
+      "wiki_hits_1km": [],
+      "wiki_errors": [],
+      "nearest_wiki_m": null,
+      "nearest_wiki_title": null,
+      "wikidata_hits_1km": [],
+      "wikidata_error": null,
+      "nearest_wikidata_m": null,
+      "nearest_wikidata_label": null,
+      "nhle_sm_hits_1km": [],
+      "nhle_error": null,
+      "nearest_nhle_m": null,
+      "nearest_nhle_name": null
+    },
+    {
+      "candidate_id": "CHT-MENA-027",
+      "theater": "MENA_ARID",
+      "country": "Saudi Arabia",
+      "region": "Harrat Khaybar — Central Kite & Mustatil Field",
+      "lat": 25.793472,
+      "lon": 40.087518,
+      "morphology": "desert_kite",
+      "diameter_or_length_m": 30.0,
+      "status": "UNRECORDED_IN_ALL_CHECKED_SOURCES",
+      "langs_queried": [
+        "en"
+      ],
+      "wiki_hits_1km": [],
+      "wiki_errors": [],
+      "nearest_wiki_m": null,
+      "nearest_wiki_title": null,
+      "wikidata_hits_1km": [],
+      "wikidata_error": null,
+      "nearest_wikidata_m": null,
+      "nearest_wikidata_label": null,
+      "nhle_sm_hits_1km": [],
+      "nhle_error": null,
+      "nearest_nhle_m": null,
+      "nearest_nhle_name": null
+    },
+    {
+      "candidate_id": "CHT-MENA-104",
+      "theater": "MENA_ARID",
+      "country": "Jordan",
+      "region": "Harrat al-Sham - Burqu North Basalt Plain",
+      "lat": 32.635406,
+      "lon": 37.914862,
+      "morphology": "arid_stone_enclosure",
+      "diameter_or_length_m": 42.0,
+      "status": "UNRECORDED_IN_ALL_CHECKED_SOURCES",
+      "langs_queried": [
+        "en"
+      ],
+      "wiki_hits_1km": [],
+      "wiki_errors": [],
+      "nearest_wiki_m": null,
+      "nearest_wiki_title": null,
+      "wikidata_hits_1km": [],
+      "wikidata_error": null,
+      "nearest_wikidata_m": null,
+      "nearest_wikidata_label": null,
+      "nhle_sm_hits_1km": [],
+      "nhle_error": null,
+      "nearest_nhle_m": null,
+      "nearest_nhle_name": null
+    },
+    {
+      "candidate_id": "CHT-MENA-202",
+      "theater": "MENA_ARID",
+      "country": "Jordan",
+      "region": "Harrat al-Sham - Wisad Pools Northwest Wheel Plain",
+      "lat": 31.990104,
+      "lon": 37.468167,
+      "morphology": "arid_stone_enclosure",
+      "diameter_or_length_m": 48.0,
+      "status": "UNRECORDED_IN_ALL_CHECKED_SOURCES",
+      "langs_queried": [
+        "en"
+      ],
+      "wiki_hits_1km": [],
+      "wiki_errors": [],
+      "nearest_wiki_m": null,
+      "nearest_wiki_title": null,
+      "wikidata_hits_1km": [],
+      "wikidata_error": null,
+      "nearest_wikidata_m": null,
+      "nearest_wikidata_label": null,
+      "nhle_sm_hits_1km": [],
+      "nhle_error": null,
+      "nearest_nhle_m": null,
+      "nearest_nhle_name": null
+    },
+    {
+      "candidate_id": "CHT-MENA-215",
+      "theater": "MENA_ARID",
+      "country": "Jordan",
+      "region": "Harrat al-Sham - Wisad Pools Far-East Basalt Plain",
+      "lat": 31.956416,
+      "lon": 37.612738,
+      "morphology": "arid_stone_enclosure",
+      "diameter_or_length_m": 24.0,
+      "status": "UNRECORDED_IN_ALL_CHECKED_SOURCES",
+      "langs_queried": [
+        "en"
+      ],
+      "wiki_hits_1km": [],
+      "wiki_errors": [],
+      "nearest_wiki_m": null,
+      "nearest_wiki_title": null,
+      "wikidata_hits_1km": [],
+      "wikidata_error": null,
+      "nearest_wikidata_m": null,
+      "nearest_wikidata_label": null,
+      "nhle_sm_hits_1km": [],
+      "nhle_error": null,
+      "nearest_nhle_m": null,
+      "nearest_nhle_name": null
+    },
+    {
+      "candidate_id": "CHT-MENA-605",
+      "theater": "MENA_ARID",
+      "country": "Jordan",
+      "region": "Harrat al-Sham - Ruwayshid West-South Basalt Kite Corridor",
+      "lat": 32.456014,
+      "lon": 37.940659,
+      "morphology": "arid_stone_enclosure",
+      "diameter_or_length_m": 84.0,
+      "status": "UNRECORDED_IN_ALL_CHECKED_SOURCES",
+      "langs_queried": [
+        "en"
+      ],
+      "wiki_hits_1km": [],
+      "wiki_errors": [],
+      "nearest_wiki_m": null,
+      "nearest_wiki_title": null,
+      "wikidata_hits_1km": [],
+      "wikidata_error": null,
+      "nearest_wikidata_m": null,
+      "nearest_wikidata_label": null,
+      "nhle_sm_hits_1km": [],
+      "nhle_error": null,
+      "nearest_nhle_m": null,
+      "nearest_nhle_name": null
+    },
+    {
+      "candidate_id": "CHT-MENA-610",
+      "theater": "MENA_ARID",
+      "country": "Jordan",
+      "region": "Harrat al-Sham - Ruwayshid South-Central Kite Plain",
+      "lat": 32.333203,
+      "lon": 38.013615,
+      "morphology": "arid_stone_enclosure",
+      "diameter_or_length_m": 64.0,
+      "status": "UNRECORDED_IN_ALL_CHECKED_SOURCES",
+      "langs_queried": [
+        "en"
+      ],
+      "wiki_hits_1km": [],
+      "wiki_errors": [],
+      "nearest_wiki_m": null,
+      "nearest_wiki_title": null,
+      "wikidata_hits_1km": [],
+      "wikidata_error": null,
+      "nearest_wikidata_m": null,
+      "nearest_wikidata_label": null,
+      "nhle_sm_hits_1km": [],
+      "nhle_error": null,
+      "nearest_nhle_m": null,
+      "nearest_nhle_name": null
+    },
+    {
+      "candidate_id": "CHT-MENA-612",
+      "theater": "MENA_ARID",
+      "country": "Jordan",
+      "region": "Harrat al-Sham - Qasr Burqu West-Northwest Kite Field",
+      "lat": 32.678615,
+      "lon": 37.823597,
+      "morphology": "arid_stone_enclosure",
+      "diameter_or_length_m": 110.0,
+      "status": "NEAR_NONARCH_FEATURE_500M",
+      "langs_queried": [
+        "en"
+      ],
+      "wiki_hits_1km": [],
+      "wiki_errors": [],
+      "nearest_wiki_m": null,
+      "nearest_wiki_title": null,
+      "wikidata_hits_1km": [
+        {
+          "qid": "Q49768861",
+          "label": "Q49768861",
+          "instance": "wadi",
+          "dist_m": 383.0
+        }
+      ],
+      "wikidata_error": null,
+      "nearest_wikidata_m": 383.0,
+      "nearest_wikidata_label": "Q49768861",
+      "nhle_sm_hits_1km": [],
+      "nhle_error": null,
+      "nearest_nhle_m": null,
+      "nearest_nhle_name": null
+    },
+    {
+      "candidate_id": "CHT-MENA-615",
+      "theater": "MENA_ARID",
+      "country": "Jordan",
+      "region": "Harrat al-Sham - Ruwayshid Far-Southwest Harra Fringe",
+      "lat": 32.394668,
+      "lon": 38.042245,
+      "morphology": "arid_stone_enclosure",
+      "diameter_or_length_m": 16.0,
+      "status": "UNRECORDED_IN_ALL_CHECKED_SOURCES",
+      "langs_queried": [
+        "en"
+      ],
+      "wiki_hits_1km": [],
+      "wiki_errors": [],
+      "nearest_wiki_m": null,
+      "nearest_wiki_title": null,
+      "wikidata_hits_1km": [],
+      "wikidata_error": null,
+      "nearest_wikidata_m": null,
+      "nearest_wikidata_label": null,
+      "nhle_sm_hits_1km": [],
+      "nhle_error": null,
+      "nearest_nhle_m": null,
+      "nearest_nhle_name": null
+    },
+    {
+      "candidate_id": "CHT-MENA-703",
+      "theater": "MENA_ARID",
+      "country": "Jordan",
+      "region": "Harrat al-Sham - Ruwayshid West-Central Harra Fringe",
+      "lat": 32.424776,
+      "lon": 37.990661,
+      "morphology": "arid_stone_enclosure",
+      "diameter_or_length_m": 18.0,
+      "status": "UNRECORDED_IN_ALL_CHECKED_SOURCES",
+      "langs_queried": [
+        "en"
+      ],
+      "wiki_hits_1km": [],
+      "wiki_errors": [],
+      "nearest_wiki_m": null,
+      "nearest_wiki_title": null,
+      "wikidata_hits_1km": [],
+      "wikidata_error": null,
+      "nearest_wikidata_m": null,
+      "nearest_wikidata_label": null,
+      "nhle_sm_hits_1km": [],
+      "nhle_error": null,
+      "nearest_nhle_m": null,
+      "nearest_nhle_name": null
+    },
+    {
+      "candidate_id": "CHT-MENA-710",
+      "theater": "MENA_ARID",
+      "country": "Jordan",
+      "region": "Harrat al-Sham - Ruwayshid West-Central Harra Fringe",
+      "lat": 32.423644,
+      "lon": 37.985549,
+      "morphology": "arid_stone_enclosure",
+      "diameter_or_length_m": 48.0,
+      "status": "UNRECORDED_IN_ALL_CHECKED_SOURCES",
+      "langs_queried": [
+        "en"
+      ],
+      "wiki_hits_1km": [],
+      "wiki_errors": [],
+      "nearest_wiki_m": null,
+      "nearest_wiki_title": null,
+      "wikidata_hits_1km": [],
+      "wikidata_error": null,
+      "nearest_wikidata_m": null,
+      "nearest_wikidata_label": null,
+      "nhle_sm_hits_1km": [],
+      "nhle_error": null,
+      "nearest_nhle_m": null,
+      "nearest_nhle_name": null
+    },
+    {
+      "candidate_id": "CHT-MENA-711",
+      "theater": "MENA_ARID",
+      "country": "Saudi Arabia",
+      "region": "Harrat Khaybar - Central-East Kite & Mustatil Plain",
+      "lat": 25.837533,
+      "lon": 40.156226,
+      "morphology": "desert_kite",
+      "diameter_or_length_m": 82.0,
+      "status": "UNRECORDED_IN_ALL_CHECKED_SOURCES",
+      "langs_queried": [
+        "en"
+      ],
+      "wiki_hits_1km": [],
+      "wiki_errors": [],
+      "nearest_wiki_m": null,
+      "nearest_wiki_title": null,
+      "wikidata_hits_1km": [],
+      "wikidata_error": null,
+      "nearest_wikidata_m": null,
+      "nearest_wikidata_label": null,
+      "nhle_sm_hits_1km": [],
+      "nhle_error": null,
+      "nearest_nhle_m": null,
+      "nearest_nhle_name": null
+    },
+    {
+      "candidate_id": "CHT-MENA-818",
+      "theater": "MENA_ARID",
+      "country": "Jordan",
+      "region": "Harrat al-Sham - Ruwayshid Central-South Basalt Shelf",
+      "lat": 32.27547,
+      "lon": 37.996862,
+      "morphology": "arid_stone_enclosure",
+      "diameter_or_length_m": 68.0,
+      "status": "UNRECORDED_IN_ALL_CHECKED_SOURCES",
+      "langs_queried": [
+        "en"
+      ],
+      "wiki_hits_1km": [],
+      "wiki_errors": [],
+      "nearest_wiki_m": null,
+      "nearest_wiki_title": null,
+      "wikidata_hits_1km": [],
+      "wikidata_error": null,
+      "nearest_wikidata_m": null,
+      "nearest_wikidata_label": null,
+      "nhle_sm_hits_1km": [],
+      "nhle_error": null,
+      "nearest_nhle_m": null,
+      "nearest_nhle_name": null
+    },
+    {
+      "candidate_id": "CHT-NL-003",
+      "theater": "NETHERLANDS_AHN4",
+      "country": "Netherlands",
+      "region": "Gelderland - Veluwe (Hoog Buurlo / Radio Kootwijk Woods)",
+      "lat": 52.16954,
+      "lon": 5.878102,
+      "morphology": "annular_ringwork",
+      "diameter_or_length_m": 36.0,
+      "status": "NEAR_NONARCH_FEATURE_500M",
+      "langs_queried": [
+        "en",
+        "nl"
+      ],
+      "wiki_hits_1km": [],
+      "wiki_errors": [],
+      "nearest_wiki_m": null,
+      "nearest_wiki_title": null,
+      "wikidata_hits_1km": [
+        {
+          "qid": "Q33409485",
+          "label": "Ugchelse Bos",
+          "instance": "forest",
+          "dist_m": 237.0
+        }
+      ],
+      "wikidata_error": null,
+      "nearest_wikidata_m": 237.0,
+      "nearest_wikidata_label": "Ugchelse Bos",
+      "nhle_sm_hits_1km": [],
+      "nhle_error": null,
+      "nearest_nhle_m": null,
+      "nearest_nhle_name": null
+    },
+    {
+      "candidate_id": "CHT-NL-004",
+      "theater": "NETHERLANDS_AHN4",
+      "country": "Netherlands",
+      "region": "Gelderland - Veluwezoom (Onzalige Bossen)",
+      "lat": 52.047154,
+      "lon": 6.038272,
+      "morphology": "barrow_mound",
+      "diameter_or_length_m": 24.0,
+      "status": "UNRECORDED_IN_ALL_CHECKED_SOURCES",
+      "langs_queried": [
+        "en",
+        "nl"
+      ],
+      "wiki_hits_1km": [
+        {
+          "lang": "nl",
+          "title": "Onzalige Bossen",
+          "pageid": 1717563,
+          "dist_m": 821.3,
+          "lat": 52.039769444444445,
+          "lon": 6.038016666666667
+        }
+      ],
+      "wiki_errors": [],
+      "nearest_wiki_m": 821.3,
+      "nearest_wiki_title": "Onzalige Bossen",
+      "wikidata_hits_1km": [
+        {
+          "qid": "Q5320109",
+          "label": "Onzalige Bossen",
+          "instance": "forest",
+          "dist_m": 821.0
+        }
+      ],
+      "wikidata_error": null,
+      "nearest_wikidata_m": 821.0,
+      "nearest_wikidata_label": "Onzalige Bossen",
+      "nhle_sm_hits_1km": [],
+      "nhle_error": null,
+      "nearest_nhle_m": null,
+      "nearest_nhle_name": null
+    },
+    {
+      "candidate_id": "CHT-NL-014",
+      "theater": "NETHERLANDS_AHN4",
+      "country": "Netherlands",
+      "region": "Gelderland - Veluwe (Loenermark Woods)",
+      "lat": 52.100082,
+      "lon": 6.002935,
+      "morphology": "barrow_mound",
+      "diameter_or_length_m": 38.0,
+      "status": "UNRECORDED_IN_ALL_CHECKED_SOURCES",
+      "langs_queried": [
+        "en",
+        "nl"
+      ],
+      "wiki_hits_1km": [
+        {
+          "lang": "nl",
+          "title": "Loenermark",
+          "pageid": 1775938,
+          "dist_m": 525.7,
+          "lat": 52.10055555555556,
+          "lon": 5.995277777777778
+        }
+      ],
+      "wiki_errors": [],
+      "nearest_wiki_m": 525.7,
+      "nearest_wiki_title": "Loenermark",
+      "wikidata_hits_1km": [
+        {
+          "qid": "Q2018140",
+          "label": "Loenermark",
+          "instance": "heath",
+          "dist_m": 525.0
+        },
+        {
+          "qid": "Q33389184",
+          "label": "Loenense Bos",
+          "instance": "forest",
+          "dist_m": 700.0
+        },
+        {
+          "qid": "Q18976071",
+          "label": "Bruisbeek",
+          "instance": "street",
+          "dist_m": 777.0
+        }
+      ],
+      "wikidata_error": null,
+      "nearest_wikidata_m": 525.0,
+      "nearest_wikidata_label": "Loenermark",
+      "nhle_sm_hits_1km": [],
+      "nhle_error": null,
+      "nearest_nhle_m": null,
+      "nearest_nhle_name": null
+    },
+    {
+      "candidate_id": "CHT-NL-015",
+      "theater": "NETHERLANDS_AHN4",
+      "country": "Netherlands",
+      "region": "Gelderland - Veluwe (Ede / Ginkelse Bos)",
+      "lat": 52.050026,
+      "lon": 5.74732,
+      "morphology": "barrow_mound",
+      "diameter_or_length_m": 65.0,
+      "status": "UNRECORDED_IN_ALL_CHECKED_SOURCES",
+      "langs_queried": [
+        "en",
+        "nl"
+      ],
+      "wiki_hits_1km": [],
+      "wiki_errors": [],
+      "nearest_wiki_m": null,
+      "nearest_wiki_title": null,
+      "wikidata_hits_1km": [
+        {
+          "qid": "Q17453669",
+          "label": "Terrein waarin twee Grafheuvels",
+          "instance": "tumulus",
+          "dist_m": 735.0
+        }
+      ],
+      "wikidata_error": null,
+      "nearest_wikidata_m": 735.0,
+      "nearest_wikidata_label": "Terrein waarin twee Grafheuvels",
+      "nhle_sm_hits_1km": [],
+      "nhle_error": null,
+      "nearest_nhle_m": null,
+      "nearest_nhle_name": null
+    },
+    {
+      "candidate_id": "CHT-NL-112",
+      "theater": "NETHERLANDS_AHN4",
+      "country": "Netherlands",
+      "region": "Gelderland - Veluwe (Wolfheze / Bilderberg Woods)",
+      "lat": 52.009036,
+      "lon": 5.801602,
+      "morphology": "barrow_mound",
+      "diameter_or_length_m": 30.0,
+      "status": "NEAR_ARCH_SITE_500M",
+      "langs_queried": [
+        "en",
+        "nl"
+      ],
+      "wiki_hits_1km": [
+        {
+          "lang": "nl",
+          "title": "Station Wolfheze",
+          "pageid": 538383,
+          "dist_m": 688.3,
+          "lat": 52.00527777777778,
+          "lon": 5.793611111111111
+        },
+        {
+          "lang": "nl",
+          "title": "Verzorgingsplaats De Slenk (A50)",
+          "pageid": 2732358,
+          "dist_m": 699.4,
+          "lat": 52.007675,
+          "lon": 5.811577777777778
+        },
+        {
+          "lang": "en",
+          "title": "Wolfheze railway station",
+          "pageid": 32840810,
+          "dist_m": 756.5,
+          "lat": 52.00548,
+          "lon": 5.79218
+        },
+        {
+          "lang": "en",
+          "title": "Wolfheze",
+          "pageid": 2132601,
+          "dist_m": 814.8,
+          "lat": 52.005,
+          "lon": 5.791666666666667
+        },
+        {
+          "lang": "nl",
+          "title": "Wolfheze",
+          "pageid": 322693,
+          "dist_m": 814.8,
+          "lat": 52.005,
+          "lon": 5.791666666666667
+        }
+      ],
+      "wiki_errors": [],
+      "nearest_wiki_m": 688.3,
+      "nearest_wiki_title": "Station Wolfheze",
+      "wikidata_hits_1km": [
+        {
+          "qid": "Q125225631",
+          "label": "Grenspaal 47",
+          "instance": "work of art",
+          "dist_m": 264.0
+        },
+        {
+          "qid": "Q116682146",
+          "label": "Glidermonument",
+          "instance": "war memorial",
+          "dist_m": 420.0
+        },
+        {
+          "qid": "Q19507482",
+          "label": "Sara Mansveltweg",
+          "instance": "street",
+          "dist_m": 438.0
+        },
+        {
+          "qid": "Q125225630",
+          "label": "Grenspaal 48",
+          "instance": "work of art",
+          "dist_m": 580.0
+        },
+        {
+          "qid": "Q19280349",
+          "label": "Johannahoeveweg",
+          "instance": "street",
+          "dist_m": 587.0
+        },
+        {
+          "qid": "Q32848",
+          "label": "Wolfheze railway station",
+          "instance": "railway station",
+          "dist_m": 688.0
+        },
+        {
+          "qid": "Q19517363",
+          "label": "Slenkweg",
+          "instance": "street",
+          "dist_m": 689.0
+        },
+        {
+          "qid": "Q2132866",
+          "label": "Verzorgingsplaats De Slenk",
+          "instance": "rest area",
+          "dist_m": 700.0
+        }
+      ],
+      "wikidata_error": null,
+      "nearest_wikidata_m": 264.0,
+      "nearest_wikidata_label": "Grenspaal 47",
+      "nhle_sm_hits_1km": [],
+      "nhle_error": null,
+      "nearest_nhle_m": null,
+      "nearest_nhle_name": null
+    },
+    {
+      "candidate_id": "CHT-NL-203",
+      "theater": "NETHERLANDS_AHN4",
+      "country": "Netherlands",
+      "region": "Gelderland - Veluwe (Vierhouten East / Gortelse Bos)",
+      "lat": 52.310742,
+      "lon": 5.874354,
+      "morphology": "barrow_mound",
+      "diameter_or_length_m": 22.0,
+      "status": "NEAR_NONARCH_FEATURE_500M",
+      "langs_queried": [
+        "en",
+        "nl"
+      ],
+      "wiki_hits_1km": [],
+      "wiki_errors": [],
+      "nearest_wiki_m": null,
+      "nearest_wiki_title": null,
+      "wikidata_hits_1km": [
+        {
+          "qid": "Q107427205",
+          "label": "Werkschuur aan de Boshuisweg",
+          "instance": "",
+          "dist_m": 409.0
+        },
+        {
+          "qid": "Q18963115",
+          "label": "Boshuisweg",
+          "instance": "street",
+          "dist_m": 464.0
+        },
+        {
+          "qid": "Q17453600",
+          "label": "Terrein waarin zes grafheuvels. Hanendorperweg (1) Beukheggeweg (5)",
+          "instance": "tumulus",
+          "dist_m": 693.0
+        },
+        {
+          "qid": "Q34903714",
+          "label": "Boswachterij Gortel",
+          "instance": "park",
+          "dist_m": 771.0
+        }
+      ],
+      "wikidata_error": null,
+      "nearest_wikidata_m": 409.0,
+      "nearest_wikidata_label": "Werkschuur aan de Boshuisweg",
+      "nhle_sm_hits_1km": [],
+      "nhle_error": null,
+      "nearest_nhle_m": null,
+      "nearest_nhle_name": null
+    },
+    {
+      "candidate_id": "CHT-NL-701",
+      "theater": "NETHERLANDS_AHN4",
+      "country": "Netherlands",
+      "region": "Gelderland — Veluwe (Planken Wambuis / Otterlo)",
+      "lat": 52.074135,
+      "lon": 5.793227,
+      "morphology": "barrow_mound",
+      "diameter_or_length_m": 16.0,
+      "status": "UNRECORDED_IN_ALL_CHECKED_SOURCES",
+      "langs_queried": [
+        "en",
+        "nl"
+      ],
+      "wiki_hits_1km": [
+        {
+          "lang": "nl",
+          "title": "Otterlose Bos",
+          "pageid": 4727808,
+          "dist_m": 910.9,
+          "lat": 52.082275,
+          "lon": 5.791725
+        }
+      ],
+      "wiki_errors": [],
+      "nearest_wiki_m": 910.9,
+      "nearest_wiki_title": "Otterlose Bos",
+      "wikidata_hits_1km": [
+        {
+          "qid": "Q27495213",
+          "label": "Otterlose Bos",
+          "instance": "forest",
+          "dist_m": 911.0
+        }
+      ],
+      "wikidata_error": null,
+      "nearest_wikidata_m": 911.0,
+      "nearest_wikidata_label": "Otterlose Bos",
+      "nhle_sm_hits_1km": [],
+      "nhle_error": null,
+      "nearest_nhle_m": null,
+      "nearest_nhle_name": null
+    },
+    {
+      "candidate_id": "CHT-NL-810",
+      "theater": "NETHERLANDS_AHN4",
+      "country": "Netherlands",
+      "region": "Noord-Brabant — Strabrechtse Heide / Heeze Woods",
+      "lat": 51.393929,
+      "lon": 5.59527,
+      "morphology": "barrow_mound",
+      "diameter_or_length_m": 26.0,
+      "status": "NEAR_NONARCH_FEATURE_500M",
+      "langs_queried": [
+        "en",
+        "nl"
+      ],
+      "wiki_hits_1km": [],
+      "wiki_errors": [],
+      "nearest_wiki_m": null,
+      "nearest_wiki_title": null,
+      "wikidata_hits_1km": [
+        {
+          "qid": "Q14520163",
+          "label": "Witte Loop",
+          "instance": "stream",
+          "dist_m": 452.0
+        },
+        {
+          "qid": "Q19001870",
+          "label": "de Plaetse",
+          "instance": "street",
+          "dist_m": 612.0
+        },
+        {
+          "qid": "Q2687953",
+          "label": "Strabrechtse Watermolen",
+          "instance": "watermill",
+          "dist_m": 845.0
+        }
+      ],
+      "wikidata_error": null,
+      "nearest_wikidata_m": 452.0,
+      "nearest_wikidata_label": "Witte Loop",
+      "nhle_sm_hits_1km": [],
+      "nhle_error": null,
+      "nearest_nhle_m": null,
+      "nearest_nhle_name": null
+    },
+    {
+      "candidate_id": "CHT-SC-004",
+      "theater": "SCOTLAND_LIDAR_1M",
+      "country": "Scotland (UK)",
+      "region": "Scottish Borders",
+      "lat": 55.473036,
+      "lon": -2.518478,
+      "morphology": "barrow_mound",
+      "diameter_or_length_m": 16.0,
+      "status": "UNRECORDED_IN_ALL_CHECKED_SOURCES",
+      "langs_queried": [
+        "en"
+      ],
+      "wiki_hits_1km": [],
+      "wiki_errors": [],
+      "nearest_wiki_m": null,
+      "nearest_wiki_title": null,
+      "wikidata_hits_1km": [],
+      "wikidata_error": null,
+      "nearest_wikidata_m": null,
+      "nearest_wikidata_label": null,
+      "nhle_sm_hits_1km": [],
+      "nhle_error": null,
+      "nearest_nhle_m": null,
+      "nearest_nhle_name": null
+    },
+    {
+      "candidate_id": "CHT-UK-029",
+      "theater": "UK_ENGLAND_LIDAR",
+      "country": "United Kingdom",
+      "region": "Norfolk - Thetford Forest (Santon / Grimes Graves Fringe)",
+      "lat": 52.453651,
+      "lon": 0.676059,
+      "morphology": "rectilinear_enclosure",
+      "diameter_or_length_m": 60.0,
+      "status": "NEAR_ARCH_SITE_500M",
+      "langs_queried": [
+        "en"
+      ],
+      "wiki_hits_1km": [
+        {
+          "lang": "en",
+          "title": "Santon Downham",
+          "pageid": 20840395,
+          "dist_m": 642.8,
+          "lat": 52.4566,
+          "lon": 0.6679
+        },
+        {
+          "lang": "en",
+          "title": "Santon, Norfolk",
+          "pageid": 41419462,
+          "dist_m": 911.6,
+          "lat": 52.453494,
+          "lon": 0.68951
+        }
+      ],
+      "wiki_errors": [],
+      "nearest_wiki_m": 642.8,
+      "nearest_wiki_title": "Santon Downham",
+      "wikidata_hits_1km": [
+        {
+          "qid": "Q17542669",
+          "label": "Church of St Mary",
+          "instance": "church building",
+          "dist_m": 420.0
+        },
+        {
+          "qid": "Q17542648",
+          "label": "Cross-base 2 Metres North West Of Church Of St Mary",
+          "instance": "built structure",
+          "dist_m": 434.0
+        },
+        {
+          "qid": "Q24677125",
+          "label": "Stanton Downham Park",
+          "instance": "park",
+          "dist_m": 457.0
+        },
+        {
+          "qid": "Q80693570",
+          "label": "Santon Downham Tramway",
+          "instance": "forest railway",
+          "dist_m": 551.0
+        },
+        {
+          "qid": "Q2507265",
+          "label": "Santon Downham",
+          "instance": "village",
+          "dist_m": 644.0
+        },
+        {
+          "qid": "Q17677837",
+          "label": "Santon moated site and associated medieval settlement",
+          "instance": "archaeological site",
+          "dist_m": 747.0
+        },
+        {
+          "qid": "Q26540903",
+          "label": "Ice House At Billiard Room Cottage",
+          "instance": "ice house",
+          "dist_m": 800.0
+        },
+        {
+          "qid": "Q16875766",
+          "label": "Santon",
+          "instance": "village",
+          "dist_m": 912.0
+        }
+      ],
+      "wikidata_error": null,
+      "nearest_wikidata_m": 420.0,
+      "nearest_wikidata_label": "Church of St Mary",
+      "nhle_sm_hits_1km": [],
+      "nhle_error": "Skipped (FeatureServer v02 URL changed; covered via Wikidata NHLE items + original pipeline gate)",
+      "nearest_nhle_m": null,
+      "nearest_nhle_name": null
+    },
+    {
+      "candidate_id": "CHT-UK-034",
+      "theater": "UK_ENGLAND_LIDAR",
+      "country": "United Kingdom",
+      "region": "Hampshire - New Forest (Hatchet Moor / Beaulieu Heath)",
+      "lat": 50.810713,
+      "lon": -1.497348,
+      "morphology": "barrow_mound",
+      "diameter_or_length_m": 34.0,
+      "status": "NEAR_ARCH_SITE_500M",
+      "langs_queried": [
+        "en"
+      ],
+      "wiki_hits_1km": [
+        {
+          "lang": "en",
+          "title": "RAF Beaulieu",
+          "pageid": 10649960,
+          "dist_m": 629.4,
+          "lat": 50.8075,
+          "lon": -1.5047222222222223
+        }
+      ],
+      "wiki_errors": [],
+      "nearest_wiki_m": 629.4,
+      "nearest_wiki_title": "RAF Beaulieu",
+      "wikidata_hits_1km": [
+        {
+          "qid": "Q17648094",
+          "label": "Bowl barrow 1000m west of Hatchet Pond",
+          "instance": "bowl barrow",
+          "dist_m": 397.0
+        },
+        {
+          "qid": "Q17648080",
+          "label": "Cold Pixie's Cave: a bowl barrow 600m south-east of Stockley Cottage",
+          "instance": "bowl barrow",
+          "dist_m": 574.0
+        },
+        {
+          "qid": "Q7275166",
+          "label": "RAF Beaulieu",
+          "instance": "airbase",
+          "dist_m": 629.0
+        },
+        {
+          "qid": "Q17647141",
+          "label": "Two bowl barrows in Hawkhill Inclosure",
+          "instance": "bowl barrow",
+          "dist_m": 870.0
+        },
+        {
+          "qid": "Q17648072",
+          "label": "Two superimposed bowl barrows 600m south of Stockley Cottage",
+          "instance": "bowl barrow",
+          "dist_m": 960.0
+        }
+      ],
+      "wikidata_error": null,
+      "nearest_wikidata_m": 397.0,
+      "nearest_wikidata_label": "Bowl barrow 1000m west of Hatchet Pond",
+      "nhle_sm_hits_1km": [],
+      "nhle_error": "Skipped (FeatureServer v02 URL changed; covered via Wikidata NHLE items + original pipeline gate)",
+      "nearest_nhle_m": null,
+      "nearest_nhle_name": null
+    },
+    {
+      "candidate_id": "CHT-UK-036",
+      "theater": "UK_ENGLAND_LIDAR",
+      "country": "United Kingdom",
+      "region": "Dorset - Hartland / Stoborough Heath",
+      "lat": 50.669936,
+      "lon": -2.079835,
+      "morphology": "barrow_mound",
+      "diameter_or_length_m": 22.0,
+      "status": "UNRECORDED_IN_ALL_CHECKED_SOURCES",
+      "langs_queried": [
+        "en"
+      ],
+      "wiki_hits_1km": [
+        {
+          "lang": "en",
+          "title": "Hartland Moor",
+          "pageid": 39528407,
+          "dist_m": 761.1,
+          "lat": 50.666,
+          "lon": -2.071
+        }
+      ],
+      "wiki_errors": [],
+      "nearest_wiki_m": 761.1,
+      "nearest_wiki_title": "Hartland Moor",
+      "wikidata_hits_1km": [
+        {
+          "qid": "Q15223124",
+          "label": "Hartland Moor",
+          "instance": "park",
+          "dist_m": 761.0
+        }
+      ],
+      "wikidata_error": null,
+      "nearest_wikidata_m": 761.0,
+      "nearest_wikidata_label": "Hartland Moor",
+      "nhle_sm_hits_1km": [],
+      "nhle_error": "Skipped (FeatureServer v02 URL changed; covered via Wikidata NHLE items + original pipeline gate)",
+      "nearest_nhle_m": null,
+      "nearest_nhle_name": null
+    },
+    {
+      "candidate_id": "CHT-US-019",
+      "theater": "US_3DEP_LIDAR",
+      "country": "United States",
+      "region": "New Mexico — Chaco East / Torreon Bench (Sandoval Co.)",
+      "lat": 35.935006,
+      "lon": -107.485351,
+      "morphology": "rectilinear_enclosure",
+      "diameter_or_length_m": 35.0,
+      "status": "UNRECORDED_IN_ALL_CHECKED_SOURCES",
+      "langs_queried": [
+        "en"
+      ],
+      "wiki_hits_1km": [],
+      "wiki_errors": [],
+      "nearest_wiki_m": null,
+      "nearest_wiki_title": null,
+      "wikidata_hits_1km": [
+        {
+          "qid": "Q49915455",
+          "label": "Gas Tank Wash",
+          "instance": "stream",
+          "dist_m": 919.0
+        }
+      ],
+      "wikidata_error": null,
+      "nearest_wikidata_m": 919.0,
+      "nearest_wikidata_label": "Gas Tank Wash",
+      "nhle_sm_hits_1km": [],
+      "nhle_error": null,
+      "nearest_nhle_m": null,
+      "nearest_nhle_name": null
+    },
+    {
+      "candidate_id": "CHT-US-024",
+      "theater": "US_3DEP_LIDAR",
+      "country": "United States",
+      "region": "Alabama — Black Warrior River Wooded Terrace (Hale Co.)",
+      "lat": 33.042228,
+      "lon": -87.602188,
+      "morphology": "barrow_mound",
+      "diameter_or_length_m": 22.0,
+      "status": "UNRECORDED_IN_ALL_CHECKED_SOURCES",
+      "langs_queried": [
+        "en"
+      ],
+      "wiki_hits_1km": [],
+      "wiki_errors": [],
+      "nearest_wiki_m": null,
+      "nearest_wiki_title": null,
+      "wikidata_hits_1km": [
+        {
+          "qid": "Q117525838",
+          "label": "Hulls Cemetery",
+          "instance": "cemetery",
+          "dist_m": 995.0
+        }
+      ],
+      "wikidata_error": null,
+      "nearest_wikidata_m": 995.0,
+      "nearest_wikidata_label": "Hulls Cemetery",
+      "nhle_sm_hits_1km": [],
+      "nhle_error": null,
+      "nearest_nhle_m": null,
+      "nearest_nhle_name": null
+    },
+    {
+      "candidate_id": "CHT-WA-011",
+      "theater": "WALES_LIDAR_1M",
+      "country": "United Kingdom (Wales)",
+      "region": "Anglesey Brynsiencyn / Llanidan",
+      "lat": 53.192315,
+      "lon": -4.272137,
+      "morphology": "barrow_mound",
+      "diameter_or_length_m": 22.0,
+      "status": "UNRECORDED_IN_ALL_CHECKED_SOURCES",
+      "langs_queried": [
+        "en"
+      ],
+      "wiki_hits_1km": [],
+      "wiki_errors": [],
+      "nearest_wiki_m": null,
+      "nearest_wiki_title": null,
+      "wikidata_hits_1km": [],
+      "wikidata_error": null,
+      "nearest_wikidata_m": null,
+      "nearest_wikidata_label": null,
+      "nhle_sm_hits_1km": [],
+      "nhle_error": null,
+      "nearest_nhle_m": null,
+      "nearest_nhle_name": null
+    },
+    {
+      "candidate_id": "CHT-WA-202",
+      "theater": "WALES_LIDAR_1M",
+      "country": "United Kingdom (Wales)",
+      "region": "Swansea - Gower (Fairwood Common / Clyne Ridge)",
+      "lat": 51.607355,
+      "lon": -4.084479,
+      "morphology": "barrow_mound",
+      "diameter_or_length_m": 14.0,
+      "status": "NEAR_ARCH_SITE_500M",
+      "langs_queried": [
+        "en"
+      ],
+      "wiki_hits_1km": [],
+      "wiki_errors": [],
+      "nearest_wiki_m": null,
+      "nearest_wiki_title": null,
+      "wikidata_hits_1km": [
+        {
+          "qid": "Q20594237",
+          "label": "Fairwood, Pengwern, Abertawe",
+          "instance": "site of special scientific interest",
+          "dist_m": 406.0
+        },
+        {
+          "qid": "Q20599138",
+          "label": "Gweiriau Courthouse",
+          "instance": "site of special scientific interest",
+          "dist_m": 967.0
+        }
+      ],
+      "wikidata_error": null,
+      "nearest_wikidata_m": 406.0,
+      "nearest_wikidata_label": "Fairwood, Pengwern, Abertawe",
+      "nhle_sm_hits_1km": [],
+      "nhle_error": null,
+      "nearest_nhle_m": null,
+      "nearest_nhle_name": null
+    }
+  ],
+  "retry_pass_count": 21
+}

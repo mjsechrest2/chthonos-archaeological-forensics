@@ -1,0 +1,270 @@
+{
+  "probed_utc": "2026-12-20T02:08:11Z",
+  "results": [
+    {
+      "name": "Norway_Kartverket_NHM_DTM_25833_caps",
+      "url": "https://wcs.geonorge.no/skwms1/wcs.hoyde-dtm-nhm-25833",
+      "params": {
+        "service": "WCS",
+        "request": "GetCapabilities"
+      },
+      "http_status": 200,
+      "content_type": "text/xml",
+      "bytes": 6781,
+      "elapsed_s": 1.22,
+      "body_preview": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<Capabilities xmlns=\"http://www.opengis.net/wcs/1.1\" xmlns:ows=\"http://www.opengis.net/ows/1.1\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xsi:schemaLocation=\"http://www.opengis.net/wcs/1.1 http://schemas.opengis.net/wcs/1.1/wcsGetCapabilities.xsd http://www.opengis.net/ows/1.1/ http://schemas.opengis.net/ows/1.1.0/owsAll.xsd\" version=\"1.1.2\">\r\n  <ows:ServiceIdentification>\r\n    <ows:Title>NHM_DTM_25833"
+    },
+    {
+      "name": "Norway_Kartverket_NHM_DTM_25832_caps",
+      "url": "https://wcs.geonorge.no/skwms1/wcs.hoyde-dtm-nhm-25832",
+      "params": {
+        "service": "WCS",
+        "request": "GetCapabilities"
+      },
+      "http_status": 200,
+      "content_type": "text/xml",
+      "bytes": 6779,
+      "elapsed_s": 0.17,
+      "body_preview": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\r\n<Capabilities xmlns=\"http://www.opengis.net/wcs/1.1\" xmlns:ows=\"http://www.opengis.net/ows/1.1\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xsi:schemaLocation=\"http://www.opengis.net/wcs/1.1 http://schemas.opengis.net/wcs/1.1/wcsGetCapabilities.xsd http://www.opengis.net/ows/1.1/ http://schemas.opengis.net/ows/1.1.0/owsAll.xsd\" version=\"1.1.2\">\r\n  <ows:ServiceIdentification>\r\n    <ows:Title>NHM_DTM_25832"
+    },
+    {
+      "name": "Austria_Tirol_Terrain_WCS_caps",
+      "url": "https://gis.tirol.gv.at/arcgis/services/Service_Public/terrain/MapServer/WCSServer",
+      "params": {
+        "service": "WCS",
+        "request": "GetCapabilities"
+      },
+      "http_status": 200,
+      "content_type": "text/xml",
+      "bytes": 11687,
+      "elapsed_s": 1.18,
+      "body_preview": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<wcs:Capabilities xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"\n xmlns:ows=\"http://www.opengis.net/ows/2.0\"\n xmlns:wcs=\"http://www.opengis.net/wcs/2.0\"\n xmlns:gml=\"http://www.opengis.net/gml/3.2\"\n xmlns:crs=\"http://www.opengis.net/wcs/service-extension/crs/1.0\"\n xmlns:int=\"http://www.opengis.net/WCS_service-extension_interpolation/1.0\"\n xmlns=\"http://www.opengis.net/ows/2.0\"\n xmlns:xlink=\"http://www.w3.org/1999/xlink\"\n xsi:schemaLocation=\"http://www"
+    },
+    {
+      "name": "Czechia_CUZK_DMR5G_info",
+      "url": "https://ags.cuzk.gov.cz/arcgis2/rest/services/3D/dmr5g/ImageServer",
+      "params": {
+        "f": "json"
+      },
+      "http_status": 200,
+      "content_type": "application/json; charset=UTF-8",
+      "bytes": 65,
+      "elapsed_s": 0.99,
+      "body_preview": "{\"error\":{\"code\":404,\"details\":[],\"message\":\"Service not found\"}}"
+    },
+    {
+      "name": "Czechia_CUZK_DMR5G_exportImage_F32",
+      "url": "https://ags.cuzk.gov.cz/arcgis2/rest/services/3D/dmr5g/ImageServer/exportImage",
+      "params": {
+        "bbox": "-745067.4392835821,-1033717.883407967,-744767.4392835821,-1033417.883407967",
+        "bboxSR": "5514",
+        "imageSR": "5514",
+        "size": "300,300",
+        "format": "tiff",
+        "pixelType": "F32",
+        "f": "image"
+      },
+      "http_status": 404,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 670,
+      "elapsed_s": 0.17,
+      "body_preview": "<html lang=\"en\">\r\n<head>\r\n<title>\r\nError: Service not found</title>\r\n<link href=\"/arcgis2/rest/static/main.css\" rel=\"stylesheet\" type=\"text/css\"/>\r\n</head>\r\n<body>\r\n<table width=\"100%\" class=\"userTable\">\r\n<tr>\r\n<td class=\"titlecell\">ArcGIS REST Framework</td>\r\n</tr>\r\n</table>\r\n<table width=\"100%\" cl"
+    },
+    {
+      "name": "Canada_NRCan_HRDEM_STAC_collections",
+      "url": "https://datacube.services.geo.ca/stac/api/collections/hrdem-mosaic-1m",
+      "params": null,
+      "http_status": 200,
+      "content_type": "application/json",
+      "bytes": 3013,
+      "elapsed_s": 0.75,
+      "body_preview": "{\"id\":\"hrdem-mosaic-1m\",\"type\":\"Collection\",\"links\":[{\"rel\":\"items\",\"type\":\"application/geo+json\",\"href\":\"https://datacube.services.geo.ca/pgstac/api/collections/hrdem-mosaic-1m/items\"},{\"rel\":\"parent\",\"type\":\"application/json\",\"href\":\"https://datacube.services.geo.ca/pgstac/api/\"},{\"rel\":\"root\",\"type\":\"application/json\",\"href\":\"https://datacube.services.geo.ca/pgstac/api/\"},{\"rel\":\"self\",\"type\":\"application/json\",\"href\":\"https://datacube.services.geo.ca/pgstac/api/collections/hrdem-mosaic-1m\"},"
+    },
+    {
+      "name": "Canada_NRCan_HRDEM_STAC_search",
+      "url": "https://datacube.services.geo.ca/stac/api/collections/hrdem-mosaic-1m/items",
+      "params": {
+        "bbox": "-75.72,45.41,-75.68,45.43",
+        "limit": 3
+      },
+      "http_status": 200,
+      "content_type": "application/geo+json",
+      "bytes": 8983,
+      "elapsed_s": 0.14,
+      "body_preview": "{\"type\":\"FeatureCollection\",\"links\":[{\"rel\":\"collection\",\"type\":\"application/json\",\"href\":\"https://datacube.services.geo.ca/pgstac/api/collections/hrdem-mosaic-1m\"},{\"rel\":\"parent\",\"type\":\"application/json\",\"href\":\"https://datacube.services.geo.ca/pgstac/api/collections/hrdem-mosaic-1m\"},{\"rel\":\"root\",\"type\":\"application/json\",\"href\":\"https://datacube.services.geo.ca/pgstac/api/\"},{\"rel\":\"self\",\"type\":\"application/geo+json\",\"href\":\"https://datacube.services.geo.ca/pgstac/api/collections/hrdem-mo"
+    },
+    {
+      "name": "Canada_NRCan_HRDEM_WCS_caps",
+      "url": "https://datacube.services.geo.ca/ows/elevation",
+      "params": {
+        "service": "WCS",
+        "request": "GetCapabilities"
+      },
+      "http_status": 503,
+      "content_type": "application/xml",
+      "bytes": 1123,
+      "elapsed_s": 0.06,
+      "body_preview": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<ows:ExceptionReport version=\"1.1.1\"\n  xmlns:ows=\"http://www.opengis.net/ows/1.1\"\n  xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\"\n  xsi:schemaLocation=\"http://www.opengis.net/ows/1.1 http://schemas.opengis.net/ows/1.1.1/owsExceptionReport.xsd\">\n  <ows:E"
+    },
+    {
+      "name": "NewZealand_LINZ_S3_catalog",
+      "url": "https://nz-elevation.s3-ap-southeast-2.amazonaws.com/catalog.json",
+      "params": null,
+      "http_status": 200,
+      "content_type": "application/json",
+      "bytes": 67026,
+      "elapsed_s": 1.42,
+      "body_preview": "{\n  \"stac_version\": \"1.0.0\",\n  \"type\": \"Catalog\",\n  \"id\": \"nz-elevation\",\n  \"description\": \"Toit\u016b Te Whenua Land Information New Zealand makes New Zealand's publicly owned elevation archive freely available to use under an open licence. This public S3 bucket has been made available to enable bulk access and cloud-based data processing.\",\n  \"links\": [\n    {\n      \"rel\": \"self\",\n      \"href\": \"https://nz-elevation.s3.ap-southeast-2.amazonaws.com/catalog.json\"\n    },\n    {\n      \"rel\": \"root\",\n    "
+    },
+    {
+      "name": "Belgium_Wallonia_SPW_MNT_info",
+      "url": "https://geoservices.wallonie.be/arcgis/rest/services/RELIEF/WALLONIE_MNT_2021_2022/MapServer",
+      "params": {
+        "f": "json"
+      },
+      "http_status": 200,
+      "content_type": "application/json;charset=UTF-8",
+      "bytes": 3188,
+      "elapsed_s": 0.86,
+      "body_preview": "{\"currentVersion\":11.5,\"cimVersion\":\"3.5.0\",\"serviceDescription\":\"<div style='text-align:Left;font-size:12pt'><div><p><span>Ce service permet de consulter la donn\u00e9e \\\"Relief de la Wallonie - Mod\u00e8le Num\u00e9rique de Terrain (MNT) 2021-2022\\\". Pour plus d'informations sur ce service, consultez https://geoportail.wallonie.be/catalogue/e257f5df-6c96-4118-b4d2-1e63e955df53.html<\\/span><\\/p><\\/div><\\/div>\",\"mapName\":\"WALLONIE_MNT_2021_2022\",\"description\":\"Ce service permet de consulter la donn\u00e9e \\\"Relief "
+    },
+    {
+      "name": "Belgium_Wallonia_SPW_MNT_WCS_caps",
+      "url": "https://geoservices.wallonie.be/arcgis/services/RELIEF/WALLONIE_MNT_2021_2022/MapServer/WCSServer",
+      "params": {
+        "service": "WCS",
+        "request": "GetCapabilities"
+      },
+      "http_status": 400,
+      "content_type": "text/html;charset=utf-8",
+      "bytes": 992,
+      "elapsed_s": 0.14,
+      "body_preview": "<html><head><meta http-equiv=\"Content-Security-Policy\" content=\"script-src 'none'; \"><title>ArcGIS Server Error</title><style><!--H1 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:22px;} H2 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76"
+    },
+    {
+      "name": "Italy_INGV_Tinitaly_WCS_caps",
+      "url": "https://tinitaly.pi.ingv.it/TINItaly_1_1/wcs",
+      "params": {
+        "service": "WCS",
+        "request": "GetCapabilities"
+      },
+      "http_status": 200,
+      "content_type": "application/xml",
+      "bytes": 552451,
+      "elapsed_s": 1.35,
+      "body_preview": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><wcs:Capabilities xmlns:wcs=\"http://www.opengis.net/wcs/2.0\" xmlns:ows=\"http://www.opengis.net/ows/2.0\" xmlns:gml=\"http://www.opengis.net/gml/3.2\" xmlns:gmlcov=\"http://www.opengis.net/gmlcov/1.0\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" version=\"2.0.1\" updateSequence=\"677\" xmlns:int=\"http://www.opengis.net/WCS_service-extension_interpolation/1.0\" xmlns:crs=\"http://www.opengis.net/wcs/crs/1.0\" xmlns:insp"
+    },
+    {
+      "name": "Slovakia_ZBGIS_DMR5_info",
+      "url": "https://zbgisws.skgeodesy.sk/zbgis_dmr_wms/service.svc/get",
+      "params": {
+        "service": "WMS",
+        "request": "GetCapabilities"
+      },
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='zbgisws.skgeodesy.sk', port=443): Max retries exceeded with url: /zbgis_dmr_wms/service.svc/get?service=WMS&request=GetCapabilities (Caused by ConnectTimeoutError(<HTTPSConnection(host='zbgisws.skgeodesy.sk', port=443) at 0x19e2c46cbd0>, 'Connection to zbgisws.skgeodesy.sk timed out. (connect timeout=20)'))",
+      "elapsed_s": 20.44
+    },
+    {
+      "name": "Slovakia_ZBGIS_DMR5_ImageServer",
+      "url": "https://zbgis.skgeodesy.sk/arcgis/rest/services/DMR/DMR5/ImageServer",
+      "params": {
+        "f": "json"
+      },
+      "error": "ConnectTimeout: HTTPSConnectionPool(host='zbgis.skgeodesy.sk', port=443): Max retries exceeded with url: /arcgis/rest/services/DMR/DMR5/ImageServer?f=json (Caused by ConnectTimeoutError(<HTTPSConnection(host='zbgis.skgeodesy.sk', port=443) at 0x19e2c46e550>, 'Connection to zbgis.skgeodesy.sk timed out. (connect timeout=20)'))",
+      "elapsed_s": 20.38
+    },
+    {
+      "name": "Austria_Vorarlberg_VoGIS_WCS_caps",
+      "url": "https://gis.vorarlberg.at/services/ogc/wcs/gelaendemodell",
+      "params": {
+        "service": "WCS",
+        "request": "GetCapabilities"
+      },
+      "error": "ConnectionError: HTTPSConnectionPool(host='gis.vorarlberg.at', port=443): Max retries exceeded with url: /services/ogc/wcs/gelaendemodell?service=WCS&request=GetCapabilities (Caused by NameResolutionError(\"HTTPSConnection(host='gis.vorarlberg.at', port=443): Failed to resolve 'gis.vorarlberg.at' ([Errno 11001] getaddrinfo failed)\"))",
+      "elapsed_s": 0.12
+    },
+    {
+      "name": "Finland_NLS_elevation_WCS_caps",
+      "url": "https://avoin-karttakuva.maanmittauslaitos.fi/avoin/wcs/v2",
+      "params": {
+        "service": "WCS",
+        "request": "GetCapabilities"
+      },
+      "http_status": 401,
+      "content_type": "",
+      "bytes": 0,
+      "elapsed_s": 1.5,
+      "body_preview": ""
+    },
+    {
+      "name": "Australia_GA_DEM_WCS_caps",
+      "url": "https://services.ga.gov.au/gis/services/DEM_SRTM_1Second_over_Bathymetry_Topography/MapServer/WCSServer",
+      "params": {
+        "service": "WCS",
+        "request": "GetCapabilities"
+      },
+      "http_status": 400,
+      "content_type": "text/html;charset=utf-8",
+      "bytes": 992,
+      "elapsed_s": 2.06,
+      "body_preview": "<html><head><meta http-equiv=\"Content-Security-Policy\" content=\"script-src 'none'; \"><title>ArcGIS Server Error</title><style><!--H1 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76;font-size:22px;} H2 {font-family:Tahoma,Arial,sans-serif;color:white;background-color:#525D76"
+    }
+  ],
+  "verified_live_connectors": [
+    {
+      "function": "fetch_no_hoydedata_dtm",
+      "theater": "NORWAY_HOYDEDATA_1M",
+      "country": "Norway",
+      "protocol": "WCS 1.0.0 GeoTIFF",
+      "url": "https://wcs.geonorge.no/skwms1/wcs.hoyde-dtm-nhm-25833 (and 25832)",
+      "crs": "EPSG:25833 / EPSG:25832",
+      "native_res_m": 1.0,
+      "dtype": "float32",
+      "test_site": "Borre mounds (59.3830, 10.4690)",
+      "sample_valid_frac": 1.0,
+      "sample_median_m": 14.64,
+      "test_status": "PASS"
+    },
+    {
+      "function": "fetch_at_tirol_dtm",
+      "theater": "AUSTRIA_TIROL_DGM_0.5M",
+      "country": "Austria",
+      "protocol": "WCS 2.0.1 Multipart GeoTIFF (Coverage7)",
+      "url": "https://gis.tirol.gv.at/arcgis/services/Service_Public/terrain/MapServer/WCSServer",
+      "crs": "EPSG:31254",
+      "native_res_m": 0.5,
+      "dtype": "float32",
+      "test_site": "Innsbruck Inn Valley (47.2690, 11.4040)",
+      "sample_valid_frac": 1.0,
+      "sample_median_m": 575.7,
+      "test_status": "PASS"
+    },
+    {
+      "function": "fetch_ca_hrdem_dtm",
+      "theater": "CANADA_HRDEM_1M",
+      "country": "Canada",
+      "protocol": "STAC API -> AWS S3 COG",
+      "url": "https://datacube.services.geo.ca/stac/api/collections/hrdem-mosaic-1m/items",
+      "crs": "EPSG:3979",
+      "native_res_m": 1.0,
+      "dtype": "float32",
+      "test_site": "Ottawa Valley (45.4200, -75.7000)",
+      "sample_valid_frac": 1.0,
+      "sample_median_m": 71.41,
+      "test_status": "PASS"
+    },
+    {
+      "function": "fetch_nz_linz_dtm",
+      "theater": "NZ_LINZ_DEM_1M",
+      "country": "New Zealand",
+      "protocol": "AWS S3 STAC -> COG",
+      "url": "https://nz-elevation.s3-ap-southeast-2.amazonaws.com/catalog.json",
+      "crs": "EPSG:2193",
+      "native_res_m": 1.0,
+      "dtype": "float32",
+      "test_site": "Auckland Maungakiekie (-36.9000, 174.7830)",
+      "sample_valid_frac": 1.0,
+      "test_status": "PASS"
+    }
+  ]
+}

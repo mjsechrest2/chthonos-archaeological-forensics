@@ -502,6 +502,72 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          37.382384,
+          32.033103
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-MENA-906",
+        "tier": "TIER_1_IRONCLAD",
+        "tier_label": "Tier 1 · Ironclad",
+        "cleared_frozen_ironclad_gate": true,
+        "theater": "MENA_ARID",
+        "country": "Jordan",
+        "region": "Harrat al-Sham - Wadi Qattafi Far-North Compound Plain",
+        "morphology": "arid_stone_enclosure",
+        "diameter_or_length_m": 62.0,
+        "width_m": 58.0,
+        "detector_template_m": 18.0,
+        "relief_amplitude_cm": 12.7,
+        "canopy_occluded": false,
+        "raw_log_bf": 14.561,
+        "calibrated_log_bf": 1.559,
+        "posterior_prob": 0.8262,
+        "snr_sigma": 12.57,
+        "novelty_status": "UNCHARTED_CANDIDATE",
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "redteam_reason": "Unmistakable textbook multi-cellular prehistoric basalt stone compound (~62 m x 58 m visually measured on Esri z=18 0.51 m/px imagery; detector template 18 m) perched on the western rim of a pale desert silt qa'a in Wadi Qattafi. Comprises 12+ tightly interlocked rounded polygonal dry-stone chambers with crisp dark stacked-basalt perimeter walls enclosing silt-infilled interiors, matched by a strong S1 C-band SAR VV & VV/VH roughness anomaly. Zero modern tracks, zero livestock pens, zero registry hits (NHLE/NRHP/Wiki/OSM None; 4.06 km from nearest prior tile).",
+        "plate_path": "docs/plates/CHT-MENA-906.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.311451,
+          31.998234
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-MENA-907",
+        "tier": "TIER_1_IRONCLAD",
+        "tier_label": "Tier 1 · Ironclad",
+        "cleared_frozen_ironclad_gate": true,
+        "theater": "MENA_ARID",
+        "country": "Jordan",
+        "region": "Harrat al-Sham - Wadi Qattafi North-Northwest Plateau",
+        "morphology": "desert_kite",
+        "diameter_or_length_m": 24.0,
+        "width_m": 20.0,
+        "detector_template_m": 18.0,
+        "relief_amplitude_cm": 14.0,
+        "canopy_occluded": false,
+        "raw_log_bf": 14.512,
+        "calibrated_log_bf": 1.5515,
+        "posterior_prob": 0.8251,
+        "snr_sigma": 10.04,
+        "novelty_status": "UNCHARTED_CANDIDATE",
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "redteam_reason": "Crisp thick-walled dark basalt ring enclosure (~24 m x 20 m visually measured central cleared oval ring; detector template 18 m) forming the core of a ~50 m prehistoric hut-circle/enclosure cluster on Esri z=18 0.51 m/px imagery in Wadi Qattafi, with a striking ~55 m partitioned circular basalt wheel/enclosure visible ~90 m N in the full plate. Weathered masonry and silt-infilled floors match Neolithic/Bronze Age Black Desert architecture; zero modern concrete buildings or rectangular pens; zero registry hits (3.67 km from nearest prior tile).",
+        "plate_path": "docs/plates/CHT-MENA-907.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           4.662236,
           47.82385
         ]
@@ -561,6 +627,39 @@
         "redteam_status": "IRONCLAD_SURVIVOR",
         "redteam_reason": "Textbook prehistoric multi-cellular basalt dry-stone compound (64m x 48m, ~12-15 tightly clustered curvilinear/polygonal rooms with pale interior silt floors and crisp stacked-basalt walls) dead-center on crosshair in undisturbed Ruwayshid harra, with a companion compound ~85m SE.",
         "plate_path": "docs/plates/CHT-MENA-610.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.380678,
+          32.037309
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-MENA-909",
+        "tier": "TIER_1_IRONCLAD",
+        "tier_label": "Tier 1 · Ironclad",
+        "cleared_frozen_ironclad_gate": true,
+        "theater": "MENA_ARID",
+        "country": "Jordan",
+        "region": "Harrat al-Sham - Wadi Qattafi Far-North Compound Plain",
+        "morphology": "desert_kite",
+        "diameter_or_length_m": 26.0,
+        "width_m": 24.0,
+        "detector_template_m": 18.0,
+        "relief_amplitude_cm": 12.0,
+        "canopy_occluded": false,
+        "raw_log_bf": 14.358,
+        "calibrated_log_bf": 1.5278,
+        "posterior_prob": 0.8217,
+        "snr_sigma": 13.5,
+        "novelty_status": "UNCHARTED_CANDIDATE",
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "redteam_reason": "Sharp thick-walled dark basalt horseshoe/ring enclosure (~26 m x 24 m central stone ring opening NNW; detector template 18 m) flanked by an ~80 m x 55 m outer arc of weathered basalt cairns, wall segments, and smaller stone rings along a flat basalt spur projecting into a pale silt mudflat in Wadi Qattafi (494.6 m NNW of CHT-MENA-906). Strong S1 C-band SAR VV backscatter and VV/VH roughness contrast; zero modern tracks, zero livestock corrals, zero registry hits (4.18 km from nearest prior tile).",
+        "plate_path": "docs/plates/CHT-MENA-909.jpg"
       }
     },
     {
