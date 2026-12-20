@@ -1063,6 +1063,72 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          37.342516,
+          32.155716
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-MENA-1108",
+        "tier": "TIER_1_IRONCLAD",
+        "tier_label": "Tier 1 · Ironclad",
+        "cleared_frozen_ironclad_gate": true,
+        "theater": "MENA_ARID",
+        "country": "Jordan",
+        "region": "Harrat al-Sham - Wadi Qattafi Upper-North Shelf",
+        "morphology": "desert_kite",
+        "diameter_or_length_m": 115.0,
+        "width_m": 48.0,
+        "detector_template_m": 18.0,
+        "relief_amplitude_cm": 22.4,
+        "canopy_occluded": false,
+        "raw_log_bf": 13.771,
+        "calibrated_log_bf": 1.4375,
+        "posterior_prob": 0.8081,
+        "snr_sigma": 10.11,
+        "novelty_status": "UNCHARTED_CANDIDATE",
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "redteam_reason": "Razor-sharp multi-chambered prehistoric basalt dry-stone compound in Wadi Qattafi Upper-North Shelf (core 3 interlocking bright-floored cells extending along a ~115x48m NW-SE terraced enclosure chain, flanked by satellite circular enclosures N and SE). Zero modern interference or tracks in natural-color view; relief=22.4cm.",
+        "plate_path": "docs/plates/CHT-MENA-1108.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.412597,
+          31.807171
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-MENA-1109",
+        "tier": "TIER_1_IRONCLAD",
+        "tier_label": "Tier 1 · Ironclad",
+        "cleared_frozen_ironclad_gate": true,
+        "theater": "MENA_ARID",
+        "country": "Jordan",
+        "region": "Harrat al-Sham - Jabal Qurma East-Northeast Shelf",
+        "morphology": "arid_stone_enclosure",
+        "diameter_or_length_m": 42.0,
+        "width_m": 26.0,
+        "detector_template_m": 18.0,
+        "relief_amplitude_cm": 21.6,
+        "canopy_occluded": false,
+        "raw_log_bf": 13.762,
+        "calibrated_log_bf": 1.4361,
+        "posterior_prob": 0.8079,
+        "snr_sigma": 12.68,
+        "novelty_status": "UNCHARTED_CANDIDATE",
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "redteam_reason": "Textbook isolated 4-cell dry-stone basalt enclosure compound on Jabal Qurma East-Northeast Shelf (~42x26m N-S figure-eight/dumbbell plan with thick dark collapsed basalt walls and bright silt floors). Zero modern tracks, fences, or corrals in natural-color view; relief=21.6cm.",
+        "plate_path": "docs/plates/CHT-MENA-1109.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           2.915039,
           49.3841
         ]
@@ -1386,6 +1452,39 @@
         "redteam_status": "IRONCLAD_SURVIVOR",
         "redteam_reason": "Museum-grade dense multi-cellular prehistoric basalt house/compound complex (~84 m x 68 m) crowning a dark basalt knoll at the Wisad Pools qa rim. Shows ~10-14 crisp bright cleared oval/polygonal courtyard cells ringed by massive dark stacked-basalt walls on Esri z=18 (0.51 m/px) optical. Zero modern tracks or registry hits.",
         "plate_path": "docs/plates/CHT-MENA-1010.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.348068,
+          32.153849
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-MENA-1120",
+        "tier": "TIER_1_IRONCLAD",
+        "tier_label": "Tier 1 · Ironclad",
+        "cleared_frozen_ironclad_gate": true,
+        "theater": "MENA_ARID",
+        "country": "Jordan",
+        "region": "Harrat al-Sham - Wadi Qattafi Upper-North Shelf",
+        "morphology": "arid_stone_enclosure",
+        "diameter_or_length_m": 145.0,
+        "width_m": 85.0,
+        "detector_template_m": 18.0,
+        "relief_amplitude_cm": 29.4,
+        "canopy_occluded": false,
+        "raw_log_bf": 12.94,
+        "calibrated_log_bf": 1.3095,
+        "posterior_prob": 0.7874,
+        "snr_sigma": 10.44,
+        "novelty_status": "UNCHARTED_CANDIDATE",
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "redteam_reason": "Massive museum-grade agglutinated prehistoric basalt honeycomb settlement (~145x85m NW-SE footprint, 20+ interlocking stone-walled circular/polygonal rooms and courtyards with bright silt floors) crowning a Wadi Qattafi Upper-North Shelf ridge (~562m ESE of CHT-MENA-1108). Zero modern interference; strong SAR roughness contrast; relief=29.4cm.",
+        "plate_path": "docs/plates/CHT-MENA-1120.jpg"
       }
     },
     {

@@ -144,11 +144,43 @@ Every outreach letter in `outreach/emails/` adheres to strict archaeological eth
 | **University of Aberdeen — Archaeology** | Prof. Gordon Noble | Digital archaeology, landscape mapping, Neolithic/Bronze Age & Pictish monuments | `g.noble@abdn.ac.uk` |
 | **University of Edinburgh — HCA** | Prof. Ian Ralston | Abercromby Professor of Later European Prehistory (Scottish hillforts & enclosures) | `Ian.Ralston@ed.ac.uk` |
 
+### 14. Norway — Østfold & Rogaland Bare-Earth LiDAR (`NORWAY_HOYDEDATA_1M`)
+| Institution | Contact / Team | Focus | Verified Email / Portal |
+|---|---|---|---|
+| **Riksantikvaren** | National Secretariat (Postmottak) | National cultural heritage directorate & archaeology policy | `postmottak@ra.no` · [riksantikvaren.no](https://www.riksantikvaren.no) |
+| **University of Oslo — Museum of Cultural History (KHM)** | Postmottak / Dept. of Archaeology | Archaeological collections, finds & Eastern Norway research | `postmottak@khm.uio.no` · [uio.no](https://www.uio.no/) |
+| **NIKU (Norwegian Inst. for Cultural Heritage Research)** | Digital Archaeology (Head: Knut Paasche) / Desk | Digital archaeology, remote sensing & LiDAR prospection | `post@niku.no` · [niku.no](https://www.niku.no/) |
+
+### 15. Austria (Tirol) — Inn Valley, Mieming & Seefeld Bare-Earth LiDAR (`AUSTRIA_TIROL_DGM_0.5M`)
+| Institution | Contact / Team | Focus | Verified Email / Portal |
+|---|---|---|---|
+| **Bundesdenkmalamt (BDA) — Landeskonservatorat Tirol** | Landeskonservatorat für Tirol | Federal Monuments Authority regional office (Innsbruck) | `tirol@bda.gv.at` · [bda.gv.at](https://www.bda.gv.at/) |
+| **Bundesdenkmalamt (BDA) — Archäologie Tirol** | Mag. Johannes Pöll | Archaeological heritage management in Tyrol | `johannes.poell@bda.gv.at` |
+| **Universität Innsbruck — Institut für Archäologien** | Institute Secretariat | Alpine, prehistoric & provincial Roman archaeology | `Archaeologien@uibk.ac.at` · [uibk.ac.at/archaeologien](https://www.uibk.ac.at/archaeologien/) |
+
+### 16. Canada — Ontario, Quebec & PEI Bare-Earth LiDAR (`CANADA_HRDEM_1M`)
+| Institution | Contact / Team | Focus | Verified Email / Portal |
+|---|---|---|---|
+| **Ontario Ministry of Citizenship & Multiculturalism** | Archaeology Program Unit | Archaeological licensing, reporting & public register | `archaeology@ontario.ca` · [ontario.ca](https://www.ontario.ca/) |
+| **Canadian Museum of History** | Research Centre / Archaeology Collections | National collections research & consultation | `ResearchCentre@historymuseum.ca` / `artefacts@historymuseum.ca` |
+| **University of Toronto** | The Archaeology Centre | Interdisciplinary archaeological & landscape studies | `archaeology@utoronto.ca` / `anthropology.inquiries@utoronto.ca` |
+| **McMaster University** | Dept. of Anthropology (Archaeology) | Anthropological archaeology & labs | `anthdep@mcmaster.ca` |
+| **Western University** | Dr. Lisa Hodgetts (Chair, Anthropology) | Archaeology & bioarchaeology in Ontario/northern Canada | `lisa.hodgetts@uwo.ca` / `anthro-ugrad-office@uwo.ca` |
+
+### 17. New Zealand — Northland, Waikato, Bay of Plenty & Taranaki (`NZ_LINZ_DEM_1M`)
+| Institution | Contact / Team | Focus | Verified Email / Portal |
+|---|---|---|---|
+| **Heritage New Zealand Pouhere Taonga** | National Office Enquiries | National heritage agency & archaeological authorities | `information@heritage.org.nz` · [heritage.org.nz](https://www.heritage.org.nz) |
+| **Heritage New Zealand Pouhere Taonga** | Northern & Central Regional Offices | Northland, Auckland, Bay of Plenty & Central NI authorities | `infonorthern@heritage.org.nz` / `infocentral@heritage.org.nz` |
+| **Heritage New Zealand Pouhere Taonga** | Southern & Deep South Regional Offices | Canterbury, West Coast, Otago & Southland authorities | `infosouthern@heritage.org.nz` / `infodeepsouth@heritage.org.nz` |
+| **University of Otago** | Assoc. Prof. Tim Thomas (Head, Anth. & Arch.) | New Zealand & Pacific archaeology programme | `tim.thomas@otago.ac.nz` / `anthropology@otago.ac.nz` |
+| **University of Auckland** | Assoc. Prof. Rebecca Phillipps & Prof. Simon Holdaway | Archaeology specialisation & landscape archaeology | `rebecca.phillipps@auckland.ac.nz` / `sj.holdaway@auckland.ac.nz` |
+
 ---
 
 ## Tailored, Ready-to-Send Outreach Emails (`outreach/emails/`)
 
-All **13** theater outreach letters are finalized for **CHTHONOS v3.1 ("Operation New Horizons")** with exact coordinates, dimensions, relief metrics, Platt posterior probabilities, live GitHub Pages links, direct GeoJSON downloads, the Illustrated Executive PDF Dossier link, and honest scientific caveats:
+All **17** theater outreach letters are ready for **CHTHONOS v3.5–v3.6** with exact coordinates, dimensions, relief metrics, Platt posterior probabilities, live GitHub Pages links, direct GeoJSON downloads, the Illustrated Executive PDF Dossier link, and honest scientific caveats (including transparent zero-FP null results in Brandenburg, Norway, Austria/Tirol, Canada, and New Zealand):
 
 1. [01_uk_england_historic_england_and_universities.md](emails/01_uk_england_historic_england_and_universities.md) — **UK / England** (`3` Ironclad: `CHT-UK-034`, `CHT-UK-036`, `CHT-UK-029`) → Historic England Aerial Investigation & Mapping / NHLE + Bradford, York, Exeter
 2. [02_netherlands_rce_utrecht_leiden_heritage_quest.md](emails/02_netherlands_rce_utrecht_leiden_heritage_quest.md) — **Netherlands / Veluwe** (`6` Ironclad: `CHT-NL-003`, `CHT-NL-004`, `CHT-NL-015`, `CHT-NL-014`, `CHT-NL-112`, **+ v2.1 `CHT-NL-203`**) → Utrecht (*Constructing the Limes*), Leiden (Digital Archaeology), *Erfgoed Gezocht* / Erfgoed Gelderland, RCE
@@ -163,4 +195,8 @@ All **13** theater outreach letters are finalized for **CHTHONOS v3.1 ("Operatio
 11. [11_france_inrap_drac_cnrs.md](emails/11_france_inrap_drac_cnrs.md) — **France (IGN LiDAR HD 0.5m)** (`5` Verified Discoveries across Forêt de Haguenau, Compiègne, Haye & Châtillon) → INRAP, DRAC/SRA Bourgogne-Franche-Comté & Grand Est, CNRS Chrono-environnement Besançon, UMR 7044 Archimède Strasbourg
 12. [12_germany_brandenburg_bldam.md](emails/12_germany_brandenburg_bldam.md) — **Germany (Brandenburg — LGB 1m DGM1)** *(`10.27 km²`, `0` Ironclad honest scientific null — 9/9 Wave 8 candidates ruthlessly killed as Weichselian kettle holes / forestry grids)* → BLDAM (Prof. Dr. Franz Schopper, Dipl. Prähist. Jens May, Dr. Rainer Kossian), Freie Universität Berlin (Prof. Dr. Henny Piezonka)
 13. [13_scotland_hes_universities.md](emails/13_scotland_hes_universities.md) — **Scotland (SRSP 1m Bare-Earth LiDAR)** *(NEW THEATER 13! `15.36 km²`, `1` Tier-1 Ironclad `CHT-SC-004` Scottish Borders 16m×15m sub-canopy round barrow/cairn + Hold `CHT-SC-008`, `84.6%` kill rate)* → Historic Environment Scotland (Trove/Canmore Archives & NCAP), University of Glasgow (Dr. Tessa Poller, Prof. Michael Given), University of Aberdeen (Prof. Gordon Noble), University of Edinburgh (Prof. Ian Ralston)
+14. [14_norway_riksantikvaren_uio.md](emails/14_norway_riksantikvaren_uio.md) — **Norway (Høydedata 1m DTM)** *(`5.04 km²`, `14/18` tiles, `0` Ironclad honest zero-FP null — `3/3` Stage-3 audited & killed: åkerholme, graded pad, farm trackway)* → Riksantikvaren, University of Oslo (KHM), NIKU
+15. [15_austria_bda_tirol_innsbruck.md](emails/15_austria_bda_tirol_innsbruck.md) — **Austria / Tirol (Land Tirol 0.5m DGM)** *(`2.835 km²`, `14/14` tiles, `0` Ironclad honest zero-FP null — `0` passed Stage-3)* → BDA Landeskonservatorat Tirol, Mag. Johannes Pöll (Archäologie Tirol), Universität Innsbruck Institut für Archäologien
+16. [16_canada_ontario_nrcan_universities.md](emails/16_canada_ontario_nrcan_universities.md) — **Canada (NRCan HRDEM 1m DTM)** *(`5.04 km²`, `14/17` tiles, `0` Ironclad honest zero-FP null — `6/6` Stage-3 audited & killed: shelterbelts, drainage channels, farm corner, glacial hummock, fluvial lobe)* → Ontario Ministry of Citizenship & Multiculturalism, Canadian Museum of History, Univ. of Toronto, McMaster, Western
+17. [17_nz_heritage_nz_universities.md](emails/17_nz_heritage_nz_universities.md) — **New Zealand (LINZ 1m DEM)** *(`2.876 km²`, `8/24` tiles passed terrain gate, `0` Ironclad honest zero-FP null — `2/2` Stage-3 audited & killed: residential homestead, stream gully)* → Heritage New Zealand Pouhere Taonga, University of Otago, University of Auckland
 

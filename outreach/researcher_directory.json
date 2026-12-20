@@ -696,6 +696,165 @@
           "verification_source": "ed.ac.uk"
         }
       ]
+    },
+    {
+      "theater_id": "NORWAY_HOYDEDATA_1M",
+      "theater_name": "Norway — Østfold & Rogaland Bare-Earth LiDAR (Kartverket / Høydedata 1m DTM)",
+      "contacts": [
+        {
+          "organization": "Riksantikvaren (Directorate for Cultural Heritage, Norway)",
+          "contact_name": "National Secretariat (Postmottak)",
+          "role": "National cultural heritage directorate overseeing archaeology policy, guidelines, and national heritage records",
+          "email": "postmottak@ra.no",
+          "portal_url": "https://www.riksantikvaren.no",
+          "verification_source": "riksantikvaren.no"
+        },
+        {
+          "organization": "University of Oslo — Museum of Cultural History (Kulturhistorisk museum)",
+          "contact_name": "Postmottak / Department of Archaeology",
+          "role": "National university museum managing archaeological collections, finds, and regional research across Eastern Norway",
+          "email": "postmottak@khm.uio.no",
+          "portal_url": "https://www.uio.no/",
+          "verification_source": "uio.no"
+        },
+        {
+          "organization": "NIKU — Norwegian Institute for Cultural Heritage Research",
+          "contact_name": "Digital Archaeology Department (Head: Knut Paasche) / Main Desk",
+          "role": "National heritage research institute specializing in digital archaeology, remote sensing, and geophysical/LiDAR prospection",
+          "email": "post@niku.no",
+          "portal_url": "https://www.niku.no/",
+          "verification_source": "niku.no"
+        }
+      ]
+    },
+    {
+      "theater_id": "AUSTRIA_TIROL_DGM_0.5M",
+      "theater_name": "Austria (Tirol) — Inn Valley, Mieming & Seefeld Bare-Earth LiDAR (Land Tirol DGM 0.5m)",
+      "contacts": [
+        {
+          "organization": "Bundesdenkmalamt (BDA) — Landeskonservatorat für Tirol",
+          "contact_name": "Landeskonservatorat für Tirol",
+          "role": "Federal Monuments Authority regional office for Tyrol (Burggraben 31, 6020 Innsbruck)",
+          "email": "tirol@bda.gv.at",
+          "portal_url": "https://www.bda.gv.at/",
+          "verification_source": "bda.gv.at"
+        },
+        {
+          "organization": "Bundesdenkmalamt (BDA) — Archäologie Tirol",
+          "contact_name": "Mag. Johannes Pöll",
+          "role": "Archaeological heritage authority contact for Tyrol (Inn Valley and Alpine regions)",
+          "email": "johannes.poell@bda.gv.at",
+          "portal_url": "https://www.bda.gv.at/",
+          "verification_source": "bda.gv.at"
+        },
+        {
+          "organization": "Universität Innsbruck — Institut für Archäologien",
+          "contact_name": "Institute Secretariat",
+          "role": "Alpine, prehistoric, and provincial Roman archaeology teaching and landscape research",
+          "email": "Archaeologien@uibk.ac.at",
+          "portal_url": "https://www.uibk.ac.at/archaeologien/",
+          "verification_source": "uibk.ac.at"
+        }
+      ]
+    },
+    {
+      "theater_id": "CANADA_HRDEM_1M",
+      "theater_name": "Canada — Ontario, Quebec & PEI Bare-Earth LiDAR (NRCan HRDEM 1m DTM)",
+      "contacts": [
+        {
+          "organization": "Ontario Ministry of Citizenship and Multiculturalism — Archaeology Program Unit",
+          "contact_name": "Archaeology Program Unit",
+          "role": "Ontario archaeological licensing, reporting, and the Ontario Public Register of Archaeological Reports",
+          "email": "archaeology@ontario.ca",
+          "portal_url": "https://www.ontario.ca/",
+          "verification_source": "ontario.ca / gov.on.ca"
+        },
+        {
+          "organization": "Canadian Museum of History — Canadian History Research Centre",
+          "contact_name": "Research Centre / Archaeology Collections",
+          "role": "National archaeology collections research, consultation, and artifact records",
+          "email": "ResearchCentre@historymuseum.ca",
+          "secondary_email": "artefacts@historymuseum.ca",
+          "portal_url": "https://www.historymuseum.ca/",
+          "verification_source": "historymuseum.ca"
+        },
+        {
+          "organization": "University of Toronto — The Archaeology Centre",
+          "contact_name": "Archaeology Centre Office",
+          "role": "Interdisciplinary archaeological research and landscape studies in Ontario and beyond",
+          "email": "archaeology@utoronto.ca",
+          "secondary_email": "anthropology.inquiries@utoronto.ca",
+          "portal_url": "https://archaeology.utoronto.ca/",
+          "verification_source": "utoronto.ca"
+        },
+        {
+          "organization": "McMaster University — Department of Anthropology",
+          "contact_name": "Department Office (Anthropological Archaeology)",
+          "role": "Anthropological archaeology programs, labs, and Great Lakes / global landscape research",
+          "email": "anthdep@mcmaster.ca",
+          "portal_url": "https://www.anthropology.mcmaster.ca/",
+          "verification_source": "mcmaster.ca"
+        },
+        {
+          "organization": "Western University — Department of Anthropology",
+          "contact_name": "Dr. Lisa Hodgetts (Department Chair)",
+          "role": "Department Chair; archaeology and bioarchaeology research streams in Ontario and northern Canada",
+          "email": "lisa.hodgetts@uwo.ca",
+          "secondary_email": "anthro-ugrad-office@uwo.ca",
+          "portal_url": "https://anthropology.uwo.ca/",
+          "verification_source": "uwo.ca"
+        }
+      ]
+    },
+    {
+      "theater_id": "NZ_LINZ_DEM_1M",
+      "theater_name": "New Zealand — Northland, Waikato, Bay of Plenty & Taranaki Bare-Earth LiDAR (LINZ 1m DEM)",
+      "contacts": [
+        {
+          "organization": "Heritage New Zealand Pouhere Taonga — National Office",
+          "contact_name": "National Office Enquiries",
+          "role": "National heritage agency overseeing archaeological authorities and site protection across Aotearoa New Zealand",
+          "email": "information@heritage.org.nz",
+          "portal_url": "https://www.heritage.org.nz",
+          "verification_source": "heritage.org.nz"
+        },
+        {
+          "organization": "Heritage New Zealand Pouhere Taonga — Northern & Central Regions",
+          "contact_name": "Northern & Central Regional Offices",
+          "role": "Regional archaeological authority management (Northland, Auckland, Coromandel, Bay of Plenty, Central North Island)",
+          "email": "infonorthern@heritage.org.nz",
+          "secondary_email": "infocentral@heritage.org.nz",
+          "portal_url": "https://www.heritage.org.nz",
+          "verification_source": "heritage.org.nz"
+        },
+        {
+          "organization": "Heritage New Zealand Pouhere Taonga — Southern & Deep South Regions",
+          "contact_name": "Southern & Deep South Regional Offices",
+          "role": "Regional archaeological authority management (Canterbury, West Coast, Otago, Southland)",
+          "email": "infosouthern@heritage.org.nz",
+          "secondary_email": "infodeepsouth@heritage.org.nz",
+          "portal_url": "https://www.heritage.org.nz",
+          "verification_source": "herengaanuku.govt.nz / heritage.org.nz"
+        },
+        {
+          "organization": "University of Otago — Programme of Anthropology and Archaeology",
+          "contact_name": "Assoc. Prof. Tim Thomas (Head of Programme)",
+          "role": "Archaeology and Pacific/New Zealand landscape heritage research programme",
+          "email": "tim.thomas@otago.ac.nz",
+          "secondary_email": "anthropology@otago.ac.nz",
+          "portal_url": "https://www.otago.ac.nz/",
+          "verification_source": "otago.ac.nz"
+        },
+        {
+          "organization": "University of Auckland — School of Social Sciences (Archaeology)",
+          "contact_name": "Assoc. Prof. Rebecca Phillipps (Specialisation Leader)",
+          "role": "Archaeology & Anthropology specialisation; New Zealand/Pacific landscape archaeology and digital methods",
+          "email": "rebecca.phillipps@auckland.ac.nz",
+          "secondary_email": "sj.holdaway@auckland.ac.nz",
+          "portal_url": "https://www.auckland.ac.nz/",
+          "verification_source": "auckland.ac.nz"
+        }
+      ]
     }
   ]
 }
