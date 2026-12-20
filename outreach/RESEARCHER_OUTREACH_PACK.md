@@ -1,9 +1,15 @@
-# CHTHONOS v3.1 ("Operation New Horizons") — Verified Archaeological Researcher Outreach Pack
+# CHTHONOS v4.0 ("Operation Eight Hundred") — Verified Archaeological Researcher Outreach Pack
 
 **Investigator:** Michael Sechrest  
 **Live Discovery Portal:** [https://mjsechrest2.github.io/chthonos-archaeological-forensics/](https://mjsechrest2.github.io/chthonos-archaeological-forensics/)  
 **Repository & Open GIS Packages:** [https://github.com/mjsechrest2/chthonos-archaeological-forensics](https://github.com/mjsechrest2/chthonos-archaeological-forensics)  
-**Directory Verified:** 2026-12-14 (100% live institutional/academic contacts; zero fabricated addresses)
+**Directory Verified:** 2026-12-20 (`19` theaters, `96` verified institutional/academic contacts in `outreach/researcher_directory.json`; zero fabricated addresses)
+
+### v4.0 Headline Statistics ("Operation Eight Hundred")
+- **Verified Discoveries:** **72** (`69` Tier-1 Ironclad + `3` Tier-2 Visual Priority)
+- **Total Screened Area:** **830.43 km²** across **1,358 tiles** and **19 global theaters**
+- **Red-Team Falsification Kill Rate:** **769 / 861 = 89.3%** (100% manual visual inspection)
+- **Open-Literature Novelty Cross-Match (6-lang Wikipedia + Wikidata, 67 sites):** **0 / 67 (0.0%) direct hits ≤150 m**; **56 / 67 (83.6%) completely unrecorded >500 m** (`42/67` zero hits within 1,000 m)
 
 ---
 
@@ -180,16 +186,16 @@ Every outreach letter in `outreach/emails/` adheres to strict archaeological eth
 
 ## Tailored, Ready-to-Send Outreach Emails (`outreach/emails/`)
 
-All **17** theater outreach letters are ready for **CHTHONOS v3.5–v3.6** with exact coordinates, dimensions, relief metrics, Platt posterior probabilities, live GitHub Pages links, direct GeoJSON downloads, the Illustrated Executive PDF Dossier link, and honest scientific caveats (including transparent zero-FP null results in Brandenburg, Norway, Austria/Tirol, Canada, and New Zealand):
+All **19** theater outreach letters are synced for **CHTHONOS v4.0 ("Operation Eight Hundred")** (**72 verified discoveries: 69 T1 + 3 T2**, **830.43 km²**, **1,358 tiles**, **19 theaters**, **769/861 = 89.3% kill rate**, **0/67 = 0.0% ≤150 m** & **56/67 = 83.6% >500 m** novelty cross-match) with exact coordinates, dimensions, relief metrics, Platt posterior probabilities, live GitHub Pages links, direct GeoJSON downloads, and honest scientific caveats (including transparent zero-FP null results and provisional-hold flagging):
 
 1. [01_uk_england_historic_england_and_universities.md](emails/01_uk_england_historic_england_and_universities.md) — **UK / England** (`3` Ironclad: `CHT-UK-034`, `CHT-UK-036`, `CHT-UK-029`) → Historic England Aerial Investigation & Mapping / NHLE + Bradford, York, Exeter
-2. [02_netherlands_rce_utrecht_leiden_heritage_quest.md](emails/02_netherlands_rce_utrecht_leiden_heritage_quest.md) — **Netherlands / Veluwe** (`6` Ironclad: `CHT-NL-003`, `CHT-NL-004`, `CHT-NL-015`, `CHT-NL-014`, `CHT-NL-112`, **+ v2.1 `CHT-NL-203`**) → Utrecht (*Constructing the Limes*), Leiden (Digital Archaeology), *Erfgoed Gezocht* / Erfgoed Gelderland, RCE
+2. [02_netherlands_rce_utrecht_leiden_heritage_quest.md](emails/02_netherlands_rce_utrecht_leiden_heritage_quest.md) — **Netherlands / Veluwe & Noord-Brabant** (`8` Verified: `7` T1 + `1` T2 `CHT-NL-112`, **+ v4.0 provisional hold `CHT-NL-915` `BF=16.69` [not Ironclad]**) → Utrecht (*Constructing the Limes*), Leiden (Digital Archaeology), *Erfgoed Gezocht* / Erfgoed Gelderland, RCE
 3. [03_switzerland_cantonal_archaeology_bern_zurich.md](emails/03_switzerland_cantonal_archaeology_bern_zurich.md) — **Switzerland / Plateau** (`3` Ironclad: `CHT-CH-025`, `CHT-CH-019`, `CHT-CH-028` + Hold `CHT-CH-024`) → ADB Bern, Kantonsarchäologie Zürich, Archäologie Schweiz, Aargau, Thurgau, Vaud, Basel, Bern
 4. [04_united_states_alabama_oar_chaco_cast.md](emails/04_united_states_alabama_oar_chaco_cast.md) — **United States** (`2` Ironclad: `CHT-US-024` Hale Co., AL & `CHT-US-019` Sandoval Co., NM) → Univ. of Alabama OAR (Moundville), Chaco Research Archive (UVA), CAST, AAS, OHC, ISAS, OSA-UK, LA DCRT, TDEC
-5. [05_arid_mena_eamena_apaame_aaksa.md](emails/05_arid_mena_eamena_apaame_aaksa.md) — **Arid MENA** (`10` Verified: `CHT-MENA-002`, `CHT-MENA-027`, `CHT-MENA-014`, `CHT-MENA-104`, `CHT-MENA-202`, `CHT-MENA-215`, **+ v3.1 `CHT-MENA-605`, `CHT-MENA-610`, `CHT-MENA-612`, `CHT-MENA-615`** Jordanian Black Desert basalt compounds & ring enclosure) → Oxford EAMENA, APAAME, UWA AAKSA, Harvard
+5. [05_arid_mena_eamena_apaame_aaksa.md](emails/05_arid_mena_eamena_apaame_aaksa.md) — **Arid MENA** (`44` Verified: `43` T1 + `1` T2, **incl. 9 new v3.9–v4.0 Jordan T1 sites: `CHT-MENA-1403`, `1405`, `1413`, `1414`, `1502`, `1503`, `1505`, `1520`, `1521`**) → Oxford EAMENA, APAAME, UWA AAKSA, Harvard
 6. [06_south_america_geopacha_yamagata_chile.md](emails/06_south_america_geopacha_yamagata_chile.md) — **South America / Andes** (`0` Ironclad honest null + `1` Provisional Hold `CHT-SA-050`) → GeoPACHA (Vanderbilt & Brown), Yamagata University Institute of Nasca, UTA MASMA & CMN Chile
 7. [07_germany_nrw_lvr_lwl.md](emails/07_germany_nrw_lvr_lwl.md) — **Germany (NRW)** (`2` Ironclad: `CHT-DE-013` Senne Augustdorf 34m Plaggengrabhügel + **v2.1 `CHT-DE-204`** Wahner Heide twin barrow pair) → LVR-Amt für Bodendenkmalpflege im Rheinland, LWL-Archäologie für Westfalen, Bochum, Bonn, Cologne
-8. [08_belgium_flanders_oe_ugent.md](emails/08_belgium_flanders_oe_ugent.md) — **Belgium (Flanders)** (`1` Ironclad: `CHT-BE-008` Ravels Wolfsdonk 96m×80m rounded-corner bank-and-ditch enclosure + Hold `CHT-BE-007`) → Agentschap Onroerend Erfgoed (CAI), Ghent University (UGent)
+8. [08_belgium_flanders_oe_ugent.md](emails/08_belgium_flanders_oe_ugent.md) — **Belgium (Flanders)** (`1` Tier-2 Verified: `CHT-BE-008` Ravels Wolfsdonk 96m×80m enclosure, **+ v4.0 provisional hold `CHT-BE-213` `BF=17.41` [not Ironclad]** + Hold `CHT-BE-007`) → Agentschap Onroerend Erfgoed (CAI), Ghent University (UGent)
 9. [09_wales_rcahmw_heneb_cadw.md](emails/09_wales_rcahmw_heneb_cadw.md) — **Wales** (`2` Ironclad: `CHT-WA-011` Anglesey ring-ditch barrow + **v2.1 `CHT-WA-202`** Gower Fairwood Common 14m `+150cm` ring-ditched barrow) → RCAHMW (Coflein / Aerial Survey), Heneb (Trust for Welsh Archaeology), Cadw
 10. [10_estonia_muinsuskaitseamet_tartu.md](emails/10_estonia_muinsuskaitseamet_tartu.md) — **Estonia** (`1` Ironclad: `CHT-EE-010` Saaremaa Kaarma 80m×65m dry-stone enclosure & central cairn + Holds `CHT-EE-015`, `CHT-EE-201`) → Muinsuskaitseamet, University of Tartu Institute of History & Archaeology
 11. [11_france_inrap_drac_cnrs.md](emails/11_france_inrap_drac_cnrs.md) — **France (IGN LiDAR HD 0.5m)** (`5` Verified Discoveries across Forêt de Haguenau, Compiègne, Haye & Châtillon) → INRAP, DRAC/SRA Bourgogne-Franche-Comté & Grand Est, CNRS Chrono-environnement Besançon, UMR 7044 Archimède Strasbourg
@@ -199,4 +205,6 @@ All **17** theater outreach letters are ready for **CHTHONOS v3.5–v3.6** with 
 15. [15_austria_bda_tirol_innsbruck.md](emails/15_austria_bda_tirol_innsbruck.md) — **Austria / Tirol (Land Tirol 0.5m DGM)** *(`2.835 km²`, `14/14` tiles, `0` Ironclad honest zero-FP null — `0` passed Stage-3)* → BDA Landeskonservatorat Tirol, Mag. Johannes Pöll (Archäologie Tirol), Universität Innsbruck Institut für Archäologien
 16. [16_canada_ontario_nrcan_universities.md](emails/16_canada_ontario_nrcan_universities.md) — **Canada (NRCan HRDEM 1m DTM)** *(`5.04 km²`, `14/17` tiles, `0` Ironclad honest zero-FP null — `6/6` Stage-3 audited & killed: shelterbelts, drainage channels, farm corner, glacial hummock, fluvial lobe)* → Ontario Ministry of Citizenship & Multiculturalism, Canadian Museum of History, Univ. of Toronto, McMaster, Western
 17. [17_nz_heritage_nz_universities.md](emails/17_nz_heritage_nz_universities.md) — **New Zealand (LINZ 1m DEM)** *(`2.876 km²`, `8/24` tiles passed terrain gate, `0` Ironclad honest zero-FP null — `2/2` Stage-3 audited & killed: residential homestead, stream gully)* → Heritage New Zealand Pouhere Taonga, University of Otago, University of Auckland
+18. [18_poland_nid_uw_amu.md](emails/18_poland_nid_uw_amu.md) — **Poland (GUGiK NMT 1m DTM)** *(live WCS 2.0.1 connector verified; collaboration & AZP cross-check offer)* → NID, University of Warsaw, Adam Mickiewicz University (Poznań)
+19. [19_spain_csic_incipit_ign.md](emails/19_spain_csic_incipit_ign.md) — **Spain (CNIG/IGN MDT 2m/5m)** *(live WCS 2.0.1 connector verified; collaboration & Carta Arqueológica offer)* → INCIPIT-CSIC, IGN/CNIG PNOA-LiDAR, UCM, Universidad de León
 

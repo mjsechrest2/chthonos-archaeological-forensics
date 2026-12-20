@@ -1,9 +1,9 @@
 To: s.l.m.stevens@uu.nl; w.b.verschoof@arch.leidenuniv.nl; e.kaptijn@erfgoedgelderland.nl; info@cultureelerfgoed.nl
-Subject: Open PDOK AHN4 0.5m LiDAR Candidate Pack (CHTHONOS v3.3): 8 Visually Verified Uncharted Structures for Heritage Cross-Check
+Subject: Open PDOK AHN4 0.5m LiDAR Candidate Pack (CHTHONOS v4.0): 8 Visually Verified Uncharted Structures + 1 Provisional Hold for Heritage Cross-Check
 
 Dear Dr. Stevens, Dr. Verschoof-van der Vaart, Dr. Kaptijn, and RCE Archaeological Heritage Team,
 
-I am writing to share an updated, openly reproducible multi-modal remote-sensing package from **CHTHONOS v3.3 ("Operation Half-Thousand")**, an open-source archaeological forensics engine combining national bare-earth LiDAR and orbital optical/SAR data.
+I am writing to share an updated, openly reproducible multi-modal remote-sensing package from **CHTHONOS v4.0 ("Operation Eight Hundred")**, an open-source archaeological forensics engine combining national bare-earth LiDAR and orbital optical/SAR data.
 
 - **Live Interactive Discovery Portal & Evidence Plates:** https://mjsechrest2.github.io/chthonos-archaeological-forensics/
 - **Illustrated Executive PDF Dossier (v3.3):** https://mjsechrest2.github.io/chthonos-archaeological-forensics/data/CHTHONOS_v3_3_Discovery_Dossier.pdf
@@ -11,10 +11,10 @@ I am writing to share an updated, openly reproducible multi-modal remote-sensing
 - **140-Site Blind Validation Controls (CSV):** https://mjsechrest2.github.io/chthonos-archaeological-forensics/data/chthonos_blind_validation_140.csv
 - **Theater Forensic Dossier:** https://github.com/mjsechrest2/chthonos-archaeological-forensics/blob/main/dossiers/netherlands_veluwe_dossier.md
 
-### Summary of PDOK AHN4 0.5m LiDAR Screening & Blind Validation (CHTHONOS v3.3)
-Using open **PDOK AHN4 0.5m LiDAR** fused with multi-temporal Sentinel-2 L2A, Sentinel-1 RTC SAR, and sub-meter optical imagery, **CHTHONOS v3.3 ("Operation Half-Thousand")** screened **39.62 km² across 120 tiles** in this theater (part of **536.33 km² across 13 global theaters**). All scoring weights and Platt calibration parameters were frozen prior to discovery and validated on a **140-site 12-theater blind control benchmark** (combined ROC-AUC **0.8979**, 70-site zero-tuning out-of-sample ROC-AUC **0.9200**, 0.0% [0/26] calibration modern-infrastructure FPR).
+### Summary of PDOK AHN4 0.5m LiDAR Screening & Blind Validation (CHTHONOS v4.0)
+Using open **PDOK AHN4 0.5m LiDAR** fused with multi-temporal Sentinel-2 L2A, Sentinel-1 RTC SAR, and sub-meter optical imagery, **CHTHONOS v4.0 ("Operation Eight Hundred")** spans **830.43 km² across 1,358 tiles and 19 global theaters** (**72 verified discoveries: 69 Tier-1 + 3 Tier-2**, **769/861 = 89.3% kill rate**). All scoring weights and Platt calibration parameters were frozen prior to discovery and validated on a **140-site 12-theater blind control benchmark** (combined ROC-AUC **0.8979**, 70-site zero-tuning out-of-sample ROC-AUC **0.9200**, 0.0% [0/26] calibration modern-infrastructure FPR). In our v4.0 6-language Wikipedia + Wikidata novelty cross-match (`67` sites evaluated), **0/67 (0.0%)** had a direct hit ≤150 m and **56/67 (83.6%)** were completely unrecorded >500 m.
 
-Following open-registry screening (Wikidata + OpenStreetMap) and **100% manual visual Red-Team falsification** of **79 6-panel forensic plates** (**68 rejected = 86.1% kill rate**; 3 provisional holds), **8 candidates** survived as **Visually Verified Uncharted Archaeological Candidates**:
+Following open-registry screening (Wikidata + OpenStreetMap) and **100% manual visual Red-Team falsification** of **79 6-panel forensic plates** (**68 rejected = 86.1% kill rate**; plus provisional holds), **8 candidates** survived as **Visually Verified Uncharted Archaeological Candidates**, and **1 high-scoring v4.0 barrow candidate (`CHT-NL-915`)** is flagged below as **PROVISIONAL HOLD (not Ironclad)**:
 
 1. **`CHT-NL-003` (Tier 1 · Ironclad) — Gelderland - Veluwe (Hoog Buurlo / Radio Kootwijk Woods)**
    - **Coordinates (WGS84):** `52.16954, 5.87810`
@@ -56,10 +56,16 @@ Following open-registry screening (Wikidata + OpenStreetMap) and **100% manual v
    - **Morphology & Metrics:** Open/exposed barrow mound (`30 m × 30 m`, raw log BF `11.68`, Platt `P = 75.3%`). Visual audit (0.5m AHN4 VAT/SLRM/SVF + Optical + S2): museum-textbook ~30m circular leveled burial barrow (+26cm symmetric dome in both E-W and N-S profiles, Sym=0.95, SNR=5.68sigma) encircled by a continuous -12cm circular ring-ditch (~45m outer diameter) in flat open Veluwe meadow near Wolfheze; zero Wikidata/OSM overlap.
    - **6-Panel Evidence Plate:** https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-NL-112.jpg
 
-### Honest Scientific Caveats & Archis Verification Request
-All five features are strictly presented as **Candidate Uncharted Archaeological Structures**. Because our automated novelty filter only accesses public open datasets (Wikidata/OSM) and does not query the restricted national **Archis** database or internal *Heritage Quest* citizen-science inventories, some or all of these five Veluwe earthworks may already be known in Archis/AMK or prove upon field check to be historic charcoal kilns, forestry features, or drift-sand formations.
+### v4.0 Provisional Hold Candidate (NOT Ironclad — Ground-Truth Verification Requested)
+- **`CHT-NL-915` — PROVISIONAL HOLD (not Ironclad) — Noord-Brabant — Boswachterij Dorst (`V40-NL-08`)**
+  - **Coordinates (WGS84):** `51.594130, 4.869328`
+  - **Morphology & Metrics:** Sub-canopy occluded barrow mound (`46.0 m` template; `52.3 m × 43.5 m` footprint / `40.7 m` equiv. diam., raw log BF `16.69`, Platt `P = 99.3%`, SNR `10.65σ`, radial sym `0.943`, canopy fraction `0.934`). Distinct ~40 m raised ring/mound cluster (`+65 cm` SLRM) beneath conifer canopy inside furrowed Boswachterij Dorst plantation; held pending ground-truth/Archis check vs historic enclosure or forestry spoil bund.
+  - **6-Panel Evidence Plate:** https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-NL-915.jpg
 
-All GeoJSON/KML layers and 6-panel 0.5m AHN4 plates are openly published for free inspection. If you are able to cross-check these five coordinates against Archis or *Erfgoed Gezocht*—or wish any sensitive coordinate coarsened/redacted—I would greatly appreciate your feedback and will promptly credit and update the public record.
+### Honest Scientific Caveats & Archis Verification Request
+All eight verified features (plus provisional hold `CHT-NL-915`) are strictly presented as **Candidate Uncharted Archaeological Structures**. Because our automated novelty filter only accesses public open datasets (Wikipedia/Wikidata/OSM) and does not query the restricted national **Archis** database or internal *Heritage Quest* citizen-science inventories, some or all of these earthworks may already be known in Archis/AMK or prove upon field check to be historic charcoal kilns, forestry features, spoil bunds, or drift-sand formations.
+
+All GeoJSON/KML layers and 6-panel 0.5m AHN4 plates are openly published for free inspection. If you are able to cross-check these coordinates against Archis or *Erfgoed Gezocht*—or wish any sensitive coordinate coarsened/redacted—I would greatly appreciate your feedback and will promptly credit and update the public record.
 
 Warm regards,
 
