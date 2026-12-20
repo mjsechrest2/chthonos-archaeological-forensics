@@ -22,16 +22,20 @@ Following open-registry screening (Wikidata + OpenStreetMap) and **100% manual v
    - **Morphology & Metrics:** Sub-canopy occluded rectilinear enclosure (`96 m × 80 m`, raw log BF `11.86`, Platt `P = 75.8%`). Visual audit (1m Flanders DHMV II VAT/SLRM/SVF + Optical): extraordinary ~96m x 80m sub-canopy rounded-corner ('playing-card') rectilinear/oval bank-and-ditch earthwork enclosure (+25cm rampart, -22cm continuous flanking ditch clearly symmetric in both E-W and N-S cross-sections, SNR=8.77sigma, Sym/Ortho=0.87, P=0.758) beneath unbroken Campine forest in Ravels Wolfsdonk, stratigraphically pre-dating straight modern forestry tracks and plantation ridges that cut across it; zero Wikidata/OSM overlap.
    - **6-Panel Evidence Plate:** https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-BE-008.jpg
 
-### v4.0 Provisional Hold Candidate (NOT Ironclad — Ground-Truth Verification Requested)
+### Provisional Hold Candidates (NOT Ironclad — Ground-Truth Verification Requested)
 - **`CHT-BE-213` — PROVISIONAL HOLD (not Ironclad) — Limburg — Beringen / Koersel Forest (`V40-BE-06`)**
   - **Coordinates (WGS84):** `51.090883, 5.288670`
-  - **Morphology & Metrics:** Sub-canopy occluded barrow mound (`34.0 m` template; `32.2 m × 26.6 m` footprint / `28.3 m` equiv. diam., peak relief `+116.1 cm`, raw log BF `17.41`, Platt `P = 88.0%`, SNR `13.61σ`, radial sym `0.917`, canopy fraction `0.75`). Isolated ~25 m rounded mound (`+61 cm` SLRM, `~+95 cm` peak cross-section) framed by plantation drainage ditches in Koersel Forest; held pending Onroerend Erfgoed / orthophoto check (ancient mound vs ditch-junction spoil).
+  - **Morphology & Metrics:** Sub-canopy occluded barrow mound (`34.0 m` template; `32.2 m × 26.6 m` footprint / `28.3 m` equiv. diam., peak relief `+116.1 cm`, raw log BF `17.41`, Platt `P = 88.1%`, SNR `13.61σ`, radial sym `0.917`, canopy fraction `0.75`). Isolated ~25 m rounded mound (`+61 cm` SLRM, `~+95 cm` peak cross-section) framed by plantation drainage ditches in Koersel Forest; held pending Onroerend Erfgoed / orthophoto check (ancient mound vs ditch-junction spoil).
   - **6-Panel Evidence Plate:** https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-BE-213.jpg
+- **`CHT-BE-1010` — PROVISIONAL HOLD (not Ironclad) — Antwerp (Kempen) — Ravels Boswachterij**
+  - **Coordinates (WGS84):** `51.389548, 4.966095`
+  - **Morphology & Metrics:** Sub-canopy occluded rectilinear enclosure (`~70 m × 60 m` orthogonal bank-and-ditch earthwork, raw log BF `15.51`, Platt `P = 84.6%`, SNR `14.08σ`). Held pending Onroerend Erfgoed CAI / Ferraris (1777) map cross-check and ground-truthing (possible historic enclosure, *schans*, or forestry boundary earthwork).
+  - **6-Panel Evidence Plate:** https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-BE-1010.jpg
 
 ### Honest Scientific Caveats & CAI Cross-Check Request
-`CHT-BE-008` is strictly framed as a **Candidate Uncharted Archaeological Structure**, and `CHT-BE-213` is strictly flagged as a **PROVISIONAL HOLD (not Ironclad)**—neither is a confirmed excavation discovery. Automated novelty vetting queries only open public registries (Wikipedia/Wikidata/OSM) and does not query the official **Centrale Archeologische Inventaris (CAI)**; these features may already be recorded in the CAI, or could represent an early modern/military redoubt, medieval *schans* / woodland enclosure, ditch-junction spoil, or Roman/prehistoric earthwork requiring specialist archival and field assessment.
+`CHT-BE-008` is strictly framed as a **Candidate Uncharted Archaeological Structure**, and `CHT-BE-213` / `CHT-BE-1010` (plus earlier hold `CHT-BE-007`) are strictly flagged as **PROVISIONAL HOLD (not Ironclad)**—none is a confirmed excavation discovery. Automated novelty vetting queries only open public registries (Wikipedia/Wikidata/OSM) and does not query the official **Centrale Archeologische Inventaris (CAI)**; these features may already be recorded in the CAI, or could represent an early modern/military redoubt, medieval *schans* / woodland enclosure, ditch-junction spoil, or Roman/prehistoric earthwork requiring specialist archival and field assessment.
 
-All GeoJSON/KML layers, 6-panel DHMV II plates, and the transparent Red-Team audit log are freely available above. I would be delighted to hear whether `CHT-BE-008` (or provisional holds `CHT-BE-213` / `CHT-BE-007`) already appears in the CAI or UGent LiDAR archives, and will gladly coarsen or redact coordinates if heritage protection warrants.
+All GeoJSON/KML layers, 6-panel DHMV II plates, and the transparent Red-Team audit log are freely available above. I would be delighted to hear whether `CHT-BE-008` (or provisional holds `CHT-BE-213`, `CHT-BE-1010`, `CHT-BE-007`) already appears in the CAI or UGent LiDAR archives, and will gladly coarsen or redact coordinates if heritage protection warrants.
 
 With warm regards,
 
