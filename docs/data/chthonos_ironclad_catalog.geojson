@@ -73,6 +73,39 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          37.415155,
+          32.46183
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-MENA-1302",
+        "tier": "TIER_1_IRONCLAD",
+        "tier_label": "Tier 1 · Ironclad",
+        "cleared_frozen_ironclad_gate": true,
+        "theater": "MENA_ARID",
+        "country": "Jordan",
+        "region": "Harrat al-Sham - Wadi Rajil Upper-North High Plain",
+        "morphology": "desert_kite",
+        "diameter_or_length_m": 40.0,
+        "width_m": 30.0,
+        "detector_template_m": 18.0,
+        "relief_amplitude_cm": 32.4,
+        "canopy_occluded": false,
+        "raw_log_bf": 16.197,
+        "calibrated_log_bf": 1.8109,
+        "posterior_prob": 0.8595,
+        "snr_sigma": 14.38,
+        "novelty_status": "UNCHARTED_CANDIDATE",
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "redteam_reason": "Museum-grade 3-chamber trefoil prehistoric basalt dry-stone enclosure (~40x30m dead-center core) integrated into a larger multi-cluster honeycomb basalt village complex (~110x80m total span incl. NW & NE compounds) on Wadi Rajil Upper-North High Plain. Zero modern roads, tracks, or fences in natural-color Red-Team view; relief=32.4cm.",
+        "plate_path": "docs/plates/CHT-MENA-1302.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           37.37106,
           31.982305
         ]
@@ -634,6 +667,39 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          37.29444,
+          32.421769
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-MENA-1304",
+        "tier": "TIER_1_IRONCLAD",
+        "tier_label": "Tier 1 · Ironclad",
+        "cleared_frozen_ironclad_gate": true,
+        "theater": "MENA_ARID",
+        "country": "Jordan",
+        "region": "Harrat al-Sham - Wadi Rajil Northwest Outer Shelf",
+        "morphology": "desert_kite",
+        "diameter_or_length_m": 28.0,
+        "width_m": 20.0,
+        "detector_template_m": 18.0,
+        "relief_amplitude_cm": 20.7,
+        "canopy_occluded": false,
+        "raw_log_bf": 14.614,
+        "calibrated_log_bf": 1.5672,
+        "posterior_prob": 0.8274,
+        "snr_sigma": 11.64,
+        "novelty_status": "UNCHARTED_CANDIDATE",
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "redteam_reason": "Museum-grade prehistoric basalt dry-stone oval enclosure (~28x20m dead-center) linked directly to a sweeping ~180m curved stone wall/guiding-wall arm, paired ~70m NE with a massive razor-sharp multi-chambered honeycomb basalt village (~90x70m) on Wadi Rajil Northwest Outer Shelf. Zero modern tracks or interference; relief=20.7cm.",
+        "plate_path": "docs/plates/CHT-MENA-1304.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           37.382384,
           32.033103
         ]
@@ -990,6 +1056,39 @@
         "redteam_status": "IRONCLAD_SURVIVOR",
         "redteam_reason": "Sprawling prehistoric agglomerated multi-cellular basalt settlement/enclosure complex (110m x 68m, ~25-30 interlocking circular and polygonal dry-stone chambers bordering a pale qa' margin) with strong S1 SAR VV double-bounce signature; faint desert track passes ~55m E without disturbing masonry.",
         "plate_path": "docs/plates/CHT-MENA-612.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.742594,
+          31.870221
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-MENA-1307",
+        "tier": "TIER_1_IRONCLAD",
+        "tier_label": "Tier 1 · Ironclad",
+        "cleared_frozen_ironclad_gate": true,
+        "theater": "MENA_ARID",
+        "country": "Jordan",
+        "region": "Harrat al-Sham - Wisad Pools SE Outer Shelf",
+        "morphology": "desert_kite",
+        "diameter_or_length_m": 24.0,
+        "width_m": 22.0,
+        "detector_template_m": 18.0,
+        "relief_amplitude_cm": 5.0,
+        "canopy_occluded": false,
+        "raw_log_bf": 14.063,
+        "calibrated_log_bf": 1.4824,
+        "posterior_prob": 0.8149,
+        "snr_sigma": 9.99,
+        "novelty_status": "UNCHARTED_CANDIDATE",
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "redteam_reason": "Crystal-clear prehistoric cluster of 6-8 circular/oval basalt ring-enclosures (~24x22m dead-center core ring within ~110x90m cluster) on an untouched silt-and-basalt plain on Wisad Pools SE Outer Shelf. Confirmed clean in natural-color Panel 4 Red-Team view despite Panel 1 enhancement noise; zero modern tracks; relief=5.0cm.",
+        "plate_path": "docs/plates/CHT-MENA-1307.jpg"
       }
     },
     {
@@ -1426,6 +1525,39 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          37.084745,
+          32.098002
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-MENA-1310",
+        "tier": "TIER_1_IRONCLAD",
+        "tier_label": "Tier 1 · Ironclad",
+        "cleared_frozen_ironclad_gate": true,
+        "theater": "MENA_ARID",
+        "country": "Jordan",
+        "region": "Harrat al-Sham - Azraq East East-Rim Terrace",
+        "morphology": "arid_stone_enclosure",
+        "diameter_or_length_m": 65.0,
+        "width_m": 40.0,
+        "detector_template_m": 18.0,
+        "relief_amplitude_cm": 21.5,
+        "canopy_occluded": false,
+        "raw_log_bf": 13.461,
+        "calibrated_log_bf": 1.3897,
+        "posterior_prob": 0.8005,
+        "snr_sigma": 10.8,
+        "novelty_status": "UNCHARTED_CANDIDATE",
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "redteam_reason": "Textbook prehistoric desert kite / multi-cell basalt dry-stone enclosure complex (~65x40m core enclosure chain with crisp ~22x18m central head ring and attached cells) flanked by sweeping curved stone guiding walls extending >120m NW and NE on Azraq East East-Rim Terrace. Zero modern tracks or interference in natural-color Red-Team view; relief=21.5cm.",
+        "plate_path": "docs/plates/CHT-MENA-1310.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           37.914862,
           32.635406
         ]
@@ -1617,6 +1749,39 @@
         "redteam_status": "IRONCLAD_SURVIVOR",
         "redteam_reason": "Visual audit (1m Wales DTM VAT/SLRM/SVF + Optical + S2): crisp ~22m plowed-down circular barrow mound (+38cm symmetric dome identical in E-W and N-S cross-sections with flanking -15cm ring-ditch troughs, SNR=8.22sigma, Sym=0.94, S2 cropmark BF=+0.72, P=0.790) paired with an adjacent sub-surface mound/enclosure earthwork 20-45m WNW beneath flat featureless green pasture in the Brynsiencyn/Llanidan ritual landscape on Anglesey; zero Wikidata/OSM heritage overlap.",
         "plate_path": "docs/plates/CHT-WA-011.jpg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.739166,
+          31.871128
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-MENA-1318",
+        "tier": "TIER_1_IRONCLAD",
+        "tier_label": "Tier 1 · Ironclad",
+        "cleared_frozen_ironclad_gate": true,
+        "theater": "MENA_ARID",
+        "country": "Jordan",
+        "region": "Harrat al-Sham - Wisad Pools SE Outer Shelf",
+        "morphology": "arid_stone_enclosure",
+        "diameter_or_length_m": 85.0,
+        "width_m": 55.0,
+        "detector_template_m": 28.0,
+        "relief_amplitude_cm": 9.0,
+        "canopy_occluded": false,
+        "raw_log_bf": 12.994,
+        "calibrated_log_bf": 1.3178,
+        "posterior_prob": 0.7888,
+        "snr_sigma": 12.59,
+        "novelty_status": "UNCHARTED_CANDIDATE",
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "redteam_reason": "Museum-grade twin-arc multi-chambered prehistoric basalt honeycomb settlement compound (~85x55m crescent span of 8-10 razor-sharp interlocking circular/polygonal stone-walled rooms crowning an isolated basalt rise) on Wisad Pools SE Outer Shelf (~340m WNW of CHT-MENA-1307). Confirmed razor-sharp in natural-color Panel 4 Red-Team view; zero modern tracks; relief=9.0cm.",
+        "plate_path": "docs/plates/CHT-MENA-1318.jpg"
       }
     },
     {

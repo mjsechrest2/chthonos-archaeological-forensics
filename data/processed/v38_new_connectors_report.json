@@ -1,0 +1,160 @@
+{
+  "pipeline": "CHTHONOS v3.8 (Operation Europe & Levant)",
+  "generated_utc": "2026-12-20T03:40:31Z",
+  "module": "src/core/connectors_v38.py",
+  "tests": "tests/test_connectors_v38.py",
+  "pytest_result": "4 passed, 0 failed (27.09s)",
+  "strict_tls_verify": true,
+  "auth_hacks": false,
+  "nodata_masking": "np.nan float32",
+  "cache_dir": "data/raw/cache/",
+  "working_connectors": {
+    "fetch_es_cnig_dtm": {
+      "signature": "fetch_es_cnig_dtm(lat: float, lon: float, half_size_m: float = 300.0, target_res_m: float = 2.0, use_cache: bool = True) -> Tuple[np.ndarray, Dict[str, Any]]",
+      "status": "LIVE_OK",
+      "theater": "SPAIN_CNIG_MDT_5M",
+      "country": "Spain",
+      "available_coverages_sample": [
+        "Elevacion25830_5",
+        "Elevacion4258_5",
+        "Elevacion4083_5",
+        "Elevacion25830_25",
+        "Elevacion25830_200"
+      ],
+      "live_test": {
+        "site": "Numantia (Spain)",
+        "center_lat": 41.8097,
+        "center_lon": -2.4442,
+        "crs": "EPSG:25830",
+        "coverage_id": "Elevacion25830_5",
+        "wcs_url": "https://servicios.idee.es/wcs-inspire/mdt",
+        "native_res_m": 5.0,
+        "native_dtype": "int16",
+        "output_res_m": 2.0,
+        "output_dtype": "float32",
+        "shape": [
+          300,
+          300
+        ],
+        "finite_count": 90000,
+        "total_pixels": 90000,
+        "finite_fraction": 1.0,
+        "elev_min_m": 1007.0,
+        "elev_max_m": 1075.0,
+        "elev_mean_m": 1052.24,
+        "vertical_datum": "Alicante (EVRS/RETE)",
+        "license": "CC-BY-4.0 (CNIG / IGN Spain)",
+        "bbox_wgs84": [
+          -2.447835,
+          41.806981,
+          -2.440565,
+          41.812419
+        ]
+      }
+    },
+    "fetch_pl_gugik_dtm": {
+      "signature": "fetch_pl_gugik_dtm(lat: float, lon: float, half_size_m: float = 300.0, target_res_m: float = 1.0, use_cache: bool = True) -> Tuple[np.ndarray, Dict[str, Any]]",
+      "status": "LIVE_OK",
+      "theater": "POLAND_GUGIK_NMT_1M",
+      "country": "Poland",
+      "axis_note": "DescribeCoverage envelope declares axisLabels='y x' (Northing, Easting); WCS 2.0.1 SUBSET accepts x(easting) and y(northing).",
+      "live_test": {
+        "site": "Biskupin (Poland)",
+        "center_lat": 52.7897,
+        "center_lon": 17.7436,
+        "crs": "EPSG:2180",
+        "coverage_id": "DTM_PL-KRON86-NH_TIFF",
+        "wcs_url": "https://mapy.geoportal.gov.pl/wss/service/PZGIK/NMT/GRID1/WCS/DigitalTerrainModelFormatTIFF",
+        "native_res_m": 1.0,
+        "native_dtype": "float32",
+        "output_res_m": 1.0,
+        "output_dtype": "float32",
+        "shape": [
+          600,
+          600
+        ],
+        "finite_count": 360000,
+        "total_pixels": 360000,
+        "finite_fraction": 1.0,
+        "elev_min_m": 78.68,
+        "elev_max_m": 83.5,
+        "elev_mean_m": 78.943,
+        "vertical_datum": "PL-KRON86-NH",
+        "license": "Open Data (GUGiK Geoportal Poland)",
+        "bbox_wgs84": [
+          17.739073,
+          52.786956,
+          17.748126,
+          52.792444
+        ]
+      }
+    },
+    "fetch_it_tinitaly_dtm": {
+      "signature": "fetch_it_tinitaly_dtm(lat: float, lon: float, half_size_m: float = 300.0, target_res_m: float = 10.0, use_cache: bool = True) -> Tuple[np.ndarray, Dict[str, Any]]",
+      "status": "LIVE_OK",
+      "theater": "ITALY_INGV_TINITALY_10M",
+      "country": "Italy",
+      "substitute_for": "Sweden Lantmateriet STAC Hojd v1 (dtm-cog asset downloads require HTTP 401 Basic Auth)",
+      "axis_note": "WCS 2.0.1 SUBSET axes are E and N in EPSG:32632.",
+      "live_test": {
+        "site": "Pompeii plain (Italy)",
+        "center_lat": 40.7494,
+        "center_lon": 14.4848,
+        "crs": "EPSG:32632",
+        "coverage_id": "TINItaly_1_1__tinitaly_dem",
+        "wcs_url": "https://tinitaly.pi.ingv.it/TINItaly_1_1/wcs",
+        "native_res_m": 10.0,
+        "native_dtype": "float32",
+        "output_res_m": 10.0,
+        "output_dtype": "float32",
+        "shape": [
+          60,
+          60
+        ],
+        "finite_count": 3600,
+        "total_pixels": 3600,
+        "finite_fraction": 1.0,
+        "elev_min_m": 18.668,
+        "elev_max_m": 42.447,
+        "elev_mean_m": 26.862,
+        "vertical_datum": "EGM96 / IGM",
+        "license": "CC-BY-4.0 (INGV Tinitaly v1.1)",
+        "bbox_wgs84": [
+          14.481063,
+          40.74652,
+          14.488581,
+          40.752237
+        ]
+      }
+    }
+  },
+  "auth_gated_or_unsuitable": {
+    "sweden_lantmateriet_stac_dtm_cog": {
+      "status": "AUTH_REQUIRED_FOR_COG_ASSETS",
+      "function": "fetch_se_lantmateriet_dtm(...) raises PermissionError",
+      "diagnostic_probe": {
+        "endpoint": "https://api.lantmateriet.se/stac-hojd/v1/collections/dtm-cog/items",
+        "ssl_verified": true,
+        "stac_items_status": 200,
+        "auth_required_for_cog": true,
+        "sample_item_id": "664_64",
+        "sample_cog_href": "https://dl1.lantmateriet.se/hojd/data/grid/mhm/66_6/m664_64.tif",
+        "cog_head_status": 401,
+        "www_authenticate": "Basic realm=\"Authorization Server\""
+      },
+      "note": "STAC catalog/items API and metadata/thumbnail JSON/PNG are public (HTTP 200), but actual elevation COG GeoTIFF and breakgeometry assets return HTTP 401 Basic realm='Authorization Server'."
+    },
+    "iceland_lmi_geoserver_wcs": {
+      "status": "NO_RAW_ELEVATION_DEM",
+      "url": "https://gis.lmi.is/geoserver/ows",
+      "coverage_count": 23,
+      "sample_islandsdem_coverages": [
+        "LMI_raster__TRI_IslandsDEM",
+        "LMI_raster__TPI_IslandsDEM",
+        "LMI_raster__islandsdem_hillshade_10m",
+        "LMI_raster__islandsdem_skuggar_50m"
+      ],
+      "note": "Only publishes derived terrain indices and hillshades, not a raw bare-earth elevation DEM. Italy INGV Tinitaly 10 m WCS was selected as the clean bare-earth substitute."
+    }
+  }
+}
