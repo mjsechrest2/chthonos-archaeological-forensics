@@ -929,6 +929,15 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
     .plate-img { cursor: zoom-in; transition: transform 200ms ease; }
     .plate-img:hover { transform: scale(1.015); }
   </style>
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="CHTHONOS — Multi-Modal Archaeological Forensics" />
+  <meta property="og:description" content="Open-source bare-earth LiDAR, SAR, and orbital archaeological screening portal with blind validation and visual Red-Team audit logs." />
+  <meta property="og:url" content="https://mjsechrest2.github.io/chthonos-archaeological-forensics/" />
+  <meta property="og:image" content="https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-BB-501.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="CHTHONOS — Multi-Modal Archaeological Forensics" />
+  <meta name="twitter:description" content="Open-source bare-earth LiDAR, SAR, and orbital archaeological screening portal with blind validation." />
+  <meta name="twitter:image" content="https://mjsechrest2.github.io/chthonos-archaeological-forensics/plates/CHT-BB-501.jpg" />
 </head>
 <body class="antialiased selection:bg-teal-100 selection:text-teal-900">
 
