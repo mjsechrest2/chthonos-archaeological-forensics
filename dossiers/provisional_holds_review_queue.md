@@ -1,7 +1,7 @@
 # CHTHONOS — Provisional Holds Priority Review Queue
 
-- **Generated (UTC):** `2026-12-21T13:43:00Z`
-- **Total Holds:** `27` (NOT counted in the 238 verified Ironclad/Tier-2 discoveries)
+- **Generated (UTC):** `2026-12-21T14:06:08Z`
+- **Total Holds:** `27` (NOT counted in the 248 verified Ironclad/Tier-2 discoveries)
 - **Live Plates Verified HTTP 200:** `27 / 27`
 - **Calibration:** All `posterior_prob` values harmonized to locked Platt curve (`a=0.15391, b=-0.682045`).
 

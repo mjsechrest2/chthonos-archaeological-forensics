@@ -233,6 +233,8 @@ def aggregate_sweep_stats() -> Tuple[Dict[str, Any], Dict[str, Dict[str, Any]]]:
         ("v61_mena_wave39b", DATA_PROC / "v61_mena_wave39b_stats.json"),
         ("v62_mena_wave40a", DATA_PROC / "v62_mena_wave40a_stats.json"),
         ("v62_mena_wave40b", DATA_PROC / "v62_mena_wave40b_stats.json"),
+        ("v63_mena_wave41a", DATA_PROC / "v63_mena_wave41a_stats.json"),
+        ("v63_mena_wave41b", DATA_PROC / "v63_mena_wave41b_stats.json"),
     ]
 
     total_area = 0.0
@@ -552,7 +554,7 @@ def write_kml(survivors: List[Dict[str, Any]], path: Path) -> None:
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<kml xmlns="http://www.opengis.net/kml/2.2">',
         "<Document>",
-        "<name>CHTHONOS v6.2 — Verified Uncharted Archaeological Candidates</name>",
+        "<name>CHTHONOS v6.3 — Verified Uncharted Archaeological Candidates</name>",
         "<description>Candidate uncharted archaeological structures surviving frozen-gate multi-modal forensics and 100% visual Red-Team falsification. Research by Michael Sechrest.</description>",
         '<Style id="ironcladPin"><IconStyle><color>ff6e760f</color><scale>1.1</scale><Icon><href>http://maps.google.com/mapfiles/kml/paddle/ylw-circle.png</href></Icon></IconStyle></Style>',
     ]
@@ -609,7 +611,7 @@ def discover_master_plates(survivors: List[Dict[str, Any]]) -> List[Dict[str, An
             {
                 "theater": "GLOBAL",
                 "path": "docs/plates/chthonos_global_master_plate.jpg",
-                "title": "CHTHONOS v6.2 Global Discovery Showcase",
+                "title": "CHTHONOS v6.3 Global Discovery Showcase",
                 "subtitle": f"{len(survivors)} Ironclad Uncharted Candidates across {active_n} active discovery theaters ({sum(canopy_counts.values())} canopy-occluded)",
             }
         )
@@ -755,7 +757,7 @@ def build_portal_data() -> Dict[str, Any]:
         for fn in ("v21_france_stats.json", "v21_deep_eu_stats.json", "v21_deep_mena_us_stats.json")
     )
     version_str = "4.9" if has_v33 else ("3.2" if has_v32 else ("3.1" if has_v31 else ("3.0" if has_v30 else ("2.3" if has_v23 else ("2.1" if has_v21 else "2.0")))))
-    codename_str = "Operation Quarter-Thousand Push" if has_v33 else ("Operation Meridian" if has_v32 else ("Operation New Horizons" if has_v31 else ("Operation Full-Spectrum" if has_v30 else ("Operation Deep Field" if (has_v23 or has_v21) else "Operation Stratigraphy"))))
+    codename_str = "Operation Quarter-Thousand" if has_v33 else ("Operation Meridian" if has_v32 else ("Operation New Horizons" if has_v31 else ("Operation Full-Spectrum" if has_v30 else ("Operation Deep Field" if (has_v23 or has_v21) else "Operation Stratigraphy"))))
 
     portal_data: Dict[str, Any] = {
         "version": version_str,
@@ -872,8 +874,8 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CHTHONOS v6.2 ("Operation Quarter-Thousand Push") — Multi-Modal Archaeological Forensics | Michael Sechrest</title>
-  <meta name="description" content="CHTHONOS v6.2 (Operation Quarter-Thousand Push): Open-source multi-modal bare-earth LiDAR and orbital archaeological discovery portal across 13 global theaters with 140-site 12-theater frozen-gate blind validation and 100% visual Red-Team falsification. Research by Michael Sechrest." />
+  <title>CHTHONOS v6.3 ("Operation Quarter-Thousand") — Multi-Modal Archaeological Forensics | Michael Sechrest</title>
+  <meta name="description" content="CHTHONOS v6.3 (Operation Quarter-Thousand): Open-source multi-modal bare-earth LiDAR and orbital archaeological discovery portal across 13 global theaters with 140-site 12-theater frozen-gate blind validation and 100% visual Red-Team falsification. Research by Michael Sechrest." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -969,10 +971,10 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
           <span class="font-serif-editorial font-bold text-2xl tracking-tight">CHTHONOS</span>
           <span class="text-xs font-mono-data font-semibold px-2 py-0.5 rounded bg-teal-50 text-teal-800 border border-teal-200">v4.9</span>
         </a>
-        <span class="hidden lg:inline text-xs text-slate-500 font-medium">Operation Quarter-Thousand Push · Multi-Modal Archaeological Forensics · Michael Sechrest</span>
+        <span class="hidden lg:inline text-xs text-slate-500 font-medium">Operation Quarter-Thousand · Multi-Modal Archaeological Forensics · Michael Sechrest</span>
       </div>
       <div class="flex items-center gap-2 sm:gap-2.5 flex-wrap">
-        <a href="./data/CHTHONOS_v6_2_Discovery_Dossier.pdf" download class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-teal-700 hover:bg-teal-800 text-white font-semibold text-xs shadow-sm transition">
+        <a href="./data/CHTHONOS_v6_3_Discovery_Dossier.pdf" download class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-teal-700 hover:bg-teal-800 text-white font-semibold text-xs shadow-sm transition">
           <span>Download PDF Report</span>
           <span class="font-mono-data">↓</span>
         </a>
@@ -1008,7 +1010,7 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
           <span class="text-[11px] font-bold uppercase tracking-widest px-2.5 py-1 rounded bg-[#102a43] text-white">Open Forensic Discovery Trilogy</span>
           <a href="https://mjsechrest2.github.io/pelagos-shipwreck-forensics/" target="_blank" rel="noopener" class="text-[11px] font-semibold px-2.5 py-1 rounded bg-slate-100 text-slate-700 border border-slate-200 hover:bg-slate-200 transition">PELAGOS (Sea) ↗</a>
           <a href="https://mjsechrest2.github.io/ouranos-celestial-forensics/" target="_blank" rel="noopener" class="text-[11px] font-semibold px-2.5 py-1 rounded bg-slate-100 text-slate-700 border border-slate-200 hover:bg-slate-200 transition">OURANOS (Sky) ↗</a>
-          <span class="text-[11px] font-bold px-2.5 py-1 rounded bg-amber-50 text-amber-900 border border-amber-300">CHTHONOS v6.2 (Earth)</span>
+          <span class="text-[11px] font-bold px-2.5 py-1 rounded bg-amber-50 text-amber-900 border border-amber-300">CHTHONOS v6.3 (Earth)</span>
         </div>
         <span class="text-xs font-medium text-amber-900 bg-amber-50 border border-amber-200 px-3 py-1 rounded-full">
           Scientific Status: Candidate Uncharted Structures Pending Field &amp; Local HER Verification
@@ -1016,10 +1018,10 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
       </div>
 
       <h1 class="font-serif-editorial text-3xl sm:text-4xl lg:text-[2.55rem] font-bold text-[#0f2236] leading-tight tracking-tight max-w-4xl">
-        Operation Quarter-Thousand Push: Finding Hidden Ancient Earthworks Beneath Forests &amp; Deserts
+        Operation Quarter-Thousand: Finding Hidden Ancient Earthworks Beneath Forests &amp; Deserts
       </h1>
       <p class="mt-3 text-sm sm:text-base text-slate-700 leading-relaxed max-w-4xl">
-        <strong>CHTHONOS v6.2</strong> combines open national bare-earth LiDAR (0.5m–1.0m across European, North American &amp; NZ LiDAR regimes including Scotland SRSP 1m, France IGN LiDAR HD 0.5m, Poland GUGiK 1m, Spain CNIG float32 MDT, Norway, Austria, Canada &amp; NZ), multi-season Sentinel-2 cropmarks, Sentinel-1 radar, and 0.1m–0.6m orbital imagery across <strong>19 global theaters</strong> — calibrated and out-of-sample blind-validated on <strong>140 real-coordinate controls across 12 theaters</strong> (including 70 zero-tuning OOS controls) with <strong>100% manual visual Red-Team falsification</strong>.
+        <strong>CHTHONOS v6.3</strong> combines open national bare-earth LiDAR (0.5m–1.0m across European, North American &amp; NZ LiDAR regimes including Scotland SRSP 1m, France IGN LiDAR HD 0.5m, Poland GUGiK 1m, Spain CNIG float32 MDT, Norway, Austria, Canada &amp; NZ), multi-season Sentinel-2 cropmarks, Sentinel-1 radar, and 0.1m–0.6m orbital imagery across <strong>19 global theaters</strong> — calibrated and out-of-sample blind-validated on <strong>140 real-coordinate controls across 12 theaters</strong> (including 70 zero-tuning OOS controls) with <strong>100% manual visual Red-Team falsification</strong>.
       </p>
 
       <!-- Live 6-Card KPI Strip -->
@@ -1141,11 +1143,11 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
         <!-- Global Showcase Hero Plate -->
         <div class="editorial-card overflow-hidden">
           <div class="bg-slate-950">
-            <img src="./plates/chthonos_global_master_plate.jpg" alt="CHTHONOS v6.2 Global Discovery Showcase Plate" class="w-full max-h-[440px] object-contain mx-auto plate-img" onclick="window.__openLightboxBySrc('./plates/chthonos_global_master_plate.jpg')" />
+            <img src="./plates/chthonos_global_master_plate.jpg" alt="CHTHONOS v6.3 Global Discovery Showcase Plate" class="w-full max-h-[440px] object-contain mx-auto plate-img" onclick="window.__openLightboxBySrc('./plates/chthonos_global_master_plate.jpg')" />
           </div>
           <div class="p-4 flex flex-wrap items-center justify-between gap-3 bg-[#f8f7f3] border-t border-[#e2dfd7]">
             <div>
-              <div class="text-sm font-bold text-[#0f2236]">CHTHONOS v6.2 Global Showcase Montage</div>
+              <div class="text-sm font-bold text-[#0f2236]">CHTHONOS v6.3 Global Showcase Montage</div>
               <div id="globalShowcaseCaption" class="text-xs text-slate-600">Flagship bare-earth LiDAR and desert stone-structure candidates spanning continents.</div>
             </div>
             <button type="button" onclick="window.__openLightboxBySrc('./plates/chthonos_global_master_plate.jpg')" class="px-3 py-1.5 rounded-lg bg-white border border-slate-300 text-xs font-semibold text-slate-800 hover:bg-slate-100">Inspect Full-Res ↗</button>
@@ -1166,7 +1168,7 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
           </p>
         </div>
         <div class="flex flex-wrap gap-3">
-          <a href="./data/CHTHONOS_v6_2_Discovery_Dossier.pdf" download class="px-4 py-2.5 rounded-lg bg-amber-400 hover:bg-amber-300 text-[#0f2236] font-bold text-xs sm:text-sm shadow transition">
+          <a href="./data/CHTHONOS_v6_3_Discovery_Dossier.pdf" download class="px-4 py-2.5 rounded-lg bg-amber-400 hover:bg-amber-300 text-[#0f2236] font-bold text-xs sm:text-sm shadow transition">
             Download Illustrated PDF Report ↓
           </a>
           <button type="button" onclick="window.__switchTab('explore')" class="px-4 py-2.5 rounded-lg bg-white/15 hover:bg-white/25 border border-white/30 text-white font-semibold text-xs sm:text-sm transition">
@@ -1529,7 +1531,7 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
               <div class="text-xs font-bold uppercase tracking-widest text-amber-300">Open Science &amp; Field Verification</div>
               <h2 class="font-serif-editorial text-2xl sm:text-3xl font-bold text-white">Researcher Collaboration &amp; Ground-Truthing Packages</h2>
               <p class="text-sm text-slate-200 leading-relaxed">
-                CHTHONOS v6.2 is an open-science initiative developed by <strong>Michael Sechrest</strong>. We warmly invite heritage authorities and academic remote-sensing teams across all 17 theaters — including <strong>Historic England</strong>, <strong>Historic Environment Scotland (Trove/Canmore) &amp; Scottish Universities</strong>, <strong>RCE / Utrecht / Leiden</strong>, <strong>Swiss Cantonal Archaeology</strong>, <strong>LVR / LWL NRW</strong>, <strong>BLDAM / FU Berlin (Brandenburg)</strong>, <strong>Onroerend Erfgoed / UGent</strong>, <strong>RCAHMW / Heneb / Cadw</strong>, <strong>Muinsuskaitseamet / Univ. of Tartu</strong>, <strong>INRAP / DRAC / CNRS</strong>, <strong>US SHPOs / CAST / Chaco Archive</strong>, <strong>Oxford EAMENA / APAAME / UWA AAKSA</strong>, and <strong>GeoPACHA / Yamagata</strong> — to cross-check candidates against restricted local archives.
+                CHTHONOS v6.3 is an open-science initiative developed by <strong>Michael Sechrest</strong>. We warmly invite heritage authorities and academic remote-sensing teams across all 17 theaters — including <strong>Historic England</strong>, <strong>Historic Environment Scotland (Trove/Canmore) &amp; Scottish Universities</strong>, <strong>RCE / Utrecht / Leiden</strong>, <strong>Swiss Cantonal Archaeology</strong>, <strong>LVR / LWL NRW</strong>, <strong>BLDAM / FU Berlin (Brandenburg)</strong>, <strong>Onroerend Erfgoed / UGent</strong>, <strong>RCAHMW / Heneb / Cadw</strong>, <strong>Muinsuskaitseamet / Univ. of Tartu</strong>, <strong>INRAP / DRAC / CNRS</strong>, <strong>US SHPOs / CAST / Chaco Archive</strong>, <strong>Oxford EAMENA / APAAME / UWA AAKSA</strong>, and <strong>GeoPACHA / Yamagata</strong> — to cross-check candidates against restricted local archives.
               </p>
               <p class="text-xs text-slate-300 leading-relaxed">
                 All GIS packages, illustrated PDF dossier, forensic evidence plates, source code, and blind validation benchmarks are released openly. Any official heritage authority may request immediate coordinate coarsening or redaction via GitHub Issues.
@@ -1538,7 +1540,7 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
 
             <div class="bg-white/10 backdrop-blur rounded-xl p-4 border border-white/15 space-y-2">
               <div class="text-xs font-bold uppercase tracking-wider text-amber-300">Direct Downloads</div>
-              <a href="./data/CHTHONOS_v6_2_Discovery_Dossier.pdf" download class="flex items-center justify-between px-3 py-2 rounded-lg bg-amber-400 hover:bg-amber-300 text-[#0f2236] text-xs font-bold transition">
+              <a href="./data/CHTHONOS_v6_3_Discovery_Dossier.pdf" download class="flex items-center justify-between px-3 py-2 rounded-lg bg-amber-400 hover:bg-amber-300 text-[#0f2236] text-xs font-bold transition">
                 <span>Illustrated Executive Dossier (PDF)</span>
                 <span class="font-mono-data">↓</span>
               </a>
@@ -1586,10 +1588,10 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
   <footer class="border-t border-[#e2dfd7] bg-white mt-12 py-8">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 flex flex-wrap items-center justify-between gap-4 text-xs text-slate-500">
       <div>
-        <strong class="text-slate-800">CHTHONOS v6.2 ("Operation Quarter-Thousand Push")</strong> — Multi-Modal Archaeological Forensics · Research by <strong class="text-slate-800">Michael Sechrest</strong>
+        <strong class="text-slate-800">CHTHONOS v6.3 ("Operation Quarter-Thousand")</strong> — Multi-Modal Archaeological Forensics · Research by <strong class="text-slate-800">Michael Sechrest</strong>
       </div>
       <div class="flex flex-wrap items-center gap-4">
-        <a href="./data/CHTHONOS_v6_2_Discovery_Dossier.pdf" download class="font-semibold text-teal-800 hover:underline">PDF Dossier ↓</a>
+        <a href="./data/CHTHONOS_v6_3_Discovery_Dossier.pdf" download class="font-semibold text-teal-800 hover:underline">PDF Dossier ↓</a>
         <a href="https://mjsechrest2.github.io/pelagos-shipwreck-forensics/" target="_blank" rel="noopener" class="hover:text-slate-900">Pelagos (Maritime)</a>
         <a href="https://mjsechrest2.github.io/ouranos-celestial-forensics/" target="_blank" rel="noopener" class="hover:text-slate-900">Ouranos (Celestial)</a>
         <a href="https://github.com/mjsechrest2/chthonos-archaeological-forensics" target="_blank" rel="noopener" class="hover:text-slate-900">GitHub Repository</a>
@@ -2650,7 +2652,7 @@ def build_index_html(portal_data: Dict[str, Any]) -> Path:
 
 
 def run_integrity_assertions(portal_data: Dict[str, Any], pdf_path: Path) -> None:
-    print("Running CHTHONOS v6.2 Portal / Data / Asset Integrity Assertions...")
+    print("Running CHTHONOS v6.3 Portal / Data / Asset Integrity Assertions...")
 
     survivors = portal_data["survivors"]
     assert len(survivors) >= 39, f"Expected >= 39 survivors, got {len(survivors)}"
@@ -2695,7 +2697,7 @@ def run_integrity_assertions(portal_data: Dict[str, Any], pdf_path: Path) -> Non
     html_text = (DOCS_DIR / "index.html").read_text(encoding="utf-8")
     assert "__EMBEDDED_DATA_JSON__" not in html_text
     for required_snippet in [
-        "CHTHONOS_v6_2_Discovery_Dossier.pdf",
+        "CHTHONOS_v6_3_Discovery_Dossier.pdf",
         "chthonos_blind_validation_140.csv",
         "1. Simple Guide",
         "2. Interactive Map",
