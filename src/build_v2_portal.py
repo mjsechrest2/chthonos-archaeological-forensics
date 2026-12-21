@@ -875,83 +875,148 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0c1e30" />
   <title>CHTHONOS v6.4 ("Operation 2,500 km2") — Multi-Modal Archaeological Forensics | Michael Sechrest</title>
-  <meta name="description" content="CHTHONOS v6.4 (Operation 2,500 km2): Open-source multi-modal bare-earth LiDAR and orbital archaeological discovery portal across 13 global theaters with 140-site 12-theater frozen-gate blind validation and 100% visual Red-Team falsification. Research by Michael Sechrest." />
+  <meta name="description" content="CHTHONOS v6.4 (Operation 2,500 km2): Open-source multi-modal bare-earth LiDAR and orbital archaeological discovery portal across 19 global theaters with 140-site 12-theater frozen-gate blind validation and 100% visual Red-Team falsification. Research by Michael Sechrest." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
-  <script src="https://cdn.tailwindcss.com/3.8.17"></script>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
   <style>
     :root {
-      --paper: #faf9f6;
+      --paper: #f7f5ef;
       --surface: #ffffff;
-      --surface-alt: #f3f1ec;
-      --ink: #0f2236;
+      --surface-alt: #f1eee7;
+      --ink: #0c1e30;
       --ink-body: #334155;
       --ink-muted: #64748b;
-      --border: #e2dfd7;
-      --navy: #102a43;
-      --teal: #0f766e;
-      --amber: #b45309;
+      --border: #e1ddd3;
+      --navy: #0c1e30;
+      --teal: #0d6e66;
+      --amber: #b4650f;
       --crimson: #991b1b;
       --serif: 'Newsreader', Georgia, 'Times New Roman', serif;
       --sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
       --mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
     }
-    html { scroll-behavior: smooth; }
+    html { scroll-behavior: smooth; -webkit-tap-highlight-color: transparent; }
     body {
       background: var(--paper);
       color: var(--ink-body);
       font-family: var(--sans);
       -webkit-font-smoothing: antialiased;
+      padding-bottom: calc(4.25rem + env(safe-area-inset-bottom));
     }
+    @media (min-width: 768px) { body { padding-bottom: 0; } }
     .font-serif-editorial { font-family: var(--serif); }
-    .font-mono-data { font-family: var(--mono); }
+    .font-mono-data { font-family: var(--mono); font-variant-numeric: tabular-nums; }
     .editorial-card {
       background: var(--surface);
       border: 1px solid var(--border);
-      border-radius: 12px;
-      box-shadow: 0 1px 2px rgba(15, 34, 54, 0.04);
+      border-radius: 14px;
+      box-shadow: 0 1px 2px rgba(12, 30, 48, 0.04), 0 6px 20px -12px rgba(12, 30, 48, 0.08);
     }
-    .pill-btn { transition: all 150ms ease; }
+    .hero-mesh {
+      background-color: #ffffff;
+      background-image:
+        radial-gradient(at 92% 8%, rgba(13, 110, 102, 0.075) 0px, transparent 48%),
+        radial-gradient(at 8% 92%, rgba(180, 101, 15, 0.06) 0px, transparent 45%),
+        linear-gradient(to right, rgba(12, 30, 48, 0.025) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(12, 30, 48, 0.025) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 36px 36px, 36px 36px;
+    }
+    .card-lift {
+      transition: transform 180ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 180ms ease, border-color 180ms ease;
+    }
+    .card-lift:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 28px -12px rgba(12, 30, 48, 0.14);
+      border-color: #cfc9bb;
+    }
+    .pill-btn { transition: all 150ms ease; min-height: 32px; }
     .pill-btn.active {
-      background: #102a43;
+      background: var(--navy);
       color: #ffffff;
-      border-color: #102a43;
+      border-color: var(--navy);
+      box-shadow: 0 2px 6px rgba(12, 30, 48, 0.18);
     }
     .view-tab {
+      position: relative;
       transition: all 160ms ease;
-      border-bottom: 3px solid transparent;
+      border-bottom: 2.5px solid transparent;
+      min-height: 44px;
     }
     .view-tab.active {
-      color: #0f2236;
-      border-bottom-color: #0f766e;
-      background: #ffffff;
+      color: var(--ink);
+      border-bottom-color: var(--teal);
+      background: rgba(255, 255, 255, 0.92);
+    }
+    .mobile-nav-btn {
+      transition: color 150ms ease, background 150ms ease;
+      min-height: 52px;
+    }
+    .mobile-nav-btn.active {
+      color: var(--teal);
+      background: rgba(13, 110, 102, 0.06);
+    }
+    .mobile-nav-btn.active .mnav-indicator { opacity: 1; transform: scaleX(1); }
+    .mnav-indicator {
+      position: absolute;
+      top: 0;
+      left: 22%;
+      right: 22%;
+      height: 2.5px;
+      border-radius: 0 0 3px 3px;
+      background: var(--teal);
+      opacity: 0;
+      transform: scaleX(0.4);
+      transition: opacity 180ms ease, transform 180ms ease;
+    }
+    .tab-panel:not(.hidden) { animation: panelFadeIn 220ms cubic-bezier(0.22, 1, 0.36, 1); }
+    @keyframes panelFadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
     }
     #chthonosMap {
-      height: 560px;
+      height: 360px;
       width: 100%;
       border-radius: 10px;
       z-index: 1;
     }
+    @media (min-width: 640px) { #chthonosMap { height: 480px; } }
+    @media (min-width: 1024px) { #chthonosMap { height: 560px; } }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
     .leaflet-popup-content-wrapper {
-      border-radius: 10px;
+      border-radius: 12px;
       font-family: var(--sans);
-      box-shadow: 0 10px 25px rgba(15, 34, 54, 0.18);
+      box-shadow: 0 14px 32px rgba(12, 30, 48, 0.2);
     }
-    .leaflet-popup-content { margin: 12px 14px; min-width: 270px; }
+    .leaflet-popup-content { margin: 12px 14px; min-width: 240px; max-width: 82vw; }
     ::-webkit-scrollbar { width: 8px; height: 8px; }
-    ::-webkit-scrollbar-track { background: #f1f5f9; }
-    ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 4px; }
-    ::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
-    .drawer-backdrop { background: rgba(15, 23, 42, 0.55); backdrop-filter: blur(2px); }
-    .lightbox-backdrop { background: rgba(10, 15, 28, 0.92); backdrop-filter: blur(4px); }
-    .plate-img { cursor: zoom-in; transition: transform 200ms ease; }
-    .plate-img:hover { transform: scale(1.015); }
+    ::-webkit-scrollbar-track { background: #f1eee7; }
+    ::-webkit-scrollbar-thumb { background: #c9c3b6; border-radius: 4px; }
+    ::-webkit-scrollbar-thumb:hover { background: #a8a090; }
+    .drawer-backdrop { background: rgba(12, 30, 48, 0.56); backdrop-filter: blur(3px); }
+    .lightbox-backdrop { background: rgba(8, 14, 24, 0.94); backdrop-filter: blur(6px); }
+    .plate-img { cursor: zoom-in; transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1); }
+    .plate-img:hover { transform: scale(1.018); }
+    :focus-visible { outline: 2px solid var(--teal); outline-offset: 2px; }
+    #scrollTopBtn {
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(10px);
+      transition: opacity 200ms ease, transform 200ms ease;
+    }
+    #scrollTopBtn.visible {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translateY(0);
+    }
   </style>
   <meta property="og:type" content="website" />
   <meta property="og:title" content="CHTHONOS — Multi-Modal Archaeological Forensics" />
@@ -966,60 +1031,67 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
 <body class="antialiased selection:bg-teal-100 selection:text-teal-900">
 
   <!-- Sticky Editorial Masthead -->
-  <header class="sticky top-0 z-40 bg-[#faf9f6]/95 backdrop-blur border-b border-[#e2dfd7]">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
-      <div class="flex items-baseline gap-3">
-        <a href="#top" class="flex items-baseline gap-2.5 text-[#0f2236] hover:no-underline">
-          <span class="font-serif-editorial font-bold text-2xl tracking-tight">CHTHONOS</span>
-          <span class="text-xs font-mono-data font-semibold px-2 py-0.5 rounded bg-teal-50 text-teal-800 border border-teal-200">v4.9</span>
+  <header class="sticky top-0 z-40 bg-[#f7f5ef]/95 backdrop-blur-md border-b border-[#e1ddd3]">
+    <div class="h-1 w-full bg-gradient-to-r from-[#0c1e30] via-[#0d6e66] to-[#c27803]"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-2.5 sm:py-3 flex items-center justify-between gap-3">
+      <div class="flex items-baseline gap-3 min-w-0">
+        <a href="#top" class="flex items-center gap-2 text-[#0c1e30] hover:no-underline shrink-0">
+          <span class="inline-flex items-center justify-center w-7 h-7 rounded-lg bg-[#0c1e30] text-amber-300 font-serif-editorial font-bold text-sm shadow-sm">C</span>
+          <span class="font-serif-editorial font-bold text-xl sm:text-2xl tracking-tight">CHTHONOS</span>
+          <span class="text-[11px] font-mono-data font-semibold px-2 py-0.5 rounded-full bg-teal-50 text-teal-800 border border-teal-200">v6.4</span>
         </a>
-        <span class="hidden lg:inline text-xs text-slate-500 font-medium">Operation 2,500 km2 · Multi-Modal Archaeological Forensics · Michael Sechrest</span>
+        <span class="hidden lg:inline text-xs text-slate-500 font-medium truncate">Operation 2,500 km2 · Multi-Modal Archaeological Forensics · Michael Sechrest</span>
       </div>
-      <div class="flex items-center gap-2 sm:gap-2.5 flex-wrap">
-        <a href="./data/CHTHONOS_v6_4_Discovery_Dossier.pdf" download class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-teal-700 hover:bg-teal-800 text-white font-semibold text-xs shadow-sm transition">
-          <span>Download PDF Report</span>
+      <div class="flex items-center gap-2 shrink-0">
+        <a href="./data/CHTHONOS_v6_4_Discovery_Dossier.pdf" download class="inline-flex items-center gap-1.5 px-3 py-2 sm:py-1.5 rounded-lg bg-[#0d6e66] hover:bg-[#095750] text-white font-semibold text-xs shadow-sm transition">
+          <span class="hidden sm:inline">Download PDF Report</span>
+          <span class="sm:hidden">PDF</span>
           <span class="font-mono-data">↓</span>
         </a>
-        <a href="https://github.com/mjsechrest2/chthonos-archaeological-forensics" target="_blank" rel="noopener" class="px-3 py-1.5 rounded-lg border border-slate-300 bg-white text-slate-900 hover:bg-slate-50 font-semibold text-xs transition">GitHub Repo ↗</a>
+        <a href="https://github.com/mjsechrest2/chthonos-archaeological-forensics" target="_blank" rel="noopener" class="inline-flex items-center gap-1 px-2.5 sm:px-3 py-2 sm:py-1.5 rounded-lg border border-slate-300 bg-white text-slate-900 hover:bg-slate-50 font-semibold text-xs transition">
+          <span class="hidden sm:inline">GitHub Repo</span>
+          <span class="sm:hidden">GitHub</span>
+          <span>↗</span>
+        </a>
       </div>
     </div>
 
-    <!-- Top-Level 4-View Navigation Tabs -->
-    <div class="border-t border-[#e8e5dd] bg-[#f3f1ec]/70">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 flex items-stretch gap-1 overflow-x-auto" role="tablist" aria-label="CHTHONOS Portal Views">
-        <button type="button" role="tab" data-tab="simple" aria-selected="true" class="view-tab active whitespace-nowrap px-4 py-2.5 text-xs sm:text-sm font-semibold text-slate-600 hover:text-[#0f2236]">
+    <!-- Top-Level 4-View Desktop Navigation Tabs -->
+    <div class="hidden md:block border-t border-[#e7e3da] bg-[#f1eee7]/75">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 flex items-stretch gap-1 overflow-x-auto no-scrollbar" role="tablist" aria-label="CHTHONOS Portal Views">
+        <button type="button" role="tab" data-tab="simple" aria-selected="true" class="view-tab active whitespace-nowrap px-4 py-2.5 text-sm font-semibold text-slate-600 hover:text-[#0c1e30]">
           1. Simple Guide &amp; Progress
         </button>
-        <button type="button" role="tab" data-tab="explore" aria-selected="false" class="view-tab whitespace-nowrap px-4 py-2.5 text-xs sm:text-sm font-semibold text-slate-600 hover:text-[#0f2236]">
+        <button type="button" role="tab" data-tab="explore" aria-selected="false" class="view-tab whitespace-nowrap px-4 py-2.5 text-sm font-semibold text-slate-600 hover:text-[#0c1e30]">
           2. Interactive Map &amp; Catalog
         </button>
-        <button type="button" role="tab" data-tab="evidence" aria-selected="false" class="view-tab whitespace-nowrap px-4 py-2.5 text-xs sm:text-sm font-semibold text-slate-600 hover:text-[#0f2236]">
+        <button type="button" role="tab" data-tab="evidence" aria-selected="false" class="view-tab whitespace-nowrap px-4 py-2.5 text-sm font-semibold text-slate-600 hover:text-[#0c1e30]">
           3. Evidence Plates &amp; Red-Team Audit
         </button>
-        <button type="button" role="tab" data-tab="science" aria-selected="false" class="view-tab whitespace-nowrap px-4 py-2.5 text-xs sm:text-sm font-semibold text-slate-600 hover:text-[#0f2236]">
+        <button type="button" role="tab" data-tab="science" aria-selected="false" class="view-tab whitespace-nowrap px-4 py-2.5 text-sm font-semibold text-slate-600 hover:text-[#0c1e30]">
           4. Scientific Validation &amp; Outreach
         </button>
       </div>
     </div>
   </header>
 
-  <main id="top" class="max-w-7xl mx-auto px-4 sm:px-6 py-7 space-y-8">
+  <main id="top" class="max-w-7xl mx-auto px-4 sm:px-6 py-5 sm:py-7 space-y-6 sm:space-y-8">
 
     <!-- Persistent Executive Hero & Live KPI Strip -->
-    <section class="editorial-card p-6 sm:p-7 bg-gradient-to-br from-white via-white to-[#f6f4ee]">
-      <div class="flex flex-wrap items-center justify-between gap-3 mb-3.8">
-        <div class="flex flex-wrap items-center gap-2">
-          <span class="text-[11px] font-bold uppercase tracking-widest px-2.5 py-1 rounded bg-[#102a43] text-white">Open Forensic Discovery Trilogy</span>
-          <a href="https://mjsechrest2.github.io/pelagos-shipwreck-forensics/" target="_blank" rel="noopener" class="text-[11px] font-semibold px-2.5 py-1 rounded bg-slate-100 text-slate-700 border border-slate-200 hover:bg-slate-200 transition">PELAGOS (Sea) ↗</a>
-          <a href="https://mjsechrest2.github.io/ouranos-celestial-forensics/" target="_blank" rel="noopener" class="text-[11px] font-semibold px-2.5 py-1 rounded bg-slate-100 text-slate-700 border border-slate-200 hover:bg-slate-200 transition">OURANOS (Sky) ↗</a>
-          <span class="text-[11px] font-bold px-2.5 py-1 rounded bg-amber-50 text-amber-900 border border-amber-300">CHTHONOS v6.4 (Earth)</span>
+    <section class="editorial-card hero-mesh p-5 sm:p-8">
+      <div class="flex flex-wrap items-center justify-between gap-2.5 mb-4">
+        <div class="flex flex-wrap items-center gap-1.5 sm:gap-2">
+          <span class="text-[10px] sm:text-[11px] font-bold uppercase tracking-widest px-2.5 py-1 rounded-md bg-[#0c1e30] text-white">Open Forensic Discovery Trilogy</span>
+          <a href="https://mjsechrest2.github.io/pelagos-shipwreck-forensics/" target="_blank" rel="noopener" class="text-[10px] sm:text-[11px] font-semibold px-2.5 py-1 rounded-md bg-white/90 text-slate-700 border border-slate-200 hover:bg-slate-100 transition">PELAGOS (Sea) ↗</a>
+          <a href="https://mjsechrest2.github.io/ouranos-celestial-forensics/" target="_blank" rel="noopener" class="text-[10px] sm:text-[11px] font-semibold px-2.5 py-1 rounded-md bg-white/90 text-slate-700 border border-slate-200 hover:bg-slate-100 transition">OURANOS (Sky) ↗</a>
+          <span class="text-[10px] sm:text-[11px] font-bold px-2.5 py-1 rounded-md bg-amber-50 text-amber-900 border border-amber-300">CHTHONOS v6.4 (Earth)</span>
         </div>
-        <span class="text-xs font-medium text-amber-900 bg-amber-50 border border-amber-200 px-3 py-1 rounded-full">
-          Scientific Status: Candidate Uncharted Structures Pending Field &amp; Local HER Verification
+        <span class="text-[11px] sm:text-xs font-medium text-amber-900 bg-amber-50/90 border border-amber-200 px-3 py-1 rounded-full">
+          Status: Uncharted Candidates Pending Field &amp; HER Verification
         </span>
       </div>
 
-      <h1 class="font-serif-editorial text-3xl sm:text-4xl lg:text-[2.55rem] font-bold text-[#0f2236] leading-tight tracking-tight max-w-4xl">
+      <h1 class="font-serif-editorial text-2xl sm:text-4xl lg:text-[2.7rem] font-bold text-[#0c1e30] leading-[1.12] tracking-tight max-w-4xl">
         Operation 2,500 km2: Finding Hidden Ancient Earthworks Beneath Forests &amp; Deserts
       </h1>
       <p class="mt-3 text-sm sm:text-base text-slate-700 leading-relaxed max-w-4xl">
@@ -1027,36 +1099,36 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
       </p>
 
       <!-- Live 6-Card KPI Strip -->
-      <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-3 mt-6">
-        <div class="p-3.8 rounded-xl bg-white border border-[#e2dfd7]">
-          <div class="text-[11px] font-bold uppercase tracking-wider text-slate-500">Area Screened</div>
-          <div id="kpiArea" class="mt-1 text-2xl font-extrabold text-[#0f2236] font-mono-data">—</div>
-          <div id="kpiAreaSub" class="text-xs text-slate-500 mt-0.5">19 global theaters</div>
+      <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-2.5 sm:gap-3 mt-5 sm:mt-6">
+        <div class="p-3.5 sm:p-4 rounded-xl bg-white/95 border border-[#e1ddd3] border-t-2 border-t-[#0c1e30] shadow-sm">
+          <div class="text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-slate-500">Area Screened</div>
+          <div id="kpiArea" class="mt-1 text-xl sm:text-2xl font-extrabold text-[#0c1e30] font-mono-data">—</div>
+          <div id="kpiAreaSub" class="text-[11px] text-slate-500 mt-0.5">19 global theaters</div>
         </div>
-        <div class="p-3.8 rounded-xl bg-white border border-[#e2dfd7]">
-          <div class="text-[11px] font-bold uppercase tracking-wider text-slate-500">Tiles Analyzed</div>
-          <div id="kpiTiles" class="mt-1 text-2xl font-extrabold text-[#0f2236] font-mono-data">—</div>
-          <div id="kpiTilesSub" class="text-xs text-slate-500 mt-0.5">Raw detections</div>
+        <div class="p-3.5 sm:p-4 rounded-xl bg-white/95 border border-[#e1ddd3] border-t-2 border-t-slate-500 shadow-sm">
+          <div class="text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-slate-500">Tiles Analyzed</div>
+          <div id="kpiTiles" class="mt-1 text-xl sm:text-2xl font-extrabold text-[#0c1e30] font-mono-data">—</div>
+          <div id="kpiTilesSub" class="text-[11px] text-slate-500 mt-0.5">Raw detections</div>
         </div>
-        <div class="p-3.8 rounded-xl bg-teal-50/70 border border-teal-200">
-          <div class="text-[11px] font-bold uppercase tracking-wider text-teal-800">Blind Recall</div>
-          <div id="kpiRecall" class="mt-1 text-2xl font-extrabold text-teal-900 font-mono-data">—</div>
-          <div id="kpiRecallSub" class="text-xs text-teal-700 mt-0.5">140-site 12-theater benchmark</div>
+        <div class="p-3.5 sm:p-4 rounded-xl bg-teal-50/80 border border-teal-200 border-t-2 border-t-teal-700 shadow-sm">
+          <div class="text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-teal-800">Blind Recall</div>
+          <div id="kpiRecall" class="mt-1 text-xl sm:text-2xl font-extrabold text-teal-900 font-mono-data">—</div>
+          <div id="kpiRecallSub" class="text-[11px] text-teal-700 mt-0.5">140-site 12-theater lab</div>
         </div>
-        <div class="p-3.8 rounded-xl bg-teal-50/70 border border-teal-200">
-          <div class="text-[11px] font-bold uppercase tracking-wider text-teal-800">Empirical Null Floor</div>
-          <div id="kpiFpr" class="mt-1 text-2xl font-extrabold text-teal-900 font-mono-data">—</div>
-          <div id="kpiAucSub" class="text-xs text-teal-700 mt-0.5">ROC-AUC —</div>
+        <div class="p-3.5 sm:p-4 rounded-xl bg-teal-50/80 border border-teal-200 border-t-2 border-t-teal-700 shadow-sm">
+          <div class="text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-teal-800">Null Floor FPR</div>
+          <div id="kpiFpr" class="mt-1 text-xl sm:text-2xl font-extrabold text-teal-900 font-mono-data">—</div>
+          <div id="kpiAucSub" class="text-[11px] text-teal-700 mt-0.5">ROC-AUC —</div>
         </div>
-        <div class="p-3.8 rounded-xl bg-red-50/70 border border-red-200">
-          <div class="text-[11px] font-bold uppercase tracking-wider text-red-800">Red-Team Kills</div>
-          <div id="kpiKills" class="mt-1 text-2xl font-extrabold text-red-900 font-mono-data">—</div>
-          <div id="kpiKillsSub" class="text-xs text-red-700 mt-0.5">False alarms rejected</div>
+        <div class="p-3.5 sm:p-4 rounded-xl bg-red-50/80 border border-red-200 border-t-2 border-t-red-700 shadow-sm">
+          <div class="text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-red-800">Red-Team Kills</div>
+          <div id="kpiKills" class="mt-1 text-xl sm:text-2xl font-extrabold text-red-900 font-mono-data">—</div>
+          <div id="kpiKillsSub" class="text-[11px] text-red-700 mt-0.5">False alarms rejected</div>
         </div>
-        <div class="p-3.8 rounded-xl bg-[#102a43] text-white border border-[#102a43]">
-          <div class="text-[11px] font-bold uppercase tracking-wider text-amber-300">Ironclad Survivors</div>
-          <div id="kpiSurvivors" class="mt-1 text-2xl font-extrabold text-white font-mono-data">—</div>
-          <div id="kpiSurvivorsSub" class="text-xs text-slate-300 mt-0.5">Uncharted candidates</div>
+        <div class="p-3.5 sm:p-4 rounded-xl bg-[#0c1e30] text-white border border-[#0c1e30] border-t-2 border-t-amber-400 shadow-md">
+          <div class="text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-amber-300">Verified Survivors</div>
+          <div id="kpiSurvivors" class="mt-1 text-xl sm:text-2xl font-extrabold text-white font-mono-data">—</div>
+          <div id="kpiSurvivorsSub" class="text-[11px] text-slate-300 mt-0.5">Uncharted candidates</div>
         </div>
       </div>
     </section>
@@ -1105,9 +1177,9 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
         <div class="flex flex-wrap items-end justify-between gap-3">
           <div>
             <div class="text-xs font-bold uppercase tracking-widest text-teal-700">Campaign Progress Tracker</div>
-            <h2 class="font-serif-editorial text-2xl sm:text-3xl font-bold text-[#0f2236]">Progress So Far: v1.0 Baseline → v2.0 Stratigraphy → v4.8 Two Thousand Tiles</h2>
+            <h2 class="font-serif-editorial text-2xl sm:text-3xl font-bold text-[#0c1e30]">Progress So Far: v1.0 Baseline → v2.0 Stratigraphy → v6.4 Operation 2,500 km2</h2>
           </div>
-          <span class="text-xs font-mono-data px-2.5 py-1 rounded bg-teal-50 text-teal-800 border border-teal-200 font-semibold">19 Global Theaters · 140-Site 12-Theater OOS Blind Validation · 139/139 Cross-Match</span>
+          <span class="text-xs font-mono-data px-2.5 py-1 rounded-full bg-teal-50 text-teal-800 border border-teal-200 font-semibold">19 Global Theaters · 140-Site 12-Theater OOS Lab · 258/258 Cross-Match</span>
         </div>
 
         <!-- 4 Growth Milestone Cards -->
@@ -1189,7 +1261,7 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
       <section id="map-section" class="space-y-4">
         <div class="flex flex-wrap items-end justify-between gap-3">
           <div>
-            <div class="text-xs font-bold uppercase tracking-widest text-teal-700">Spatial Explorer · 17 Global Theaters</div>
+            <div class="text-xs font-bold uppercase tracking-widest text-teal-700">Spatial Explorer · 19 Global Theaters</div>
             <h2 class="font-serif-editorial text-2xl sm:text-3xl font-bold text-[#0f2236]">Interactive Global Multi-Theater Discovery Map</h2>
           </div>
           <div class="flex flex-wrap items-center gap-2 text-xs">
@@ -1436,11 +1508,11 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
                 <label for="bfSlider" class="block text-[11px] font-bold uppercase tracking-wider text-slate-500">Raw Evidence log BF: <span id="bfSliderVal" class="font-mono-data text-[#0f2236]">12.1</span></label>
                 <input id="bfSlider" type="range" min="-10" max="22" step="0.2" value="12.1" class="w-48 accent-teal-700 mt-1" />
               </div>
-              <div class="px-3.8 py-2 rounded-lg bg-white border border-[#e2dfd7] text-center min-w-[125px]">
+              <div class="px-3.5 py-2 rounded-lg bg-white border border-[#e1ddd3] text-center min-w-[120px]">
                 <div class="text-[10px] font-bold uppercase text-slate-400">Calibrated log-odds</div>
-                <div id="bfLinearVal" class="font-mono-data text-sm font-bold text-[#102a43]">+1.18</div>
+                <div id="bfLinearVal" class="font-mono-data text-sm font-bold text-[#0c1e30]">+1.18</div>
               </div>
-              <div class="px-3.8 py-2 rounded-lg bg-white border border-[#e2dfd7] text-center min-w-[125px]">
+              <div class="px-3.5 py-2 rounded-lg bg-white border border-[#e1ddd3] text-center min-w-[120px]">
                 <div class="text-[10px] font-bold uppercase text-slate-400">Platt P(Arch)</div>
                 <div id="bfProbVal" class="font-mono-data text-sm font-bold text-teal-800">76.5%</div>
               </div>
@@ -1533,7 +1605,7 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
               <div class="text-xs font-bold uppercase tracking-widest text-amber-300">Open Science &amp; Field Verification</div>
               <h2 class="font-serif-editorial text-2xl sm:text-3xl font-bold text-white">Researcher Collaboration &amp; Ground-Truthing Packages</h2>
               <p class="text-sm text-slate-200 leading-relaxed">
-                CHTHONOS v6.4 is an open-science initiative developed by <strong>Michael Sechrest</strong>. We warmly invite heritage authorities and academic remote-sensing teams across all 17 theaters — including <strong>Historic England</strong>, <strong>Historic Environment Scotland (Trove/Canmore) &amp; Scottish Universities</strong>, <strong>RCE / Utrecht / Leiden</strong>, <strong>Swiss Cantonal Archaeology</strong>, <strong>LVR / LWL NRW</strong>, <strong>BLDAM / FU Berlin (Brandenburg)</strong>, <strong>Onroerend Erfgoed / UGent</strong>, <strong>RCAHMW / Heneb / Cadw</strong>, <strong>Muinsuskaitseamet / Univ. of Tartu</strong>, <strong>INRAP / DRAC / CNRS</strong>, <strong>US SHPOs / CAST / Chaco Archive</strong>, <strong>Oxford EAMENA / APAAME / UWA AAKSA</strong>, and <strong>GeoPACHA / Yamagata</strong> — to cross-check candidates against restricted local archives.
+                CHTHONOS v6.4 is an open-science initiative developed by <strong>Michael Sechrest</strong>. We warmly invite heritage authorities and academic remote-sensing teams across all 19 theaters — including <strong>Historic England</strong>, <strong>Historic Environment Scotland (Trove/Canmore) &amp; Scottish Universities</strong>, <strong>RCE / Utrecht / Leiden</strong>, <strong>Swiss Cantonal Archaeology</strong>, <strong>LVR / LWL NRW</strong>, <strong>BLDAM / FU Berlin (Brandenburg)</strong>, <strong>Onroerend Erfgoed / UGent</strong>, <strong>RCAHMW / Heneb / Cadw</strong>, <strong>Muinsuskaitseamet / Univ. of Tartu</strong>, <strong>INRAP / DRAC / CNRS</strong>, <strong>US SHPOs / CAST / Chaco Archive</strong>, <strong>Oxford EAMENA / APAAME / UWA AAKSA</strong>, and <strong>GeoPACHA / Yamagata</strong> — to cross-check candidates against restricted local archives.
               </p>
               <p class="text-xs text-slate-300 leading-relaxed">
                 All GIS packages, illustrated PDF dossier, forensic evidence plates, source code, and blind validation benchmarks are released openly. Any official heritage authority may request immediate coordinate coarsening or redaction via GitHub Issues.
@@ -1574,10 +1646,10 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
           </div>
         </div>
 
-        <!-- Verified 13-Theater Outreach Directory -->
+        <!-- Verified Heritage & Academic Outreach Directory -->
         <div class="editorial-card p-5 space-y-3">
           <div class="flex flex-wrap items-center justify-between gap-2">
-            <h3 class="text-sm font-bold text-[#0f2236]">Verified 13-Theater Heritage &amp; Academic Outreach Directory</h3>
+            <h3 class="text-sm font-bold text-[#0c1e30]">Verified Heritage &amp; Academic Outreach Directory</h3>
             <span id="outreachCountBadge" class="text-xs font-mono-data px-2 py-0.5 rounded bg-slate-100 text-slate-700 border border-slate-200">—</span>
           </div>
           <div id="outreachDirectoryGrid" class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs"></div>
@@ -1600,6 +1672,37 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
       </div>
     </div>
   </footer>
+
+  <!-- Mobile Sticky Bottom Tab Navigation -->
+  <nav class="md:hidden fixed bottom-0 left-0 right-0 z-40 bg-white/95 backdrop-blur-md border-t border-[#e1ddd3] shadow-[0_-4px_20px_rgba(12,30,48,0.08)]" style="padding-bottom: env(safe-area-inset-bottom);" aria-label="Mobile Navigation">
+    <div class="grid grid-cols-4">
+      <button type="button" data-tab="simple" class="mobile-nav-btn active relative flex flex-col items-center justify-center gap-0.5 text-[10px] font-semibold text-slate-500">
+        <span class="mnav-indicator"></span>
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+        <span>Guide</span>
+      </button>
+      <button type="button" data-tab="explore" class="mobile-nav-btn relative flex flex-col items-center justify-center gap-0.5 text-[10px] font-semibold text-slate-500">
+        <span class="mnav-indicator"></span>
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 20l-5.447-2.724A1 1 0 013 16.382V5.618a1 1 0 011.447-.894L9 7m0 13l6-3m-6 3V7m6 10l4.553 2.276A1 1 0 0021 18.382V7.618a1 1 0 00-.553-.894L15 4m0 13V4m0 0L9 7"/></svg>
+        <span>Map</span>
+      </button>
+      <button type="button" data-tab="evidence" class="mobile-nav-btn relative flex flex-col items-center justify-center gap-0.5 text-[10px] font-semibold text-slate-500">
+        <span class="mnav-indicator"></span>
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+        <span>Plates</span>
+      </button>
+      <button type="button" data-tab="science" class="mobile-nav-btn relative flex flex-col items-center justify-center gap-0.5 text-[10px] font-semibold text-slate-500">
+        <span class="mnav-indicator"></span>
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
+        <span>Science</span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Floating Scroll-to-Top Button -->
+  <button id="scrollTopBtn" type="button" aria-label="Scroll to top" class="fixed bottom-20 md:bottom-6 right-4 md:right-6 z-30 w-10 h-10 rounded-full bg-[#0c1e30] hover:bg-[#0d6e66] text-white shadow-lg flex items-center justify-center transition">
+    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7"/></svg>
+  </button>
 
   <!-- Slide-Over Candidate Detail Drawer -->
   <div id="candidateDrawer" class="fixed inset-0 z-50 hidden">
@@ -1737,6 +1840,11 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
         btn.classList.toggle('active', isActive);
         btn.setAttribute('aria-selected', isActive ? 'true' : 'false');
       });
+      document.querySelectorAll('.mobile-nav-btn').forEach(btn => {
+        const isActive = btn.dataset.tab === tabName;
+        btn.classList.toggle('active', isActive);
+        btn.setAttribute('aria-current', isActive ? 'page' : 'false');
+      });
 
       if (tabName === 'explore') {
         setTimeout(() => {
@@ -1756,9 +1864,17 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
       window.scrollTo({ top: 0, behavior: 'smooth' });
     };
 
-    document.querySelectorAll('.view-tab').forEach(btn => {
+    document.querySelectorAll('.view-tab, .mobile-nav-btn').forEach(btn => {
       btn.addEventListener('click', () => window.__switchTab(btn.dataset.tab));
     });
+
+    const scrollTopBtn = $('scrollTopBtn');
+    if (scrollTopBtn) {
+      window.addEventListener('scroll', () => {
+        scrollTopBtn.classList.toggle('visible', window.scrollY > 420);
+      }, { passive: true });
+      scrollTopBtn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+    }
 
     function externalLinksHtml(c) {
       const lat = Number(c.lat).toFixed(6);
@@ -1863,14 +1979,14 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
         {
           title: 'Total Land Scanned',
           cur: `${fmtNum(m.total_area_km2, 1)} km²`,
-          sub: `v1.0: ${fmtNum(b.total_area_km2, 1)} → v2.0: ${fmtNum(b20.total_area_km2, 1)} → v4.9: ${fmtNum(m.total_area_km2, 1)} (${deltaStr(m.total_area_km2, b.total_area_km2, ' km² since v1.0', 1)})`,
+          sub: `v1.0: ${fmtNum(b.total_area_km2, 1)} → v2.0: ${fmtNum(b20.total_area_km2, 1)} → v6.4: ${fmtNum(m.total_area_km2, 1)} (${deltaStr(m.total_area_km2, b.total_area_km2, ' km² since v1.0', 1)})`,
           pct: 100,
-          bar: 'bg-[#102a43]'
+          bar: 'bg-[#0c1e30]'
         },
         {
           title: 'Global Theaters Explored',
-          cur: `${m.theaters_count || 13} Theaters`,
-          sub: `v1.0: ${b.theaters_count} → v2.0: ${b20.theaters_count} → v4.9: ${m.theaters_count || 13} (${deltaStr(m.theaters_count || 13, b.theaters_count, ' added since v1.0')})`,
+          cur: `${m.theaters_count || 19} Theaters`,
+          sub: `v1.0: ${b.theaters_count} → v2.0: ${b20.theaters_count} → v6.4: ${m.theaters_count || 19} (${deltaStr(m.theaters_count || 19, b.theaters_count, ' added since v1.0')})`,
           pct: 100,
           bar: 'bg-teal-700'
         },
@@ -2139,7 +2255,7 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
       const total = theaters.reduce((acc, th) => acc + (th.contacts || []).length, 0);
       $('outreachCountBadge').textContent = `${total} live-verified contacts across ${theaters.length} theaters`;
       $('outreachDirectoryGrid').innerHTML = theaters.map(th => `
-        <div class="p-3.8 rounded-lg bg-[#faf9f6] border border-[#e2dfd7] space-y-1.5">
+        <div class="p-4 rounded-xl bg-[#f7f5ef] border border-[#e1ddd3] space-y-1.5">
           <div class="font-bold text-[#0f2236]">${esc(th.theater_name || theaterLabel(th.theater_id))}</div>
           <ul class="space-y-1 text-[11px] text-slate-600">
             ${(th.contacts || []).map(c => `
@@ -2382,7 +2498,12 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
 
       $('drawerBody').innerHTML = `
         <div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-slate-100">
-          <div class="font-mono-data text-xs text-slate-600">WGS84: <strong>${fmtNum(c.lat, 6)}, ${fmtNum(c.lon, 6)}</strong> · ${esc(c.region || '')}</div>
+          <div class="flex flex-wrap items-center gap-2 font-mono-data text-xs text-slate-600">
+            <span>WGS84: <strong>${fmtNum(c.lat, 6)}, ${fmtNum(c.lon, 6)}</strong></span>
+            <button type="button" onclick="window.__copyCoords('${fmtNum(c.lat, 6)}, ${fmtNum(c.lon, 6)}', this)" class="px-2 py-0.5 rounded border border-slate-300 bg-slate-50 hover:bg-slate-100 text-[10px] font-sans font-semibold text-slate-700 transition">Copy</button>
+            <span class="text-slate-400">·</span>
+            <span class="font-sans">${esc(c.region || '')}</span>
+          </div>
           <span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-teal-50 text-teal-900 border border-teal-200">${esc(c.redteam_status || 'IRONCLAD_SURVIVOR')}</span>
         </div>
         ${plateSrc ? `<div class="space-y-1.5"><img src="${esc(plateSrc)}" alt="${esc(c.candidate_id)} forensic plate" class="w-full rounded-lg border border-slate-200 plate-img" onclick="window.__openLightboxBySrc('${esc(plateSrc)}')" /><div class="text-[11px] text-slate-500 text-right">Click plate to zoom full-resolution</div></div>` : ''}
@@ -2434,6 +2555,32 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
     }
     $('drawerClose').addEventListener('click', closeDrawer);
     $('drawerBackdrop').addEventListener('click', closeDrawer);
+    window.__copyCoords = (txt, btn) => {
+      const done = () => {
+        if (!btn) return;
+        const orig = btn.textContent;
+        btn.textContent = 'Copied ✓';
+        btn.classList.add('bg-teal-50', 'border-teal-300', 'text-teal-800');
+        setTimeout(() => {
+          btn.textContent = orig;
+          btn.classList.remove('bg-teal-50', 'border-teal-300', 'text-teal-800');
+        }, 1600);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(txt).then(done).catch(done);
+      } else {
+        const ta = document.createElement('textarea');
+        ta.value = txt;
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); } catch (e) {}
+        document.body.removeChild(ta);
+        done();
+      }
+    };
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !$('candidateDrawer').classList.contains('hidden')) closeDrawer();
+    });
 
     // Plates & Lightbox
     function renderPlates() {
