@@ -1,15 +1,15 @@
-# CHTHONOS v5.8 ("Operation Deep Horizon") — Verified Archaeological Researcher Outreach Pack
+# CHTHONOS v5.9 ("Operation Three Thousand Tiles") — Verified Archaeological Researcher Outreach Pack
 
 **Investigator:** Michael Sechrest  
 **Live Discovery Portal:** [https://mjsechrest2.github.io/chthonos-archaeological-forensics/](https://mjsechrest2.github.io/chthonos-archaeological-forensics/)  
 **Repository & Open GIS Packages:** [https://github.com/mjsechrest2/chthonos-archaeological-forensics](https://github.com/mjsechrest2/chthonos-archaeological-forensics)  
 **Directory Verified:** 2026-12-21 (`19` theaters, `96` verified institutional/academic contacts in `outreach/researcher_directory.json`; zero fabricated addresses)
 
-### v5.8 Headline Statistics
-- **Verified Discoveries:** **221** (`218` Tier-1 Ironclad + `3` Tier-2 Visual Priority)
-- **Total Screened Area:** **2,100.92 km²** across **2,972 live tiles** and **19 global theaters**
-- **Red-Team Falsification Kill Rate:** **1,901 / 2,149 = 88.5%** (100% manual visual inspection; `27` provisional holds)
-- **Open-Literature Novelty Cross-Match (6-lang Wikipedia + Wikidata, 221/221 complete):** **0 / 221 (0.0%) direct hits ≤150 m**; **208 / 221 (94.1%) completely unrecorded >500 m** (`191/221` zero hits within 1,000 m; `17/221` distant context 500–1,000 m; `13/221` nearby context 150–500 m; MENA subset: **189 / 192 = 98.4% unrecorded >500 m**, `184/192` zero hits within 1,000 m, `0/192` direct hits ≤150 m)
+### v5.9 Headline Statistics
+- **Verified Discoveries:** **225** (`222` Tier-1 Ironclad + `3` Tier-2 Visual Priority)
+- **Total Screened Area:** **2,172.20 km²** across **3,060 live tiles** and **19 global theaters**
+- **Red-Team Falsification Kill Rate:** **1,969 / 2,221 = 88.7%** (100% manual visual inspection; `27` provisional holds)
+- **Open-Literature Novelty Cross-Match (6-lang Wikipedia + Wikidata, 225/225 complete):** **0 / 225 (0.0%) direct hits ≤150 m**; **212 / 225 (94.2%) completely unrecorded >500 m** (`195/225` zero hits within 1,000 m; `17/225` distant context 500–1,000 m; `13/225` nearby context 150–500 m; MENA subset: **193 / 196 = 98.5% unrecorded >500 m**, `188/196` zero hits within 1,000 m, `0/196` direct hits ≤150 m)
 
 ---
 
@@ -186,13 +186,13 @@ Every outreach letter in `outreach/emails/` adheres to strict archaeological eth
 
 ## Tailored, Ready-to-Send Outreach Emails (`outreach/emails/`)
 
-All **19** theater outreach letters are anchored to the **CHTHONOS v5.8 ("Operation Deep Horizon")** headline catalog (**221 verified discoveries: 218 T1 + 3 T2**, **2,100.92 km²**, **2,972 live tiles**, **19 theaters**, **2,149 audited plates**, **1,901/2,149 = 88.5% kill rate**, **`27` provisional holds**, **0/221 = 0.0% ≤150 m** & **208/221 = 94.1% >500 m** novelty cross-match) with exact coordinates, dimensions, relief metrics, Platt posterior probabilities, live GitHub Pages links, direct GeoJSON downloads, and honest scientific caveats (including transparent zero-FP null results and provisional-hold flagging):
+All **19** theater outreach letters are anchored to the **CHTHONOS v5.9 ("Operation Three Thousand Tiles")** headline catalog (**225 verified discoveries: 222 T1 + 3 T2**, **2,172.20 km²**, **3,060 live tiles**, **19 theaters**, **2,221 audited plates**, **1,969/2,221 = 88.7% kill rate**, **`27` provisional holds**, **0/225 = 0.0% ≤150 m** & **212/225 = 94.2% >500 m** novelty cross-match) with exact coordinates, dimensions, relief metrics, Platt posterior probabilities, live GitHub Pages links, direct GeoJSON downloads, and honest scientific caveats (including transparent zero-FP null results and provisional-hold flagging):
 
 1. [01_uk_england_historic_england_and_universities.md](emails/01_uk_england_historic_england_and_universities.md) — **UK / England** (`3` Ironclad: `CHT-UK-034`, `CHT-UK-036`, `CHT-UK-029`) → Historic England Aerial Investigation & Mapping / NHLE + Bradford, York, Exeter
 2. [02_netherlands_rce_utrecht_leiden_heritage_quest.md](emails/02_netherlands_rce_utrecht_leiden_heritage_quest.md) — **Netherlands / Veluwe & Noord-Brabant** (`8` Verified: `7` T1 + `1` T2 `CHT-NL-112`, **+ v4.0 provisional hold `CHT-NL-915` `BF=16.69` [not Ironclad]**) → Utrecht (*Constructing the Limes*), Leiden (Digital Archaeology), *Erfgoed Gezocht* / Erfgoed Gelderland, RCE
 3. [03_switzerland_cantonal_archaeology_bern_zurich.md](emails/03_switzerland_cantonal_archaeology_bern_zurich.md) — **Switzerland / Plateau** (`3` Ironclad: `CHT-CH-025`, `CHT-CH-019`, `CHT-CH-028` + Hold `CHT-CH-024`) → ADB Bern, Kantonsarchäologie Zürich, Archäologie Schweiz, Aargau, Thurgau, Vaud, Basel, Bern
 4. [04_united_states_alabama_oar_chaco_cast.md](emails/04_united_states_alabama_oar_chaco_cast.md) — **United States** (`2` Ironclad: `CHT-US-024` Hale Co., AL & `CHT-US-019` Sandoval Co., NM) → Univ. of Alabama OAR (Moundville), Chaco Research Archive (UVA), CAST, AAS, OHC, ISAS, OSA-UK, LA DCRT, TDEC
-5. [05_arid_mena_eamena_apaame_aaksa.md](emails/05_arid_mena_eamena_apaame_aaksa.md) — **Arid MENA** (`192` Verified: `191` T1 + `1` T2, **incl. Wave 36A + Wave 36B Jordan Addendum: `+10` T1 sites `CHT-MENA-4834, 4836, 4901, 4902, 4910, 4914, 4917, 4922, 4925, 4931`**) → Oxford EAMENA, APAAME, UWA AAKSA, Harvard
+5. [05_arid_mena_eamena_apaame_aaksa.md](emails/05_arid_mena_eamena_apaame_aaksa.md) — **Arid MENA** (`196` Verified: `195` T1 + `1` T2, **incl. Wave 37B Jordan Addendum: `+4` T1 sites `CHT-MENA-5104, 5107, 5108, 5125`**) → Oxford EAMENA, APAAME, UWA AAKSA, Harvard
 6. [06_south_america_geopacha_yamagata_chile.md](emails/06_south_america_geopacha_yamagata_chile.md) — **South America / Andes** (`0` Ironclad honest null + `1` Provisional Hold `CHT-SA-050`) → GeoPACHA (Vanderbilt & Brown), Yamagata University Institute of Nasca, UTA MASMA & CMN Chile
 7. [07_germany_nrw_lvr_lwl.md](emails/07_germany_nrw_lvr_lwl.md) — **Germany (NRW)** (`2` Ironclad: `CHT-DE-013` Senne Augustdorf 34m Plaggengrabhügel + **v2.1 `CHT-DE-204`** Wahner Heide twin barrow pair) → LVR-Amt für Bodendenkmalpflege im Rheinland, LWL-Archäologie für Westfalen, Bochum, Bonn, Cologne
 8. [08_belgium_flanders_oe_ugent.md](emails/08_belgium_flanders_oe_ugent.md) — **Belgium (Flanders)** (`1` Tier-2 Verified: `CHT-BE-008` Ravels Wolfsdonk 96m×80m enclosure, **+ provisional holds `CHT-BE-213` `BF=17.41`, `CHT-BE-1010` `BF=15.51` [not Ironclad]** + Hold `CHT-BE-007`) → Agentschap Onroerend Erfgoed (CAI), Ghent University (UGent)
