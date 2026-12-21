@@ -1680,6 +1680,37 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          37.613226,
+          32.074482
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-MENA-5104",
+        "tier": "TIER_1_IRONCLAD",
+        "tier_label": "Tier 1 · Ironclad",
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "cleared_frozen_ironclad_gate": true,
+        "theater": "MENA_ARID",
+        "country": "Jordan",
+        "region": "Harrat al-Sham - North Wadi Qattafi 02",
+        "morphology": "arid_stone_enclosure",
+        "diameter_or_length_m": 40.0,
+        "width_m": 28.0,
+        "detector_template_m": 18.0,
+        "relief_amplitude_cm": 25.0,
+        "canopy_occluded": false,
+        "raw_log_bf": 14.613,
+        "posterior_prob": 0.827361,
+        "snr_sigma": 13.29,
+        "plate_path": "docs/plates/CHT-MENA-5104.jpg",
+        "redteam_reason": "Inspected full 6-panel plate: dead-center razor-sharp circular stacked-basalt dry-stone enclosure (~19m main ring) with attached SE satellite ring (~11m) forming a ~40m x 28m cluster along a pale curved wadi terrace edge (additional contiguous stone cells extend SW along the same bank for ~85m total). Corroborated cleanly in true-color Esri imagery (Panel 4) with zero modern compounds or rectangular corrals. Detector template preserved (18.0m)."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           37.348385,
           32.502856
         ]
@@ -2052,6 +2083,37 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          37.645852,
+          32.232721
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-MENA-5107",
+        "tier": "TIER_1_IRONCLAD",
+        "tier_label": "Tier 1 · Ironclad",
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "cleared_frozen_ironclad_gate": true,
+        "theater": "MENA_ARID",
+        "country": "Jordan",
+        "region": "Harrat al-Sham - North Wadi Qattafi 22",
+        "morphology": "arid_stone_enclosure",
+        "diameter_or_length_m": 38.0,
+        "width_m": 34.0,
+        "detector_template_m": 18.0,
+        "relief_amplitude_cm": 15.9,
+        "canopy_occluded": false,
+        "raw_log_bf": 14.374,
+        "posterior_prob": 0.822044,
+        "snr_sigma": 10.91,
+        "plate_path": "docs/plates/CHT-MENA-5107.jpg",
+        "redteam_reason": "Inspected full 6-panel plate: dead-center textbook circular stacked-basalt dry-stone wheel/ring enclosure (~22m inner ring diameter) surrounded by an arc of small satellite cairns/cells on its NW/N perimeter (~38m x 34m total centered cluster), with a second monumental multi-cellular honeycomb basalt enclosure complex visible ~95m SSE in Panels 1 and 4. Zero modern tracks/roads anywhere in frame. Detector template preserved (desert_kite -> arid_stone_enclosure)."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           37.380678,
           32.037309
         ]
@@ -2200,6 +2262,37 @@
         "snr_sigma": 10.72,
         "plate_path": "docs/plates/CHT-MENA-2606.jpg",
         "redteam_reason": "Textbook prehistoric basalt dry-stone multi-cell honeycomb enclosure complex perched along the dark basalt edge overlooking a smooth pale silt/qa basin on Wadi Rajil North (~75x35m N-S cluster of ~8-10 razor-sharp interlocking dark-walled circular/polygonal stone cells; main central bright-floored chamber ~22x18m with adjoining rings north and south). Zero modern roads or vehicle tracks anywhere in Panel 1 or Panel 4; relief=10.8cm."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.579671,
+          31.720015
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-MENA-5108",
+        "tier": "TIER_1_IRONCLAD",
+        "tier_label": "Tier 1 · Ironclad",
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "cleared_frozen_ironclad_gate": true,
+        "theater": "MENA_ARID",
+        "country": "Jordan",
+        "region": "Harrat al-Sham - Jabal Qurma E Basalt 34",
+        "morphology": "arid_stone_enclosure",
+        "diameter_or_length_m": 46.0,
+        "width_m": 26.0,
+        "detector_template_m": 28.0,
+        "relief_amplitude_cm": 6.8,
+        "canopy_occluded": false,
+        "raw_log_bf": 14.272,
+        "posterior_prob": 0.819736,
+        "snr_sigma": 12.85,
+        "plate_path": "docs/plates/CHT-MENA-5108.jpg",
+        "redteam_reason": "Inspected full 6-panel plate: textbook interlocking multi-cellular honeycomb stacked-basalt dry-stone enclosure cluster (~46m E-W x 26m N-S contiguous 3-cell cluster at crosshair, full ridge chain ~70m NW-SE) perched along a low basalt ridge edge. Razor-sharp dark walls enclosing cleared silt interiors corroborated cleanly in true-color Esri imagery (Panel 4) with zero modern tracks/roads. Detector template preserved (28.0m)."
       }
     },
     {
@@ -5765,6 +5858,37 @@
         "snr_sigma": 8.27,
         "plate_path": "docs/plates/CHT-MENA-1521.jpg",
         "redteam_reason": "Museum-grade multi-chambered prehistoric basalt honeycomb enclosure complex (78x65m main complex of 8-10 razor-sharp interlocking circular/ovoid/polygonal dry-stone rooms with curving perimeter wall and flanking eastern twin-lobe annex, plus an additional cluster ~80m south) on Wadi Rajil basalt plain. Zero modern roads/tracks crossing the site in Panel 1, 2, or natural-color Panel 4; relief=18.6cm."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.63787,
+          32.23337
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-MENA-5125",
+        "tier": "TIER_1_IRONCLAD",
+        "tier_label": "Tier 1 · Ironclad",
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "cleared_frozen_ironclad_gate": true,
+        "theater": "MENA_ARID",
+        "country": "Jordan",
+        "region": "Harrat al-Sham - North Wadi Qattafi 22",
+        "morphology": "arid_stone_enclosure",
+        "diameter_or_length_m": 58.0,
+        "width_m": 42.0,
+        "detector_template_m": 42.0,
+        "relief_amplitude_cm": 13.8,
+        "canopy_occluded": false,
+        "raw_log_bf": 13.004,
+        "posterior_prob": 0.789082,
+        "snr_sigma": 8.27,
+        "plate_path": "docs/plates/CHT-MENA-5125.jpg",
+        "redteam_reason": "Inspected full 6-panel plate: dead-center prominent dark oval basalt hub/cairn/pool (~22m x 14m, relief 13.8 cm) anchored to razor-sharp radiating linear and polygonal stacked-basalt dry-stone walls enclosing cleared chambers extending eastward (~58m E-W x 42m N-S total complex). Located ~750m W of CHT-MENA-5107 in pristine North Wadi Qattafi basalt plain; corroborated cleanly in true-color Esri imagery (Panel 4) with zero modern tracks/roads. Detector template preserved (42.0m)."
       }
     },
     {

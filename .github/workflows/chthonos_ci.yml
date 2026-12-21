@@ -85,9 +85,9 @@ jobs:
           with open("docs/index.html", "r", encoding="utf-8") as f:
               html = f.read()
           assert "CHTHONOS" in html and "chthonos_global_master_plate.jpg" in html
-          assert "CHTHONOS_v5_8_Discovery_Dossier.pdf" in html
+          assert "CHTHONOS_v5_9_Discovery_Dossier.pdf" in html
           assert os.path.exists("docs/plates/chthonos_global_master_plate.jpg")
-          pdf_path = "docs/data/CHTHONOS_v5_8_Discovery_Dossier.pdf"
+          pdf_path = "docs/data/CHTHONOS_v5_9_Discovery_Dossier.pdf"
           assert os.path.exists(pdf_path) and os.path.getsize(pdf_path) > 50000, f"Missing/tiny PDF: {pdf_path}"
           with open(pdf_path, "rb") as pf:
               assert pf.read(5) == b"%PDF-", "Invalid PDF magic bytes"
