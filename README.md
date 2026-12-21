@@ -1,25 +1,25 @@
-# CHTHONOS v5.3 ("Operation Kite Corridor") — Multi-Modal Bare-Earth LiDAR & Orbital Archaeological Forensics
+# CHTHONOS v5.4 ("Operation Two Hundred") — Multi-Modal Bare-Earth LiDAR & Orbital Archaeological Forensics
 
-**Research by Michael Sechrest** · **Live Interactive Discovery Portal:** [https://mjsechrest2.github.io/chthonos-archaeological-forensics/](https://mjsechrest2.github.io/chthonos-archaeological-forensics/) · **Illustrated PDF Dossier:** [CHTHONOS_v5_3_Discovery_Dossier.pdf](docs/data/CHTHONOS_v5_3_Discovery_Dossier.pdf)
+**Research by Michael Sechrest** · **Live Interactive Discovery Portal:** [https://mjsechrest2.github.io/chthonos-archaeological-forensics/](https://mjsechrest2.github.io/chthonos-archaeological-forensics/) · **Illustrated PDF Dossier:** [CHTHONOS_v5_4_Discovery_Dossier.pdf](docs/data/CHTHONOS_v5_4_Discovery_Dossier.pdf)
 
-Completing the open-source forensic discovery trilogy alongside **[PELAGOS](https://mjsechrest2.github.io/pelagos-shipwreck-forensics/)** *(Sea — Maritime Shipwreck Forensics)* and **[OURANOS](https://mjsechrest2.github.io/ouranos-celestial-forensics/)** *(Sky — Celestial Compact Remnant Forensics)*, **CHTHONOS v5.3 ("Operation Kite Corridor")** *(Earth)* screens **1,744.52 km² across 2,532 live geospatial tiles** spanning **19 global theaters** using **4 physically independent evidence families**, a **140-site 12-theater frozen-gate blind validation benchmark** (**70 zero-tuning OOS controls** achieving **OOS ROC-AUC `0.9200`**, combined **ROC-AUC `0.8979`**), **182/182 live Wikipedia/Wikidata literature cross-matching** (**`0/182` ≤150 m**, **`93.4%` >500 m**), and **100.0% manual visual Red-Team falsification** (**`1,576 / 1,792 = 87.9%` kill rate**, **`189` verified discoveries**: **`186` Tier-1 Ironclad + `3` Tier-2 Visual Priority**).
+Completing the open-source forensic discovery trilogy alongside **[PELAGOS](https://mjsechrest2.github.io/pelagos-shipwreck-forensics/)** *(Sea — Maritime Shipwreck Forensics)* and **[OURANOS](https://mjsechrest2.github.io/ouranos-celestial-forensics/)** *(Sky — Celestial Compact Remnant Forensics)*, **CHTHONOS v5.4 ("Operation Two Hundred")** *(Earth)* screens **1,815.80 km² across 2,620 live geospatial tiles** spanning **19 global theaters** using **4 physically independent evidence families**, a **140-site 12-theater frozen-gate blind validation benchmark** (**70 zero-tuning OOS controls** achieving **OOS ROC-AUC `0.9200`**, combined **ROC-AUC `0.8979`**), **189/189 live Wikipedia/Wikidata literature cross-matching** (**`0/189` ≤150 m**, **`93.1%` >500 m**), and **100.0% manual visual Red-Team falsification** (**`1,638 / 1,861 = 88.0%` kill rate**, **`196` verified discoveries**: **`193` Tier-1 Ironclad + `3` Tier-2 Visual Priority**).
 
-![CHTHONOS v5.3 Global Showcase](docs/plates/chthonos_global_master_plate.jpg)
+![CHTHONOS v5.4 Global Showcase](docs/plates/chthonos_global_master_plate.jpg)
 
 ---
 
-## Campaign Progress Scorecard (v1.0 → v2.0 → v5.3)
+## Campaign Progress Scorecard (v1.0 → v2.0 → v5.4)
 
-| Metric | CHTHONOS v1.0 | CHTHONOS v2.0 | **CHTHONOS v5.3 ("Operation Kite Corridor")** | Total Growth |
+| Metric | CHTHONOS v1.0 | CHTHONOS v2.0 | **CHTHONOS v5.4 ("Operation Two Hundred")** | Total Growth |
 |---|---:|---:|---:|---:|
-| **Total Area Screened (Live Rasters)** | `112.76 km²` | `206.51 km²` | **`1,744.52 km²`** | `+1,631.76 km² (+1,447%)` |
-| **Geospatial Tiles Analyzed** | `175` | `328` | **`2,532`** | `+2,357 tiles` |
+| **Total Area Screened (Live Rasters)** | `112.76 km²` | `206.51 km²` | **`1,815.80 km²`** | `+1,703.04 km² (+1,510%)` |
+| **Geospatial Tiles Analyzed** | `175` | `328` | **`2,620`** | `+2,445 tiles` |
 | **Global Theaters (Active / Null)** | `6 (5 active)` | `10 (9 active)` | **`19 global theaters`** | `+13 theaters` |
-| **Visually Audited 6-Panel Plates (100%)** | `205` | `314` | **`1,792`** | `+1,587 audited plates` |
-| **False Alarms Ruthlessly Killed (Kill Rate)** | `183 (89.3%)` | `282 (89.8%)` | **`1,576 (87.9%)`** | `+1,393 traps caught` |
+| **Visually Audited 6-Panel Plates (100%)** | `205` | `314` | **`1,861`** | `+1,656 audited plates` |
+| **False Alarms Ruthlessly Killed (Kill Rate)** | `183 (89.3%)` | `282 (89.8%)` | **`1,638 (88.0%)`** | `+1,455 traps caught` |
 | **Provisional Holds (Follow-Up)** | `7` | `11` | **`27`** | `+20 holds` |
-| **Verified Uncharted Discoveries** | `15` | `21` | **`189 (186 Tier-1 + 3 Tier-2)`** | **`+174 verified discoveries`** |
-| **Literature Novelty Cross-Match** | — | — | **`182/182 (0/182 ≤150 m · 93.4% >500 m)`** | `MENA 98.7% >500 m` |
+| **Verified Uncharted Discoveries** | `15` | `21` | **`196 (193 Tier-1 + 3 Tier-2)`** | **`+181 verified discoveries`** |
+| **Literature Novelty Cross-Match** | — | — | **`189/189 (0/189 ≤150 m · 93.1% >500 m)`** | `MENA 98.1% >500 m` |
 | **Blind Validation Controls (Theaters)** | `70 (5 theaters)` | `70 (5 theaters)` | **`140 (12 theaters · 70 OOS)`** | **`+70 zero-tuning OOS controls`** |
 | **Verified Heritage & Academic Contacts** | `42 (6 theaters)` | `58 (10 theaters)` | **`96 (19 theaters)`** | `+54 verified contacts` |
 

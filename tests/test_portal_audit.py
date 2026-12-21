@@ -547,7 +547,7 @@ def test_referenced_plates_and_pdfs_valid_magic_bytes(
     ver_t = _version_tuple(portal_data.get("version", "0"))
     if ver_t >= (3, 3):
         required_pdfs = [
-            "CHTHONOS_v5_3_Discovery_Dossier.pdf",
+            "CHTHONOS_v5_4_Discovery_Dossier.pdf",
             "CHTHONOS_v4_8_Discovery_Dossier.pdf",
             "CHTHONOS_v4_7_Discovery_Dossier.pdf",
             "CHTHONOS_v4_6_Discovery_Dossier.pdf",
