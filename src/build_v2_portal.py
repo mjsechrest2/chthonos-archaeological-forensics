@@ -402,7 +402,10 @@ def build_validation_payload() -> Dict[str, Any]:
         "oos_70_total": val_sum.get("oos_70_total"),
         "original_70": val_sum.get("original_70"),
         "controls": controls,
-        "unvalidated_theaters": ["SOUTH_AMERICA_ANDEAN"] if use_v32 else (
+        "unvalidated_theaters": [
+            "SOUTH_AMERICA_ANDEAN", "NORWAY_HOYDEDATA_1M", "AUSTRIA_TIROL_DGM_0.5M",
+            "CANADA_HRDEM_1M", "NZ_LINZ_DEM_1M", "POLAND_GUGIK_1M", "SPAIN_CNIG_MDT_2M",
+        ] if use_v32 else (
             ["SOUTH_AMERICA_ANDEAN", "GERMANY_BRANDENBURG_DGM", "SCOTLAND_LIDAR_1M"] if use_v3 else [
                 "GERMANY_NRW_DGM", "BELGIUM_FLANDERS_DHMV", "WALES_LIDAR_1M",
                 "ESTONIA_MAAAMET_1M", "FRANCE_LIDAR_HD", "SOUTH_AMERICA_ANDEAN",
@@ -978,7 +981,7 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
         Operation Two Thousand Tiles: Finding Hidden Ancient Earthworks Beneath Forests &amp; Deserts
       </h1>
       <p class="mt-3 text-sm sm:text-base text-slate-700 leading-relaxed max-w-4xl">
-        <strong>CHTHONOS v4.8</strong> combines open national bare-earth LiDAR (0.5m–1.0m across 11 European &amp; US LiDAR regimes including Scotland SRSP 1m, France IGN LiDAR HD 0.5m, Germany Brandenburg DGM1, and Wave 11 high-yield sweeps surpassing 500 km² screened), multi-season Sentinel-2 cropmarks, Sentinel-1 radar, and 0.1m–0.6m orbital imagery across <strong>13 global theaters</strong> — calibrated and out-of-sample blind-validated on <strong>140 real-coordinate controls across 12 theaters</strong> (including 70 zero-tuning OOS controls) with <strong>100% manual visual Red-Team falsification</strong>.
+        <strong>CHTHONOS v4.8</strong> combines open national bare-earth LiDAR (0.5m–1.0m across European, North American &amp; NZ LiDAR regimes including Scotland SRSP 1m, France IGN LiDAR HD 0.5m, Poland GUGiK 1m, Spain CNIG float32 MDT, Norway, Austria, Canada &amp; NZ), multi-season Sentinel-2 cropmarks, Sentinel-1 radar, and 0.1m–0.6m orbital imagery across <strong>19 global theaters</strong> — calibrated and out-of-sample blind-validated on <strong>140 real-coordinate controls across 12 theaters</strong> (including 70 zero-tuning OOS controls) with <strong>100% manual visual Red-Team falsification</strong>.
       </p>
 
       <!-- Live 6-Card KPI Strip -->
@@ -986,7 +989,7 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
         <div class="p-3.8 rounded-xl bg-white border border-[#e2dfd7]">
           <div class="text-[11px] font-bold uppercase tracking-wider text-slate-500">Area Screened</div>
           <div id="kpiArea" class="mt-1 text-2xl font-extrabold text-[#0f2236] font-mono-data">—</div>
-          <div id="kpiAreaSub" class="text-xs text-slate-500 mt-0.5">13 global theaters</div>
+          <div id="kpiAreaSub" class="text-xs text-slate-500 mt-0.5">19 global theaters</div>
         </div>
         <div class="p-3.8 rounded-xl bg-white border border-[#e2dfd7]">
           <div class="text-[11px] font-bold uppercase tracking-wider text-slate-500">Tiles Analyzed</div>
@@ -1060,9 +1063,9 @@ PORTAL_HTML_TEMPLATE = r"""<!DOCTYPE html>
         <div class="flex flex-wrap items-end justify-between gap-3">
           <div>
             <div class="text-xs font-bold uppercase tracking-widest text-teal-700">Campaign Progress Tracker</div>
-            <h2 class="font-serif-editorial text-2xl sm:text-3xl font-bold text-[#0f2236]">Progress So Far: v1.0 Baseline → v2.0 Stratigraphy → v3.0 Full-Spectrum</h2>
+            <h2 class="font-serif-editorial text-2xl sm:text-3xl font-bold text-[#0f2236]">Progress So Far: v1.0 Baseline → v2.0 Stratigraphy → v4.8 Two Thousand Tiles</h2>
           </div>
-          <span class="text-xs font-mono-data px-2.5 py-1 rounded bg-teal-50 text-teal-800 border border-teal-200 font-semibold">17 Global Theaters · 140-Site 12-Theater OOS Blind Validation + Wave 11</span>
+          <span class="text-xs font-mono-data px-2.5 py-1 rounded bg-teal-50 text-teal-800 border border-teal-200 font-semibold">19 Global Theaters · 140-Site 12-Theater OOS Blind Validation · 139/139 Cross-Match</span>
         </div>
 
         <!-- 4 Growth Milestone Cards -->
@@ -2615,7 +2618,7 @@ def run_integrity_assertions(portal_data: Dict[str, Any], pdf_path: Path) -> Non
     assert len(survivors) >= 39, f"Expected >= 39 survivors, got {len(survivors)}"
     assert all(s.get("tier") is not None for s in survivors), "Found survivor with tier=None!"
     assert len(portal_data["audit_log"]) >= 530, f"Expected >= 530 audit_log records, got {len(portal_data['audit_log'])}"
-    assert portal_data["summary"]["theaters_count"] >= 13, f"Expected >= 17 theaters, got {portal_data['summary']['theaters_count']}"
+    assert portal_data["summary"]["theaters_count"] >= 19, f"Expected >= 19 theaters, got {portal_data['summary']['theaters_count']}"
     assert len(portal_data["theater_breakdown"]) >= 13, f"Expected >= 13 theater_breakdown entries, got {len(portal_data['theater_breakdown'])}"
     v = portal_data["validation"]
     assert len(v.get("controls") or []) == 140, f"Expected 140 blind validation controls, got {len(v.get('controls') or [])}"

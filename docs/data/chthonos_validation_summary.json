@@ -4725,6 +4725,12 @@
     }
   ],
   "unvalidated_theaters": [
-    "SOUTH_AMERICA_ANDEAN"
+    "SOUTH_AMERICA_ANDEAN",
+    "NORWAY_HOYDEDATA_1M",
+    "AUSTRIA_TIROL_DGM_0.5M",
+    "CANADA_HRDEM_1M",
+    "NZ_LINZ_DEM_1M",
+    "POLAND_GUGIK_1M",
+    "SPAIN_CNIG_MDT_2M"
   ]
 }

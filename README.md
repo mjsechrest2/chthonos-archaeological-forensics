@@ -1,27 +1,27 @@
-# CHTHONOS v3.3 ("Operation Half-Thousand") — Multi-Modal Bare-Earth LiDAR & Orbital Archaeological Forensics
+# CHTHONOS v4.8 ("Operation Two Thousand Tiles") — Multi-Modal Bare-Earth LiDAR & Orbital Archaeological Forensics
 
-**Research by Michael Sechrest** · **Live Interactive Discovery Portal:** [https://mjsechrest2.github.io/chthonos-archaeological-forensics/](https://mjsechrest2.github.io/chthonos-archaeological-forensics/) · **Illustrated PDF Dossier:** [CHTHONOS_v3_3_Discovery_Dossier.pdf](docs/data/CHTHONOS_v3_3_Discovery_Dossier.pdf)
+**Research by Michael Sechrest** · **Live Interactive Discovery Portal:** [https://mjsechrest2.github.io/chthonos-archaeological-forensics/](https://mjsechrest2.github.io/chthonos-archaeological-forensics/) · **Illustrated PDF Dossier:** [CHTHONOS_v4_8_Discovery_Dossier.pdf](docs/data/CHTHONOS_v4_8_Discovery_Dossier.pdf)
 
-Completing the open-source forensic discovery trilogy alongside **[PELAGOS](https://mjsechrest2.github.io/pelagos-shipwreck-forensics/)** *(Sea — Maritime Shipwreck Forensics)* and **[OURANOS](https://mjsechrest2.github.io/ouranos-celestial-forensics/)** *(Sky — Celestial Compact Remnant Forensics)*, **CHTHONOS v3.3 ("Operation Half-Thousand")** *(Earth)* surpasses the **500 km² milestone** — screening **536.33 km² across 868 live geospatial tiles** spanning **13 global theaters** (including **Wave 11 High-Yield sweeps** across Jordan/Saudi basalt *harraat*, Netherlands AHN4 0.5m, UK England EA 1m, and US USGS 3DEP 1m) using **4 physically independent evidence families**, a **140-site 12-theater frozen-gate blind validation benchmark** (including **70 zero-tuning out-of-sample controls** across 7 European LiDAR theaters achieving **70-site OOS ROC-AUC `0.9200`** and **20-site Scotland+Brandenburg OOS ROC-AUC `0.9700` with `0.0%` FPR**), multi-registry archival exclusion, and **100.0% manual visual Red-Team falsification**.
+Completing the open-source forensic discovery trilogy alongside **[PELAGOS](https://mjsechrest2.github.io/pelagos-shipwreck-forensics/)** *(Sea — Maritime Shipwreck Forensics)* and **[OURANOS](https://mjsechrest2.github.io/ouranos-celestial-forensics/)** *(Sky — Celestial Compact Remnant Forensics)*, **CHTHONOS v4.8 ("Operation Two Thousand Tiles")** *(Earth)* screens **1,377.89 km² across 2,068 live geospatial tiles** spanning **19 global theaters** using **4 physically independent evidence families**, a **140-site 12-theater frozen-gate blind validation benchmark** (**70 zero-tuning OOS controls** achieving **OOS ROC-AUC `0.9200`**, combined **ROC-AUC `0.8979`**), **139/139 live Wikipedia/Wikidata literature cross-matching** (**`0/139` ≤150 m**, **`92.1%` >500 m**), and **100.0% manual visual Red-Team falsification** (**`1,246 / 1,412 = 88.2%` kill rate**, **`140` verified discoveries**: **`137` Tier-1 Ironclad + `3` Tier-2 Visual Priority**).
 
-![CHTHONOS v3.3 Global 11-Theater Showcase](docs/plates/chthonos_global_master_plate.jpg)
+![CHTHONOS v4.8 Global Showcase](docs/plates/chthonos_global_master_plate.jpg)
 
 ---
 
-## Campaign Progress Scorecard (v1.0 → v2.0 → v3.3)
+## Campaign Progress Scorecard (v1.0 → v2.0 → v4.8)
 
-| Metric | CHTHONOS v1.0 | CHTHONOS v2.0 | **CHTHONOS v3.3 ("Operation Half-Thousand")** | Total Growth |
+| Metric | CHTHONOS v1.0 | CHTHONOS v2.0 | **CHTHONOS v4.8 ("Operation Two Thousand Tiles")** | Total Growth |
 |---|---:|---:|---:|---:|
-| **Total Area Screened (Live Rasters)** | `112.76 km²` | `206.51 km²` | **`536.33 km²`** | `+423.57 km² (+375.6%)` |
-| **Geospatial Tiles Analyzed** | `175` | `328` | **`868`** | `+693 tiles` |
-| **Global Theaters (Active Discovery)** | `6 (5 active)` | `10 (9 active)` | **`13 (11 active, 2 honest nulls)`** | `+7 European LiDAR theaters` |
-| **Raw Multi-Physics Detections** | `3,498` | `8,435` | **`22,818`** | `+19,320 raw detections` |
-| **Visually Audited 6-Panel Plates (100%)** | `205` | `314` | **`623`** | `+418 audited plates` |
-| **False Alarms Ruthlessly Killed (Kill Rate)** | `183 (89.3%)` | `282 (89.8%)` | **`564 (90.5%)`** | `+381 traps caught` |
-| **Provisional Holds (Follow-Up)** | `7` | `11` | **`18`** | `+11 holds` |
-| **Verified Uncharted Discoveries (Sub-Canopy)** | `15 (10 canopy)` | `21 (13 canopy)` | **`41 (38 Tier-1 + 3 Tier-2 · 21 canopy)`** | **`+26 verified discoveries`** |
+| **Total Area Screened (Live Rasters)** | `112.76 km²` | `206.51 km²` | **`1,377.89 km²`** | `+1,265.13 km² (+1,122%)` |
+| **Geospatial Tiles Analyzed** | `175` | `328` | **`2,068`** | `+1,893 tiles` |
+| **Global Theaters (Active / Null)** | `6 (5 active)` | `10 (9 active)` | **`19 global theaters`** | `+13 theaters` |
+| **Visually Audited 6-Panel Plates (100%)** | `205` | `314` | **`1,412`** | `+1,207 audited plates` |
+| **False Alarms Ruthlessly Killed (Kill Rate)** | `183 (89.3%)` | `282 (89.8%)` | **`1,246 (88.2%)`** | `+1,063 traps caught` |
+| **Provisional Holds (Follow-Up)** | `7` | `11` | **`26`** | `+19 holds` |
+| **Verified Uncharted Discoveries** | `15` | `21` | **`140 (137 Tier-1 + 3 Tier-2)`** | **`+125 verified discoveries`** |
+| **Literature Novelty Cross-Match** | — | — | **`139/139 (0/139 ≤150 m · 92.1% >500 m)`** | `MENA 99.1% >500 m` |
 | **Blind Validation Controls (Theaters)** | `70 (5 theaters)` | `70 (5 theaters)` | **`140 (12 theaters · 70 OOS)`** | **`+70 zero-tuning OOS controls`** |
-| **Verified Heritage & Academic Contacts** | `42 (6 theaters)` | `58 (10 theaters)` | **`73 (13 theaters)`** | `+31 verified contacts` |
+| **Verified Heritage & Academic Contacts** | `42 (6 theaters)` | `58 (10 theaters)` | **`96 (19 theaters)`** | `+54 verified contacts` |
 
 - **140-Site 12-Theater Frozen-Gate Blind Validation (ZERO Parameter Tuning — exact locked `frozen_gates.json`: `raw log BF ≥ 12.0855`, `P ≥ 0.7646`, Platt `a = 0.15391`, `b = -0.682045`):**
   - **Combined 140-Site Global Benchmark (`69` Positive Ancient Structures + `71` Negative Modern/Natural Traps across `12` Theaters):** **ROC-AUC `0.8979`** (`95% CI: [0.8422, 0.9451]`; Brier `0.1306`, ECE `0.0628`; `TP=40, FN=29, FP=4, TN=67`; Precision **`90.9%`**, Recall `58.0%`, Null FPR `5.6%` [4/71], Modern-Trap FPR **`2.1%`** [1/48], Natural-Trap FPR `12.0%` [3/25]).
