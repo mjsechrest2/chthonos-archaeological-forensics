@@ -1,6 +1,6 @@
 {
-  "pipeline": "CHTHONOS v6.5 (Operation Western Flank)",
-  "generated_utc": "2026-12-22T21:09:49Z",
+  "pipeline": "CHTHONOS v6.6 (Operation East Ruwayshid Audit)",
+  "generated_utc": "2026-12-22T21:24:33Z",
   "count": 267,
   "caveat": "All entries are remote-sensing Candidate Uncharted Structures that passed frozen multi-modal statistical gates, multi-registry exclusion (NHLE/NRHP/Wikidata/OSM), and 100% human-grade visual red-team inspection. Field ground-truthing and local HER/SHPO archival verification remain required prior to formal archaeological designation.",
   "candidates": [

@@ -1,23 +1,23 @@
-# CHTHONOS v6.5 ("Operation Western Flank") — Multi-Modal Bare-Earth LiDAR & Orbital Archaeological Forensics
+# CHTHONOS v6.6 ("Operation East Ruwayshid Audit") — Multi-Modal Bare-Earth LiDAR & Orbital Archaeological Forensics
 
-**Research by Michael Sechrest** · **Live Interactive Discovery Portal:** [https://mjsechrest2.github.io/chthonos-archaeological-forensics/](https://mjsechrest2.github.io/chthonos-archaeological-forensics/) · **Illustrated PDF Dossier:** [CHTHONOS_v6_5_Discovery_Dossier.pdf](docs/data/CHTHONOS_v6_5_Discovery_Dossier.pdf)
+**Research by Michael Sechrest** · **Live Interactive Discovery Portal:** [https://mjsechrest2.github.io/chthonos-archaeological-forensics/](https://mjsechrest2.github.io/chthonos-archaeological-forensics/) · **Illustrated PDF Dossier:** [CHTHONOS_v6_6_Discovery_Dossier.pdf](docs/data/CHTHONOS_v6_6_Discovery_Dossier.pdf)
 
-Completing the open-source forensic discovery trilogy alongside **[PELAGOS](https://mjsechrest2.github.io/pelagos-shipwreck-forensics/)** *(Sea — Maritime Shipwreck Forensics)* and **[OURANOS](https://mjsechrest2.github.io/ouranos-celestial-forensics/)** *(Sky — Celestial Compact Remnant Forensics)*, **CHTHONOS v6.5 ("Operation Western Flank")** *(Earth)* screens **2,548.04 km² across 3,524 live geospatial tiles** spanning **19 global theaters** using **4 physically independent evidence families**, a **140-site 12-theater frozen-gate blind validation benchmark** (**70 zero-tuning OOS controls** achieving **OOS ROC-AUC `0.9200`**, combined **ROC-AUC `0.8979`**), **265/265 live Wikipedia/Wikidata literature cross-matching** (**`0/258` ≤150 m**, **`95.0%` >500 m**), and **100.0% manual visual Red-Team falsification** (**`2,297 / 2,591 = 88.7%` kill rate**, **`267` verified discoveries**: **`264` Tier-1 Ironclad + `3` Tier-2 Visual Priority**).
+Completing the open-source forensic discovery trilogy alongside **[PELAGOS](https://mjsechrest2.github.io/pelagos-shipwreck-forensics/)** *(Sea — Maritime Shipwreck Forensics)* and **[OURANOS](https://mjsechrest2.github.io/ouranos-celestial-forensics/)** *(Sky — Celestial Compact Remnant Forensics)*, **CHTHONOS v6.6 ("Operation East Ruwayshid Audit")** *(Earth)* screens **2,567.48 km² across 3,548 live geospatial tiles** spanning **19 global theaters** using **4 physically independent evidence families**, a **140-site 12-theater frozen-gate blind validation benchmark** (**70 zero-tuning OOS controls** achieving **OOS ROC-AUC `0.9200`**, combined **ROC-AUC `0.8979`**), **265/265 live Wikipedia/Wikidata literature cross-matching** (**`0/258` ≤150 m**, **`95.0%` >500 m**), and **100.0% manual visual Red-Team falsification** (**`2,314 / 2,609 = 88.7%` kill rate**, **`267` verified discoveries**: **`264` Tier-1 Ironclad + `3` Tier-2 Visual Priority**).
 
-![CHTHONOS v6.5 Global Showcase](docs/plates/chthonos_global_master_plate.jpg)
+![CHTHONOS v6.6 Global Showcase](docs/plates/chthonos_global_master_plate.jpg)
 
 ---
 
 ## Campaign Progress Scorecard (v1.0 → v2.0 → v6.4)
 
-| Metric | CHTHONOS v1.0 | CHTHONOS v2.0 | **CHTHONOS v6.5 ("Operation Western Flank")** | Total Growth |
+| Metric | CHTHONOS v1.0 | CHTHONOS v2.0 | **CHTHONOS v6.6 ("Operation East Ruwayshid Audit")** | Total Growth |
 |---|---:|---:|---:|---:|
-| **Total Area Screened (Live Rasters)** | `112.76 km²` | `206.51 km²` | **`2,548.04 km²`** | `+2,435.28 km² (+2,160%)` |
-| **Geospatial Tiles Analyzed** | `175` | `328` | **`3,524`** | `+3,349 tiles` |
+| **Total Area Screened (Live Rasters)** | `112.76 km²` | `206.51 km²` | **`2,567.48 km²`** | `+2,435.28 km² (+2,160%)` |
+| **Geospatial Tiles Analyzed** | `175` | `328` | **`3,548`** | `+3,349 tiles` |
 | **Global Theaters (Active / Null)** | `6 (5 active)` | `10 (9 active)` | **`19 global theaters`** | `+13 theaters` |
-| **Visually Audited 6-Panel Plates (100%)** | `205` | `314` | **`2,591`** | `+2,386 audited plates` |
-| **False Alarms Ruthlessly Killed (Kill Rate)** | `183 (89.3%)` | `282 (89.8%)` | **`2,297 (88.7%)`** | `+2,114 traps caught` |
-| **Provisional Holds (Follow-Up)** | `7` | `11` | **`27`** | `+20 holds` |
+| **Visually Audited 6-Panel Plates (100%)** | `205` | `314` | **`2,609`** | `+2,386 audited plates` |
+| **False Alarms Ruthlessly Killed (Kill Rate)** | `183 (89.3%)` | `282 (89.8%)` | **`2,314 (88.7%)`** | `+2,114 traps caught` |
+| **Provisional Holds (Follow-Up)** | `7` | `11` | **`28`** | `+20 holds` |
 | **Verified Uncharted Discoveries** | `15` | `21` | **`267 (264 Tier-1 + 3 Tier-2)`** | **`+252 verified discoveries`** |
 | **Literature Novelty Cross-Match** | — | — | **`265/265 (0/265 ≤150 m · 95.1% >500 m)`** | `MENA 98.7% >500 m` |
 | **Blind Validation Controls (Theaters)** | `70 (5 theaters)` | `70 (5 theaters)` | **`140 (12 theaters · 70 OOS)`** | **`+70 zero-tuning OOS controls`** |
@@ -48,7 +48,7 @@ Completing the open-source forensic discovery trilogy alongside **[PELAGOS](http
 | **Germany (NRW)** (`GERMANY_NRW_DGM`) | Geobasis NRW 1m DGM | `54` | `34.63` | `1,463` | `33` | `31 (93.9%)` | `0` | **`2 (2)`** |
 | **Wales** (`WALES_LIDAR_1M`) | DataMapWales 1m COG | `50` | `31.83` | `1,568` | `22` | `20 (90.9%)` | `0` | **`2 (0)`** |
 | **Scotland** (`SCOTLAND_LIDAR_1M`) | SRSP 1m Bare-Earth COG | `46` | `29.41` | `1,716` | `25` | `23 (92.0%)` | `1` | **`1 (1)`** |
-| **Belgium (Flanders)** (`BELGIUM_FLANDERS_DHMV`) | Digitaal Vlaanderen 1m | `38` | `24.38` | `1,458` | `27` | `25 (92.6%)` | `1` | **`1 (1)`** |
+| **Belgium (Flanders)** (`BELGIUM_FLANDERS_DHMV`) | Digitaal Vlaanderen 1m | `38` | `24.38` | `1,458` | `28` | `25 (92.6%)` | `1` | **`1 (1)`** |
 | **Estonia** (`ESTONIA_MAAAMET_1M`) | Maa-amet 1m ALS DTM | `38` | `24.38` | `1,323` | `40` | `37 (92.5%)` | `2` | **`1 (1)`** |
 | **South America / Andes** (`SOUTH_AMERICA_ANDEAN`) | 0.5m Optical + S1/S2 | `42` | `32.83` | `548` | `56` | `55 (98.2%)` | `1` | **`0 (0)`** *(Honest Null)* |
 | **Germany (Brandenburg)** (`GERMANY_BRANDENBURG_DGM`) | LGB GeoBasis-BB 1m DGM1 | `16` | `10.27` | `604` | `9` | `9 (100.0%)` | `0` | **`0 (0)`** *(Honest Null)* |

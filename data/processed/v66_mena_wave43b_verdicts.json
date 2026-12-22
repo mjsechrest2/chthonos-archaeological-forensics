@@ -1,0 +1,96 @@
+{
+  "wave": "v6.6_mena_wave43b",
+  "verdicts": [
+    {
+      "candidate_id": "CHT-MENA-6201",
+      "redteam_status": "KILLED_MODERN",
+      "verdict_note": "Crossing straight desert vehicle tracks/tire ruts over mottled basalt and silt; no built dry-stone wall courses visible."
+    },
+    {
+      "candidate_id": "CHT-MENA-6202",
+      "redteam_status": "KILLED_NATURAL",
+      "verdict_note": "Bright circular pale silt/caliche patch or natural depression inside dark basalt apron; no coherent dry-stone masonry ring wall."
+    },
+    {
+      "candidate_id": "CHT-MENA-6203",
+      "redteam_status": "KILLED_NATURAL",
+      "verdict_note": "Irregular dark basalt outcrop/shadow patches on pale sand; zero masonry enclosure geometry."
+    },
+    {
+      "candidate_id": "CHT-MENA-6204",
+      "redteam_status": "KILLED_NATURAL",
+      "verdict_note": "Mottled dark basalt flows and scrub patches around pale sand flats; no built wall rings."
+    },
+    {
+      "candidate_id": "CHT-MENA-6205",
+      "redteam_status": "KILLED_NATURAL",
+      "verdict_note": "Diffuse pale winding silt/drainage flat (178x94m) with modern vehicle tracks in NW corner; no stone enclosure walls."
+    },
+    {
+      "candidate_id": "CHT-MENA-6206",
+      "redteam_status": "KILLED_NATURAL",
+      "verdict_note": "Irregular pale sandy wash and shrubby basalt-edge patches; no coherent rectilinear or circular dry-stone walls."
+    },
+    {
+      "candidate_id": "CHT-MENA-6207",
+      "redteam_status": "KILLED_NATURAL",
+      "verdict_note": "Mottled dark basalt outcrop/rocky slope curving around pale wadi wash; no coherent dry-stone walls or guiding arms."
+    },
+    {
+      "candidate_id": "CHT-MENA-6208",
+      "redteam_status": "KILLED_NATURAL",
+      "verdict_note": "Single bright circular pale silt pan / shallow mudflat (qa'a, ~55m) inside dark basalt flat; smooth floor with zero built stone walls or peripheral cells."
+    },
+    {
+      "candidate_id": "CHT-MENA-6209",
+      "redteam_status": "KILLED_NATURAL",
+      "verdict_note": "Irregular pale sandy/caliche wash and mottled dark basalt patches trending NW-SE; no constructed wall geometry."
+    },
+    {
+      "candidate_id": "CHT-MENA-6210",
+      "redteam_status": "KILLED_MODERN",
+      "verdict_note": "Four uniform parallel elongated dark berm/spoil strips on pale silt flat consistent with modern earthworks/revetments; no desert kite geometry."
+    },
+    {
+      "candidate_id": "CHT-MENA-6211",
+      "redteam_status": "KILLED_NATURAL",
+      "verdict_note": "Diffuse irregular dark basaltic/scrub patches with a modern straight diagonal vehicle track crossing the SW corner; no coherent enclosure masonry."
+    },
+    {
+      "candidate_id": "CHT-MENA-6212",
+      "redteam_status": "KILLED_NATURAL",
+      "verdict_note": "Bright curved pale caliche/mudpan playa (174x97m) with cracked mud floor and raised pale rim; natural desert qa'a, not a stone kite."
+    },
+    {
+      "candidate_id": "CHT-MENA-6213",
+      "redteam_status": "KILLED_NATURAL",
+      "verdict_note": "Bright triangular pale sandy wadi wash (128x31m) spilling NE out of a dark basalt flank; zero masonry courses."
+    },
+    {
+      "candidate_id": "CHT-MENA-6214",
+      "redteam_status": "KILLED_NATURAL",
+      "verdict_note": "Sharp dendritic erosion scarp / gully headcut dropping off pale silt sheet into dark basalt drainage channel."
+    },
+    {
+      "candidate_id": "CHT-MENA-6215",
+      "redteam_status": "KILLED_MODERN",
+      "verdict_note": "Dense bundle of 8-10 parallel straight desert 4WD vehicle tracks cutting NNE-SSW across basalt flat."
+    },
+    {
+      "candidate_id": "CHT-MENA-6216",
+      "redteam_status": "KILLED_MODERN",
+      "verdict_note": "Graded pale N-S desert dirt track corridor with straight road line running along its eastern edge."
+    },
+    {
+      "candidate_id": "CHT-MENA-6217",
+      "redteam_status": "PROVISIONAL_HOLD",
+      "verdict_note": "Small circular pale-rimmed ring (~22m diameter, dark recessed center) adjacent to modern desert track intersection on NW/W flanks. Held for higher-resolution provenance verification (ancient stone ring/cairn vs. modern excavated pit/watering hole)."
+    },
+    {
+      "candidate_id": "CHT-MENA-6218",
+      "redteam_status": "KILLED_NATURAL",
+      "verdict_note": "Sinuous pale wadi floor bordered by soft-edged natural dark basalt cobble/scrub lobes (42x10m core); no crisp single-course rectilinear walls or discrete cells."
+    }
+  ],
+  "literature_crossmatch": []
+}
