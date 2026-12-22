@@ -8066,6 +8066,37 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          37.016204,
+          32.045212
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-MENA-6143",
+        "tier": "TIER_1_IRONCLAD",
+        "tier_label": "Tier 1 · Ironclad",
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "cleared_frozen_ironclad_gate": true,
+        "theater": "MENA_ARID",
+        "country": "Jordan",
+        "region": "Harrat al-Sham - West Qattafi Apron 44",
+        "morphology": "arid_stone_enclosure",
+        "diameter_or_length_m": 41.1,
+        "width_m": 19.4,
+        "detector_template_m": 18.0,
+        "relief_amplitude_cm": null,
+        "canopy_occluded": false,
+        "raw_log_bf": 12.356,
+        "posterior_prob": 0.772005,
+        "snr_sigma": 12.19,
+        "plate_path": "docs/plates/CHT-MENA-6143.jpg",
+        "redteam_reason": "Crisp bi-cellular figure-8 basalt dry-stone enclosure compound (~41x19m) beside pale trackway, paired with a chain of 3-4 additional stone enclosures ~80m east. Visually confirmed in Panel 2 & 4. 0 hits <=1,000m in Wikipedia/Wikidata."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           8.602782,
           47.436137
         ]
@@ -8121,6 +8152,37 @@
         "snr_sigma": 7.77,
         "plate_path": "docs/plates/CHT-MENA-3532.jpg",
         "redteam_reason": "Textbook multi-cellular honeycomb dry-stone basalt enclosure complex (~58m N-S x 42m E-W outer rubble collar; ~42x30m inner core cluster of 8+ crisp interlocking rounded polygonal stacked-basalt cells with bright cleared silt interiors) perched cleanly on a flat basalt plateau terrace; zero modern tracks."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.181165,
+          32.041252
+        ]
+      },
+      "properties": {
+        "candidate_id": "CHT-MENA-6146",
+        "tier": "TIER_1_IRONCLAD",
+        "tier_label": "Tier 1 · Ironclad",
+        "redteam_status": "IRONCLAD_SURVIVOR",
+        "cleared_frozen_ironclad_gate": true,
+        "theater": "MENA_ARID",
+        "country": "Jordan",
+        "region": "Harrat al-Sham - West Qattafi Apron 48",
+        "morphology": "arid_stone_enclosure",
+        "diameter_or_length_m": 18.0,
+        "width_m": 10.0,
+        "detector_template_m": 18.0,
+        "relief_amplitude_cm": null,
+        "canopy_occluded": false,
+        "raw_log_bf": 12.154,
+        "posterior_prob": 0.766486,
+        "snr_sigma": 9.92,
+        "plate_path": "docs/plates/CHT-MENA-6146.jpg",
+        "redteam_reason": "Multi-cellular spoked/rosette basalt stone compound (~35x30m) with crisp interlocking chambers on dark basalt ridge, paired with a larger wheel-compound cluster ~65m NE. Visually confirmed in Panels 1-5. Nearest open-literature hit is 862.2m away (DISTANT_500_1000M; unrecorded >500m)."
       }
     },
     {

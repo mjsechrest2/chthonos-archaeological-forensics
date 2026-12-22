@@ -1,0 +1,86 @@
+{
+  "wave": "v6.5_mena_wave43a",
+  "verdicts": [
+    {
+      "candidate_id": "CHT-MENA-6137",
+      "redteam_status": "KILLED_NATURAL",
+      "verdict_note": "Bright sandy silt/playa patch (~20m) in dark basalt drainage channel; no built dry-stone wall courses visible in close-up or raw optical."
+    },
+    {
+      "candidate_id": "CHT-MENA-6138",
+      "redteam_status": "KILLED_MODERN",
+      "verdict_note": "Straight graded bulldozer trench/pipeline embankment cutting SW-NE alongside parallel desert vehicle tracks."
+    },
+    {
+      "candidate_id": "CHT-MENA-6139",
+      "redteam_status": "KILLED_MODERN",
+      "verdict_note": "Graded linear embankment flanked by 6+ parallel curved 4WD desert tracks running N-S."
+    },
+    {
+      "candidate_id": "CHT-MENA-6140",
+      "redteam_status": "KILLED_NATURAL",
+      "verdict_note": "Diffuse pale sandy/regolith mound next to a sweeping modern vehicle track on the NE flank; zero wall-course geometry."
+    },
+    {
+      "candidate_id": "CHT-MENA-6141",
+      "redteam_status": "KILLED_MODERN",
+      "verdict_note": "Active basalt/limestone quarry cut and spoil piles with sharp excavation benches and bright crushed-stone floor."
+    },
+    {
+      "candidate_id": "CHT-MENA-6142",
+      "redteam_status": "KILLED_MODERN",
+      "verdict_note": "Bright silt/playa patch crossed directly by parallel modern 4WD vehicle tracks; no masonry ring walls."
+    },
+    {
+      "candidate_id": "CHT-MENA-6143",
+      "redteam_status": "IRONCLAD_SURVIVOR",
+      "verdict_note": "Crisp bi-cellular figure-8 basalt dry-stone enclosure compound (~41x19m) beside pale trackway, paired with a chain of 3-4 additional stone enclosures ~80m east. Visually confirmed in Panel 2 & 4. 0 hits <=1,000m in Wikipedia/Wikidata."
+    },
+    {
+      "candidate_id": "CHT-MENA-6144",
+      "redteam_status": "KILLED_NATURAL",
+      "verdict_note": "Fractured natural basalt/limestone bedrock bench and gully scarp flanked by a winding cliffside track."
+    },
+    {
+      "candidate_id": "CHT-MENA-6145",
+      "redteam_status": "KILLED_MODERN",
+      "verdict_note": "Straight X-intersection of two graded modern desert roads/vehicle tracks (NW-SE x SW-NE)."
+    },
+    {
+      "candidate_id": "CHT-MENA-6146",
+      "redteam_status": "IRONCLAD_SURVIVOR",
+      "verdict_note": "Multi-cellular spoked/rosette basalt stone compound (~35x30m) with crisp interlocking chambers on dark basalt ridge, paired with a larger wheel-compound cluster ~65m NE. Visually confirmed in Panels 1-5. Nearest open-literature hit is 862.2m away (DISTANT_500_1000M; unrecorded >500m)."
+    }
+  ],
+  "literature_crossmatch": [
+    {
+      "candidate_id": "CHT-MENA-6143",
+      "lat": 32.045212,
+      "lon": 37.016204,
+      "classification": "NO_HIT_GT_1000M",
+      "nearest_hit_m": null,
+      "hits": []
+    },
+    {
+      "candidate_id": "CHT-MENA-6146",
+      "lat": 32.041252,
+      "lon": 37.181165,
+      "classification": "DISTANT_500_1000M",
+      "nearest_hit_m": 862.2,
+      "hits": [
+        {
+          "source": "wikidata",
+          "lang": "multi",
+          "title": "Q27123698",
+          "qid": "Q27123698",
+          "pageid": null,
+          "instance_of": "spring",
+          "lat": 32.03442,
+          "lon": 37.17684,
+          "distance_m": 862.2,
+          "url": "https://www.wikidata.org/wiki/Q27123698"
+        }
+      ]
+    }
+  ]
+}
